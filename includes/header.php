@@ -3,49 +3,41 @@
 global $current_lang;
 $other_lang = ($current_lang === 'hi') ? 'en' : 'hi';
 $other_lang_label = ($current_lang === 'hi') ? 'English' : 'हिंदी';
+$active_page = kp_current_page();
+$nav_cls = function($slug) use ($active_page) {
+    return $active_page === $slug
+        ? 'px-3 py-2 text-sm font-bold text-brandTeal border-b-2 border-brandTeal transition-colors'
+        : 'px-3 py-2 text-sm font-medium text-slate-700 hover:text-brandTeal transition-colors';
+};
+$lang_switch_href = htmlspecialchars(kp_lang_url($other_lang));
+?>
+<?php
+$final_title = isset($page_title) && $page_title !== '' ? $page_title : (__t('brand_name') . ' — ' . __t('tagline'));
+$final_desc = isset($page_description) && $page_description !== '' ? $page_description : __t('hero_subtitle');
+$canonical_url = kp_full_url(ltrim(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH), '/'));
 ?>
 <!DOCTYPE html>
 <html lang="<?php echo $current_lang; ?>">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo __t('brand_name'); ?> - <?php echo __t('tagline'); ?></title>
-    <!-- Tailwind CSS (CDN) -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        offwhite: '#F5F4F0',
-                        surface: '#FFFFFF',
-                        borderMuted: '#E2DFD6',
-                        slateNavy: '#152B5D',
-                        brandNavy: '#152B5D',
-                        brandNavyDark: '#0D1C3E',
-                        brandNavyLight: '#EDF2F9',
-                        brandOrange: '#E3771C',
-                        brandOrangeDark: '#C86412',
-                        brandOrangeLight: '#FFF4E8',
-                        brandGreen: '#2D643D',
-                        brandGreenDark: '#204A2C',
-                        brandGreenLight: '#EBF5EE',
-                        textMuted: '#5C6B84',
-                        brandTeal: '#E3771C',
-                        brandTealHover: '#C86412',
-                        brandCyan: '#152B5D',
-                        stateBihar: '#991B1B',
-                        stateBiharLight: '#FFF1F2',
-                        stateJharkhand: '#2D643D',
-                        stateJharkhandLight: '#EBF5EE',
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'Noto Sans Devanagari', 'system-ui', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
+    <base href="/">
+    <title><?php echo htmlspecialchars($final_title); ?></title>
+    <meta name="description" content="<?php echo htmlspecialchars($final_desc); ?>">
+    <link rel="canonical" href="<?php echo htmlspecialchars($canonical_url); ?>">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#152B5D">
+
+    <!-- OpenGraph & Social Preview Meta -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="KNOW POLITICS">
+    <meta property="og:title" content="<?php echo htmlspecialchars($final_title); ?>">
+    <meta property="og:description" content="<?php echo htmlspecialchars($final_desc); ?>">
+    <meta property="og:url" content="<?php echo htmlspecialchars($canonical_url); ?>">
+    <meta property="og:image" content="<?php echo htmlspecialchars(kp_full_url('assets/images/logo.jpg')); ?>">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- Compiled Production Tailwind CSS -->
+    <link rel="stylesheet" href="assets/css/tailwind.min.css">
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
@@ -73,43 +65,43 @@ $other_lang_label = ($current_lang === 'hi') ? 'English' : 'हिंदी';
 
                 <!-- Desktop Navigation Links -->
                 <nav class="hidden lg:flex items-center space-x-1">
-                    <a href="./" class="px-3 py-2 text-sm font-bold text-brandTeal border-b-2 border-brandTeal transition-colors">
+                    <a href="./" class="<?php echo $nav_cls('home'); ?>">
                         <?php echo __t('nav_home'); ?>
                     </a>
-                    <a href="states" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-brandTeal transition-colors flex items-center gap-1">
-                        <span>🗺️ India Map</span>
+                    <a href="states" class="<?php echo $nav_cls('states'); ?> flex items-center gap-1">
+                        <span>🗺️ <?php echo ($current_lang === 'hi') ? 'भारत मानचित्र' : 'India Map'; ?></span>
                     </a>
-                    <a href="mla" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-brandTeal transition-colors">
+                    <a href="mla" class="<?php echo $nav_cls('mla'); ?>">
                         <?php echo __t('nav_mla'); ?>
                     </a>
-                    <a href="mp" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-brandTeal transition-colors">
+                    <a href="mp" class="<?php echo $nav_cls('mp'); ?>">
                         <?php echo __t('nav_mp'); ?>
                     </a>
-                    <a href="search?tab=works" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-brandTeal transition-colors">
-                        <?php echo __t('nav_projects'); ?>
+                    <a href="compare" class="<?php echo $nav_cls('compare'); ?> flex items-center gap-1">
+                        <span>⚔️ <?php echo __t('nav_compare'); ?></span>
                     </a>
-                    <a href="report-card" class="px-3 py-2 text-sm font-medium text-slate-700 hover:text-brandTeal transition-colors">
+                    <a href="analytics" class="<?php echo $nav_cls('analytics'); ?> flex items-center gap-1">
+                        <span>🏆 <?php echo __t('nav_analytics'); ?></span>
+                    </a>
+                    <a href="report-card" class="<?php echo $nav_cls('report-card'); ?>">
                         <?php echo __t('nav_report'); ?>
                     </a>
                 </nav>
 
-                <!-- Right Utilities: Language Switcher, Search, Alerts, Auth, Contribute -->
+                <!-- Right Utilities: Language Switcher & Action CTA -->
                 <div class="flex items-center space-x-3">
                     
-                    <!-- Language Toggle Pill -->
-                    <a href="?lang=<?php echo $other_lang; ?>" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold border border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-800 transition-all shadow-sm">
+                    <!-- Language Toggle Pill (preserves current page & filters) -->
+                    <a href="<?php echo $lang_switch_href; ?>" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold border border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-800 transition-all shadow-sm">
                         <svg class="w-3.5 h-3.5 text-brandOrange" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
                         </svg>
                         <span><?php echo $other_lang_label; ?></span>
                     </a>
 
-                    <!-- Contribute Button -->
-                    <a href="#contribute" class="inline-flex items-center gap-1.5 bg-brandOrange hover:bg-brandOrangeDark text-white text-sm font-bold px-4 py-2 rounded-lg shadow-sm hover:shadow transition-all">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
-                        </svg>
-                        <span><?php echo __t('contribute'); ?></span>
+                    <!-- Find My Neta CTA Button -->
+                    <a href="./#pin-finder-widget" class="hidden sm:inline-flex items-center gap-1.5 bg-brandOrange hover:bg-brandOrangeDark text-white text-sm font-bold px-4 py-2 rounded-lg shadow-sm hover:shadow transition-all">
+                        <span>📍 <?php echo ($current_lang === 'hi') ? 'मेरा नेता खोजें' : 'Find My Neta'; ?></span>
                     </a>
 
                     <!-- Mobile Menu Button -->
@@ -124,15 +116,16 @@ $other_lang_label = ($current_lang === 'hi') ? 'English' : 'हिंदी';
 
         <!-- Mobile Nav Menu (Collapsible) -->
         <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 pt-2 pb-4 space-y-1">
-            <a href="./" class="block px-3 py-2 text-base font-semibold text-brandTeal"><?php echo __t('nav_home'); ?></a>
-            <a href="states" class="block px-3 py-2 text-base font-medium text-slate-700">🗺️ India Map & States</a>
-            <a href="mla" class="block px-3 py-2 text-base font-medium text-slate-700"><?php echo __t('nav_mla'); ?></a>
-            <a href="mp" class="block px-3 py-2 text-base font-medium text-slate-700"><?php echo __t('nav_mp'); ?></a>
-            <a href="search?tab=works" class="block px-3 py-2 text-base font-medium text-slate-700"><?php echo __t('nav_projects'); ?></a>
-            <a href="report-card" class="block px-3 py-2 text-base font-medium text-slate-700"><?php echo __t('nav_report'); ?></a>
-            <a href="#features" class="block px-3 py-2 text-base font-medium text-slate-700"><?php echo __t('nav_analysis'); ?></a>
-            <div class="pt-2 border-t border-slate-100 flex justify-end items-center">
-                <a href="?lang=<?php echo $other_lang; ?>" class="text-xs font-bold text-brandOrange"><?php echo $other_lang_label; ?></a>
+            <a href="./" class="block px-3 py-2 text-base <?php echo $active_page === 'home' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>"><?php echo __t('nav_home'); ?></a>
+            <a href="states" class="block px-3 py-2 text-base <?php echo $active_page === 'states' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">🗺️ <?php echo ($current_lang === 'hi') ? 'भारत मानचित्र' : 'India Map & States'; ?></a>
+            <a href="mla" class="block px-3 py-2 text-base <?php echo $active_page === 'mla' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>"><?php echo __t('nav_mla'); ?></a>
+            <a href="mp" class="block px-3 py-2 text-base <?php echo $active_page === 'mp' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>"><?php echo __t('nav_mp'); ?></a>
+            <a href="compare" class="block px-3 py-2 text-base <?php echo $active_page === 'compare' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">⚔️ <?php echo __t('nav_compare'); ?></a>
+            <a href="analytics" class="block px-3 py-2 text-base <?php echo $active_page === 'analytics' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">🏆 <?php echo __t('nav_analytics'); ?></a>
+            <a href="report-card" class="block px-3 py-2 text-base <?php echo $active_page === 'report-card' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>"><?php echo __t('nav_report'); ?></a>
+            <div class="pt-2 border-t border-slate-100 flex justify-between items-center">
+                <a href="./#pin-finder-widget" class="text-xs font-bold text-brandNavy">📍 <?php echo ($current_lang === 'hi') ? 'मेरा नेता खोजें' : 'Find My Neta'; ?></a>
+                <a href="<?php echo $lang_switch_href; ?>" class="text-xs font-bold text-brandOrange"><?php echo $other_lang_label; ?></a>
             </div>
         </div>
     </header>

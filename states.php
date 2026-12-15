@@ -315,61 +315,11 @@ include __DIR__ . '/includes/header.php';
                 </div>
             <?php else: ?>
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-                    <?php foreach ($display_reps as $rep): 
-                        $photo = !empty($rep['image']) ? $rep['image'] : '';
-                    ?>
-                        <div class="card-hover-effect bg-white border border-slate-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
-                            <div>
-                                <div class="flex items-center justify-between mb-3">
-                                    <span class="px-2 py-0.5 rounded text-[10px] font-black uppercase tracking-wider <?php echo strpos($rep['house'], 'MP') !== false ? 'bg-blue-100 text-blue-800' : 'bg-emerald-100 text-emerald-800'; ?>">
-                                        <?php echo $rep['house']; ?>
-                                    </span>
-                                    <span class="text-[11px] font-bold text-slate-500">
-                                        #<?php echo $rep['no'] ?? $rep['constituency_no'] ?? '1'; ?>
-                                    </span>
-                                </div>
-
-                                <div class="flex items-start gap-3 mb-3">
-                                    <?php if (!empty($photo)): ?>
-                                        <img 
-                                            src="<?php echo htmlspecialchars($photo); ?>" 
-                                            alt="<?php echo htmlspecialchars($rep['name']); ?>" 
-                                            class="w-14 h-16 rounded-xl object-cover border-2 border-slate-200 shadow-sm flex-shrink-0 bg-slate-100"
-                                            onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=<?php echo urlencode($rep['name']); ?>&background=0891b2&color=fff';"
-                                        >
-                                    <?php else: ?>
-                                        <div class="w-14 h-16 rounded-xl bg-slate-100 text-brandTeal font-black text-xl flex items-center justify-center border-2 border-slate-200 shadow-sm flex-shrink-0">
-                                            <?php echo mb_substr($rep['name'], 0, 1); ?>
-                                        </div>
-                                    <?php endif; ?>
-
-                                    <div>
-                                        <h4 class="font-extrabold text-slateNavy text-base leading-snug">
-                                            <?php echo htmlspecialchars($rep['name']); ?>
-                                        </h4>
-                                        <div class="text-xs font-bold text-slate-500 mt-0.5">
-                                            📍 <?php echo htmlspecialchars($rep['constituency']); ?>
-                                        </div>
-                                        <?php if (!empty($rep['party'])): ?>
-                                            <div class="inline-block mt-1 text-[11px] font-semibold text-slate-700 bg-slate-50 px-2 py-0.5 rounded border border-slate-200">
-                                                <?php echo htmlspecialchars($rep['party']); ?>
-                                            </div>
-                                        <?php endif; ?>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="mt-4 pt-3 border-t border-slate-100">
-                                <a 
-                                    href="report-card?name=<?php echo urlencode($rep['name']); ?>&const=<?php echo urlencode($rep['constituency']); ?>" 
-                                    class="w-full inline-flex items-center justify-center gap-1.5 bg-brandOrange hover:bg-brandOrangeDark text-white text-xs font-bold py-2.5 rounded-xl transition-all shadow-sm"
-                                >
-                                    <span>View Scorecard & Works</span>
-                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                                </a>
-                            </div>
-                        </div>
-                    <?php endforeach; ?>
+                    <?php foreach ($display_reps as $rep):
+                        $card_rep = $rep;
+                        $card_type = (strpos($rep['house'], 'MP') !== false) ? 'mp' : 'mla';
+                        include __DIR__ . '/includes/rep_card.php';
+                    endforeach; ?>
                 </div>
             <?php endif; ?>
 

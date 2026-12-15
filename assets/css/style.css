@@ -38,3 +38,31 @@
 html {
     scroll-behavior: smooth;
 }
+
+/* Official A4 PDF Dossier Print Stylesheet */
+@media print {
+    header, footer, section.shadow-inner, .print\:hidden {
+        display: none !important;
+    }
+    body {
+        background: #FFFFFF !important;
+        color: #0F172A !important;
+        font-size: 11pt;
+    }
+    main {
+        padding: 0 !important;
+        background: #FFFFFF !important;
+    }
+    .rounded-3xl, .rounded-2xl {
+        border-radius: 10px !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+    }
+    a[href]::after {
+        content: "";
+    }
+    @page {
+        size: A4 portrait;
+        margin: 12mm;
+    }
+}

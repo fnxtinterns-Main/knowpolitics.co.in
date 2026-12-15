@@ -1,0 +1,3566 @@
+{
+    "bihar|valmiki nagar": {
+        "state": "Bihar",
+        "lok_sabha": "Valmiki Nagar",
+        "assembly_seats": [
+            {
+                "no": 1,
+                "constituency": "Valmiki Nagar",
+                "constituency_en": "Valmiki Nagar",
+                "district": "West Champaran",
+                "mla_name": "Surendra Prasad",
+                "party": "INC",
+                "category": "General",
+                "electorate": 331447
+            },
+            {
+                "no": 2,
+                "constituency": "Ramnagar",
+                "constituency_en": "Ramnagar",
+                "district": "West Champaran",
+                "mla_name": "Nand Kishor Ram",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 299784
+            },
+            {
+                "no": 3,
+                "constituency": "Narkatiaganj",
+                "constituency_en": "Narkatiaganj",
+                "district": "West Champaran",
+                "mla_name": "Sanjay Kumar Pandey",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 277575
+            },
+            {
+                "no": 4,
+                "constituency": "Bagaha",
+                "constituency_en": "Bagaha",
+                "district": "West Champaran",
+                "mla_name": "Ram Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 318191
+            },
+            {
+                "no": 5,
+                "constituency": "Lauriya",
+                "constituency_en": "Lauriya",
+                "district": "West Champaran",
+                "mla_name": "Vinay Bihari",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 252171
+            },
+            {
+                "no": 9,
+                "constituency": "Sikta",
+                "constituency_en": "Sikta",
+                "district": "West Champaran",
+                "mla_name": "Sammridh Varma",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 278251
+            }
+        ]
+    },
+    "bihar|paschim champaran": {
+        "state": "Bihar",
+        "lok_sabha": "Paschim Champaran",
+        "assembly_seats": [
+            {
+                "no": 6,
+                "constituency": "Nautan",
+                "constituency_en": "Nautan",
+                "district": "West Champaran",
+                "mla_name": "Narayan Prasad",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 286639
+            },
+            {
+                "no": 7,
+                "constituency": "Chanpatia",
+                "constituency_en": "Chanpatia",
+                "district": "West Champaran",
+                "mla_name": "Abhishek Ranjan",
+                "party": "INC",
+                "category": "General",
+                "electorate": 294526
+            },
+            {
+                "no": 8,
+                "constituency": "Bettiah",
+                "constituency_en": "Bettiah",
+                "district": "West Champaran",
+                "mla_name": "Renu Devi",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 292087
+            },
+            {
+                "no": 10,
+                "constituency": "Raxaul",
+                "constituency_en": "Raxaul",
+                "district": "East Champaran",
+                "mla_name": "Pramod Kumar Sinha",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 286131
+            },
+            {
+                "no": 11,
+                "constituency": "Sugauli",
+                "constituency_en": "Sugauli",
+                "district": "East Champaran",
+                "mla_name": "Rajesh Kumar Alias Bablu Gupta",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 283696
+            },
+            {
+                "no": 12,
+                "constituency": "Narkatiya",
+                "constituency_en": "Narkatiya",
+                "district": "East Champaran",
+                "mla_name": "Vishal Kumar",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 301008
+            }
+        ]
+    },
+    "bihar|purvi champaran": {
+        "state": "Bihar",
+        "lok_sabha": "Purvi Champaran",
+        "assembly_seats": [
+            {
+                "no": 13,
+                "constituency": "Harsidhi",
+                "constituency_en": "Harsidhi",
+                "district": "East Champaran",
+                "mla_name": "Krishnanandan Paswan",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 274415
+            },
+            {
+                "no": 14,
+                "constituency": "Govindganj",
+                "constituency_en": "Govindganj",
+                "district": "East Champaran",
+                "mla_name": "Raju Tiwari",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 264744
+            },
+            {
+                "no": 15,
+                "constituency": "Kesaria",
+                "constituency_en": "Kesaria",
+                "district": "East Champaran",
+                "mla_name": "Shalini Mishra",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 260633
+            },
+            {
+                "no": 16,
+                "constituency": "Kalyanpur",
+                "constituency_en": "Kalyanpur",
+                "district": "East Champaran",
+                "mla_name": "Sachindra Prasad Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 256338
+            },
+            {
+                "no": 17,
+                "constituency": "Pipra",
+                "constituency_en": "Pipra",
+                "district": "East Champaran",
+                "mla_name": "Shyam Babu Prasad Yadav",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 336303
+            },
+            {
+                "no": 19,
+                "constituency": "Motihari",
+                "constituency_en": "Motihari",
+                "district": "East Champaran",
+                "mla_name": "Pramod Kumar",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 292635
+            }
+        ]
+    },
+    "bihar|sheohar": {
+        "state": "Bihar",
+        "lok_sabha": "Sheohar",
+        "assembly_seats": [
+            {
+                "no": 18,
+                "constituency": "Madhuban",
+                "constituency_en": "Madhuban",
+                "district": "East Champaran",
+                "mla_name": "Rana Randhir",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 265505
+            },
+            {
+                "no": 20,
+                "constituency": "Chiraia",
+                "constituency_en": "Chiraia",
+                "district": "East Champaran",
+                "mla_name": "Lal Babu Prasad Gupta",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 289283
+            },
+            {
+                "no": 21,
+                "constituency": "Dhaka",
+                "constituency_en": "Dhaka",
+                "district": "East Champaran",
+                "mla_name": "Faisal Rahman",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 335844
+            },
+            {
+                "no": 22,
+                "constituency": "Sheohar",
+                "constituency_en": "Sheohar",
+                "district": "Sheohar",
+                "mla_name": "Shweta Gupta",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 304871
+            },
+            {
+                "no": 23,
+                "constituency": "Riga",
+                "constituency_en": "Riga",
+                "district": "Sitamarhi",
+                "mla_name": "Baidyanath Prasad",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 317263
+            },
+            {
+                "no": 30,
+                "constituency": "Belsand",
+                "constituency_en": "Belsand",
+                "district": "Sitamarhi",
+                "mla_name": "Amit Kumar",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 261773
+            }
+        ]
+    },
+    "bihar|sitamarhi": {
+        "state": "Bihar",
+        "lok_sabha": "Sitamarhi",
+        "assembly_seats": [
+            {
+                "no": 24,
+                "constituency": "Bathnaha",
+                "constituency_en": "Bathnaha",
+                "district": "Sitamarhi",
+                "mla_name": "Anil Kumar",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 318190
+            },
+            {
+                "no": 25,
+                "constituency": "Parihar",
+                "constituency_en": "Parihar",
+                "district": "Sitamarhi",
+                "mla_name": "Gayetri Devi",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 324889
+            },
+            {
+                "no": 26,
+                "constituency": "Sursand",
+                "constituency_en": "Sursand",
+                "district": "Sitamarhi",
+                "mla_name": "Prof. Nagendra Raut",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 316116
+            },
+            {
+                "no": 27,
+                "constituency": "Bajpatti",
+                "constituency_en": "Bajpatti",
+                "district": "Sitamarhi",
+                "mla_name": "Rameshwar Kumar Mehto",
+                "party": "RSHTLKM",
+                "category": "General",
+                "electorate": 333004
+            },
+            {
+                "no": 28,
+                "constituency": "Sitamarhi",
+                "constituency_en": "Sitamarhi",
+                "district": "Sitamarhi",
+                "mla_name": "Sunil Kumar Pintu",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 305766
+            },
+            {
+                "no": 29,
+                "constituency": "Runnisaidpur",
+                "constituency_en": "Runnisaidpur",
+                "district": "Sitamarhi",
+                "mla_name": "Pankaj Kumar Mishra",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 287491
+            }
+        ]
+    },
+    "bihar|madhubani": {
+        "state": "Bihar",
+        "lok_sabha": "Madhubani",
+        "assembly_seats": [
+            {
+                "no": 31,
+                "constituency": "Harlakhi",
+                "constituency_en": "Harlakhi",
+                "district": "Madhubani",
+                "mla_name": "Sudhanshu Shekhar",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 276152
+            },
+            {
+                "no": 32,
+                "constituency": "Benipatti",
+                "constituency_en": "Benipatti",
+                "district": "Madhubani",
+                "mla_name": "Vinod Narayan Jha",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 290195
+            },
+            {
+                "no": 35,
+                "constituency": "Bisfi",
+                "constituency_en": "Bisfi",
+                "district": "Madhubani",
+                "mla_name": "Asif Ahmad",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 328813
+            },
+            {
+                "no": 36,
+                "constituency": "Madhubani",
+                "constituency_en": "Madhubani",
+                "district": "Madhubani",
+                "mla_name": "Madhaw Anand",
+                "party": "RSHTLKM",
+                "category": "General",
+                "electorate": 339367
+            },
+            {
+                "no": 86,
+                "constituency": "Keoti",
+                "constituency_en": "Keoti",
+                "district": "Darbhanga",
+                "mla_name": "Murari Mohan Jha",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 298961
+            },
+            {
+                "no": 87,
+                "constituency": "Jale",
+                "constituency_en": "Jale",
+                "district": "Darbhanga",
+                "mla_name": "Jibesh Kumar",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 314779
+            }
+        ]
+    },
+    "bihar|jhanjharpur": {
+        "state": "Bihar",
+        "lok_sabha": "Jhanjharpur",
+        "assembly_seats": [
+            {
+                "no": 33,
+                "constituency": "Khajauli",
+                "constituency_en": "Khajauli",
+                "district": "Madhubani",
+                "mla_name": "Arun Shankar Prasad",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 293616
+            },
+            {
+                "no": 34,
+                "constituency": "Babubarhi",
+                "constituency_en": "Babubarhi",
+                "district": "Madhubani",
+                "mla_name": "Mina Kumari",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 308096
+            },
+            {
+                "no": 37,
+                "constituency": "Rajnagar",
+                "constituency_en": "Rajnagar",
+                "district": "Madhubani",
+                "mla_name": "Sujeet Kumar",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 313288
+            },
+            {
+                "no": 38,
+                "constituency": "Jhanjharpur",
+                "constituency_en": "Jhanjharpur",
+                "district": "Madhubani",
+                "mla_name": "Nitish Mishra",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 320142
+            },
+            {
+                "no": 39,
+                "constituency": "Phulparas",
+                "constituency_en": "Phulparas",
+                "district": "Madhubani",
+                "mla_name": "Sheela Kumari",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 320615
+            },
+            {
+                "no": 40,
+                "constituency": "Laukaha",
+                "constituency_en": "Laukaha",
+                "district": "Madhubani",
+                "mla_name": "Satish Kumar Shah",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 336961
+            }
+        ]
+    },
+    "bihar|supaul": {
+        "state": "Bihar",
+        "lok_sabha": "Supaul",
+        "assembly_seats": [
+            {
+                "no": 41,
+                "constituency": "Nirmali",
+                "constituency_en": "Nirmali",
+                "district": "Supaul",
+                "mla_name": "Aniruddha Prasad Yadav",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 304066
+            },
+            {
+                "no": 42,
+                "constituency": "Pipra",
+                "constituency_en": "Pipra",
+                "district": "Supaul",
+                "mla_name": "Rambilash Kamat",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 305165
+            },
+            {
+                "no": 43,
+                "constituency": "Supaul",
+                "constituency_en": "Supaul",
+                "district": "Supaul",
+                "mla_name": "Bijendra Prasad Yadav",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 293575
+            },
+            {
+                "no": 44,
+                "constituency": "Triveniganj",
+                "constituency_en": "Triveniganj",
+                "district": "Supaul",
+                "mla_name": "Sonam Rani",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 304346
+            },
+            {
+                "no": 45,
+                "constituency": "Chhatapur",
+                "constituency_en": "Chhatapur",
+                "district": "Supaul",
+                "mla_name": "Niraj Kumar Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 333518
+            },
+            {
+                "no": 72,
+                "constituency": "Singheshwar",
+                "constituency_en": "Singheshwar",
+                "district": "Madhepura",
+                "mla_name": "Ramesh Rishi",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 329826
+            }
+        ]
+    },
+    "bihar|araria": {
+        "state": "Bihar",
+        "lok_sabha": "Araria",
+        "assembly_seats": [
+            {
+                "no": 46,
+                "constituency": "Narpatganj",
+                "constituency_en": "Narpatganj",
+                "district": "Araria",
+                "mla_name": "Devanti Yadav",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 336584
+            },
+            {
+                "no": 47,
+                "constituency": "Raniganj",
+                "constituency_en": "Raniganj",
+                "district": "Araria",
+                "mla_name": "Avinash Manglam",
+                "party": "RJD",
+                "category": "SC",
+                "electorate": 342519
+            },
+            {
+                "no": 48,
+                "constituency": "Forbesganj",
+                "constituency_en": "Forbesganj",
+                "district": "Araria",
+                "mla_name": "Manoj Bishwas",
+                "party": "INC",
+                "category": "General",
+                "electorate": 360102
+            },
+            {
+                "no": 49,
+                "constituency": "Araria",
+                "constituency_en": "Araria",
+                "district": "Araria",
+                "mla_name": "Abidur Rahman",
+                "party": "INC",
+                "category": "General",
+                "electorate": 334656
+            },
+            {
+                "no": 50,
+                "constituency": "Jokihat",
+                "constituency_en": "Jokihat",
+                "district": "Araria",
+                "mla_name": "Mohammad Murshid Alam",
+                "party": "AIMIM",
+                "category": "General",
+                "electorate": 303837
+            },
+            {
+                "no": 51,
+                "constituency": "Sikti",
+                "constituency_en": "Sikti",
+                "district": "Araria",
+                "mla_name": "Vijay Kumar Mandal",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 302777
+            }
+        ]
+    },
+    "bihar|kishanganj": {
+        "state": "Bihar",
+        "lok_sabha": "Kishanganj",
+        "assembly_seats": [
+            {
+                "no": 52,
+                "constituency": "Bahadurganj",
+                "constituency_en": "Bahadurganj",
+                "district": "Kishanganj",
+                "mla_name": "Md. Tauseef Alam",
+                "party": "AIMIM",
+                "category": "General",
+                "electorate": 292251
+            },
+            {
+                "no": 53,
+                "constituency": "Thakurganj",
+                "constituency_en": "Thakurganj",
+                "district": "Kishanganj",
+                "mla_name": "Gopal Kumar Agarwal",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 301120
+            },
+            {
+                "no": 54,
+                "constituency": "Kishanganj",
+                "constituency_en": "Kishanganj",
+                "district": "Kishanganj",
+                "mla_name": "Md. Qamrul Hoda",
+                "party": "INC",
+                "category": "General",
+                "electorate": 283172
+            },
+            {
+                "no": 55,
+                "constituency": "Kochadhaman",
+                "constituency_en": "Kochadhaman",
+                "district": "Kishanganj",
+                "mla_name": "Md. Sarwar Alam",
+                "party": "AIMIM",
+                "category": "General",
+                "electorate": 250697
+            },
+            {
+                "no": 56,
+                "constituency": "Amour",
+                "constituency_en": "Amour",
+                "district": "Purnia",
+                "mla_name": "Akhtarul Iman",
+                "party": "AIMIM",
+                "category": "General",
+                "electorate": 312866
+            },
+            {
+                "no": 57,
+                "constituency": "Baisi",
+                "constituency_en": "Baisi",
+                "district": "Purnia",
+                "mla_name": "Ghulam Sarwar",
+                "party": "AIMIM",
+                "category": "General",
+                "electorate": 286869
+            }
+        ]
+    },
+    "bihar|purnia": {
+        "state": "Bihar",
+        "lok_sabha": "Purnia",
+        "assembly_seats": [
+            {
+                "no": 58,
+                "constituency": "Kasba",
+                "constituency_en": "Kasba",
+                "district": "Purnia",
+                "mla_name": "Nitesh Kumar Singh",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 287959
+            },
+            {
+                "no": 59,
+                "constituency": "Banmankhi",
+                "constituency_en": "Banmankhi",
+                "district": "Purnia",
+                "mla_name": "Krishna Kumar Rishi",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 302101
+            },
+            {
+                "no": 60,
+                "constituency": "Rupauli",
+                "constituency_en": "Rupauli",
+                "district": "Purnia",
+                "mla_name": "Kaladhar Prasad Mandal",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 298673
+            },
+            {
+                "no": 61,
+                "constituency": "Dhamdaha",
+                "constituency_en": "Dhamdaha",
+                "district": "Purnia",
+                "mla_name": "Leshi Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 314949
+            },
+            {
+                "no": 62,
+                "constituency": "Purnia",
+                "constituency_en": "Purnia",
+                "district": "Purnia",
+                "mla_name": "Vijay Kumar Khemka",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 290893
+            },
+            {
+                "no": 69,
+                "constituency": "Korha",
+                "constituency_en": "Korha",
+                "district": "Katihar",
+                "mla_name": "Kavita Devi",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 298867
+            }
+        ]
+    },
+    "bihar|katihar": {
+        "state": "Bihar",
+        "lok_sabha": "Katihar",
+        "assembly_seats": [
+            {
+                "no": 63,
+                "constituency": "Katihar",
+                "constituency_en": "Katihar",
+                "district": "Katihar",
+                "mla_name": "Tarkishore Prasad",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 262016
+            },
+            {
+                "no": 64,
+                "constituency": "Kadwa",
+                "constituency_en": "Kadwa",
+                "district": "Katihar",
+                "mla_name": "Dulal Chandra Goswami",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 280637
+            },
+            {
+                "no": 65,
+                "constituency": "Balrampur",
+                "constituency_en": "Balrampur",
+                "district": "Katihar",
+                "mla_name": "Sangita Devi",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 348537
+            },
+            {
+                "no": 66,
+                "constituency": "Pranpur",
+                "constituency_en": "Pranpur",
+                "district": "Katihar",
+                "mla_name": "Nisha Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 313606
+            },
+            {
+                "no": 67,
+                "constituency": "Manihari",
+                "constituency_en": "Manihari",
+                "district": "Katihar",
+                "mla_name": "Manohar Prasad Singh",
+                "party": "INC",
+                "category": "ST",
+                "electorate": 297676
+            },
+            {
+                "no": 68,
+                "constituency": "Barari",
+                "constituency_en": "Barari",
+                "district": "Katihar",
+                "mla_name": "Bijay Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 279756
+            }
+        ]
+    },
+    "bihar|madhepura": {
+        "state": "Bihar",
+        "lok_sabha": "Madhepura",
+        "assembly_seats": [
+            {
+                "no": 70,
+                "constituency": "Alamnagar",
+                "constituency_en": "Alamnagar",
+                "district": "Madhepura",
+                "mla_name": "Narendra Narayan Yadav",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 360264
+            },
+            {
+                "no": 71,
+                "constituency": "Bihariganj",
+                "constituency_en": "Bihariganj",
+                "district": "Madhepura",
+                "mla_name": "Niranjan Kumar Mehta",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 327455
+            },
+            {
+                "no": 73,
+                "constituency": "Madhepura",
+                "constituency_en": "Madhepura",
+                "district": "Madhepura",
+                "mla_name": "Chandra Shekhar",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 345596
+            },
+            {
+                "no": 74,
+                "constituency": "Sonbarsha",
+                "constituency_en": "Sonbarsha",
+                "district": "Saharsa",
+                "mla_name": "Ratnesh Sada",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 302061
+            },
+            {
+                "no": 75,
+                "constituency": "Saharsa",
+                "constituency_en": "Saharsa",
+                "district": "Saharsa",
+                "mla_name": "Indrajeet Prasad Gupta",
+                "party": "IIP",
+                "category": "General",
+                "electorate": 370709
+            },
+            {
+                "no": 77,
+                "constituency": "Mahishi",
+                "constituency_en": "Mahishi",
+                "district": "Saharsa",
+                "mla_name": "Gautam Krishna",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 288096
+            }
+        ]
+    },
+    "bihar|khagaria": {
+        "state": "Bihar",
+        "lok_sabha": "Khagaria",
+        "assembly_seats": [
+            {
+                "no": 76,
+                "constituency": "Simri Bakhtiarpur",
+                "constituency_en": "Simri Bakhtiarpur",
+                "district": "Saharsa",
+                "mla_name": "Sanjay Kumar Singh",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 336967
+            },
+            {
+                "no": 140,
+                "constituency": "Hasanpur",
+                "constituency_en": "Hasanpur",
+                "district": "Samastipur",
+                "mla_name": "Raj Kumar Ray",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 289760
+            },
+            {
+                "no": 148,
+                "constituency": "Alauli",
+                "constituency_en": "Alauli",
+                "district": "Khagaria",
+                "mla_name": "Ram Chandra Sada",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 266664
+            },
+            {
+                "no": 149,
+                "constituency": "Khagaria",
+                "constituency_en": "Khagaria",
+                "district": "Khagaria",
+                "mla_name": "Bablu Kumar",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 261473
+            },
+            {
+                "no": 150,
+                "constituency": "Beldaur",
+                "constituency_en": "Beldaur",
+                "district": "Khagaria",
+                "mla_name": "Panna Lal Singh \"patel\"",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 323717
+            },
+            {
+                "no": 151,
+                "constituency": "Parbatta",
+                "constituency_en": "Parbatta",
+                "district": "Khagaria",
+                "mla_name": "Babulal Shorya",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 317609
+            }
+        ]
+    },
+    "bihar|samastipur": {
+        "state": "Bihar",
+        "lok_sabha": "Samastipur",
+        "assembly_seats": [
+            {
+                "no": 78,
+                "constituency": "Kusheshwar Asthan",
+                "constituency_en": "Kusheshwar Asthan",
+                "district": "Darbhanga",
+                "mla_name": "Atirek Kumar",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 259912
+            },
+            {
+                "no": 84,
+                "constituency": "Hayaghat",
+                "constituency_en": "Hayaghat",
+                "district": "Darbhanga",
+                "mla_name": "Ram Chandra Prasad",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 253557
+            },
+            {
+                "no": 131,
+                "constituency": "Kalyanpur",
+                "constituency_en": "Kalyanpur",
+                "district": "Samastipur",
+                "mla_name": "Maheshwar Hazari",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 324932
+            },
+            {
+                "no": 132,
+                "constituency": "Warisnagar",
+                "constituency_en": "Warisnagar",
+                "district": "Samastipur",
+                "mla_name": "Manzarik Mrinal",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 324904
+            },
+            {
+                "no": 133,
+                "constituency": "Samastipur",
+                "constituency_en": "Samastipur",
+                "district": "Samastipur",
+                "mla_name": "Ashwamedh Devi",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 275257
+            },
+            {
+                "no": 139,
+                "constituency": "Rosera",
+                "constituency_en": "Rosera",
+                "district": "Samastipur",
+                "mla_name": "Birendra Kumar",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 331466
+            }
+        ]
+    },
+    "bihar|darbhanga": {
+        "state": "Bihar",
+        "lok_sabha": "Darbhanga",
+        "assembly_seats": [
+            {
+                "no": 79,
+                "constituency": "Gaura Bauram",
+                "constituency_en": "Gaura Bauram",
+                "district": "Darbhanga",
+                "mla_name": "Sujit Kumar",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 261738
+            },
+            {
+                "no": 80,
+                "constituency": "Benipur",
+                "constituency_en": "Benipur",
+                "district": "Darbhanga",
+                "mla_name": "Binay Kumar Choudhary",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 300497
+            },
+            {
+                "no": 81,
+                "constituency": "Alinagar",
+                "constituency_en": "Alinagar",
+                "district": "Darbhanga",
+                "mla_name": "Maithili Thakur",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 285708
+            },
+            {
+                "no": 82,
+                "constituency": "Darbhanga Rural",
+                "constituency_en": "Darbhanga Rural",
+                "district": "Darbhanga",
+                "mla_name": "Rajesh Kumar Mandal",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 290287
+            },
+            {
+                "no": 83,
+                "constituency": "Darbhanga",
+                "constituency_en": "Darbhanga",
+                "district": "Darbhanga",
+                "mla_name": "Sanjay Saraogi",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 325503
+            },
+            {
+                "no": 85,
+                "constituency": "Bahadurpur",
+                "constituency_en": "Bahadurpur",
+                "district": "Darbhanga",
+                "mla_name": "Madan Sahni",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 310848
+            }
+        ]
+    },
+    "bihar|muzaffarpur": {
+        "state": "Bihar",
+        "lok_sabha": "Muzaffarpur",
+        "assembly_seats": [
+            {
+                "no": 88,
+                "constituency": "Gaighat",
+                "constituency_en": "Gaighat",
+                "district": "Muzaffarpur",
+                "mla_name": "Komal Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 322326
+            },
+            {
+                "no": 89,
+                "constituency": "Aurai",
+                "constituency_en": "Aurai",
+                "district": "Muzaffarpur",
+                "mla_name": "Rama Nishad",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 311664
+            },
+            {
+                "no": 90,
+                "constituency": "Minapur",
+                "constituency_en": "Minapur",
+                "district": "Muzaffarpur",
+                "mla_name": "Ajay Kumar",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 282903
+            },
+            {
+                "no": 91,
+                "constituency": "Bochahan",
+                "constituency_en": "Bochahan",
+                "district": "Muzaffarpur",
+                "mla_name": "Baby Kumari",
+                "party": "LJPRV",
+                "category": "SC",
+                "electorate": 286053
+            },
+            {
+                "no": 92,
+                "constituency": "Sakra",
+                "constituency_en": "Sakra",
+                "district": "Muzaffarpur",
+                "mla_name": "Aditya Kumar",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 273397
+            },
+            {
+                "no": 93,
+                "constituency": "Kurhani",
+                "constituency_en": "Kurhani",
+                "district": "Muzaffarpur",
+                "mla_name": "Kedar Pd Gupta",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 306238
+            },
+            {
+                "no": 94,
+                "constituency": "Muzaffarpur",
+                "constituency_en": "Muzaffarpur",
+                "district": "Muzaffarpur",
+                "mla_name": "Ranjan Kumar",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 316880
+            }
+        ]
+    },
+    "bihar|vaishali": {
+        "state": "Bihar",
+        "lok_sabha": "Vaishali",
+        "assembly_seats": [
+            {
+                "no": 95,
+                "constituency": "Kanti",
+                "constituency_en": "Kanti",
+                "district": "Muzaffarpur",
+                "mla_name": "Ajit Kumar",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 319372
+            },
+            {
+                "no": 96,
+                "constituency": "Baruraj",
+                "constituency_en": "Baruraj",
+                "district": "Muzaffarpur",
+                "mla_name": "Arun Kumar Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 278389
+            },
+            {
+                "no": 97,
+                "constituency": "Paroo",
+                "constituency_en": "Paroo",
+                "district": "Muzaffarpur",
+                "mla_name": "Shankar Prasad",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 313093
+            },
+            {
+                "no": 98,
+                "constituency": "Sahebganj",
+                "constituency_en": "Sahebganj",
+                "district": "Muzaffarpur",
+                "mla_name": "Raju Kumar Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 301544
+            },
+            {
+                "no": 125,
+                "constituency": "Vaishali",
+                "constituency_en": "Vaishali",
+                "district": "Vaishali",
+                "mla_name": "Siddharth Patel",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 337584
+            }
+        ]
+    },
+    "bihar|gopalganj": {
+        "state": "Bihar",
+        "lok_sabha": "Gopalganj",
+        "assembly_seats": [
+            {
+                "no": 99,
+                "constituency": "Baikunthpur",
+                "constituency_en": "Baikunthpur",
+                "district": "Gopalganj",
+                "mla_name": "Mithilesh Tiwari",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 308361
+            },
+            {
+                "no": 100,
+                "constituency": "Barauli",
+                "constituency_en": "Barauli",
+                "district": "Gopalganj",
+                "mla_name": "Manjeet Kumar Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 284192
+            },
+            {
+                "no": 101,
+                "constituency": "Gopalganj",
+                "constituency_en": "Gopalganj",
+                "district": "Gopalganj",
+                "mla_name": "Subhash Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 297051
+            },
+            {
+                "no": 102,
+                "constituency": "Kuchaikote",
+                "constituency_en": "Kuchaikote",
+                "district": "Gopalganj",
+                "mla_name": "Amrendra Kumar Pandey",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 300132
+            },
+            {
+                "no": 103,
+                "constituency": "Bhore",
+                "constituency_en": "Bhore",
+                "district": "Gopalganj",
+                "mla_name": "Sunil Kumar",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 337564
+            },
+            {
+                "no": 104,
+                "constituency": "Hathua",
+                "constituency_en": "Hathua",
+                "district": "Gopalganj",
+                "mla_name": "Ramsewak Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 291165
+            }
+        ]
+    },
+    "bihar|siwan": {
+        "state": "Bihar",
+        "lok_sabha": "Siwan",
+        "assembly_seats": [
+            {
+                "no": 105,
+                "constituency": "Siwan",
+                "constituency_en": "Siwan",
+                "district": "Siwan",
+                "mla_name": "Mangal Pandey",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 319165
+            },
+            {
+                "no": 106,
+                "constituency": "Ziradei",
+                "constituency_en": "Ziradei",
+                "district": "Siwan",
+                "mla_name": "Bhism Pratap Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 276435
+            },
+            {
+                "no": 107,
+                "constituency": "Darauli",
+                "constituency_en": "Darauli",
+                "district": "Siwan",
+                "mla_name": "Vishnu Deo Paswan",
+                "party": "LJPRV",
+                "category": "SC",
+                "electorate": 308041
+            },
+            {
+                "no": 108,
+                "constituency": "Raghunathpur",
+                "constituency_en": "Raghunathpur",
+                "district": "Siwan",
+                "mla_name": "Osama Shahab",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 294703
+            },
+            {
+                "no": 109,
+                "constituency": "Daraunda",
+                "constituency_en": "Daraunda",
+                "district": "Siwan",
+                "mla_name": "Karnjeet Singh Alias Vyas Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 315729
+            },
+            {
+                "no": 110,
+                "constituency": "Barharia",
+                "constituency_en": "Barharia",
+                "district": "Siwan",
+                "mla_name": "Indradev Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 310094
+            }
+        ]
+    },
+    "bihar|maharajganj": {
+        "state": "Bihar",
+        "lok_sabha": "Maharajganj",
+        "assembly_seats": [
+            {
+                "no": 111,
+                "constituency": "Goriakothi",
+                "constituency_en": "Goriakothi",
+                "district": "Siwan",
+                "mla_name": "Devesh Kant Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 331190
+            },
+            {
+                "no": 112,
+                "constituency": "Maharajganj",
+                "constituency_en": "Maharajganj",
+                "district": "Siwan",
+                "mla_name": "Hem Narayan Sah",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 302398
+            },
+            {
+                "no": 113,
+                "constituency": "Ekma",
+                "constituency_en": "Ekma",
+                "district": "Saran",
+                "mla_name": "Manoranjan Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 291675
+            },
+            {
+                "no": 114,
+                "constituency": "Manjhi",
+                "constituency_en": "Manjhi",
+                "district": "Saran",
+                "mla_name": "Randhir Kumar Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 294611
+            },
+            {
+                "no": 115,
+                "constituency": "Baniapur",
+                "constituency_en": "Baniapur",
+                "district": "Saran",
+                "mla_name": "Kedar Nath Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 317424
+            },
+            {
+                "no": 116,
+                "constituency": "Taraiya",
+                "constituency_en": "Taraiya",
+                "district": "Saran",
+                "mla_name": "Janak Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 298532
+            }
+        ]
+    },
+    "bihar|saran": {
+        "state": "Bihar",
+        "lok_sabha": "Saran",
+        "assembly_seats": [
+            {
+                "no": 117,
+                "constituency": "Marhaura",
+                "constituency_en": "Marhaura",
+                "district": "Saran",
+                "mla_name": "Jitendra Kumar Rai",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 271541
+            },
+            {
+                "no": 118,
+                "constituency": "Chapra",
+                "constituency_en": "Chapra",
+                "district": "Saran",
+                "mla_name": "Chhoti Kumari",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 325112
+            },
+            {
+                "no": 119,
+                "constituency": "Garkha",
+                "constituency_en": "Garkha",
+                "district": "Saran",
+                "mla_name": "Surendra Ram",
+                "party": "RJD",
+                "category": "SC",
+                "electorate": 311162
+            },
+            {
+                "no": 120,
+                "constituency": "Amnour",
+                "constituency_en": "Amnour",
+                "district": "Saran",
+                "mla_name": "Krishan Kumar Mantoo",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 250779
+            },
+            {
+                "no": 121,
+                "constituency": "Parsa",
+                "constituency_en": "Parsa",
+                "district": "Saran",
+                "mla_name": "Karishma",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 270589
+            },
+            {
+                "no": 122,
+                "constituency": "Sonpur",
+                "constituency_en": "Sonpur",
+                "district": "Saran",
+                "mla_name": "Vinay Kumar Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 290014
+            }
+        ]
+    },
+    "bihar|hajipur": {
+        "state": "Bihar",
+        "lok_sabha": "Hajipur",
+        "assembly_seats": [
+            {
+                "no": 123,
+                "constituency": "Hajipur",
+                "constituency_en": "Hajipur",
+                "district": "Vaishali",
+                "mla_name": "Awadhesh Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 335905
+            },
+            {
+                "no": 124,
+                "constituency": "Lalganj",
+                "constituency_en": "Lalganj",
+                "district": "Vaishali",
+                "mla_name": "Sanjay Kumar Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 344150
+            },
+            {
+                "no": 126,
+                "constituency": "Mahua",
+                "constituency_en": "Mahua",
+                "district": "Vaishali",
+                "mla_name": "Sanjay Kumar Singh",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 295843
+            },
+            {
+                "no": 127,
+                "constituency": "Raja Pakar",
+                "constituency_en": "Raja Pakar",
+                "district": "Vaishali",
+                "mla_name": "Mahendra Ram",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 281602
+            },
+            {
+                "no": 128,
+                "constituency": "Raghopur",
+                "constituency_en": "Raghopur",
+                "district": "Vaishali",
+                "mla_name": "Tejashwi Prasad Yadav",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 345491
+            },
+            {
+                "no": 129,
+                "constituency": "Mahnar",
+                "constituency_en": "Mahnar",
+                "district": "Vaishali",
+                "mla_name": "Umesh Singh Kushwaha",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 301439
+            }
+        ]
+    },
+    "bihar|ujiarpur": {
+        "state": "Bihar",
+        "lok_sabha": "Ujiarpur",
+        "assembly_seats": [
+            {
+                "no": 130,
+                "constituency": "Patepur",
+                "constituency_en": "Patepur",
+                "district": "Vaishali",
+                "mla_name": "Lakhendra Kumar Raushan",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 300968
+            },
+            {
+                "no": 134,
+                "constituency": "Ujiarpur",
+                "constituency_en": "Ujiarpur",
+                "district": "Samastipur",
+                "mla_name": "Alok Kumar Mehta",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 310269
+            },
+            {
+                "no": 135,
+                "constituency": "Morwa",
+                "constituency_en": "Morwa",
+                "district": "Samastipur",
+                "mla_name": "Ranvijay Sahu",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 269034
+            },
+            {
+                "no": 136,
+                "constituency": "Sarairanjan",
+                "constituency_en": "Sarairanjan",
+                "district": "Samastipur",
+                "mla_name": "Vijay Kumar Choudhary",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 283203
+            },
+            {
+                "no": 137,
+                "constituency": "Mohiuddinnagar",
+                "constituency_en": "Mohiuddinnagar",
+                "district": "Samastipur",
+                "mla_name": "Rajesh Kumar Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 260541
+            },
+            {
+                "no": 138,
+                "constituency": "Bibhutipur",
+                "constituency_en": "Bibhutipur",
+                "district": "Samastipur",
+                "mla_name": "Ajay Kumar",
+                "party": "CPI(M)",
+                "category": "General",
+                "electorate": 275296
+            }
+        ]
+    },
+    "bihar|begusarai": {
+        "state": "Bihar",
+        "lok_sabha": "Begusarai",
+        "assembly_seats": [
+            {
+                "no": 141,
+                "constituency": "Cheria-Bariarpur",
+                "constituency_en": "Cheria-Bariarpur",
+                "district": "Begusarai",
+                "mla_name": "Abhishek Anand",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 272019
+            },
+            {
+                "no": 142,
+                "constituency": "Bachhwara",
+                "constituency_en": "Bachhwara",
+                "district": "Begusarai",
+                "mla_name": "Surendra Mehta",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 312121
+            },
+            {
+                "no": 143,
+                "constituency": "Teghra",
+                "constituency_en": "Teghra",
+                "district": "Begusarai",
+                "mla_name": "Rajnish Kumar",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 302549
+            },
+            {
+                "no": 144,
+                "constituency": "Matihani",
+                "constituency_en": "Matihani",
+                "district": "Begusarai",
+                "mla_name": "Narendra Kumar Singh Alias Bogo Singh",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 354216
+            },
+            {
+                "no": 145,
+                "constituency": "Sahebpur Kamal",
+                "constituency_en": "Sahebpur Kamal",
+                "district": "Begusarai",
+                "mla_name": "Sattanand Sambuddha Alias Lalan Jee",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 263289
+            },
+            {
+                "no": 146,
+                "constituency": "Begusarai",
+                "constituency_en": "Begusarai",
+                "district": "Begusarai",
+                "mla_name": "Kundan Kumar",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 342217
+            },
+            {
+                "no": 147,
+                "constituency": "Bakhri",
+                "constituency_en": "Bakhri",
+                "district": "Begusarai",
+                "mla_name": "Sanjay Kumar",
+                "party": "LJPRV",
+                "category": "SC",
+                "electorate": 294566
+            }
+        ]
+    },
+    "bihar|bhagalpur": {
+        "state": "Bihar",
+        "lok_sabha": "Bhagalpur",
+        "assembly_seats": [
+            {
+                "no": 152,
+                "constituency": "Bihpur",
+                "constituency_en": "Bihpur",
+                "district": "Bhagalpur",
+                "mla_name": "Kumar Shailendra",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 266461
+            },
+            {
+                "no": 153,
+                "constituency": "Gopalpur",
+                "constituency_en": "Gopalpur",
+                "district": "Bhagalpur",
+                "mla_name": "Shailesh Kumar Alias Bulo Mandal",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 276973
+            },
+            {
+                "no": 154,
+                "constituency": "Pirpainti",
+                "constituency_en": "Pirpainti",
+                "district": "Bhagalpur",
+                "mla_name": "Murari Paswan",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 345572
+            },
+            {
+                "no": 155,
+                "constituency": "Kahalgaon",
+                "constituency_en": "Kahalgaon",
+                "district": "Bhagalpur",
+                "mla_name": "Shubhanand Mukesh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 344690
+            },
+            {
+                "no": 156,
+                "constituency": "Bhagalpur",
+                "constituency_en": "Bhagalpur",
+                "district": "Bhagalpur",
+                "mla_name": "Rohit Pandey",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 344577
+            },
+            {
+                "no": 158,
+                "constituency": "Nathnagar",
+                "constituency_en": "Nathnagar",
+                "district": "Bhagalpur",
+                "mla_name": "Mithun Kumar",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 337948
+            }
+        ]
+    },
+    "bihar|banka": {
+        "state": "Bihar",
+        "lok_sabha": "Banka",
+        "assembly_seats": [
+            {
+                "no": 157,
+                "constituency": "Sultanganj",
+                "constituency_en": "Sultanganj",
+                "district": "Bhagalpur",
+                "mla_name": "Lalit Narayan Mandal",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 319989
+            },
+            {
+                "no": 159,
+                "constituency": "Amarpur",
+                "constituency_en": "Amarpur",
+                "district": "Banka",
+                "mla_name": "Jayant Raj",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 298837
+            },
+            {
+                "no": 160,
+                "constituency": "Dhoraiya",
+                "constituency_en": "Dhoraiya",
+                "district": "Banka",
+                "mla_name": "Manish Kumar",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 307230
+            },
+            {
+                "no": 161,
+                "constituency": "Banka",
+                "constituency_en": "Banka",
+                "district": "Banka",
+                "mla_name": "Ram Narayan Mandal",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 260299
+            },
+            {
+                "no": 162,
+                "constituency": "Katoria",
+                "constituency_en": "Katoria",
+                "district": "Banka",
+                "mla_name": "Puran Lal Tudu",
+                "party": "BJP",
+                "category": "ST",
+                "electorate": 270298
+            },
+            {
+                "no": 163,
+                "constituency": "Belhar",
+                "constituency_en": "Belhar",
+                "district": "Banka",
+                "mla_name": "Manoj Yadav",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 319717
+            }
+        ]
+    },
+    "bihar|jamui": {
+        "state": "Bihar",
+        "lok_sabha": "Jamui",
+        "assembly_seats": [
+            {
+                "no": 164,
+                "constituency": "Tarapur",
+                "constituency_en": "Tarapur",
+                "district": "Munger",
+                "mla_name": "Samrat Choudhary",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 331313
+            },
+            {
+                "no": 169,
+                "constituency": "Sheikhpura",
+                "constituency_en": "Sheikhpura",
+                "district": "Sheikhpura",
+                "mla_name": "Randhir Kumar Soni",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 263432
+            },
+            {
+                "no": 240,
+                "constituency": "Sikandra",
+                "constituency_en": "Sikandra",
+                "district": "Jamui",
+                "mla_name": "Praphull Kumar Manjhi",
+                "party": "HAMS",
+                "category": "SC",
+                "electorate": 301506
+            },
+            {
+                "no": 241,
+                "constituency": "Jamui",
+                "constituency_en": "Jamui",
+                "district": "Jamui",
+                "mla_name": "Shreyasi Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 313053
+            },
+            {
+                "no": 242,
+                "constituency": "Jhajha",
+                "constituency_en": "Jhajha",
+                "district": "Jamui",
+                "mla_name": "Damodar Rawat",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 339867
+            },
+            {
+                "no": 243,
+                "constituency": "Chakai",
+                "constituency_en": "Chakai",
+                "district": "Jamui",
+                "mla_name": "Savitri Devi",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 319819
+            }
+        ]
+    },
+    "bihar|munger": {
+        "state": "Bihar",
+        "lok_sabha": "Munger",
+        "assembly_seats": [
+            {
+                "no": 165,
+                "constituency": "Munger",
+                "constituency_en": "Munger",
+                "district": "Munger",
+                "mla_name": "Kumar Pranay",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 341931
+            },
+            {
+                "no": 166,
+                "constituency": "Jamalpur",
+                "constituency_en": "Jamalpur",
+                "district": "Munger",
+                "mla_name": "Nachiketa",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 330571
+            },
+            {
+                "no": 167,
+                "constituency": "Suryagarha",
+                "constituency_en": "Suryagarha",
+                "district": "Lakhisarai",
+                "mla_name": "Ramanand Mandal",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 358028
+            },
+            {
+                "no": 168,
+                "constituency": "Lakhisarai",
+                "constituency_en": "Lakhisarai",
+                "district": "Lakhisarai",
+                "mla_name": "Vijay Kumar Sinha",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 391944
+            },
+            {
+                "no": 178,
+                "constituency": "Mokama",
+                "constituency_en": "Mokama",
+                "district": "Patna",
+                "mla_name": "Anant Kumar Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 286050
+            },
+            {
+                "no": 179,
+                "constituency": "Barh",
+                "constituency_en": "Barh",
+                "district": "Patna",
+                "mla_name": "Siyaram Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 292909
+            }
+        ]
+    },
+    "bihar|nawada": {
+        "state": "Bihar",
+        "lok_sabha": "Nawada",
+        "assembly_seats": [
+            {
+                "no": 170,
+                "constituency": "Barbigha",
+                "constituency_en": "Barbigha",
+                "district": "Sheikhpura",
+                "mla_name": "Dr. Kumar Puspanjay",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 232576
+            },
+            {
+                "no": 235,
+                "constituency": "Rajauli",
+                "constituency_en": "Rajauli",
+                "district": "Nawada",
+                "mla_name": "Vimal Rajbanshi",
+                "party": "LJPRV",
+                "category": "SC",
+                "electorate": 331278
+            },
+            {
+                "no": 236,
+                "constituency": "Hisua",
+                "constituency_en": "Hisua",
+                "district": "Nawada",
+                "mla_name": "Anil Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 368488
+            },
+            {
+                "no": 237,
+                "constituency": "Nawada",
+                "constituency_en": "Nawada",
+                "district": "Nawada",
+                "mla_name": "Vibha Devi",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 364839
+            },
+            {
+                "no": 238,
+                "constituency": "Gobindpur",
+                "constituency_en": "Gobindpur",
+                "district": "Nawada",
+                "mla_name": "Binita Mehta",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 315221
+            },
+            {
+                "no": 239,
+                "constituency": "Warsaliganj",
+                "constituency_en": "Warsaliganj",
+                "district": "Nawada",
+                "mla_name": "Anita",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 345554
+            }
+        ]
+    },
+    "bihar|nalanda": {
+        "state": "Bihar",
+        "lok_sabha": "Nalanda",
+        "assembly_seats": [
+            {
+                "no": 171,
+                "constituency": "Asthawan",
+                "constituency_en": "Asthawan",
+                "district": "Nalanda",
+                "mla_name": "Jitendra Kumar",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 304992
+            },
+            {
+                "no": 172,
+                "constituency": "Biharsharif",
+                "constituency_en": "Biharsharif",
+                "district": "Nalanda",
+                "mla_name": "Dr. Sunil Kumar",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 389706
+            },
+            {
+                "no": 173,
+                "constituency": "Rajgir",
+                "constituency_en": "Rajgir",
+                "district": "Nalanda",
+                "mla_name": "Kaushal Kishore",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 299852
+            },
+            {
+                "no": 174,
+                "constituency": "Islampur",
+                "constituency_en": "Islampur",
+                "district": "Nalanda",
+                "mla_name": "Ruhail Ranjan",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 303226
+            },
+            {
+                "no": 175,
+                "constituency": "Hilsa",
+                "constituency_en": "Hilsa",
+                "district": "Nalanda",
+                "mla_name": "Krishna Murari Sharan Urf Urf Prem Mukhiya",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 304842
+            },
+            {
+                "no": 176,
+                "constituency": "Nalanda",
+                "constituency_en": "Nalanda",
+                "district": "Nalanda",
+                "mla_name": "Shrawon Kumar",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 325999
+            },
+            {
+                "no": 177,
+                "constituency": "Harnaut",
+                "constituency_en": "Harnaut",
+                "district": "Nalanda",
+                "mla_name": "Hari Narayan Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 319850
+            }
+        ]
+    },
+    "bihar|patna sahib": {
+        "state": "Bihar",
+        "lok_sabha": "Patna Sahib",
+        "assembly_seats": [
+            {
+                "no": 180,
+                "constituency": "Bakhtiarpur",
+                "constituency_en": "Bakhtiarpur",
+                "district": "Patna",
+                "mla_name": "Arun Kumar S\/o Satrughan Sao",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 298087
+            },
+            {
+                "no": 181,
+                "constituency": "Digha",
+                "constituency_en": "Digha",
+                "district": "Patna",
+                "mla_name": "Sanjiv Chaurasia",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 458367
+            },
+            {
+                "no": 182,
+                "constituency": "Bankipur",
+                "constituency_en": "Bankipur",
+                "district": "Patna",
+                "mla_name": "Prashant Kishor",
+                "party": "JSP",
+                "category": "General",
+                "electorate": 379402
+            },
+            {
+                "no": 183,
+                "constituency": "Kumhrar",
+                "constituency_en": "Kumhrar",
+                "district": "Patna",
+                "mla_name": "Sanjay Kumar",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 431390
+            },
+            {
+                "no": 184,
+                "constituency": "Patna Sahib",
+                "constituency_en": "Patna Sahib",
+                "district": "Patna",
+                "mla_name": "Ratnesh Kumar",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 389881
+            },
+            {
+                "no": 185,
+                "constituency": "Fatuha",
+                "constituency_en": "Fatuha",
+                "district": "Patna",
+                "mla_name": "Dr. Ramanand Yadav",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 286297
+            }
+        ]
+    },
+    "bihar|pataliputra": {
+        "state": "Bihar",
+        "lok_sabha": "Pataliputra",
+        "assembly_seats": [
+            {
+                "no": 186,
+                "constituency": "Danapur",
+                "constituency_en": "Danapur",
+                "district": "Patna",
+                "mla_name": "Ram Kripal Yadav",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 376759
+            },
+            {
+                "no": 187,
+                "constituency": "Maner",
+                "constituency_en": "Maner",
+                "district": "Patna",
+                "mla_name": "Bhai Birendra",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 334256
+            },
+            {
+                "no": 188,
+                "constituency": "Phulwari",
+                "constituency_en": "Phulwari",
+                "district": "Patna",
+                "mla_name": "Shyam Rajak",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 386351
+            },
+            {
+                "no": 189,
+                "constituency": "Masaurhi",
+                "constituency_en": "Masaurhi",
+                "district": "Patna",
+                "mla_name": "Arun Manjhi",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 326914
+            },
+            {
+                "no": 190,
+                "constituency": "Paliganj",
+                "constituency_en": "Paliganj",
+                "district": "Patna",
+                "mla_name": "Sandeep Saurav",
+                "party": "CPI(ML)(L)",
+                "category": "General",
+                "electorate": 285778
+            },
+            {
+                "no": 191,
+                "constituency": "Bikram",
+                "constituency_en": "Bikram",
+                "district": "Patna",
+                "mla_name": "Siddharth Saurav",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 310092
+            }
+        ]
+    },
+    "bihar|arrah": {
+        "state": "Bihar",
+        "lok_sabha": "Arrah",
+        "assembly_seats": [
+            {
+                "no": 192,
+                "constituency": "Sandesh",
+                "constituency_en": "Sandesh",
+                "district": "Bhojpur",
+                "mla_name": "Radha Charan Sah",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 291878
+            },
+            {
+                "no": 193,
+                "constituency": "Barhara",
+                "constituency_en": "Barhara",
+                "district": "Bhojpur",
+                "mla_name": "Raghvendra Pratap Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 312103
+            },
+            {
+                "no": 194,
+                "constituency": "Arrah",
+                "constituency_en": "Arrah",
+                "district": "Bhojpur",
+                "mla_name": "Sanjay Singh (tiger)",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 327553
+            },
+            {
+                "no": 195,
+                "constituency": "Agiaon",
+                "constituency_en": "Agiaon",
+                "district": "Bhojpur",
+                "mla_name": "Mahesh Paswan",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 263836
+            },
+            {
+                "no": 196,
+                "constituency": "Tarari",
+                "constituency_en": "Tarari",
+                "district": "Bhojpur",
+                "mla_name": "Vishal Prashant",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 304027
+            },
+            {
+                "no": 197,
+                "constituency": "Jagdishpur",
+                "constituency_en": "Jagdishpur",
+                "district": "Bhojpur",
+                "mla_name": "Sribhagwan Singh Kushwaha",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 308381
+            },
+            {
+                "no": 198,
+                "constituency": "Shahpur",
+                "constituency_en": "Shahpur",
+                "district": "Bhojpur",
+                "mla_name": "Rakesh Ranjan",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 308161
+            }
+        ]
+    },
+    "bihar|buxar": {
+        "state": "Bihar",
+        "lok_sabha": "Buxar",
+        "assembly_seats": [
+            {
+                "no": 199,
+                "constituency": "Brahampur",
+                "constituency_en": "Brahampur",
+                "district": "Buxar",
+                "mla_name": "Shambhu Nath Yadav",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 346158
+            },
+            {
+                "no": 200,
+                "constituency": "Buxar",
+                "constituency_en": "Buxar",
+                "district": "Buxar",
+                "mla_name": "Anand Mishra",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 288128
+            },
+            {
+                "no": 201,
+                "constituency": "Dumraon",
+                "constituency_en": "Dumraon",
+                "district": "Buxar",
+                "mla_name": "Rahul Kumar Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 324739
+            },
+            {
+                "no": 202,
+                "constituency": "Rajpur",
+                "constituency_en": "Rajpur",
+                "district": "Buxar",
+                "mla_name": "Santosh Kumar Nirala",
+                "party": "JD(U)",
+                "category": "SC",
+                "electorate": 336695
+            },
+            {
+                "no": 203,
+                "constituency": "Ramgarh",
+                "constituency_en": "Ramgarh",
+                "district": "Kaimur",
+                "mla_name": "Satish Kumar Singh Yadav",
+                "party": "BSP",
+                "category": "General",
+                "electorate": 286876
+            },
+            {
+                "no": 210,
+                "constituency": "Dinara",
+                "constituency_en": "Dinara",
+                "district": "Rohtas",
+                "mla_name": "Alok Kumar Singh",
+                "party": "RSHTLKM",
+                "category": "General",
+                "electorate": 308070
+            }
+        ]
+    },
+    "bihar|sasaram": {
+        "state": "Bihar",
+        "lok_sabha": "Sasaram",
+        "assembly_seats": [
+            {
+                "no": 204,
+                "constituency": "Mohania",
+                "constituency_en": "Mohania",
+                "district": "Kaimur",
+                "mla_name": "Sangita Kumari",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 277850
+            },
+            {
+                "no": 205,
+                "constituency": "Bhabua",
+                "constituency_en": "Bhabua",
+                "district": "Kaimur",
+                "mla_name": "Bharat Bind",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 280564
+            },
+            {
+                "no": 206,
+                "constituency": "Chainpur",
+                "constituency_en": "Chainpur",
+                "district": "Kaimur",
+                "mla_name": "Md. Zama Khan",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 329045
+            },
+            {
+                "no": 207,
+                "constituency": "Chenari",
+                "constituency_en": "Chenari",
+                "district": "Rohtas",
+                "mla_name": "Murari Prasad Gautam",
+                "party": "LJPRV",
+                "category": "SC",
+                "electorate": 312311
+            },
+            {
+                "no": 208,
+                "constituency": "Sasaram",
+                "constituency_en": "Sasaram",
+                "district": "Rohtas",
+                "mla_name": "Snehlata",
+                "party": "RSHTLKM",
+                "category": "General",
+                "electorate": 355249
+            },
+            {
+                "no": 209,
+                "constituency": "Kargahar",
+                "constituency_en": "Kargahar",
+                "district": "Rohtas",
+                "mla_name": "Bashisth Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 331884
+            }
+        ]
+    },
+    "bihar|karakat": {
+        "state": "Bihar",
+        "lok_sabha": "Karakat",
+        "assembly_seats": [
+            {
+                "no": 211,
+                "constituency": "Nokha",
+                "constituency_en": "Nokha",
+                "district": "Rohtas",
+                "mla_name": "Nagendra Chandravanshi",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 297842
+            },
+            {
+                "no": 212,
+                "constituency": "Dehri",
+                "constituency_en": "Dehri",
+                "district": "Rohtas",
+                "mla_name": "Rajeev Ranjan Singh",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 299804
+            },
+            {
+                "no": 213,
+                "constituency": "Karakat",
+                "constituency_en": "Karakat",
+                "district": "Rohtas",
+                "mla_name": "Arun Singh",
+                "party": "CPI(ML)(L)",
+                "category": "General",
+                "electorate": 333262
+            },
+            {
+                "no": 219,
+                "constituency": "Goh",
+                "constituency_en": "Goh",
+                "district": "Aurangabad",
+                "mla_name": "Amrendra Kumar",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 313574
+            },
+            {
+                "no": 220,
+                "constituency": "Obra",
+                "constituency_en": "Obra",
+                "district": "Aurangabad",
+                "mla_name": "Prakash Chandra",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 319915
+            },
+            {
+                "no": 221,
+                "constituency": "Nabinagar",
+                "constituency_en": "Nabinagar",
+                "district": "Aurangabad",
+                "mla_name": "Chetan Anand",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 283912
+            }
+        ]
+    },
+    "bihar|jahanabad": {
+        "state": "Bihar",
+        "lok_sabha": "Jahanabad",
+        "assembly_seats": [
+            {
+                "no": 214,
+                "constituency": "Arwal",
+                "constituency_en": "Arwal",
+                "district": "Arwal",
+                "mla_name": "Manoj Kumar",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 268421
+            },
+            {
+                "no": 215,
+                "constituency": "Kurtha",
+                "constituency_en": "Kurtha",
+                "district": "Arwal",
+                "mla_name": "Pappu Kumar Verma",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 259061
+            },
+            {
+                "no": 216,
+                "constituency": "Jehanabad",
+                "constituency_en": "Jehanabad",
+                "district": "Jehanabad",
+                "mla_name": "Rahul Kumar",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 302681
+            },
+            {
+                "no": 217,
+                "constituency": "Ghosi",
+                "constituency_en": "Ghosi",
+                "district": "Jehanabad",
+                "mla_name": "Rituraj Kumar",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 260927
+            },
+            {
+                "no": 218,
+                "constituency": "Makhdumpur",
+                "constituency_en": "Makhdumpur",
+                "district": "Jehanabad",
+                "mla_name": "Subedar Das",
+                "party": "RJD",
+                "category": "SC",
+                "electorate": 249011
+            },
+            {
+                "no": 233,
+                "constituency": "Atri",
+                "constituency_en": "Atri",
+                "district": "Gaya",
+                "mla_name": "Romit Kumar",
+                "party": "HAMS",
+                "category": "General",
+                "electorate": 308538
+            }
+        ]
+    },
+    "bihar|aurangabad": {
+        "state": "Bihar",
+        "lok_sabha": "Aurangabad",
+        "assembly_seats": [
+            {
+                "no": 222,
+                "constituency": "Kutumba",
+                "constituency_en": "Kutumba",
+                "district": "Aurangabad",
+                "mla_name": "Lalan Ram",
+                "party": "HAMS",
+                "category": "SC",
+                "electorate": 272650
+            },
+            {
+                "no": 223,
+                "constituency": "Aurangabad",
+                "constituency_en": "Aurangabad",
+                "district": "Aurangabad",
+                "mla_name": "Trivikram Narayan Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 312764
+            },
+            {
+                "no": 224,
+                "constituency": "Rafiganj",
+                "constituency_en": "Rafiganj",
+                "district": "Aurangabad",
+                "mla_name": "Pramod Kumar Singh",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 333900
+            },
+            {
+                "no": 225,
+                "constituency": "Gurua",
+                "constituency_en": "Gurua",
+                "district": "Gaya",
+                "mla_name": "Upendra Prasad",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 285969
+            },
+            {
+                "no": 227,
+                "constituency": "Imamganj",
+                "constituency_en": "Imamganj",
+                "district": "Gaya",
+                "mla_name": "Deepa Kumari",
+                "party": "HAMS",
+                "category": "SC",
+                "electorate": 304475
+            },
+            {
+                "no": 231,
+                "constituency": "Tikari",
+                "constituency_en": "Tikari",
+                "district": "Gaya",
+                "mla_name": "Ajay Kumar",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 302975
+            }
+        ]
+    },
+    "bihar|gaya": {
+        "state": "Bihar",
+        "lok_sabha": "Gaya",
+        "assembly_seats": [
+            {
+                "no": 226,
+                "constituency": "Sherghati",
+                "constituency_en": "Sherghati",
+                "district": "Gaya",
+                "mla_name": "Uday Kumar Singh",
+                "party": "LJPRV",
+                "category": "General",
+                "electorate": 279534
+            },
+            {
+                "no": 228,
+                "constituency": "Barachatti",
+                "constituency_en": "Barachatti",
+                "district": "Gaya",
+                "mla_name": "Jyoti Devi",
+                "party": "HAMS",
+                "category": "SC",
+                "electorate": 310945
+            },
+            {
+                "no": 229,
+                "constituency": "Bodh Gaya",
+                "constituency_en": "Bodh Gaya",
+                "district": "Gaya",
+                "mla_name": "Kumar Sarvjeet",
+                "party": "RJD",
+                "category": "SC",
+                "electorate": 329813
+            },
+            {
+                "no": 230,
+                "constituency": "Gaya Town",
+                "constituency_en": "Gaya Town",
+                "district": "Gaya",
+                "mla_name": "Dr. Prem Kumar ✪",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 280313
+            },
+            {
+                "no": 232,
+                "constituency": "Belaganj",
+                "constituency_en": "Belaganj",
+                "district": "Gaya",
+                "mla_name": "Manorma Devi",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 279839
+            },
+            {
+                "no": 234,
+                "constituency": "Wazirganj",
+                "constituency_en": "Wazirganj",
+                "district": "Gaya",
+                "mla_name": "Birendra Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 315561
+            }
+        ]
+    },
+    "jharkhand|rajmahal": {
+        "state": "Jharkhand",
+        "lok_sabha": "Rajmahal",
+        "assembly_seats": [
+            {
+                "no": 1,
+                "constituency": "राजमहल (Rajmahal)",
+                "constituency_en": "Rajmahal",
+                "district": "Sahibganj",
+                "mla_name": "Tajuddin",
+                "party": "JMM",
+                "category": "General",
+                "electorate": 355762
+            },
+            {
+                "no": 2,
+                "constituency": "बोरियो (Borio)",
+                "constituency_en": "Borio",
+                "district": "Sahibganj",
+                "mla_name": "Dhananjay Soren",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 284593
+            },
+            {
+                "no": 3,
+                "constituency": "बरहेट (Barhait)",
+                "constituency_en": "Barhait",
+                "district": "Sahibganj",
+                "mla_name": "Hemant Soren",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 225885
+            },
+            {
+                "no": 4,
+                "constituency": "लिट्टीपाड़ा (Litipara)",
+                "constituency_en": "Litipara",
+                "district": "Pakur",
+                "mla_name": "Hemlal Murmu",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 217847
+            },
+            {
+                "no": 5,
+                "constituency": "पाकुड़ (Pakur)",
+                "constituency_en": "Pakur",
+                "district": "Pakur",
+                "mla_name": "Nisat Alam",
+                "party": "INC",
+                "category": "General",
+                "electorate": 390206
+            },
+            {
+                "no": 6,
+                "constituency": "महेशपुर (Maheshpur)",
+                "constituency_en": "Maheshpur",
+                "district": "Pakur",
+                "mla_name": "Stephen Marandi",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 240084
+            }
+        ]
+    },
+    "jharkhand|dumka": {
+        "state": "Jharkhand",
+        "lok_sabha": "Dumka",
+        "assembly_seats": [
+            {
+                "no": 7,
+                "constituency": "शिकारीपाड़ा (Sikaripara)",
+                "constituency_en": "Sikaripara",
+                "district": "Dumka",
+                "mla_name": "Alok Kumar Soren",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 230739
+            },
+            {
+                "no": 8,
+                "constituency": "नाला (Nala)",
+                "constituency_en": "Nala",
+                "district": "Jamtara",
+                "mla_name": "Rabindra Nath Mahato",
+                "party": "JMM",
+                "category": "General",
+                "electorate": 242669
+            },
+            {
+                "no": 9,
+                "constituency": "जामताड़ा (Jamtara)",
+                "constituency_en": "Jamtara",
+                "district": "Jamtara",
+                "mla_name": "Irfan Ansari",
+                "party": "INC",
+                "category": "General",
+                "electorate": 321367
+            },
+            {
+                "no": 10,
+                "constituency": "दुमका (Dumka)",
+                "constituency_en": "Dumka",
+                "district": "Dumka",
+                "mla_name": "Basant Soren",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 259784
+            },
+            {
+                "no": 11,
+                "constituency": "जामा (Jama)",
+                "constituency_en": "Jama",
+                "district": "Dumka",
+                "mla_name": "Lois Marandi",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 225112
+            },
+            {
+                "no": 14,
+                "constituency": "सारठ (Sarath)",
+                "constituency_en": "Sarath",
+                "district": "Deoghar",
+                "mla_name": "Uday Shankar Singh",
+                "party": "JMM",
+                "category": "General",
+                "electorate": 316682
+            }
+        ]
+    },
+    "jharkhand|godda": {
+        "state": "Jharkhand",
+        "lok_sabha": "Godda",
+        "assembly_seats": [
+            {
+                "no": 12,
+                "constituency": "जरमुण्डी (Jarmundi)",
+                "constituency_en": "Jarmundi",
+                "district": "Dumka",
+                "mla_name": "Devendra Kunwar",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 271664
+            },
+            {
+                "no": 13,
+                "constituency": "मधुपुर (Madhupur)",
+                "constituency_en": "Madhupur",
+                "district": "Deoghar",
+                "mla_name": "Hafizul Hassan",
+                "party": "JMM",
+                "category": "General",
+                "electorate": 368385
+            },
+            {
+                "no": 15,
+                "constituency": "देवघर (Deoghar)",
+                "constituency_en": "Deoghar",
+                "district": "Deoghar",
+                "mla_name": "Suresh Paswan",
+                "party": "RJD",
+                "category": "SC",
+                "electorate": 437732
+            },
+            {
+                "no": 16,
+                "constituency": "पोड़ैयाहाट (Poreyahat)",
+                "constituency_en": "Poreyahat",
+                "district": "Godda",
+                "mla_name": "Pradeep Yadav",
+                "party": "INC",
+                "category": "General",
+                "electorate": 317044
+            },
+            {
+                "no": 17,
+                "constituency": "गोड्डा (Godda)",
+                "constituency_en": "Godda",
+                "district": "Godda",
+                "mla_name": "Sanjay Prasad Yadav",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 314588
+            },
+            {
+                "no": 18,
+                "constituency": "महगामा (Mahagama)",
+                "constituency_en": "Mahagama",
+                "district": "Godda",
+                "mla_name": "Deepika Pandey Singh",
+                "party": "INC",
+                "category": "General",
+                "electorate": 334116
+            }
+        ]
+    },
+    "jharkhand|kodarma": {
+        "state": "Jharkhand",
+        "lok_sabha": "Kodarma",
+        "assembly_seats": [
+            {
+                "no": 19,
+                "constituency": "कोडरमा (Kodarma)",
+                "constituency_en": "Kodarma",
+                "district": "Kodarma",
+                "mla_name": "Neera Yadav",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 405318
+            },
+            {
+                "no": 20,
+                "constituency": "बड़कट्ठा (Barkatha)",
+                "constituency_en": "Barkatha",
+                "district": "Hazaribagh",
+                "mla_name": "Amit Kumar Yadav",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 388713
+            },
+            {
+                "no": 28,
+                "constituency": "धनवार (Dhanwar)",
+                "constituency_en": "Dhanwar",
+                "district": "Giridih",
+                "mla_name": "Babu Lal Marandi",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 371051
+            },
+            {
+                "no": 29,
+                "constituency": "बगोदर (Bagodar)",
+                "constituency_en": "Bagodar",
+                "district": "Giridih",
+                "mla_name": "Nagendra Mahto",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 387283
+            },
+            {
+                "no": 30,
+                "constituency": "जमुआ (Jamua)",
+                "constituency_en": "Jamua",
+                "district": "Giridih",
+                "mla_name": "Manju Kumari",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 359336
+            },
+            {
+                "no": 31,
+                "constituency": "गाण्डेय (Gandey)",
+                "constituency_en": "Gandey",
+                "district": "Giridih",
+                "mla_name": "Kalpana Murmu Soren",
+                "party": "JMM",
+                "category": "General",
+                "electorate": 319910
+            }
+        ]
+    },
+    "jharkhand|hazaribagh": {
+        "state": "Jharkhand",
+        "lok_sabha": "Hazaribagh",
+        "assembly_seats": [
+            {
+                "no": 21,
+                "constituency": "बरही (Barhi)",
+                "constituency_en": "Barhi",
+                "district": "Hazaribagh",
+                "mla_name": "Manoj Kumar Yadav",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 335144
+            },
+            {
+                "no": 22,
+                "constituency": "बड़कागाँव (Barkagaon)",
+                "constituency_en": "Barkagaon",
+                "district": "Ramgarh",
+                "mla_name": "Roshan Lal Choudhary",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 386072
+            },
+            {
+                "no": 23,
+                "constituency": "रामगढ़ (Ramgarh)",
+                "constituency_en": "Ramgarh",
+                "district": "Ramgarh",
+                "mla_name": "Mamta Devi",
+                "party": "INC",
+                "category": "General",
+                "electorate": 356993
+            },
+            {
+                "no": 24,
+                "constituency": "माण्डू (Mandu)",
+                "constituency_en": "Mandu",
+                "district": "Hazaribagh",
+                "mla_name": "Nirmal Mahto",
+                "party": "AJSU",
+                "category": "General",
+                "electorate": 431452
+            },
+            {
+                "no": 25,
+                "constituency": "हजारीबाग (Hazaribagh)",
+                "constituency_en": "Hazaribagh",
+                "district": "Hazaribagh",
+                "mla_name": "Pradip Prasad",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 439552
+            }
+        ]
+    },
+    "jharkhand|chatra": {
+        "state": "Jharkhand",
+        "lok_sabha": "Chatra",
+        "assembly_seats": [
+            {
+                "no": 26,
+                "constituency": "सिमरिया (Simaria)",
+                "constituency_en": "Simaria",
+                "district": "Chatra",
+                "mla_name": "Kumar Ujjwal",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 377446
+            },
+            {
+                "no": 27,
+                "constituency": "चतरा (Chatra)",
+                "constituency_en": "Chatra",
+                "district": "Chatra",
+                "mla_name": "Janardhan Paswan",
+                "party": "LJP (R)",
+                "category": "SC",
+                "electorate": 427699
+            },
+            {
+                "no": 73,
+                "constituency": "मनिका (Manika)",
+                "constituency_en": "Manika",
+                "district": "Latehar",
+                "mla_name": "Ramchandra Singh",
+                "party": "INC",
+                "category": "ST",
+                "electorate": 260816
+            },
+            {
+                "no": 74,
+                "constituency": "लातेहार (Latehar)",
+                "constituency_en": "Latehar",
+                "district": "Latehar",
+                "mla_name": "Prakash Ram",
+                "party": "BJP",
+                "category": "SC",
+                "electorate": 308236
+            },
+            {
+                "no": 75,
+                "constituency": "पाँकी (Panki)",
+                "constituency_en": "Panki",
+                "district": "Palamu",
+                "mla_name": "Kushwaha Shashi Bhushan Mehta",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 326288
+            }
+        ]
+    },
+    "jharkhand|giridih": {
+        "state": "Jharkhand",
+        "lok_sabha": "Giridih",
+        "assembly_seats": [
+            {
+                "no": 32,
+                "constituency": "गिरिडीह (Giridih)",
+                "constituency_en": "Giridih",
+                "district": "Giridih",
+                "mla_name": "Sudivya Kumar",
+                "party": "JMM",
+                "category": "General",
+                "electorate": 304898
+            },
+            {
+                "no": 33,
+                "constituency": "डुमरी (Dumri)",
+                "constituency_en": "Dumri",
+                "district": "Giridih",
+                "mla_name": "Jairam Kumar Mahato",
+                "party": "JLKM",
+                "category": "General",
+                "electorate": 316248
+            },
+            {
+                "no": 34,
+                "constituency": "गोमिया (Gomia)",
+                "constituency_en": "Gomia",
+                "district": "Bokaro",
+                "mla_name": "Yogendra Prasad",
+                "party": "JMM",
+                "category": "General",
+                "electorate": 313744
+            },
+            {
+                "no": 35,
+                "constituency": "बेरमो (Bermo)",
+                "constituency_en": "Bermo",
+                "district": "Bokaro",
+                "mla_name": "Kumar Jaimangal (Anup Singh)",
+                "party": "INC",
+                "category": "General",
+                "electorate": 328688
+            },
+            {
+                "no": 42,
+                "constituency": "टुण्डी (Tundi)",
+                "constituency_en": "Tundi",
+                "district": "Dhanbad",
+                "mla_name": "Mathura Prasad Mahato",
+                "party": "JMM",
+                "category": "General",
+                "electorate": 319441
+            },
+            {
+                "no": 43,
+                "constituency": "बाघमारा (Baghmara)",
+                "constituency_en": "Baghmara",
+                "district": "Dhanbad",
+                "mla_name": "Shatrughan Mahto",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 295391
+            }
+        ]
+    },
+    "jharkhand|dhanbad": {
+        "state": "Jharkhand",
+        "lok_sabha": "Dhanbad",
+        "assembly_seats": [
+            {
+                "no": 36,
+                "constituency": "बोकारो (Bokaro)",
+                "constituency_en": "Bokaro",
+                "district": "Bokaro",
+                "mla_name": "Shwettaa Singh",
+                "party": "INC",
+                "category": "General",
+                "electorate": 584275
+            },
+            {
+                "no": 37,
+                "constituency": "चन्दनकियारी (Chandankiyari)",
+                "constituency_en": "Chandankiyari",
+                "district": "Bokaro",
+                "mla_name": "Uma Kant Rajak",
+                "party": "JMM",
+                "category": "SC",
+                "electorate": 281049
+            },
+            {
+                "no": 38,
+                "constituency": "सिंदरी (Sindri)",
+                "constituency_en": "Sindri",
+                "district": "Dhanbad",
+                "mla_name": "Chandradeo Mahato",
+                "party": "CPI(ML)L",
+                "category": "General",
+                "electorate": 364662
+            },
+            {
+                "no": 39,
+                "constituency": "निरसा (Nirsa)",
+                "constituency_en": "Nirsa",
+                "district": "Dhanbad",
+                "mla_name": "Arup Chatterjee",
+                "party": "CPI(ML)L",
+                "category": "General",
+                "electorate": 331939
+            },
+            {
+                "no": 40,
+                "constituency": "धनबाद (Dhanbad)",
+                "constituency_en": "Dhanbad",
+                "district": "Dhanbad",
+                "mla_name": "Raj Sinha",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 467636
+            },
+            {
+                "no": 41,
+                "constituency": "झरिया (Jharia)",
+                "constituency_en": "Jharia",
+                "district": "Dhanbad",
+                "mla_name": "Ragini Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 302673
+            }
+        ]
+    },
+    "jharkhand|jamshedpur": {
+        "state": "Jharkhand",
+        "lok_sabha": "Jamshedpur",
+        "assembly_seats": [
+            {
+                "no": 44,
+                "constituency": "बहरागोड़ा (Baharagora)",
+                "constituency_en": "Baharagora",
+                "district": "East Singhbhum",
+                "mla_name": "Samir Kumar Mohanty",
+                "party": "JMM",
+                "category": "General",
+                "electorate": 239900
+            },
+            {
+                "no": 45,
+                "constituency": "घाटशिला (Ghatsila)",
+                "constituency_en": "Ghatsila",
+                "district": "East Singhbhum",
+                "mla_name": "Somesh Chandra Soren",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 250295
+            },
+            {
+                "no": 46,
+                "constituency": "पोटका (Potka)",
+                "constituency_en": "Potka",
+                "district": "East Singhbhum",
+                "mla_name": "Sanjib Sardar",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 311654
+            },
+            {
+                "no": 47,
+                "constituency": "जुगसलाई (Jugsalai)",
+                "constituency_en": "Jugsalai",
+                "district": "East Singhbhum",
+                "mla_name": "Mangal Kalindi",
+                "party": "JMM",
+                "category": "SC",
+                "electorate": 353447
+            },
+            {
+                "no": 48,
+                "constituency": "जमशेदपुर (पूर्व) (Jamshedpur East)",
+                "constituency_en": "Jamshedpur East",
+                "district": "East Singhbhum",
+                "mla_name": "Purnima Sahu",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 336423
+            },
+            {
+                "no": 49,
+                "constituency": "जमशेदपुर (पश्चिम) (Jamshedpur West)",
+                "constituency_en": "Jamshedpur West",
+                "district": "East Singhbhum",
+                "mla_name": "Saryu Roy",
+                "party": "JD(U)",
+                "category": "General",
+                "electorate": 386988
+            }
+        ]
+    },
+    "jharkhand|ranchi": {
+        "state": "Jharkhand",
+        "lok_sabha": "Ranchi",
+        "assembly_seats": [
+            {
+                "no": 50,
+                "constituency": "ईचागढ़ (Ichagarh)",
+                "constituency_en": "Ichagarh",
+                "district": "Seraikela Kharsawan",
+                "mla_name": "Sabita Mahato",
+                "party": "JMM",
+                "category": "General",
+                "electorate": 289382
+            },
+            {
+                "no": 61,
+                "constituency": "सिल्ली (Silli)",
+                "constituency_en": "Silli",
+                "district": "Ranchi",
+                "mla_name": "Amit Kumar",
+                "party": "JMM",
+                "category": "General",
+                "electorate": 224794
+            },
+            {
+                "no": 62,
+                "constituency": "खिजरी (Khijri)",
+                "constituency_en": "Khijri",
+                "district": "Ranchi",
+                "mla_name": "Rajesh Kachhap",
+                "party": "INC",
+                "category": "ST",
+                "electorate": 374945
+            },
+            {
+                "no": 63,
+                "constituency": "राँची (Ranchi)",
+                "constituency_en": "Ranchi",
+                "district": "Ranchi",
+                "mla_name": "Chandreshwar Prasad Singh",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 379039
+            },
+            {
+                "no": 64,
+                "constituency": "हटिया (Hatia)",
+                "constituency_en": "Hatia",
+                "district": "Ranchi",
+                "mla_name": "Navin Jaiswal",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 526189
+            },
+            {
+                "no": 65,
+                "constituency": "काँके (Kanke)",
+                "constituency_en": "Kanke",
+                "district": "Ranchi",
+                "mla_name": "Suresh Kumar Baitha",
+                "party": "INC",
+                "category": "SC",
+                "electorate": 481815
+            }
+        ]
+    },
+    "jharkhand|singhbhum": {
+        "state": "Jharkhand",
+        "lok_sabha": "Singhbhum",
+        "assembly_seats": [
+            {
+                "no": 51,
+                "constituency": "सरायकेला (Seraikella)",
+                "constituency_en": "Seraikella",
+                "district": "Seraikela Kharsawan",
+                "mla_name": "Champai Soren",
+                "party": "BJP",
+                "category": "ST",
+                "electorate": 369562
+            },
+            {
+                "no": 52,
+                "constituency": "चाईबासा (Chaibasa)",
+                "constituency_en": "Chaibasa",
+                "district": "West Singhbhum",
+                "mla_name": "Deepak Birua",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 233698
+            },
+            {
+                "no": 53,
+                "constituency": "मझगाँव (Majhgaon)",
+                "constituency_en": "Majhgaon",
+                "district": "West Singhbhum",
+                "mla_name": "Niral Purty",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 216721
+            },
+            {
+                "no": 54,
+                "constituency": "जगन्नाथपुर (Jaganathpur)",
+                "constituency_en": "Jaganathpur",
+                "district": "West Singhbhum",
+                "mla_name": "Sona Ram Sinku",
+                "party": "INC",
+                "category": "ST",
+                "electorate": 198634
+            },
+            {
+                "no": 55,
+                "constituency": "मनोहरपुर (Manoharpur)",
+                "constituency_en": "Manoharpur",
+                "district": "West Singhbhum",
+                "mla_name": "Jagat Majhi",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 221411
+            },
+            {
+                "no": 56,
+                "constituency": "चक्रधरपुर (Chakradharpur)",
+                "constituency_en": "Chakradharpur",
+                "district": "West Singhbhum",
+                "mla_name": "Sukhram Oraon",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 208581
+            }
+        ]
+    },
+    "jharkhand|khunti": {
+        "state": "Jharkhand",
+        "lok_sabha": "Khunti",
+        "assembly_seats": [
+            {
+                "no": 57,
+                "constituency": "खरसावाँ (Kharsawan)",
+                "constituency_en": "Kharsawan",
+                "district": "Seraikela Kharsawan",
+                "mla_name": "Dashrath Gagrai",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 227503
+            },
+            {
+                "no": 58,
+                "constituency": "तमाड़ (Tamar)",
+                "constituency_en": "Tamar",
+                "district": "Ranchi",
+                "mla_name": "Vikas Kumar Munda",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 218637
+            },
+            {
+                "no": 59,
+                "constituency": "तोरपा (Torpa)",
+                "constituency_en": "Torpa",
+                "district": "Khunti",
+                "mla_name": "Sudeep Gudhiya",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 199272
+            },
+            {
+                "no": 60,
+                "constituency": "खूँटी (Khunti)",
+                "constituency_en": "Khunti",
+                "district": "Khunti",
+                "mla_name": "Ram Surya Munda",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 225809
+            },
+            {
+                "no": 70,
+                "constituency": "सिमडेगा (Simdega)",
+                "constituency_en": "Simdega",
+                "district": "Simdega",
+                "mla_name": "Bhushan Bara",
+                "party": "INC",
+                "category": "ST",
+                "electorate": 243593
+            },
+            {
+                "no": 71,
+                "constituency": "कोलेबिरा (Kolebira)",
+                "constituency_en": "Kolebira",
+                "district": "Simdega",
+                "mla_name": "Naman Bixal Kongari",
+                "party": "INC",
+                "category": "ST",
+                "electorate": 210037
+            }
+        ]
+    },
+    "jharkhand|lohardaga": {
+        "state": "Jharkhand",
+        "lok_sabha": "Lohardaga",
+        "assembly_seats": [
+            {
+                "no": 66,
+                "constituency": "मांडर (Mandar)",
+                "constituency_en": "Mandar",
+                "district": "Ranchi",
+                "mla_name": "Shilpi Neha Tirkey",
+                "party": "INC",
+                "category": "ST",
+                "electorate": 379903
+            },
+            {
+                "no": 67,
+                "constituency": "सिसई (Sisai)",
+                "constituency_en": "Sisai",
+                "district": "Gumla",
+                "mla_name": "Jiga Susaran Horo",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 263873
+            },
+            {
+                "no": 68,
+                "constituency": "गुमला (Gumla)",
+                "constituency_en": "Gumla",
+                "district": "Gumla",
+                "mla_name": "Bhushan Tirkey",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 247953
+            },
+            {
+                "no": 69,
+                "constituency": "बिशुनपुर (Bishunpur)",
+                "constituency_en": "Bishunpur",
+                "district": "Gumla",
+                "mla_name": "Chamra Linda",
+                "party": "JMM",
+                "category": "ST",
+                "electorate": 282183
+            },
+            {
+                "no": 72,
+                "constituency": "लोहरदगा (Lohardaga)",
+                "constituency_en": "Lohardaga",
+                "district": "Lohardaga",
+                "mla_name": "Rameshwar Oraon",
+                "party": "INC",
+                "category": "ST",
+                "electorate": 287746
+            }
+        ]
+    },
+    "jharkhand|palamu": {
+        "state": "Jharkhand",
+        "lok_sabha": "Palamu",
+        "assembly_seats": [
+            {
+                "no": 76,
+                "constituency": "डालटेनगंज (Daltonganj)",
+                "constituency_en": "Daltonganj",
+                "district": "Palamu",
+                "mla_name": "Alok Kumar Chaurasiya",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 402626
+            },
+            {
+                "no": 77,
+                "constituency": "विश्रामपुर (Bishrampur)",
+                "constituency_en": "Bishrampur",
+                "district": "Palamu",
+                "mla_name": "Naresh Prasad Singh",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 359702
+            },
+            {
+                "no": 78,
+                "constituency": "छतरपुर (Chhatarpur)",
+                "constituency_en": "Chhatarpur",
+                "district": "Palamu",
+                "mla_name": "Radha Krishana Kishore",
+                "party": "INC",
+                "category": "SC",
+                "electorate": 319783
+            },
+            {
+                "no": 79,
+                "constituency": "हुसैनाबाद (Hussainabad)",
+                "constituency_en": "Hussainabad",
+                "district": "Palamu",
+                "mla_name": "Sanjay Kumar Singh Yadav",
+                "party": "RJD",
+                "category": "General",
+                "electorate": 323139
+            },
+            {
+                "no": 80,
+                "constituency": "गढ़वा (Garhwa)",
+                "constituency_en": "Garhwa",
+                "district": "Garhwa",
+                "mla_name": "Satyendra Nath Tiwari",
+                "party": "BJP",
+                "category": "General",
+                "electorate": 419614
+            },
+            {
+                "no": 81,
+                "constituency": "भवनाथपुर (Bhawanathpur)",
+                "constituency_en": "Bhawanathpur",
+                "district": "Garhwa",
+                "mla_name": "Anant Pratap Deo",
+                "party": "JMM",
+                "category": "General",
+                "electorate": 440321
+            }
+        ]
+    }
+}

@@ -83,26 +83,34 @@
                         <?php echo ($current_lang === 'hi') ? 'त्वरित लिंक' : 'Quick Links'; ?>
                     </h4>
                     <ul class="space-y-2 text-sm text-slate-400">
-                        <li><a href="#representatives" class="hover:text-white transition-colors"><?php echo __t('nav_mla'); ?> & <?php echo __t('nav_mp'); ?></a></li>
-                        <li><a href="#features" class="hover:text-white transition-colors"><?php echo __t('nav_projects'); ?></a></li>
-                        <li><a href="#report-card-section" class="hover:text-white transition-colors"><?php echo __t('nav_report'); ?></a></li>
-                        <li><a href="#features" class="hover:text-white transition-colors"><?php echo __t('nav_history'); ?></a></li>
+                        <li><a href="mla" class="hover:text-white transition-colors"><?php echo __t('nav_mla'); ?> Directory</a></li>
+                        <li><a href="mp" class="hover:text-white transition-colors"><?php echo __t('nav_mp'); ?> Directory (18th LS)</a></li>
+                        <li><a href="compare" class="hover:text-white transition-colors">⚔️ <?php echo __t('nav_compare'); ?> Representatives</a></li>
+                        <li><a href="analytics" class="hover:text-white transition-colors">🏆 <?php echo __t('nav_analytics'); ?> & Rankings</a></li>
+                        <li><a href="states" class="hover:text-white transition-colors">🗺️ Interactive India Map</a></li>
                     </ul>
                 </div>
 
-                <!-- States Covered -->
+                <!-- Coverage & Methodology -->
                 <div>
                     <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-3">
-                        <?php echo ($current_lang === 'hi') ? 'शामिल राज्य' : 'States Covered'; ?>
+                        <?php echo ($current_lang === 'hi') ? 'कवरेज एवं पारदर्शिता' : 'Coverage & Verification'; ?>
                     </h4>
                     <ul class="space-y-2 text-sm text-slate-400">
                         <li class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+                            <a href="mp" class="hover:text-white">🇮🇳 All 36 States • 543 MPs</a>
+                        </li>
+                        <li class="flex items-center gap-2">
                             <span class="w-2 h-2 rounded-full bg-rose-500"></span>
-                            <span><?php echo __t('state_bihar'); ?> (<?php echo __t('state_bihar_en'); ?>)</span>
+                            <a href="mla?state=bihar" class="hover:text-white"><?php echo __t('state_bihar'); ?> • 243 MLAs</a>
                         </li>
                         <li class="flex items-center gap-2">
                             <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-                            <span><?php echo __t('state_jharkhand'); ?> (<?php echo __t('state_jharkhand_en'); ?>)</span>
+                            <a href="mla?state=jharkhand" class="hover:text-white"><?php echo __t('state_jharkhand'); ?> • 81 MLAs</a>
+                        </li>
+                        <li>
+                            <a href="methodology" class="text-amber-300 hover:underline font-bold text-xs">📋 Data Sources & Methodology →</a>
                         </li>
                     </ul>
                 </div>
@@ -111,10 +119,11 @@
             <!-- Bottom Copyright -->
             <div class="pt-6 border-t border-slate-800 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500">
                 <p>&copy; <?php echo date('Y'); ?> <?php echo __t('brand_name'); ?>. <?php echo __t('footer_rights'); ?></p>
-                <div class="flex space-x-4 mt-2 sm:mt-0">
-                    <a href="#privacy" class="hover:text-slate-400">Privacy Policy</a>
-                    <a href="#terms" class="hover:text-slate-400">Terms of Transparency</a>
-                    <a href="#contact" class="hover:text-slate-400">Contact & Feedback</a>
+                <div class="flex flex-wrap gap-4 mt-2 sm:mt-0">
+                    <a href="methodology" class="hover:text-slate-300">Methodology & Sources</a>
+                    <a href="about#privacy" class="hover:text-slate-300">Privacy Policy</a>
+                    <a href="about#terms" class="hover:text-slate-300">Terms of Transparency</a>
+                    <a href="contact" class="hover:text-slate-300">Submit Data Correction</a>
                 </div>
             </div>
         </div>

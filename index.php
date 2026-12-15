@@ -54,7 +54,7 @@ include __DIR__ . '/includes/header.php';
                         </div>
                     </div>
 
-                    <!-- Omni Search Bar -->
+                    <!-- Omni Search Bar with Live Autocomplete & Hindi/English Voice Search -->
                     <form id="hero-search-form" class="relative max-w-2xl">
                         <div class="relative flex items-center bg-white rounded-xl shadow-md border border-slate-300 focus-within:border-brandTeal focus-within:ring-2 focus-within:ring-brandTeal/20 transition-all p-1.5">
                             <div class="pl-3 pr-2 text-slate-400">
@@ -65,9 +65,20 @@ include __DIR__ . '/includes/header.php';
                             <input 
                                 type="text" 
                                 id="hero-search-input"
+                                autocomplete="off"
                                 class="w-full bg-transparent text-slate-800 placeholder-slate-400 text-sm sm:text-base font-medium focus:outline-none py-2" 
                                 placeholder="<?php echo __t('search_placeholder'); ?>"
                             >
+                            <button
+                                type="button"
+                                id="voice-search-btn"
+                                title="<?php echo ($current_lang === 'hi') ? 'बोलकर खोजें (Voice Search)' : 'Voice Search (Hindi / English)'; ?>"
+                                class="p-2 mr-1 text-slate-500 hover:text-brandOrange rounded-lg hover:bg-orange-50 transition-colors flex-shrink-0"
+                            >
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/>
+                                </svg>
+                            </button>
                             <button 
                                 type="submit" 
                                 class="inline-flex items-center gap-1.5 bg-brandOrange hover:bg-brandOrangeDark text-white font-bold text-sm px-6 py-2.5 rounded-lg shadow transition-all flex-shrink-0"
@@ -78,7 +89,39 @@ include __DIR__ . '/includes/header.php';
                                 </svg>
                             </button>
                         </div>
+                        <!-- Instant Live Autocomplete Dropdown -->
+                        <div id="hero-autocomplete-box" class="hidden absolute left-0 right-0 mt-2 bg-white border border-slate-200 rounded-2xl shadow-2xl z-40 overflow-hidden max-h-96 overflow-y-auto"></div>
                     </form>
+
+                    <!-- 1-Tap Hyperlocal PIN Code Neta Finder -->
+                    <div id="pin-finder-widget" class="max-w-2xl bg-white/90 border border-orange-200 rounded-2xl p-4 shadow-sm space-y-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="text-xs font-black uppercase tracking-wider text-brandNavy flex items-center gap-1.5">
+                                <span>📍 <?php echo ($current_lang === 'hi') ? 'पिन कोड से अपना MP और MLA जानें' : 'Find Your MP & MLA by PIN Code'; ?></span>
+                                <span class="px-2 py-0.5 bg-brandOrange text-white text-[10px] rounded-full">INSTANT</span>
+                            </span>
+                            <div class="flex items-center gap-1.5 text-[11px]">
+                                <span class="text-slate-400 font-semibold">Try:</span>
+                                <button type="button" data-pin="800001" class="quick-pin-btn px-2 py-0.5 rounded bg-slate-100 hover:bg-orange-100 text-slateNavy font-bold transition-colors">800001 Patna</button>
+                                <button type="button" data-pin="834001" class="quick-pin-btn px-2 py-0.5 rounded bg-slate-100 hover:bg-orange-100 text-slateNavy font-bold transition-colors">834001 Ranchi</button>
+                                <button type="button" data-pin="844101" class="quick-pin-btn px-2 py-0.5 rounded bg-slate-100 hover:bg-orange-100 text-slateNavy font-bold transition-colors">844101 Hajipur</button>
+                            </div>
+                        </div>
+                        <form id="pin-finder-form" class="flex gap-2">
+                            <input
+                                type="text"
+                                id="pin-finder-input"
+                                maxlength="6"
+                                inputmode="numeric"
+                                placeholder="<?php echo ($current_lang === 'hi') ? '6 अंकों का PIN कोड डालें (जैसे 800001, 834001)...' : 'Enter 6-digit PIN code (e.g. 800001, 834001, 826001)...'; ?>"
+                                class="flex-1 bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2 text-sm font-semibold text-slateNavy focus:outline-none focus:border-brandOrange"
+                            >
+                            <button type="submit" class="bg-brandNavy hover:bg-brandNavyDark text-white font-bold text-xs px-4 py-2 rounded-xl shadow transition-all flex-shrink-0">
+                                <?php echo ($current_lang === 'hi') ? 'नेता खोजें' : 'Find My Neta'; ?>
+                            </button>
+                        </form>
+                        <div id="pin-finder-result" class="hidden"></div>
+                    </div>
 
                     <!-- State Selection Fast Jump -->
                     <div class="pt-2">
@@ -329,12 +372,12 @@ include __DIR__ . '/includes/header.php';
                             </svg>
                         </div>
                         <h3 class="text-lg font-bold text-slateNavy mb-2"><?php echo __t('feat_1_title'); ?></h3>
-                        <p class="text-sm text-slate-600">MPLADS, विधायक निधि, केंद्र व राज्य प्रायोजित योजनाओं के तहत खर्च का विस्तृत ब्योरा।</p>
+                        <p class="text-sm text-slate-600"><?php echo __t('feat_1_desc'); ?></p>
                     </div>
-                    <div class="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-amber-700">
-                        <span>विवरण देखें</span>
+                    <a href="report-card" class="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-amber-700 hover:underline">
+                        <span><?php echo ($current_lang === 'hi') ? 'विवरण देखें' : 'Explore Fund Tracker'; ?></span>
                         <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                    </div>
+                    </a>
                 </div>
 
                 <!-- Card 2: Development Projects -->
@@ -346,12 +389,12 @@ include __DIR__ . '/includes/header.php';
                             </svg>
                         </div>
                         <h3 class="text-lg font-bold text-slateNavy mb-2"><?php echo __t('feat_2_title'); ?></h3>
-                        <p class="text-sm text-slate-600">सड़क, पुल, स्कूल, अस्पताल और जलापूर्ति जैसी स्थानीय परियोजनाओं की जमीनी प्रगति।</p>
+                        <p class="text-sm text-slate-600"><?php echo __t('feat_2_desc'); ?></p>
                     </div>
-                    <div class="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-cyan-700">
-                        <span>ट्रैकर खोलें</span>
+                    <a href="search?tab=works" class="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-cyan-700 hover:underline">
+                        <span><?php echo ($current_lang === 'hi') ? 'ट्रैकर खोलें' : 'Open Project Tracker'; ?></span>
                         <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                    </div>
+                    </a>
                 </div>
 
                 <!-- Card 3: Parliament & Assembly -->
@@ -363,15 +406,15 @@ include __DIR__ . '/includes/header.php';
                             </svg>
                         </div>
                         <h3 class="text-lg font-bold text-slateNavy mb-2"><?php echo __t('feat_3_title'); ?></h3>
-                        <p class="text-sm text-slate-600">सदन में उपस्थिति, पूछे गए प्रश्न, प्रस्तुत प्राइवेट मेंबर बिल और बहसों में भागीदारी।</p>
+                        <p class="text-sm text-slate-600"><?php echo __t('feat_3_desc'); ?></p>
                     </div>
-                    <div class="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-purple-700">
-                        <span>गतिविधि देखें</span>
+                    <a href="analytics" class="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-purple-700 hover:underline">
+                        <span><?php echo ($current_lang === 'hi') ? 'लीडरबोर्ड देखें' : 'View Leaderboards'; ?></span>
                         <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                    </div>
+                    </a>
                 </div>
 
-                <!-- Card 4: Election History -->
+                <!-- Card 4: Election History & Compare -->
                 <div class="card-hover-effect bg-white border border-slate-200 rounded-xl p-6 shadow-sm flex flex-col justify-between group">
                     <div>
                         <div class="w-12 h-12 rounded-xl bg-pink-50 border border-pink-200 text-pink-600 flex items-center justify-center mb-4 group-hover:bg-pink-600 group-hover:text-white transition-all shadow-sm">
@@ -380,12 +423,12 @@ include __DIR__ . '/includes/header.php';
                             </svg>
                         </div>
                         <h3 class="text-lg font-bold text-slateNavy mb-2"><?php echo __t('feat_4_title'); ?></h3>
-                        <p class="text-sm text-slate-600">पिछले चुनावों के नतीजे, जीत का अंतर, मतदान प्रतिशत और उम्मीदवारों का तुलनात्मक ब्योरा।</p>
+                        <p class="text-sm text-slate-600"><?php echo __t('feat_4_desc'); ?></p>
                     </div>
-                    <div class="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-pink-700">
-                        <span>इतिहास जांचें</span>
+                    <a href="compare" class="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-pink-700 hover:underline">
+                        <span><?php echo ($current_lang === 'hi') ? 'नेता तुलना करें' : 'Compare Representatives'; ?></span>
                         <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                    </div>
+                    </a>
                 </div>
 
                 <!-- Card 5: Promises & Progress -->
@@ -397,12 +440,12 @@ include __DIR__ . '/includes/header.php';
                             </svg>
                         </div>
                         <h3 class="text-lg font-bold text-slateNavy mb-2"><?php echo __t('feat_5_title'); ?></h3>
-                        <p class="text-sm text-slate-600">घोषणापत्र के वादों की वर्तमान स्थिति - कितने पूरे हुए, कितने प्रगति पर हैं और क्या लंबित है।</p>
+                        <p class="text-sm text-slate-600"><?php echo __t('feat_5_desc'); ?></p>
                     </div>
-                    <div class="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-teal-700">
-                        <span>वादे ट्रैक करें</span>
+                    <a href="report-card" class="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-teal-700 hover:underline">
+                        <span><?php echo ($current_lang === 'hi') ? 'वादे ट्रैक करें' : 'Track Manifesto Promises'; ?></span>
                         <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                    </div>
+                    </a>
                 </div>
 
                 <!-- Card 6: Comprehensive Report Card -->
@@ -414,12 +457,12 @@ include __DIR__ . '/includes/header.php';
                             </svg>
                         </div>
                         <h3 class="text-lg font-bold text-slateNavy mb-2"><?php echo __t('feat_6_title'); ?></h3>
-                        <p class="text-sm text-slate-600">आपके क्षेत्र का 360-डिग्री स्कोरकार्ड - फंड, विकास कार्य, जनसुनवाई और प्रतिनिधि का मूल्यांकन।</p>
+                        <p class="text-sm text-slate-600"><?php echo __t('feat_6_desc'); ?></p>
                     </div>
-                    <div class="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700">
-                        <span>रिपोर्ट कार्ड देखें</span>
+                    <a href="states" class="mt-6 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-blue-700 hover:underline">
+                        <span><?php echo ($current_lang === 'hi') ? 'भारत मानचित्र देखें' : 'Explore India Map'; ?></span>
                         <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                    </div>
+                    </a>
                 </div>
 
             </div>
@@ -518,13 +561,23 @@ include __DIR__ . '/includes/header.php';
 
                         <!-- Dynamic Cascading Selectors -->
                         <div class="space-y-4">
-                            <!-- State Dropdown -->
+                            <!-- State Dropdown (All 36 States & UTs) -->
                             <div>
                                 <label class="block text-xs font-bold uppercase text-slate-300 mb-1.5"><?php echo __t('select_state_placeholder'); ?></label>
+                                <?php $home_states = json_decode(file_get_contents(__DIR__ . '/data/states_india.json'), true) ?: []; ?>
                                 <select id="rc-state-select" class="w-full bg-slate-800 border border-slate-700 text-white rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-brandCyan focus:ring-1 focus:ring-brandCyan transition-colors">
-                                    <option value="">-- <?php echo __t('select_state_placeholder'); ?> --</option>
-                                    <option value="bihar"><?php echo __t('state_bihar'); ?> (Bihar)</option>
-                                    <option value="jharkhand"><?php echo __t('state_jharkhand'); ?> (Jharkhand)</option>
+                                    <option value="">-- <?php echo __t('select_state_placeholder'); ?> (All 36 States & UTs) --</option>
+                                    <optgroup label="Featured Full MP + MLA States">
+                                        <option value="bihar"><?php echo __t('state_bihar'); ?> (Bihar • 40 MPs + 243 MLAs)</option>
+                                        <option value="jharkhand"><?php echo __t('state_jharkhand'); ?> (Jharkhand • 14 MPs + 81 MLAs)</option>
+                                    </optgroup>
+                                    <optgroup label="All India States & Union Territories (543 MPs)">
+                                        <?php foreach ($home_states as $hs): if (in_array($hs['id'], ['bihar', 'jharkhand'], true)) continue; ?>
+                                            <option value="<?php echo htmlspecialchars($hs['id']); ?>">
+                                                <?php echo htmlspecialchars($hs['name']); ?> (<?php echo htmlspecialchars($hs['name_hi']); ?> • <?php echo (int)$hs['ls_seats']; ?> MPs)
+                                            </option>
+                                        <?php endforeach; ?>
+                                    </optgroup>
                                 </select>
                             </div>
 

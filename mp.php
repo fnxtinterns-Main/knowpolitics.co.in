@@ -12,6 +12,13 @@ $mp_result = get_mps($state_filter, $search_query);
 $filtered_mps = $mp_result['data'];
 $data_source = $mp_result['source'];
 
+// Pagination (48 cards per page for fast mobile load)
+$per_page = 48;
+$total_items = count($filtered_mps);
+$total_pages = max(1, (int)ceil($total_items / $per_page));
+$page = max(1, min($total_pages, (int)($_GET['page'] ?? 1)));
+$paged_mps = array_slice($filtered_mps, ($page - 1) * $per_page, $per_page);
+
 // Counts for tabs
 $all_count = count(get_mps('all')['data']);
 $bihar_count = count(get_mps('bihar')['data']);
@@ -37,8 +44,8 @@ include __DIR__ . '/includes/header.php';
                     </h1>
                     <p class="text-sm text-slate-600 mt-1">
                         <?php echo ($current_lang === 'hi') 
-                            ? 'बिहार (40) एवं झारखंड (14) से निर्वाचित सभी सांसदों का आधिकारिक संसदीय रिकॉर्ड' 
-                            : 'Official parliamentary directory of elected Lok Sabha MPs from Bihar (40) & Jharkhand (14)'; ?>
+                            ? 'भारत के सभी 36 राज्यों व केंद्रशासित प्रदेशों के संपूर्ण 543 निर्वाचित लोकसभा सांसदों का आधिकारिक संसदीय रिकॉर्ड' 
+                            : 'Complete official parliamentary directory of all 543 elected 18th Lok Sabha MPs across all 36 States & Union Territories'; ?>
                     </p>
                 </div>
 
@@ -59,13 +66,13 @@ include __DIR__ . '/includes/header.php';
         <div class="bg-gradient-to-r from-brandNavyDark via-brandNavy to-brandNavyDark text-white rounded-2xl p-4 sm:p-5 mb-8 shadow-md flex flex-col md:flex-row md:items-center justify-between gap-4 border border-brandNavy/60">
             <div>
                 <div class="flex items-center gap-2 mb-1">
-                    <span class="text-xs font-black uppercase tracking-wider text-brandOrange">Official Lok Sabha Data</span>
-                    <span class="text-[10px] bg-brandOrange/20 text-amber-200 px-2 py-0.5 rounded border border-brandOrange/40">54 Seats Covered</span>
+                    <span class="text-xs font-black uppercase tracking-wider text-brandOrange">Official 18th Lok Sabha Data</span>
+                    <span class="text-[10px] bg-brandOrange/20 text-amber-200 px-2 py-0.5 rounded border border-brandOrange/40">All 543 Seats Covered</span>
                 </div>
                 <p class="text-xs text-slate-300">
                     <?php echo ($current_lang === 'hi') 
-                        ? 'बिहार व झारखंड के सभी 54 सांसदों का डेटा आधिकारिक विधानसभा व लोकसभा राजपत्रों से सत्यापित:' 
-                        : 'All 54 Bihar & Jharkhand Lok Sabha MPs verified from official state legislative gazettes:'; ?>
+                        ? 'सभी 36 राज्यों एवं केंद्रशासित प्रदेशों के 543 लोकसभा सांसदों का सत्यापित डेटा डाउनलोड करें:' 
+                        : 'All 543 Lok Sabha MPs across 36 States & UTs verified from official Lok Sabha & ECI records:'; ?>
                 </p>
             </div>
             <div class="flex flex-wrap items-center gap-2">
@@ -77,7 +84,7 @@ include __DIR__ . '/includes/header.php';
                     <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
                     <span>Excel / CSV</span>
                 </a>
-                <a href="data/mps_all.json" download class="inline-flex items-center gap-1.5 bg-slate-700 hover:bg-slate-600 text-white text-xs font-bold px-3.5 py-2 rounded-xl border border-slate-600 transition-all">
+                <a href="data/mps_all_india.json" download class="inline-flex items-center gap-1.5 bg-slate-700 hover:bg-slate-600 text-white text-xs font-bold px-3.5 py-2 rounded-xl border border-slate-600 transition-all">
                     <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
                     <span>JSON API</span>
                 </a>
@@ -89,24 +96,35 @@ include __DIR__ . '/includes/header.php';
             <form method="GET" action="mp.php" class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
                 <input type="hidden" name="lang" value="<?php echo htmlspecialchars($current_lang); ?>">
 
-                <!-- State Filter Tabs -->
-                <div class="sm:col-span-5 flex rounded-lg p-1 bg-slate-100 border border-slate-200">
-                    <a href="mp.php?state=all&lang=<?php echo $current_lang; ?>" 
-                       class="flex-1 text-center py-2 text-xs font-bold rounded-md transition-all <?php echo ($state_filter === 'all') ? 'bg-white text-slateNavy shadow' : 'text-slate-600 hover:text-slateNavy'; ?>">
-                        <?php echo ($current_lang === 'hi') ? 'सभी (' . $all_count . ')' : 'All (' . $all_count . ')'; ?>
-                    </a>
-                    <a href="mp.php?state=bihar&lang=<?php echo $current_lang; ?>" 
-                       class="flex-1 text-center py-2 text-xs font-bold rounded-md transition-all <?php echo ($state_filter === 'bihar') ? 'bg-stateBihar text-white shadow' : 'text-slate-600 hover:text-stateBihar'; ?>">
-                        <?php echo __t('state_bihar'); ?> (<?php echo $bihar_count; ?>)
-                    </a>
-                    <a href="mp.php?state=jharkhand&lang=<?php echo $current_lang; ?>" 
-                       class="flex-1 text-center py-2 text-xs font-bold rounded-md transition-all <?php echo ($state_filter === 'jharkhand') ? 'bg-stateJharkhand text-white shadow' : 'text-slate-600 hover:text-stateJharkhand'; ?>">
-                        <?php echo __t('state_jharkhand'); ?> (<?php echo $jharkhand_count; ?>)
-                    </a>
+                <!-- State Filter Tabs + All 36 States Dropdown -->
+                <div class="sm:col-span-6 flex flex-col sm:flex-row gap-2">
+                    <div class="flex-1 flex rounded-lg p-1 bg-slate-100 border border-slate-200">
+                        <a href="mp?state=all" 
+                           class="flex-1 text-center py-2 text-xs font-bold rounded-md transition-all <?php echo ($state_filter === 'all') ? 'bg-white text-slateNavy shadow' : 'text-slate-600 hover:text-slateNavy'; ?>">
+                            All (<?php echo $all_count; ?>)
+                        </a>
+                        <a href="mp?state=bihar" 
+                           class="flex-1 text-center py-2 text-xs font-bold rounded-md transition-all <?php echo ($state_filter === 'bihar') ? 'bg-stateBihar text-white shadow' : 'text-slate-600 hover:text-stateBihar'; ?>">
+                            <?php echo __t('state_bihar'); ?> (<?php echo $bihar_count; ?>)
+                        </a>
+                        <a href="mp?state=jharkhand" 
+                           class="flex-1 text-center py-2 text-xs font-bold rounded-md transition-all <?php echo ($state_filter === 'jharkhand') ? 'bg-stateJharkhand text-white shadow' : 'text-slate-600 hover:text-stateJharkhand'; ?>">
+                            <?php echo __t('state_jharkhand'); ?> (<?php echo $jharkhand_count; ?>)
+                        </a>
+                    </div>
+                    <?php $all_mp_states = array_values(array_unique(array_column(get_mps('all')['data'], 'state'))); sort($all_mp_states); ?>
+                    <select onchange="window.location.href='mp?state=' + encodeURIComponent(this.value);" class="bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-xs font-bold text-slateNavy focus:outline-none focus:border-brandOrange">
+                        <option value="all">-- All 36 States / UTs --</option>
+                        <?php foreach ($all_mp_states as $stOpt): ?>
+                            <option value="<?php echo htmlspecialchars(strtolower($stOpt)); ?>" <?php echo ($state_filter === strtolower($stOpt) || $state_filter === strtolower(str_replace(' ', '-', $stOpt))) ? 'selected' : ''; ?>>
+                                <?php echo htmlspecialchars($stOpt); ?>
+                            </option>
+                        <?php endforeach; ?>
+                    </select>
                 </div>
 
                 <!-- Search Input -->
-                <div class="sm:col-span-5 relative">
+                <div class="sm:col-span-4 relative">
                     <input 
                         type="text" 
                         name="q" 
@@ -139,92 +157,24 @@ include __DIR__ . '/includes/header.php';
             </div>
         <?php else: ?>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-                <?php foreach ($filtered_mps as $mp): 
-                    $isBihar = strtolower($mp['state']) === 'bihar';
-                    $stateColor = $isBihar ? 'bg-stateBihar text-white' : 'bg-stateJharkhand text-white';
-                    $stateBorder = $isBihar ? 'hover:border-stateBihar' : 'hover:border-stateJharkhand';
-                ?>
-                    <div class="card-hover-effect bg-white border border-slate-200 <?php echo $stateBorder; ?> rounded-2xl p-5 shadow-sm flex flex-col justify-between transition-all">
-                        
-                        <div>
-                            <!-- Top Tag Strip -->
-                            <div class="flex items-center justify-between mb-3">
-                                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black tracking-wide <?php echo $stateColor; ?>">
-                                    <?php echo $mp['state']; ?>
-                                </span>
-                                <div class="flex items-center gap-1.5">
-                                    <?php if (!empty($mp['category']) && $mp['category'] !== 'General'): ?>
-                                        <span class="px-2 py-0.5 bg-amber-100 text-amber-800 text-[10px] font-bold rounded">
-                                            <?php echo htmlspecialchars($mp['category']); ?>
-                                        </span>
-                                    <?php endif; ?>
-                                    <span class="text-[11px] font-bold text-slate-500">
-                                        #<?php echo $mp['no']; ?>
-                                    </span>
-                                </div>
-                            </div>
-
-                            <!-- MP Avatar & Details -->
-                            <div class="flex items-start gap-3 mb-4">
-                                <?php if (!empty($mp['image'])): ?>
-                                    <img 
-                                        src="<?php echo htmlspecialchars($mp['image']); ?>" 
-                                        alt="<?php echo htmlspecialchars($mp['name']); ?>" 
-                                        class="w-14 h-16 rounded-xl object-cover border-2 border-slate-200 shadow-sm flex-shrink-0 bg-slate-100"
-                                        onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=<?php echo urlencode($mp['name']); ?>&background=0891b2&color=fff';"
-                                    >
-                                <?php else: ?>
-                                    <div class="w-14 h-16 rounded-xl bg-blue-50 text-brandTeal font-black text-xl flex items-center justify-center border-2 border-slate-200 shadow-sm flex-shrink-0">
-                                        <?php echo mb_substr($mp['name'], 0, 1); ?>
-                                    </div>
-                                <?php endif; ?>
-
-                                <div>
-                                    <h3 class="font-extrabold text-slateNavy text-base leading-snug">
-                                        <?php echo htmlspecialchars($mp['name']); ?>
-                                    </h3>
-                                    <div class="text-xs font-bold text-brandTeal mt-0.5">
-                                        🏛️ <?php echo htmlspecialchars($mp['constituency']); ?>
-                                        <span class="text-slate-400 font-normal">(<?php echo htmlspecialchars($mp['constituency_en']); ?>)</span>
-                                    </div>
-                                    <?php if (!empty($mp['party'])): ?>
-                                        <div class="inline-block mt-1 px-2 py-0.5 bg-slate-100 border border-slate-200 rounded text-[11px] font-bold text-slate-700">
-                                            <?php echo htmlspecialchars($mp['party']); ?>
-                                        </div>
-                                    <?php endif; ?>
-                                </div>
-                            </div>
-
-                            <!-- Source citation -->
-                            <div class="text-[11px] text-slate-500 font-medium flex items-center gap-1.5 pt-2 border-t border-slate-100">
-                                <svg class="w-3.5 h-3.5 text-blue-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-                                <span>18th Lok Sabha Official Record</span>
-                            </div>
-                        </div>
-
-                        <!-- Action Button -->
-                        <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-2">
-                            <a 
-                                href="report-card?type=mp&name=<?php echo urlencode($mp['name']); ?>&const=<?php echo urlencode($mp['constituency_en']); ?>" 
-                                class="flex-1 inline-flex items-center justify-center gap-1.5 text-xs font-bold text-slateNavy hover:text-brandTeal bg-slate-50 hover:bg-slate-100 border border-slate-200 py-2 rounded-xl transition-all"
-                            >
-                                <span>View Photo & Work Report</span>
-                                <svg class="w-3.5 h-3.5 text-brandTeal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                            </a>
-                            <a 
-                                href="https://prsindia.org/mptrack/18th-lok-sabha/<?php echo urlencode(strtolower(str_replace([' ', '.'], ['-', ''], $mp['name']))); ?>" 
-                                target="_blank" 
-                                rel="noopener noreferrer"
-                                title="PRS Legislative Track"
-                                class="p-2 rounded-xl border border-slate-200 text-slate-500 hover:text-brandTeal hover:border-brandTeal bg-slate-50 transition-colors"
-                            >
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                            </a>
-                        </div>
-
-                    </div>
-                <?php endforeach; ?>
+                <?php foreach ($paged_mps as $mp):
+                    $card_rep = $mp;
+                    $card_type = 'mp';
+                    include __DIR__ . '/includes/rep_card.php';
+                endforeach; ?>
             </div>
+
+            <?php if ($total_pages > 1): ?>
+                <div class="mt-8 flex flex-wrap items-center justify-center gap-2">
+                    <?php for ($p = 1; $p <= $total_pages; $p++):
+                        $p_url = 'mp?' . http_build_query(array_filter(['state' => $state_filter, 'q' => $search_query, 'page' => $p]));
+                    ?>
+                        <a href="<?php echo htmlspecialchars($p_url); ?>" class="px-3.5 py-2 rounded-xl text-xs font-bold border transition-all <?php echo $p === $page ? 'bg-brandNavy text-white border-brandNavy shadow' : 'bg-white text-slateNavy border-slate-300 hover:border-brandOrange'; ?>">
+                            <?php echo $p; ?>
+                        </a>
+                    <?php endfor; ?>
+                </div>
+            <?php endif; ?>
         <?php endif; ?>
 
     </div>

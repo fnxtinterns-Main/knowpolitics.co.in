@@ -12,6 +12,13 @@ $mla_result = get_mlas($state_filter, $search_query);
 $filtered_mlas = $mla_result['data'];
 $data_source = $mla_result['source'];
 
+// Pagination (48 cards per page for fast mobile load)
+$per_page = 48;
+$total_items = count($filtered_mlas);
+$total_pages = max(1, (int)ceil($total_items / $per_page));
+$page = max(1, min($total_pages, (int)($_GET['page'] ?? 1)));
+$paged_mlas = array_slice($filtered_mlas, ($page - 1) * $per_page, $per_page);
+
 // Counts for tabs
 $all_count = count(get_mlas('all')['data']);
 $bihar_count = count(get_mlas('bihar')['data']);
@@ -37,8 +44,8 @@ include __DIR__ . '/includes/header.php';
                     </h1>
                     <p class="text-sm text-slate-600 mt-1">
                         <?php echo ($current_lang === 'hi') 
-                            ? 'बिहार (243) एवं झारखंड (81) विधानसभा के सभी निर्वाचित जनप्रतिनिधियों का आधिकारिक विवरण' 
-                            : 'Official directory of elected representatives from Bihar (243) & Jharkhand (81) Legislative Assemblies'; ?>
+                            ? 'बिहार (243) एवं झारखंड (81) विधानसभा के सभी 324 निर्वाचित जनप्रतिनिधियों का आधिकारिक विवरण' 
+                            : 'Official directory of all 324 elected MLAs from Bihar (243) & Jharkhand (81) Legislative Assemblies'; ?>
                     </p>
                 </div>
 
@@ -142,77 +149,24 @@ include __DIR__ . '/includes/header.php';
             </div>
         <?php else: ?>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-                <?php foreach ($filtered_mlas as $mla): 
-                    $isBihar = strtolower($mla['state']) === 'bihar';
-                    $stateColor = $isBihar ? 'bg-stateBihar text-white' : 'bg-stateJharkhand text-white';
-                    $stateBorder = $isBihar ? 'hover:border-stateBihar' : 'hover:border-stateJharkhand';
-                ?>
-                    <div class="card-hover-effect bg-white border border-slate-200 <?php echo $stateBorder; ?> rounded-2xl p-5 shadow-sm flex flex-col justify-between transition-all">
-                        
-                        <div>
-                            <!-- Top Tag Strip -->
-                            <div class="flex items-center justify-between mb-3">
-                                <span class="px-2.5 py-0.5 rounded-full text-[10px] font-black tracking-wide <?php echo $stateColor; ?>">
-                                    <?php echo $mla['state']; ?>
-                                </span>
-                                <span class="text-[11px] font-bold text-slate-500">
-                                    #<?php echo $mla['constituency_no']; ?>
-                                </span>
-                            </div>
-
-                            <!-- Avatar & Details -->
-                            <div class="flex items-start gap-3 mb-4">
-                                <?php if (!empty($mla['image'])): ?>
-                                    <img 
-                                        src="<?php echo htmlspecialchars($mla['image']); ?>" 
-                                        alt="<?php echo htmlspecialchars($mla['name']); ?>" 
-                                        class="w-14 h-14 rounded-full object-cover border-2 border-slate-200 shadow-sm flex-shrink-0"
-                                        onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=<?php echo urlencode($mla['name']); ?>&background=0891b2&color=fff';"
-                                    >
-                                <?php else: ?>
-                                    <div class="w-14 h-14 rounded-full bg-slate-100 text-slate-700 font-black text-lg flex items-center justify-center border-2 border-slate-200 shadow-sm flex-shrink-0">
-                                        <?php echo mb_substr($mla['name'], 0, 1); ?>
-                                    </div>
-                                <?php endif; ?>
-
-                                <div>
-                                    <h3 class="font-extrabold text-slateNavy text-base leading-snug">
-                                        <?php echo htmlspecialchars($mla['name']); ?>
-                                    </h3>
-                                    <div class="text-xs font-bold text-brandTeal mt-0.5">
-                                        📍 <?php echo htmlspecialchars($mla['constituency']); ?>
-                                    </div>
-                                    <?php if (!empty($mla['party'])): ?>
-                                        <div class="inline-block mt-1 px-2 py-0.5 bg-slate-100 border border-slate-200 rounded text-[11px] font-bold text-slate-700">
-                                            <?php echo htmlspecialchars($mla['party']); ?>
-                                        </div>
-                                    <?php endif; ?>
-                                </div>
-                            </div>
-
-                            <!-- Contact info if available -->
-                            <?php if (!empty($mla['contact'])): ?>
-                                <div class="text-[11px] text-slate-500 font-medium flex items-center gap-1.5 pt-2 border-t border-slate-100">
-                                    <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-                                    <span><?php echo htmlspecialchars($mla['contact']); ?></span>
-                                </div>
-                            <?php endif; ?>
-                        </div>
-
-                        <!-- Action Button -->
-                        <div class="mt-4 pt-3 border-t border-slate-100">
-                            <a 
-                                href="report-card?type=mla&name=<?php echo urlencode($mla['name']); ?>&const=<?php echo urlencode($mla['constituency']); ?>" 
-                                class="w-full inline-flex items-center justify-center gap-1.5 text-xs font-bold text-slateNavy hover:text-brandTeal bg-slate-50 hover:bg-slate-100 border border-slate-200 py-2 rounded-xl transition-all"
-                            >
-                                <span><?php echo ($current_lang === 'hi') ? 'रिपोर्ट कार्ड देखें' : 'View Photo & Work Report'; ?></span>
-                                <svg class="w-3.5 h-3.5 text-brandTeal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                            </a>
-                        </div>
-
-                    </div>
-                <?php endforeach; ?>
+                <?php foreach ($paged_mlas as $mla):
+                    $card_rep = $mla;
+                    $card_type = 'mla';
+                    include __DIR__ . '/includes/rep_card.php';
+                endforeach; ?>
             </div>
+
+            <?php if ($total_pages > 1): ?>
+                <div class="mt-8 flex flex-wrap items-center justify-center gap-2">
+                    <?php for ($p = 1; $p <= $total_pages; $p++):
+                        $p_url = 'mla?' . http_build_query(array_filter(['state' => $state_filter, 'q' => $search_query, 'page' => $p]));
+                    ?>
+                        <a href="<?php echo htmlspecialchars($p_url); ?>" class="px-3.5 py-2 rounded-xl text-xs font-bold border transition-all <?php echo $p === $page ? 'bg-brandNavy text-white border-brandNavy shadow' : 'bg-white text-slateNavy border-slate-300 hover:border-brandOrange'; ?>">
+                            <?php echo $p; ?>
+                        </a>
+                    <?php endfor; ?>
+                </div>
+            <?php endif; ?>
         <?php endif; ?>
 
     </div>

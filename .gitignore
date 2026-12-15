@@ -1,3 +1,7 @@
+# Environment & Secrets
+.env
+.env.local
+
 # Operating System & IDE
 .DS_Store
 Thumbs.db

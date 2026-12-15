@@ -115,62 +115,11 @@ include __DIR__ . '/includes/header.php';
                     <p class="text-sm text-slate-500 bg-white p-6 rounded-2xl border border-slate-200 text-center">No representatives matched your search query.</p>
                 <?php else: ?>
                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-                        <?php foreach ($matched_reps as $m): 
-                            $photo = !empty($m['image']) ? $m['image'] : '';
-                            $isBihar = strtolower($m['state']) === 'bihar';
-                        ?>
-                            <div class="card-hover-effect bg-white border border-slate-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between">
-                                <div>
-                                    <div class="flex items-center justify-between mb-3">
-                                        <span class="px-2 py-0.5 rounded text-[10px] font-black text-white <?php echo $isBihar ? 'bg-stateBihar' : 'bg-stateJharkhand'; ?>">
-                                            <?php echo $m['state']; ?>
-                                        </span>
-                                        <span class="text-[11px] font-bold text-brandTeal">
-                                            <?php echo $m['rep_type'] ?? 'Representative'; ?>
-                                        </span>
-                                    </div>
-
-                                    <div class="flex items-start gap-3 mb-3">
-                                        <?php if (!empty($photo)): ?>
-                                            <img 
-                                                src="<?php echo htmlspecialchars($photo); ?>" 
-                                                alt="<?php echo htmlspecialchars($m['name']); ?>" 
-                                                class="w-14 h-16 rounded-xl object-cover border-2 border-slate-200 shadow-sm flex-shrink-0 bg-slate-100"
-                                                onerror="this.onerror=null; this.src='https://ui-avatars.com/api/?name=<?php echo urlencode($m['name']); ?>&background=0891b2&color=fff';"
-                                            >
-                                        <?php else: ?>
-                                            <div class="w-14 h-16 rounded-xl bg-slate-100 text-brandTeal font-black text-xl flex items-center justify-center border-2 border-slate-200 shadow-sm flex-shrink-0">
-                                                <?php echo mb_substr($m['name'], 0, 1); ?>
-                                            </div>
-                                        <?php endif; ?>
-
-                                        <div>
-                                            <h3 class="font-extrabold text-slateNavy text-base leading-snug">
-                                                <?php echo htmlspecialchars($m['name']); ?>
-                                            </h3>
-                                            <div class="text-xs font-bold text-slate-500 mt-0.5">
-                                                📍 <?php echo htmlspecialchars($m['constituency']); ?>
-                                            </div>
-                                            <?php if (!empty($m['party'])): ?>
-                                                <div class="inline-block mt-1 text-[11px] font-semibold text-slate-600 bg-slate-50 px-2 py-0.5 rounded border border-slate-200">
-                                                    <?php echo htmlspecialchars($m['party']); ?>
-                                                </div>
-                                            <?php endif; ?>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="mt-4 pt-3 border-t border-slate-100">
-                                    <a 
-                                        href="report-card?name=<?php echo urlencode($m['name']); ?>&const=<?php echo urlencode($m['constituency']); ?>" 
-                                        class="w-full inline-flex items-center justify-center gap-1.5 bg-brandOrange hover:bg-brandOrangeDark text-white text-xs font-bold py-2.5 rounded-xl transition-all shadow-sm"
-                                    >
-                                        <span>View Photo & Work Report</span>
-                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                                    </a>
-                                </div>
-                            </div>
-                        <?php endforeach; ?>
+                        <?php foreach ($matched_reps as $m):
+                            $card_rep = $m;
+                            $card_type = (isset($m['rep_type']) && strpos($m['rep_type'], 'MLA') !== false) ? 'mla' : 'mp';
+                            include __DIR__ . '/includes/rep_card.php';
+                        endforeach; ?>
                     </div>
                 <?php endif; ?>
             </div>

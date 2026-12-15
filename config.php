@@ -1,7 +1,25 @@
 <?php
-// config.php - Configuration & Language Handler
+// config.php - Environment Loader, Configuration & Language Handler
+
+// Load .env file if present
+$env_file = __DIR__ . '/.env';
+if (file_exists($env_file) && is_readable($env_file)) {
+    foreach (file($env_file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) as $line) {
+        $line = trim($line);
+        if ($line === '' || strpos($line, '#') === 0 || strpos($line, '=') === false) {
+            continue;
+        }
+        list($k, $v) = explode('=', $line, 2);
+        $k = trim($k);
+        $v = trim($v, " \t\n\r\0\x0B\"'");
+        if ($k !== '' && getenv($k) === false) {
+            putenv("{$k}={$v}");
+            $_ENV[$k] = $v;
+        }
+    }
+}
+
 if (session_status() === PHP_SESSION_NONE) {
-    // Ensure session directory is writable
     $session_dir = sys_get_temp_dir();
     if (is_dir($session_dir) && is_writable($session_dir)) {
         @session_save_path($session_dir);
@@ -12,12 +30,12 @@ if (session_status() === PHP_SESSION_NONE) {
 // Handle language selection
 if (isset($_GET['lang'])) {
     $requested_lang = strtolower(trim($_GET['lang']));
-    if (in_array($requested_lang, ['hi', 'en'])) {
+    if (in_array($requested_lang, ['hi', 'en'], true)) {
         $_SESSION['lang'] = $requested_lang;
     }
 }
 
-// Default language: English as primary, fallback to Hindi if chosen
+// Default language: English as primary, Hindi when toggled
 $current_lang = $_SESSION['lang'] ?? 'en';
 
 // Load translation dictionaries
@@ -29,6 +47,9 @@ function __t($key, $default = '') {
     global $translations;
     return $translations[$key] ?? ($default ?: $key);
 }
+
+// Shared helper utilities
+require_once __DIR__ . '/includes/helpers.php';
 
 // App metadata
 define('APP_NAME', 'KNOW POLITICS');
