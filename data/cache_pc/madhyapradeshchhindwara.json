@@ -1,0 +1,680 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 45
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 57
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 69
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 80
+            }
+        ],
+        "total_questions": 94,
+        "starred_count": 9,
+        "unstarred_count": 85,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Implementation Of E-Jagriti Platform In Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4071_7fTTsR.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Safety and Security of Women through the Nirbhaya Fund",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3294_m3Btys.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Special Initiatives under DAJGUA",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3046_2mY5lh.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "National Aquifer Mapping and Management Programme",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3008_Wk3UzV.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Bhoomi Rashi Portal for Land Acquisition",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3006_jMQaRJ.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Corporate Social Responsibility Spending in States",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2312_KlGFeG.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Ease of Tax Compliance",
+                "type": "Starred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS211_C4awqD.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "PMMVY in Tribal Areas",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2290_LQUueU.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Setting up of Pumped Storage Projects in Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2030_YPeUKw.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Groundwater Management under Namami Gange Programme",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1894_DZ4eEN.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Extension of Tatanagar-Itwari Express to Chhindwara",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1833_jQ6laN.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Action Plan under Lakhpati Didi Initiative",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1537_7AThF6.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Establishment of PM SHRI Schools in Chhindwara",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1334_u85fEL.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Promotion of Free Medical Camps",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS92_fB4e87.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Progress of Gati Shakti Multi-Model Cargo Terminals",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU518_YhUZUb.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "20,231,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 6.32,
+        "works_recommended": 705,
+        "works_sanctioned": 426,
+        "works_completed": 113,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/151652-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "GP ke Bhainsadund Addl. Construction work",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/151651-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "GP Gondra Ke Samarboh Main KalaMunch Main Teen shed Nirman",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/152312-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction Of CC road From Sanjeev Jain House to Sri Vithal Raut House",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/165086-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Constraction of CC Road at Keria Gp Jhiria Chourai",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/165088-1.3 Construction of buildings for community cultural activities",
+                "description": "Constraction of munch at Khamariya Gp Ghodawadi Chourai",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 0.5,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/165090-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Constraction of Pevar Block Road at Hardua Mall Gp Simariya kalan Chourai",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/166951-1.3 Construction of buildings for community cultural activities",
+                "description": "Constraction Of Chabutra At Amaboh Chourai Near Holi Chouk",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 0.5,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/166946-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Constraction Of CC Road at Muari Chourai Mata Mandir To Near Chandramohan House",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/171999-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction Of CC Road in  Loni Kalan Chand (Ram Janki Mandir Approach Road 300 meter",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/165087-1.3 Construction of buildings for community cultural activities",
+                "description": "Constraction of munch at Hardua Gp Phutera Chourai",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 0.5,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/165080-1.3 Construction of buildings for community cultural activities",
+                "description": "constraction of Rangmanch at Gram Panchayat Seja janpad amarwara",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/165081-1.3 Construction of buildings for community cultural activities",
+                "description": "constraction of Rangmanch at Gram Panchayat Ghoghri janpad amarwara",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/165079-1.3 Construction of buildings for community cultural activities",
+                "description": "constraction of Rangmanch at Gram Panchayat Chhui janpad amarwara",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/165078-1.3 Construction of buildings for community cultural activities",
+                "description": "constraction of Rangmanch at umariya Gram Panchayt Lingpani janpad amarwara",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/165077-1.3 Construction of buildings for community cultural activities",
+                "description": "constraction of Rangmanch at khami janpad amarwara",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/164786-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction Of Rungmanch At Khamkheda Junnardeo",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/164788-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction Of Rungmanch At Bamhanwara Junnardeo",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/167243-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of Rungmanch at mendaki",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/166952-1.3 Construction of buildings for community cultural activities",
+                "description": "Constraction Of Kalamanch At Bisapur kala",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18100\/2024-2025\/175775-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction Of Rang munch in GP Gram Panchayat Toomdi Adivasi Mohlle",
+                "agency": "CHHINDWARA(DISTRICT COLLECTOR CHHINDWARA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18100\/2024-2025\/22"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Chhindwara_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Raichandbhai Shah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Raichandbhai Shah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Raichandbhai Shah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Kamal Nath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Kamal Nath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Kamal Nath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Kamal Nath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Kamal Nath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Kamal Nath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1997",
+                "member": "Sunder Lal Patwa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Kamal Nath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Kamal Nath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Kamal Nath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Kamal Nath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Kamal Nath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Nakul Kamal Nath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2024",
+                "member": "Vivek Kumar Sahu",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Vivek Kumar Sahu",
+                "winner_party": "BJP",
+                "winner_votes": 644738,
+                "winner_pct": 49.41,
+                "runner_up": "Nakul Kamal Nath",
+                "runner_party": "INC",
+                "runner_votes": 531120,
+                "runner_pct": 40.7,
+                "margin_votes": 113618,
+                "margin_pct": 8.71,
+                "nota_votes": 9903,
+                "nota_pct": 0.76,
+                "turnout_pct": 79.83
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Nakul Nath",
+                "winner_party": "INC",
+                "winner_votes": 547305,
+                "winner_pct": 47.06,
+                "runner_up": "Nathan Shah",
+                "runner_party": "BJP",
+                "runner_votes": 509769,
+                "runner_pct": 44.05,
+                "margin_votes": 37536,
+                "margin_pct": 3,
+                "nota_votes": 20324,
+                "nota_pct": 1.63,
+                "turnout_pct": 82.42
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Kamal Nath",
+                "winner_party": "INC",
+                "winner_votes": 559755,
+                "winner_pct": 50.54,
+                "runner_up": "Ch. Chandrabhan Kuber Singh",
+                "runner_party": "BJP",
+                "runner_votes": 443218,
+                "runner_pct": 40.01,
+                "margin_votes": 116537,
+                "margin_pct": 10.53,
+                "nota_votes": 25499,
+                "nota_pct": 2.3,
+                "turnout_pct": 78.99
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Kamal Nath",
+                "winner_party": "INC",
+                "winner_votes": 409736,
+                "winner_pct": 49.41,
+                "runner_up": "Marot Rao Khavase",
+                "runner_party": "BJP",
+                "runner_votes": 288516,
+                "runner_pct": 34.79,
+                "margin_votes": 121220,
+                "margin_pct": 14.62,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.85
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Kamal Nath",
+                "winner_party": "INC",
+                "winner_votes": 308563,
+                "winner_pct": 40.89,
+                "runner_up": "Prahlad Singh Patel",
+                "runner_party": "BJP",
+                "runner_votes": 244855,
+                "runner_pct": 32.45,
+                "margin_votes": 63708,
+                "margin_pct": 8.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.92
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Kamal Nath",
+                "winner_party": "INC",
+                "winner_votes": 399904,
+                "winner_pct": 63.98,
+                "runner_up": "Santosh Jain",
+                "runner_party": "BJP",
+                "runner_votes": 210976,
+                "runner_pct": 33.75,
+                "margin_votes": 188928,
+                "margin_pct": 29.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.31
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Kamal Nath",
+                "winner_party": "INC",
+                "winner_votes": 406249,
+                "winner_pct": 57.1,
+                "runner_up": "Sunder Lal Patwa",
+                "runner_party": "BJP",
+                "runner_votes": 252851,
+                "runner_pct": 35.5,
+                "margin_votes": 153398,
+                "margin_pct": 21.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.51
+            },
+            "1997": {
+                "year": 1997,
+                "winner": "Sunder Lal Patwa",
+                "winner_party": "BJP",
+                "winner_votes": 344302,
+                "winner_pct": 51.37,
+                "runner_up": "Kamal Nath",
+                "runner_party": "INC",
+                "runner_votes": 306622,
+                "runner_pct": 45.75,
+                "margin_votes": 37680,
+                "margin_pct": 5.62,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.29
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Alka Nath",
+                "winner_party": "INC",
+                "winner_votes": 281414,
+                "winner_pct": 43.14,
+                "runner_up": "Chandrabhan Singh Chaudhary",
+                "runner_party": "BJP",
+                "runner_votes": 260032,
+                "runner_pct": 40,
+                "margin_votes": 21382,
+                "margin_pct": 3.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.09
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Kamal Nath",
+                "winner_party": "INC",
+                "winner_votes": 214456,
+                "winner_pct": 55.98,
+                "runner_up": "Chandrabhan Singh Chaudhary",
+                "runner_party": "BJP",
+                "runner_votes": 134824,
+                "runner_pct": 35.19,
+                "margin_votes": 79632,
+                "margin_pct": 20.79,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.62
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Kamal Nath",
+                "winner_party": "INC",
+                "winner_votes": 211799,
+                "winner_pct": 50.14,
+                "runner_up": "Madhav Lal Dube",
+                "runner_party": "JD",
+                "runner_votes": 171695,
+                "runner_pct": 40.65,
+                "margin_votes": 40104,
+                "margin_pct": 9.49,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.41
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Kamal Nath",
+                "winner_party": "INC",
+                "winner_votes": 234846,
+                "winner_pct": 67.17,
+                "runner_up": "Batra Ram Kishan",
+                "runner_party": "BJP",
+                "runner_votes": 81021,
+                "runner_pct": 23.17,
+                "margin_votes": 153825,
+                "margin_pct": 44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.82
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Kamal Nath",
+                "winner_party": "INC",
+                "winner_votes": 147779,
+                "winner_pct": 51.59,
+                "runner_up": "Pratul Chandra Dwivedi",
+                "runner_party": "JP",
+                "runner_votes": 77648,
+                "runner_pct": 27.11,
+                "margin_votes": 70131,
+                "margin_pct": 23.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.9
+            }
+        }
+    }
+}

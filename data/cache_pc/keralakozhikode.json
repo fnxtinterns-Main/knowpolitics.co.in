@@ -1,0 +1,563 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 77
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 65
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 33
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 60
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 155,
+        "starred_count": 10,
+        "unstarred_count": 145,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Delay in Distribution of Central Share of Funds under JJM",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Problems In E-Sakshi Portal Of Mplads",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3995_RD8YW9.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Anti Narcotics Campaign and Drive",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3800_yxubTP.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Pending Claims on the Higher Pension Option under EPFO",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3573_sOUmmX.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Shortage of Doctors in Government Hospitals",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3442_Montdd.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Amendment in Model Building Bye-Laws",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3143_5FJjjp.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Paddy Procurement Subsidy",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2900_MeLiDE.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Financial Constraints Under PMAY-G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2546_iSdRX6.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Establishment of ESI Dispensary at Balussery",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2364_OiyQXX.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Rehabilitation Support for Indian Expatriates",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2251_aSBO4v.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Impact of E20 Fuel",
+                "type": "Starred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS164_MDxJWp.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Renewable Energy Transmission Infrastructure",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1782_UjCyEQ.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Rehabilitation, Palliative Care and Multidisciplinary Support for Divyangjans",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1563_UE4b85.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Welfare and Employment Generation in Healthcare Outsourcing Sector",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1322_ld5grO.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Construction of Elevated Flyover in Kozhikode District",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU848_y6sVaI.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "36,206,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 1.9,
+        "works_recommended": 336,
+        "works_sanctioned": 234,
+        "works_completed": 57,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/186410-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Kuruvachal Thanikuzhi Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.22,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/186411-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Kunnath Anganwadi Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.27,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/186388-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Santhinagar Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.83,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/180592-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Theruvath Kadavu Muthileri Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.99,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/98"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP344\/2025-2026\/180565-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Repair and Renovation of Vellattukulam Ambalath Thazham Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.58,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/98"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/186380-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Vattakkoru Kambikkunnu Malayil Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.4,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/186413-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Kannittamakkil Peettakandi Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.28,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/186415-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Mullampoyil Kalathingal Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.27,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/180472-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Kolikkal Thattancheri Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 4.39,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/98"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/180566-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Pathanam Parambath Palaparambil Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 4.16,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/98"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/180576-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Karimbarukuzhi Edivettimmal Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.84,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/98"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/186421-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light (4x100W) near Kunnummal Palli",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 1.33,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/180475-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Irumangott Parambath Vennakkadmala Kummangod Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.57,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/98"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/180479-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Kallayikunnath Chembrakkatt Purayil Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.98,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/98"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/180482-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Iyyothiyil Koyappattammal Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.99,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/98"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2026-2027\/186392-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Punathilkandi Chelol Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.62,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2026-2027\/186356-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of Kizhakke Karilakandiyil Meethal Footpath",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.59,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/186447-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Ayyappankavu Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.15,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/101"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2026-2027\/186370-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Mini Stadium Kaniyerimeethal Community Hall Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 3.73,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP344\/2025-2026\/180484-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Chandanampuram Kayakkal Orumkund Road",
+                "agency": "KOZHIKODE(DISTRICT COLLECTOR KOZHIKODE_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP344\/2024-2025\/98"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kozhikode_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "C.H. Mohammed Koya",
+                "party": "Indian Union Muslim League"
+            },
+            {
+                "year": "1967",
+                "member": "Ebrahim Sulaiman Sait",
+                "party": "Indian Union Muslim League"
+            },
+            {
+                "year": "1971",
+                "member": "Ebrahim Sulaiman Sait",
+                "party": "Indian Union Muslim League"
+            },
+            {
+                "year": "1977",
+                "member": "V.A. Seyid Muhammad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "E. K. Imbichi Bava",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1984",
+                "member": "K. G. Adiyodi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "K. Muraleedharan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "K. Muraleedharan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "M.P. Veerendra Kumar",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1998",
+                "member": "P. Sankaran",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "K. Muraleedharan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "M.P. Veerendra Kumar",
+                "party": "Janata Dal (Secular)"
+            },
+            {
+                "year": "2009",
+                "member": "M. K. Raghavan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "M. K. Raghavan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2019",
+                "member": "M. K. Raghavan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2024",
+                "member": "M. K. Raghavan",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "M. K. Raghavan",
+                "winner_party": "INC",
+                "winner_votes": 520421,
+                "winner_pct": 47.74,
+                "runner_up": "Elamaram Kareem",
+                "runner_party": "CPI(M)",
+                "runner_votes": 374245,
+                "runner_pct": 34.33,
+                "margin_votes": 146176,
+                "margin_pct": 13.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.3
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "M. K. Raghavan",
+                "winner_party": "INC",
+                "winner_votes": 493444,
+                "winner_pct": 45.82,
+                "runner_up": "A. Pradeepkumar",
+                "runner_party": "CPI(M)",
+                "runner_votes": 408219,
+                "runner_pct": 37.91,
+                "margin_votes": 85225,
+                "margin_pct": 7.91,
+                "nota_votes": 3473,
+                "nota_pct": 0.32,
+                "turnout_pct": 81.7
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "M. K. Raghavan",
+                "winner_party": "INC",
+                "winner_votes": 397615,
+                "winner_pct": 42.15,
+                "runner_up": "A. Vijayaraghavan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 380732,
+                "runner_pct": 40.36,
+                "margin_votes": 16883,
+                "margin_pct": 1.79,
+                "nota_votes": 6381,
+                "nota_pct": 0.68,
+                "turnout_pct": 79.79
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "M. K. Raghavan",
+                "winner_party": "INC",
+                "winner_votes": 342309,
+                "winner_pct": 42.92,
+                "runner_up": "Adv. P. A. Mohammed Riyas",
+                "runner_party": "CPI(M)",
+                "runner_votes": 341471,
+                "runner_pct": 42.81,
+                "margin_votes": 838,
+                "margin_pct": 0.11,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.68
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "M. P. Veerendra Kumar",
+                "winner_party": "JD(S)",
+                "winner_votes": 340111,
+                "winner_pct": 43.54,
+                "runner_up": "V. Balaram",
+                "runner_party": "INC",
+                "runner_votes": 274785,
+                "runner_pct": 35.18,
+                "margin_votes": 65326,
+                "margin_pct": 8.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.41
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "K. Muraleedharan",
+                "winner_party": "INC",
+                "winner_votes": 383425,
+                "winner_pct": 46.63,
+                "runner_up": "C. M. Ibrahim",
+                "runner_party": "JD(S)",
+                "runner_votes": 333023,
+                "runner_pct": 40.5,
+                "margin_votes": 50402,
+                "margin_pct": 6.13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.53
+            }
+        }
+    }
+}

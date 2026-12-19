@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 84
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 70
+            }
+        ],
+        "total_questions": 151,
+        "starred_count": 4,
+        "unstarred_count": 147,
+        "recent_questions": [
+            {
+                "date": "10.08.2026",
+                "title": "Allocation of funds for Tourist Amenities",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3517_D6N6jh.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "National Centre for Vector Borne Diseases Control",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3361_miiztR.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expansion of Bagdogra Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3092_Y8muRf.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Railway Lines in Maharashtra\/Madhya Pradesh and Northeast Frontier Railway Zone",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2885_FoqIdD.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "PM-SGMBY in West Bengal",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2915_ONOrqy.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Status of Paramparagat Krishi Vikas Yojana",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2544_G9bRdQ.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Youth Club Registered under NYKS",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2455_kB4Zns.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Financial Benefits under PMMVY",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2205_KiD8Ic.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Revival of Village and Cottage Industries",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2038_98veoH.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Schemes Implemented for Minorities in Darjeeling and Kalimpong Districts",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1807_hOsAIq.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Khadi Products to CAPF",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1466_UIr3xe.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "PMKVY Training in Darjeeling and Kalimpong",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1315_jIhs0X.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Promotion of Traditional Medicine Systems under NAM",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1068_fOWCTU.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Assistance to Small Businesses",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU725_tWW6w1.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Beneficiaries under PMUY in West Bengal",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6344_f3DcXc.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "34,511,0,2,7",
+        "allocated_cr": 17.63,
+        "expenditure_cr": 4.81,
+        "works_recommended": 186,
+        "works_sanctioned": 141,
+        "works_completed": 90,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135576-10.6 Street lights",
+                "description": "Installation of Solar Street Lights at Garidhura, Sansad XI, St Mary's-III GP\n\nRef: Jamuna Chhetri (9635815968), Member St Mary's-III GP",
+                "agency": "DARJEELING(DISTRICT MAGISTRATE DARJEELING_IDA)",
+                "amount_lakh": 4.62,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/175"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135575-10.6 Street lights",
+                "description": "Installation of solar street lights at Ambotia Tea Garden, Sansad IV, Pandu GP\n\nRef: Pratima Subba (7047278082), Member, Pandu GP",
+                "agency": "DARJEELING(DISTRICT MAGISTRATE DARJEELING_IDA)",
+                "amount_lakh": 4.74,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/174"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135592-10.6 Street lights",
+                "description": "Installation of solar street lights at Belgachhi Tea Garden\n\nRef: Nilima Tigga (9382475526), Member, Chenga-Panighatta GP",
+                "agency": "DARJEELING(DISTRICT MAGISTRATE DARJEELING_IDA)",
+                "amount_lakh": 4.05,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/184"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135530-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of Footbridge and footpath at Dripeni Jhora to Pokhari Dara.\n\nRef: Sunny Gurung (8116227573), Member Dalapchand GP",
+                "agency": "KALIMPONG(District Magistrate Kalimpong_IDA)",
+                "amount_lakh": 4.51,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/150"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135559-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of Footpath at Upper Burmek, Block-II, Dara Gaon, Sangsay GP\n\nRef: Bishnu Rai (9635272285), Member, Sangsay GP",
+                "agency": "KALIMPONG(District Magistrate Kalimpong_IDA)",
+                "amount_lakh": 4.53,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/165"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135558-1.5 Construction of community centers and community halls",
+                "description": "Construction of community center at Lower Burmek, Ramdhura, Sansad IX, Sangsay GP\n\nRef: Arun Khaling Rai (9933803187), Member, Sangsay GP",
+                "agency": "KALIMPONG(District Magistrate Kalimpong_IDA)",
+                "amount_lakh": 4.6,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/164"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135555-6.4 Development of playground",
+                "description": "Ground development and construction of fencing of playground at Upper Gairi Gaon-1, Sansad IV, Paiyong\n\nRef: Chusang Bhutia (8918838349)",
+                "agency": "KALIMPONG(District Magistrate Kalimpong_IDA)",
+                "amount_lakh": 4.88,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/163"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/136791-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community hall at Upper Lolay, Lolay GP\nContact Person: Shila Rai\nContact No:6297378441",
+                "agency": "KALIMPONG(District Magistrate Kalimpong_IDA)",
+                "amount_lakh": 4.62,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/232"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135710-6.4 Development of playground",
+                "description": "Development of playground and construction of gallery at Pochok Busty, Gitdabling GP\n\nRef: Amrita Rai (7602038981), Member Gitdabling GP, Sansad VI",
+                "agency": "KALIMPONG(District Magistrate Kalimpong_IDA)",
+                "amount_lakh": 4.63,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/219"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135699-10.6 Street lights",
+                "description": "Installation of solar street lights at Upper Gairi Gaon, Ghayabari-III Gram Panchayat\n\nRef: Mahesh Chhetri (6294954606), Member Ghayabari-III GP",
+                "agency": "DARJEELING(DISTRICT MAGISTRATE DARJEELING_IDA)",
+                "amount_lakh": 4.12,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/209"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135716-10.6 Street lights",
+                "description": "Installation of solar street lights at Rajbari Tindharia, Ward No 248, 249, 250\n\nRef: Esneha Bardewa (8906462621), Samiti Member, Ghayabari-II GP",
+                "agency": "DARJEELING(DISTRICT MAGISTRATE DARJEELING_IDA)",
+                "amount_lakh": 4.12,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/225"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135584-10.6 Street lights",
+                "description": "Installation of solar street lights at Sansad VI\/8, Tindharia, Ghayabari-II GP\n\nRef: Ajay Biswakarma (8945996507), Ghayabari-II GP",
+                "agency": "DARJEELING(DISTRICT MAGISTRATE DARJEELING_IDA)",
+                "amount_lakh": 4.12,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/177"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135585-10.6 Street lights",
+                "description": "Installation of solar street lights at Upper Sirubari to Lower Sirubari, Giddha Pahar\n\nRef: Dawa Tamang (8759568334), Member Ghayabari-I GP",
+                "agency": "DARJEELING(DISTRICT MAGISTRATE DARJEELING_IDA)",
+                "amount_lakh": 4.12,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/178"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135709-11.2 Construction of foot over bridge (FOB)",
+                "description": "Construction of footover bridge at Shivali Jhora connecting Khimdung and Sungdung villages. \n\nRef: Sita Chhetri (8597906792), Member, Sansad V, Pudung GP",
+                "agency": "KALIMPONG(District Magistrate Kalimpong_IDA)",
+                "amount_lakh": 4.85,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/218"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135570-10.6 Street lights",
+                "description": "Installation of Solar Street Lights at Gopal Dhara, Upper Kothi Gaon, Ward No 9\n\nRef: Amit Chhetri (7872930041), Member, Rangbhang-Gopaldhara GP",
+                "agency": "DARJEELING(DISTRICT MAGISTRATE DARJEELING_IDA)",
+                "amount_lakh": 4.67,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/170"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135712-10.6 Street lights",
+                "description": "Installation of SOlar street lights at Seeyok Tea Garden, Ward No 4\n\nRef: Bharati Pradhan (8509683120), Member Rangbhang-Gopaldhara Gram Panchayat",
+                "agency": "DARJEELING(DISTRICT MAGISTRATE DARJEELING_IDA)",
+                "amount_lakh": 4.67,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/221"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135541-10.6 Street lights",
+                "description": "Installation of Solar Street Lights at 7th Mile, Kalimpong, Sansad VI\n\nRef: Poonam Chhetri (6296884264), Member, Kalimpong GP",
+                "agency": "KALIMPONG(District Magistrate Kalimpong_IDA)",
+                "amount_lakh": 4.87,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/158"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP826\/2024-2025\/135553-1.5 Construction of community centers and community halls",
+                "description": "Repair and renovation of COmmunity center at Upper Bidyang for Jan Kalyan Sangh\n\nRef: Divya Gurung (7602057196), Member, Dalapchan GP",
+                "agency": "KALIMPONG(District Magistrate Kalimpong_IDA)",
+                "amount_lakh": 4.73,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/162"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135529-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of public footpath at Upper Dara Gaon, Samthar\n\nRef: Laguram Bhujel (9679480057), Member, Samthar GP",
+                "agency": "KALIMPONG(District Magistrate Kalimpong_IDA)",
+                "amount_lakh": 4.85,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/149"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP826\/2024-2025\/135533-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of concrete road from Sauney Dhara to ICDS Center at Dalim GP, Sansad 6\n\nRef: Yuvraj Sharma (9933524893), Member, Dalim GP",
+                "agency": "KALIMPONG(District Magistrate Kalimpong_IDA)",
+                "amount_lakh": 4.29,
+                "date": "",
+                "letter_no": "LN\/MP826\/2024-2025\/153"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Darjeeling_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "CPI(M)",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Theodore Manaen",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "Maitreyee Bose",
+                "party": "IND"
+            },
+            {
+                "year": "1971",
+                "member": "Ratanlal Brahmin",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "1977",
+                "member": "Krishna Bahadur Chhetri",
+                "party": "INC"
+            },
+            {
+                "year": "1980",
+                "member": "Ananda Pathak",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "1984",
+                "member": "Ananda Prasad Pathak",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "1989",
+                "member": "Inderjeet",
+                "party": "GNLF"
+            },
+            {
+                "year": "1991",
+                "member": "Inder Jeet",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "R. B. Rai",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "1998",
+                "member": "Ananda Pathak",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "1999",
+                "member": "S. P. Lepcha",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "2004",
+                "member": "Dawa Narbula",
+                "party": "INC"
+            },
+            {
+                "year": "2009",
+                "member": "Jaswant Singh",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "S. S. Ahluwalia",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Raju Bista",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Raju Bista",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Raju Bista",
+                "winner_party": "BJP",
+                "winner_votes": 679331,
+                "winner_pct": 51.18,
+                "runner_up": "Gopal Lama",
+                "runner_party": "AITC",
+                "runner_votes": 500806,
+                "runner_pct": 37.73,
+                "margin_votes": 178525,
+                "margin_pct": 13.45,
+                "nota_votes": 18021,
+                "nota_pct": 1.36,
+                "turnout_pct": 74.76
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Raju Bista",
+                "winner_party": "BJP",
+                "winner_votes": 750067,
+                "winner_pct": 59.19,
+                "runner_up": "Amar Singh Rai",
+                "runner_party": "AITC",
+                "runner_votes": 336624,
+                "runner_pct": 26.56,
+                "margin_votes": 413443,
+                "margin_pct": 32.63,
+                "nota_votes": 10625,
+                "nota_pct": 0.84,
+                "turnout_pct": 78.8
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "S. S. Ahluwalia",
+                "winner_party": "BJP",
+                "winner_votes": 488257,
+                "winner_pct": 42.75,
+                "runner_up": "Bhaichung Bhutia",
+                "runner_party": "AITC",
+                "runner_votes": 291018,
+                "runner_pct": 25.48,
+                "margin_votes": 197239,
+                "margin_pct": 17.27,
+                "nota_votes": 18045,
+                "nota_pct": 1.58,
+                "turnout_pct": 80.2
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Jaswant Singh",
+                "winner_party": "BJP",
+                "winner_votes": 497649,
+                "winner_pct": 51.5,
+                "runner_up": "Jibesh Sarkar",
+                "runner_party": "CPI(M)",
+                "runner_votes": 244360,
+                "runner_pct": 25.29,
+                "margin_votes": 253289,
+                "margin_pct": 26.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 79.5
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Dawa Narbula",
+                "winner_party": "INC",
+                "winner_votes": 396973,
+                "winner_pct": 44.7,
+                "runner_up": "Moni Thapa",
+                "runner_party": "CPI(M)",
+                "runner_votes": 295557,
+                "runner_pct": 33.28,
+                "margin_votes": 101416,
+                "margin_pct": 11.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 888
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "S. P. Lepcha",
+                "winner_party": "CPI(M)",
+                "winner_votes": 256826,
+                "winner_pct": 44.24,
+                "runner_up": "Nar Bahadur Khatiwara",
+                "runner_party": "INC",
+                "runner_votes": 144857,
+                "runner_pct": 24.96,
+                "margin_votes": 111969,
+                "margin_pct": 19.28,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.21
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Ananda Pathak",
+                "winner_party": "CPI(M)",
+                "winner_votes": 280589,
+                "winner_pct": 44.75,
+                "runner_up": "Prasanta Nandy",
+                "runner_party": "INC",
+                "runner_votes": 158033,
+                "runner_pct": 25.21,
+                "margin_votes": 122556,
+                "margin_pct": 19.54,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.78
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "R. B. Rai",
+                "winner_party": "CPI(M)",
+                "winner_votes": 357291,
+                "winner_pct": 45.91,
+                "runner_up": "K. B. Chettri",
+                "runner_party": "INC",
+                "runner_votes": 280167,
+                "runner_pct": 36,
+                "margin_votes": 77124,
+                "margin_pct": 9.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.52
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Inder Jeet",
+                "winner_party": "INC",
+                "winner_votes": 354645,
+                "winner_pct": 48.07,
+                "runner_up": "Ananda Pathak",
+                "runner_party": "CPI(M)",
+                "runner_votes": 302748,
+                "runner_pct": 41.04,
+                "margin_votes": 51897,
+                "margin_pct": 7.03,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.11
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Inderjeet",
+                "winner_party": "GNLF",
+                "winner_votes": 435070,
+                "winner_pct": 56.49,
+                "runner_up": "Ananda Pathak",
+                "runner_party": "CPI(M)",
+                "runner_votes": 289965,
+                "runner_pct": 37.65,
+                "margin_votes": 145105,
+                "margin_pct": 18.84,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.26
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Ananda Prasad Pathak",
+                "winner_party": "CPI(M)",
+                "winner_votes": 228679,
+                "winner_pct": 41.96,
+                "runner_up": "Dawa Narbula",
+                "runner_party": "INC",
+                "runner_votes": 227290,
+                "runner_pct": 41.71,
+                "margin_votes": 1389,
+                "margin_pct": 0.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.13
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Ananda Pathak",
+                "winner_party": "CPI(M)",
+                "winner_votes": 185612,
+                "winner_pct": 45.75,
+                "runner_up": "K. B. Chettri",
+                "runner_party": "INC(I)",
+                "runner_votes": 167451,
+                "runner_pct": 41.27,
+                "margin_votes": 18161,
+                "margin_pct": 4.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.66
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Krishna Bahadur Chhetri",
+                "winner_party": "INC",
+                "winner_votes": 109520,
+                "winner_pct": 41.81,
+                "runner_up": "Ratanlal Brahmin",
+                "runner_party": "CPI(M)",
+                "runner_votes": 91040,
+                "runner_pct": 34.75,
+                "margin_votes": 18480,
+                "margin_pct": 7.06,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 43.55
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Ratanlal Brahmin",
+                "winner_party": "CPI(M)",
+                "winner_votes": 84408,
+                "winner_pct": 33.19,
+                "runner_up": "G. S. Gurung",
+                "runner_party": "ABGL",
+                "runner_votes": 72131,
+                "runner_pct": 28.36,
+                "margin_votes": 12277,
+                "margin_pct": 4.83,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.54
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Maitreyee Bose",
+                "winner_party": "IND",
+                "winner_votes": 97476,
+                "winner_pct": 39.27,
+                "runner_up": "Theodore Manaen",
+                "runner_party": "INC",
+                "runner_votes": 95645,
+                "runner_pct": 38.54,
+                "margin_votes": 1831,
+                "margin_pct": 0.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.39
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Theodore Manaen",
+                "winner_party": "INC",
+                "winner_votes": 66129,
+                "winner_pct": 35.03,
+                "runner_up": "Ratanlal Brahmin",
+                "runner_party": "CPI",
+                "runner_votes": 57702,
+                "runner_pct": 30.57,
+                "margin_votes": 8427,
+                "margin_pct": 4.46,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.97
+            }
+        }
+    }
+}

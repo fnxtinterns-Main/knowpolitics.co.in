@@ -1,0 +1,733 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 73,
+        "starred_count": 9,
+        "unstarred_count": 64,
+        "recent_questions": [
+            {
+                "date": "11.08.2026",
+                "title": "Training Institutes for CAPF",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3835_jXSRzK.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Loss of Life and Property due to Floods in Ganga\/Yamuna\/Tons Rivers",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3142_slxrCl.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Rashtriya Vayoshri Scheme and Deendayal Disabled Rehabilitation Scheme",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2634_EpSR3e.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Disparity in Honorarium of Folk and Tribal Artists",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2480_JkZgzz.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Right to Primary Healthcare for Registered Pharmacists",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2249_Wx9bn7.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Expansion of CNG and PNG Services in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1859_3kn9Ae.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "High Fares of Vande Bharat Trains",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1772_SlEfwq.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Ayushman Cards",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1097_5dSCAx.pdf?source=lsapps"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "PMAY-G in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5268_g7HjWK.pdf?source=pqals"
+            },
+            {
+                "date": "19.03.2026",
+                "title": "Status of SCM in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4593_BJrM14.pdf?source=pqals"
+            },
+            {
+                "date": "17.03.2026",
+                "title": "Welfare Schemes for the Senior Citizens",
+                "type": "Unstarred",
+                "ministry": "Social Justice And Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4133_sIqFwF.pdf?source=pqals"
+            },
+            {
+                "date": "12.03.2026",
+                "title": "Pradhan Mantri Ujjwala Yojana in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3425_0BfzpI.pdf?source=pqals"
+            },
+            {
+                "date": "10.03.2026",
+                "title": "PM-KISAN Scheme",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2776_YA9WS0.pdf?source=pqals"
+            },
+            {
+                "date": "09.03.2026",
+                "title": "Beneficiaries of Atal Pension Yojana",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2656_tc9ikU.pdf?source=pqals"
+            },
+            {
+                "date": "13.02.2026",
+                "title": "Deaths due to Consumption of Codeine-based Cough Syrup",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS201_FCqAXZ.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,444,0,2,7",
+        "allocated_cr": 14.86,
+        "expenditure_cr": 7.84,
+        "works_recommended": 51,
+        "works_sanctioned": 32,
+        "works_completed": 3,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/210408-10.2 Lighting of public spaces",
+                "description": "Solar light in allahabad loksabha chhetra",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 80.85,
+                "date": "",
+                "letter_no": "LN\/MP18198\/2025-2026\/25"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/220369-10.2 Lighting of public spaces",
+                "description": "Allahabad loksabha Kshetra me High mast installation",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 35.78,
+                "date": "",
+                "letter_no": "LN\/MP18198\/2025-2026\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18198\/2025-2026\/193991-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Roads work",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 95.31,
+                "date": "",
+                "letter_no": "LN\/MP18198\/2025-2026\/4"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/248769-1.5 Construction of community centers and community halls",
+                "description": "Sitting hall and veranda for advocates and litigants in Korean tehsil",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 16.8,
+                "date": "31-Jan-2026",
+                "letter_no": "LN\/MP18198\/2025-2026\/39"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/206030-9.5 Installing tube-wells and borewells",
+                "description": "5HP samarseble pumps in prayagraj nagar nigam ward 57 katghar,83 dariyabad,90 shahganj gadisharay.",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 34,
+                "date": "27-Sep-2025",
+                "letter_no": "LN\/MP18198\/2025-2026\/22"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/235614-9.4 Installing hand pumps",
+                "description": "Allahabad loksabha Kshetra Handpump installation",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 86.99,
+                "date": "14-Nov-2025",
+                "letter_no": "LN\/MP18198\/2025-2026\/38"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2026-2027\/268853-9.4 Installing hand pumps",
+                "description": "Allahabad loksabha 52 chhetra handling  installation",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 77.59,
+                "date": "01-Apr-2026",
+                "letter_no": "LN\/MP18198\/2025-2026\/56"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2026-2027\/278912-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Roads contractions in Allahabad loksabha city South",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 43.92,
+                "date": "03-Jul-2026",
+                "letter_no": "LN\/MP18198\/2026-2027\/57"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2026-2027\/326425-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Allahabad loksabha karchhana vidhan sabha Roads nirman.",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 95.5,
+                "date": "05-Dec-2026",
+                "letter_no": "LN\/MP18198\/2026-2027\/79"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/206029-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Panasa gram block karchhana road construction",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 15,
+                "date": "28-Nov-2025",
+                "letter_no": "LN\/MP18198\/2025-2026\/21"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/214766-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Allahabad loksabha Kshetra Roads construction",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 167.57,
+                "date": "12-Aug-2025",
+                "letter_no": "LN\/MP18198\/2025-2026\/36"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/254284-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Roads in allahabad loksabha",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 99,
+                "date": "20-Feb-2026",
+                "letter_no": "LN\/MP18198\/2025-2026\/44"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2026-2027\/254465-10.2 Lighting of public spaces",
+                "description": "High mast in allahabad loksabha",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 34.36,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18198\/2025-2026\/45"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/254466-10.2 Lighting of public spaces",
+                "description": "Solar light instal in Allahabad lokasabha",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 8.37,
+                "date": "27-Feb-2026",
+                "letter_no": "LN\/MP18198\/2025-2026\/46"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/254467-10.2 Lighting of public spaces",
+                "description": "Solar light install in allahabad lokasabha",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 14.91,
+                "date": "18-Mar-2026",
+                "letter_no": "LN\/MP18198\/2025-2026\/47"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/254471-10.2 Lighting of public spaces",
+                "description": "Solar light install in allahabad lokasabha",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 13.68,
+                "date": "27-Feb-2026",
+                "letter_no": "LN\/MP18198\/2025-2026\/48"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/254473-10.2 Lighting of public spaces",
+                "description": "Solar light install in allahabad loksabha",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 8.58,
+                "date": "27-Feb-2026",
+                "letter_no": "LN\/MP18198\/2025-2026\/49"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/254474-10.2 Lighting of public spaces",
+                "description": "Solar light install in allahabad lokasabha",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 9.19,
+                "date": "27-Feb-2026",
+                "letter_no": "LN\/MP18198\/2025-2026\/50"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2025-2026\/254481-10.2 Lighting of public spaces",
+                "description": "Solar light install in allahabad lokasabha",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 10.21,
+                "date": "27-Feb-2026",
+                "letter_no": "LN\/MP18198\/2025-2026\/51"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18198\/2026-2027\/254483-10.2 Lighting of public spaces",
+                "description": "Solar light install in allahabad loksabha",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 7.76,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18198\/2025-2026\/52"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Allahabad_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Lal Bahadur Shastri",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Hari Krishna Shastri",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Hemwati Nandan Bahuguna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Janeshwar Mishra",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "V. P. Singh",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1980",
+                "member": "Krishna Prakash Tiwari",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Amitabh Bachchan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1988",
+                "member": "V. P. Singh",
+                "party": "Jan Morcha"
+            },
+            {
+                "year": "1989",
+                "member": "Janeshwar Mishra",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Saroj Dubey",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1996",
+                "member": "Murli Manohar Joshi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Murli Manohar Joshi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Murli Manohar Joshi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Rewati Raman Singh",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "Rewati Raman Singh",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2014",
+                "member": "Shyama Charan Gupta",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Rita Bahuguna Joshi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Ujjwal Raman Singh",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Ujjwal Rewati Raman Singh",
+                "winner_party": "INC",
+                "winner_votes": 462145,
+                "winner_pct": 48.8,
+                "runner_up": "Neeraj Tripathi",
+                "runner_party": "BJP",
+                "runner_votes": 403350,
+                "runner_pct": 42.59,
+                "margin_votes": 58795,
+                "margin_pct": 6.21,
+                "nota_votes": 9952,
+                "nota_pct": 1.05,
+                "turnout_pct": 51.82
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Rita Bahuguna Joshi",
+                "winner_party": "BJP",
+                "winner_votes": 494454,
+                "winner_pct": 55.62,
+                "runner_up": "Rajendra Singh Patel",
+                "runner_party": "SP",
+                "runner_votes": 310179,
+                "runner_pct": 34.89,
+                "margin_votes": 184275,
+                "margin_pct": 20.73,
+                "nota_votes": 7625,
+                "nota_pct": 0.86,
+                "turnout_pct": 51.83
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Shyama Charan Gupta",
+                "winner_party": "BJP",
+                "winner_votes": 313772,
+                "winner_pct": 35.19,
+                "runner_up": "Kunwar Rewati Raman Singh",
+                "runner_party": "SP",
+                "runner_votes": 251763,
+                "runner_pct": 28.24,
+                "margin_votes": 62009,
+                "margin_pct": 6.95,
+                "nota_votes": 3624,
+                "nota_pct": 0.41,
+                "turnout_pct": 53.5
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Kunwar Rewati Raman Singh",
+                "winner_party": "SP",
+                "winner_votes": 209431,
+                "winner_pct": 38.06,
+                "runner_up": "Ashok Kumar Bajpai",
+                "runner_party": "BSP",
+                "runner_votes": 174511,
+                "runner_pct": 31.72,
+                "margin_votes": 34920,
+                "margin_pct": 6.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 43.41
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Kunwar Rewati Raman Singh",
+                "winner_party": "SP",
+                "winner_votes": 234008,
+                "winner_pct": 35.64,
+                "runner_up": "Dr. Murli Manohar Joshi",
+                "runner_party": "BJP",
+                "runner_votes": 205625,
+                "runner_pct": 31.32,
+                "margin_votes": 28383,
+                "margin_pct": 4.32,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 42.13
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Dr. Murli Manohar Joshi",
+                "winner_party": "BJP",
+                "winner_votes": 219114,
+                "winner_pct": 33.79,
+                "runner_up": "Kunwar Rewati Raman Singh",
+                "runner_party": "SP",
+                "runner_votes": 148783,
+                "runner_pct": 22.94,
+                "margin_votes": 70331,
+                "margin_pct": 10.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 45.98
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Dr. Murli Manohar Joshi",
+                "winner_party": "BJP",
+                "winner_votes": 265232,
+                "winner_pct": 39.7,
+                "runner_up": "Shyama Charan Gupta",
+                "runner_party": "SP",
+                "runner_votes": 221942,
+                "runner_pct": 33.22,
+                "margin_votes": 43290,
+                "margin_pct": 6.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47.4
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Murli Manohar Joshi",
+                "winner_party": "BJP",
+                "winner_votes": 216844,
+                "winner_pct": 42.71,
+                "runner_up": "Saroj Dubey",
+                "runner_party": "JD",
+                "runner_votes": 113321,
+                "runner_pct": 22.32,
+                "margin_votes": 103523,
+                "margin_pct": 20.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 36.48
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Saroj Dubey",
+                "winner_party": "JD",
+                "winner_votes": 114898,
+                "winner_pct": 29.72,
+                "runner_up": "Shyama Charan Gupta",
+                "runner_party": "BJP",
+                "runner_votes": 109702,
+                "runner_pct": 28.38,
+                "margin_votes": 5196,
+                "margin_pct": 1.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 39.27
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Janeshwar Mishra",
+                "winner_party": "JD",
+                "winner_votes": 178508,
+                "winner_pct": 42.92,
+                "runner_up": "Kamala Bahuguna",
+                "runner_party": "INC",
+                "runner_votes": 139568,
+                "runner_pct": 33.56,
+                "margin_votes": 38940,
+                "margin_pct": 9.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 43.26
+            },
+            "1988": {
+                "year": 1988,
+                "winner": "V. P. Singh",
+                "winner_party": "Jan Morcha",
+                "winner_votes": 202996,
+                "winner_pct": 52.03,
+                "runner_up": "Sunil Shastri",
+                "runner_party": "INC",
+                "runner_votes": 92245,
+                "runner_pct": 23.64,
+                "margin_votes": 110751,
+                "margin_pct": 28.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 3
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Amitabh Bachchan",
+                "winner_party": "INC",
+                "winner_votes": 297461,
+                "winner_pct": 68.21,
+                "runner_up": "Hemwati Nandan Bahuguna",
+                "runner_party": "LKD",
+                "runner_votes": 109666,
+                "runner_pct": 25.15,
+                "margin_votes": 187795,
+                "margin_pct": 43.06,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.08
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Janeshwar Mishra",
+                "winner_party": "JP",
+                "winner_votes": 190697,
+                "winner_pct": 57.71,
+                "runner_up": "V. P. Singh",
+                "runner_party": "INC",
+                "runner_votes": 100709,
+                "runner_pct": 30.48,
+                "margin_votes": 89988,
+                "margin_pct": 27.23,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.85
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Hemwati Nandan Bahuguna",
+                "winner_party": "INC",
+                "winner_votes": 142886,
+                "winner_pct": 58.84,
+                "runner_up": "Mangala Prasad Tiwari",
+                "runner_party": "INC(O)",
+                "runner_votes": 46998,
+                "runner_pct": 19.35,
+                "margin_votes": 68533,
+                "margin_pct": 28.98,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.5
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Hari Krishna Shastri",
+                "winner_party": "INC",
+                "winner_votes": 114131,
+                "winner_pct": 49.23,
+                "runner_up": "Salikram Jaiswal",
+                "runner_party": "SSP",
+                "runner_votes": 97587,
+                "runner_pct": 42.1,
+                "margin_votes": 16544,
+                "margin_pct": 7.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.8
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Lal Bahadur Shastri",
+                "winner_party": "INC",
+                "winner_votes": 137324,
+                "winner_pct": 58.07,
+                "runner_up": "Ram Gopal Sand",
+                "runner_party": "ABJS",
+                "runner_votes": 68791,
+                "runner_pct": 29.09,
+                "margin_votes": 68533,
+                "margin_pct": 28.98,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.01
+            }
+        }
+    }
+}

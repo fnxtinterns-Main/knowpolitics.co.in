@@ -1,0 +1,733 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 61
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 76
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 69
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 80
+            }
+        ],
+        "total_questions": 88,
+        "starred_count": 2,
+        "unstarred_count": 86,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Allocation of Superior Kerosene Oil for Fishermen",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Promotion of Inland Fisheries Export",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3710_sItai4.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "GST Collected from the Sale of Arecanut",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3533_qGZ6rX.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Management of Non-Communicable Diseases",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3400_c2FB4N.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Flight Operations at Shivamogga Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3024_HdhUHg.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Kotegangur Coaching Depot Project at Shivamogga, Karnataka",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2917_apNjuC.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Production and Productivity of Arecanut",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2678_wZIY8m.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Implementation of Atal Pension Yojana in Unorganised Sector",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2361_LFCMdB.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Pradhan Mantri Surakshit Matritva Abhiyan",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2179_xOQvpW.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Four Laning of Tumkur�Shivamogga Section of NH-69",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1872_GKFUev.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "National Programme for Dairy Development",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1447_bXln2W.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Salient Features of NAPS-2",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1200_D6ffP1.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Pradhan Mantri Matru Vandana Yojana",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1004_NwxjYl.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "PM Vishwakarma Scheme",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU854_M2D9Od.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "PM-SGMBY in Karnataka",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU597_8NVX4g.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "18,174,0,2,7",
+        "allocated_cr": 15.29,
+        "expenditure_cr": 8.02,
+        "works_recommended": 378,
+        "works_sanctioned": 229,
+        "works_completed": 49,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2024-2025\/159911-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development of Road from Chandu Home to Vinod Home in Gangolli Village of Kundapur Taluk, Byndur Assembly Constituency. (SC)",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 3.99,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2024-2025\/159922-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development of Valtur Deivada Home Road, Kavradi Village, Kundapur Taluk, Byndur Assembly Constituency",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 4.49,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2024-2025\/159964-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Public bus shelter in Chittoor village of Kundapur taluk, Byndur assembly constituency",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 3.5,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2025-2026\/161635-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development of Road work from SK Maggi (Hosuru) to Maruthinagar Camp. SK Maggi GP",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/58"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2025-2026\/161642-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of a box drain on the road from S.R. Chandrakumar's house to the land of Talawara Hanumanthappa in D.B. village",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/58"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2025-2026\/171648-1.5 Construction of community centers and community halls",
+                "description": "The ongoing work of the public community hall of Sanivasa village under the Tuppur gram panchayat",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/68"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2025-2026\/160160-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development of the road leading to Vaddaramatti in Haramaghatta village (SC)",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2025-2026\/166609-13.6 Development of public parks",
+                "description": "Installation of a high mast street light 11 meters near the park of Karnataka State Government Employees Building",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 2.47,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/66"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2025-2026\/160158-9.6 Providing drains and gutters for public drainage",
+                "description": "A box drain from Govt H.P. School  to Bharatesh and Pradeep's house of Bidar Village",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2025-2026\/160005-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of box drains and concrete roads for the side roads of Halegurupura in Ward No. 5 and construction of a culvert from Rukkamman's house to Kuppaswamy's house in Manjunatha Layout (Purale) Ward No.5",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 19.2,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2025-2026\/160006-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of box drains and concrete roads from the house of Shri Nagaraj, Corporation, to the house of Channappa Nagesh,  Indira Layout, Ward No. 2",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 19.2,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP337\/2025-2026\/159461-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Development work at GHPS, Inter Lock Tails and other works.",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP337\/2025-2026\/159480-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development work at Hosahalli Agrahara Village near Gamaka Bhavan to River Band Road (Inter lock Pavers)",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 6.24,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2025-2026\/160156-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development of road from Maranamma temple to Sachin Kumar house in Hihole village under Agasavalli GP",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2025-2026\/160155-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development of road from Marigadige to Isakh saab house in Haranahalli village",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2025-2026\/160159-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Box drain and road development work from Ramesh Nayak house to Murugan house SC Colony B.Beeranahalli GP - SC",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP337\/2025-2026\/159494-1.5 Construction of community centers and community halls",
+                "description": "Ongoing Work of Valmiki Community Hall (ST)",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 3.36,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP337\/2025-2026\/164653-1.5 Construction of community centers and community halls",
+                "description": "CONSTRUCTION OF BUILDING AT SAVITHA SAMAJADA VIVIDODDESHA SAHAKARA SANGHA NIYAMITA",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/64"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2025-2026\/161753-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Purchase and provide 01 smart board to Govt High School, Tadagalale, Sagar Taluk  (All In One PC) (SC)",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 1.4,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP337\/2025-2026\/161748-10.2 Lighting of public spaces",
+                "description": "Installation of High mast light in the premises of Brihan Mathar of Konandur Village",
+                "agency": "SHIVAMOGGA(DEPUTY COMMISSIONER SHIMOGA_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP337\/2024-2025\/59"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Shimoga_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "S. V. Krishnamoorthy Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "J. H. Patel",
+                "party": "Samyukta Socialist Party"
+            },
+            {
+                "year": "1971",
+                "member": "T. V. Chandrashekarappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "A. R. Badrinarayan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "S. T. Quadri",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "T. V. Chandrashekarappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "T. V. Chandrashekarappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "K. G. Shivappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "S. Bangarappa",
+                "party": "Karnataka Vikas Party"
+            },
+            {
+                "year": "1998",
+                "member": "Ayanur Manjunath",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "S. Bangarappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "S. Bangarappa",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2005",
+                "member": "S. Bangarappa",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "B. Y. Raghavendra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "B. S. Yediyurappa",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2018",
+                "member": "B. Y. Raghavendra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "B. Y. Raghavendra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "B. Y. Raghavendra",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "B. Y. Raghavendra",
+                "winner_party": "BJP",
+                "winner_votes": 778721,
+                "winner_pct": 56.54,
+                "runner_up": "Geeta Shivarajkumar",
+                "runner_party": "INC",
+                "runner_votes": 535006,
+                "runner_pct": 38.85,
+                "margin_votes": 243715,
+                "margin_pct": 17.69,
+                "nota_votes": 4332,
+                "nota_pct": 0.31,
+                "turnout_pct": 78.61
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "B. Y. Raghavendra",
+                "winner_party": "BJP",
+                "winner_votes": 729872,
+                "winner_pct": 56.84,
+                "runner_up": "S. Madhubangarappa",
+                "runner_party": "JD(S)",
+                "runner_votes": 506512,
+                "runner_pct": 39.45,
+                "margin_votes": 223360,
+                "margin_pct": 17.39,
+                "nota_votes": 6868,
+                "nota_pct": 0.53,
+                "turnout_pct": 76.58
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "B. S. Yeddyurappa",
+                "winner_party": "BJP",
+                "winner_votes": 606216,
+                "winner_pct": 53.69,
+                "runner_up": "Manjunath Bhandary",
+                "runner_party": "INC",
+                "runner_votes": 242911,
+                "runner_pct": 21.52,
+                "margin_votes": 363305,
+                "margin_pct": 32.17,
+                "nota_votes": 7077,
+                "nota_pct": 0.63,
+                "turnout_pct": null
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "B. Y. Raghavendra",
+                "winner_party": "BJP",
+                "winner_votes": 482783,
+                "winner_pct": 50.58,
+                "runner_up": "S. Bangarappa",
+                "runner_party": "INC",
+                "runner_votes": 429890,
+                "runner_pct": 45.04,
+                "margin_votes": 52893,
+                "margin_pct": 5.54,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "S. Bangarappa",
+                "winner_party": "BJP",
+                "winner_votes": 450097,
+                "winner_pct": 50.73,
+                "runner_up": "Ayanur Manjunath",
+                "runner_party": "INC",
+                "runner_votes": 373952,
+                "runner_pct": 42.15,
+                "margin_votes": 76145,
+                "margin_pct": 8.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 887
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "S. Bangarappa",
+                "winner_party": "INC",
+                "winner_votes": 427870,
+                "winner_pct": 53.02,
+                "runner_up": "Ayanur Manjunatha",
+                "runner_party": "BJP",
+                "runner_votes": 332832,
+                "runner_pct": 41.24,
+                "margin_votes": 95038,
+                "margin_pct": 11.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.42
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Ayanoor Manjunath",
+                "winner_party": "BJP",
+                "winner_votes": 352277,
+                "winner_pct": 45.4,
+                "runner_up": "D. B. Chandre Gowda",
+                "runner_party": "INC",
+                "runner_votes": 192370,
+                "runner_pct": 24.79,
+                "margin_votes": 159907,
+                "margin_pct": 20.61,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.87
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "S. Bangarappa",
+                "winner_party": "KVP",
+                "winner_votes": 303152,
+                "winner_pct": 42.12,
+                "runner_up": "Ayanur Manjunatha",
+                "runner_party": "BJP",
+                "runner_votes": 230916,
+                "runner_pct": 32.08,
+                "margin_votes": 72236,
+                "margin_pct": 10.04,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.21
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "K. G. Shivappa",
+                "winner_party": "INC",
+                "winner_votes": 281182,
+                "winner_pct": 45.91,
+                "runner_up": "B. S. Yediyurappa",
+                "runner_party": "BJP",
+                "runner_votes": 240479,
+                "runner_pct": 39.27,
+                "margin_votes": 40703,
+                "margin_pct": 6.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.15
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "T. V. Chandrashekarappa",
+                "winner_party": "INC",
+                "winner_votes": 269074,
+                "winner_pct": 38.76,
+                "runner_up": "M. Kotoji Rao",
+                "runner_party": "JD",
+                "runner_votes": 128704,
+                "runner_pct": 18.54,
+                "margin_votes": 140370,
+                "margin_pct": 20.22,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.97
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "T. V. Chandrashekarappa",
+                "winner_party": "INC",
+                "winner_votes": 299038,
+                "winner_pct": 57.86,
+                "runner_up": "D. G. Shivannagowda",
+                "runner_party": "BJP",
+                "runner_votes": 175364,
+                "runner_pct": 33.93,
+                "margin_votes": 123674,
+                "margin_pct": 23.93,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.98
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "S. T. Quadri",
+                "winner_party": "INC(I)",
+                "winner_votes": 246328,
+                "winner_pct": 56.78,
+                "runner_up": "D. H. Shankara Murthy",
+                "runner_party": "JP",
+                "runner_votes": 94530,
+                "runner_pct": 21.79,
+                "margin_votes": 151798,
+                "margin_pct": 34.99,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.32
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "A. R. Badarinarayan",
+                "winner_party": "INC",
+                "winner_votes": 236065,
+                "winner_pct": 59.42,
+                "runner_up": "J. H. Patel",
+                "runner_party": "JP",
+                "runner_votes": 161229,
+                "runner_pct": 40.58,
+                "margin_votes": 74836,
+                "margin_pct": 18.84,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.1
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "T. V. Chandrashekarappa",
+                "winner_party": "INC",
+                "winner_votes": 211553,
+                "winner_pct": 71.84,
+                "runner_up": "J. H. Patel",
+                "runner_party": "SSP",
+                "runner_votes": 79111,
+                "runner_pct": 26.86,
+                "margin_votes": 132442,
+                "margin_pct": 44.98,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.02
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "J. H. Patel",
+                "winner_party": "SSP",
+                "winner_votes": 161262,
+                "winner_pct": 54.39,
+                "runner_up": "H. S. Rudrappa",
+                "runner_party": "INC",
+                "runner_votes": 135208,
+                "runner_pct": 45.61,
+                "margin_votes": 26054,
+                "margin_pct": 8.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.37
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "S. V. Krishnamoorthy Rao",
+                "winner_party": "INC",
+                "winner_votes": 119250,
+                "winner_pct": 46.43,
+                "runner_up": "V. K. Lakshmana Gowda",
+                "runner_party": "PSP",
+                "runner_votes": 105503,
+                "runner_pct": 41.08,
+                "margin_votes": 13747,
+                "margin_pct": 5.35,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57
+            }
+        }
+    }
+}

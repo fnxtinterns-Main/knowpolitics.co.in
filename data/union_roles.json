@@ -1,0 +1,362 @@
+{
+  "uttar-pradesh|varanasi": {
+    "role": "Prime Minister of India",
+    "rank": "Head of Government",
+    "attendance_exempt": true,
+    "portfolios": ["Personnel, Public Grievances & Pensions", "Dept. of Atomic Energy", "Dept. of Space", "All Important Policy Issues"]
+  },
+  "rajasthan|kota": {
+    "role": "Speaker of the Lok Sabha",
+    "rank": "Constitutional Office",
+    "attendance_exempt": true,
+    "portfolios": ["Presiding Officer of the 18th Lok Sabha"]
+  },
+  "uttar-pradesh|rae-bareli": {
+    "role": "Leader of the Opposition (Lok Sabha)",
+    "rank": "Statutory Office",
+    "attendance_exempt": true,
+    "portfolios": ["18th Lok Sabha Leader of Opposition"]
+  },
+  "uttar-pradesh|lucknow": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Defence"]
+  },
+  "gujarat|gandhinagar": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Home Affairs", "Cooperation"]
+  },
+  "maharashtra|nagpur": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Road Transport and Highways"]
+  },
+  "madhya-pradesh|vidisha": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Agriculture and Farmers Welfare", "Rural Development"]
+  },
+  "haryana|karnal": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Housing and Urban Affairs", "Power"]
+  },
+  "karnataka|mandya": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Heavy Industries", "Steel"]
+  },
+  "maharashtra|mumbai-north": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Commerce and Industry"]
+  },
+  "odisha|sambalpur": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Education"]
+  },
+  "bihar|gaya": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Micro, Small and Medium Enterprises"]
+  },
+  "bihar|munger": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Panchayati Raj", "Fisheries, Animal Husbandry & Dairying"]
+  },
+  "assam|dibrugarh": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Ports, Shipping and Waterways"]
+  },
+  "madhya-pradesh|tikamgarh": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Social Justice and Empowerment"]
+  },
+  "andhra-pradesh|srikakulam": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Civil Aviation"]
+  },
+  "karnataka|dharwad": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Consumer Affairs, Food & Public Distribution", "New & Renewable Energy"]
+  },
+  "odisha|sundargarh": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Tribal Affairs"]
+  },
+  "bihar|begusarai": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Textiles"]
+  },
+  "madhya-pradesh|guna": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Communications", "Development of North Eastern Region"]
+  },
+  "rajasthan|alwar": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Environment, Forest and Climate Change"]
+  },
+  "rajasthan|jodhpur": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Culture", "Tourism"]
+  },
+  "jharkhand|koderma": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Women and Child Development"]
+  },
+  "arunachal-pradesh|arunachal-west": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Parliamentary Affairs", "Minority Affairs"]
+  },
+  "gujarat|porbandar": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Labour and Employment", "Youth Affairs and Sports"]
+  },
+  "telangana|secunderabad": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Coal", "Mines"]
+  },
+  "bihar|hajipur": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Food Processing Industries"]
+  },
+  "gujarat|navsari": {
+    "role": "Union Cabinet Minister",
+    "rank": "Cabinet Minister",
+    "attendance_exempt": true,
+    "portfolios": ["Jal Shakti"]
+  },
+  "haryana|gurgaon": {
+    "role": "Minister of State (Independent Charge)",
+    "rank": "MoS (IC)",
+    "attendance_exempt": true,
+    "portfolios": ["Statistics & Programme Implementation (IC)", "Planning (IC)", "Culture"]
+  },
+  "jammu-and-kashmir|udhampur": {
+    "role": "Minister of State (Independent Charge)",
+    "rank": "MoS (IC)",
+    "attendance_exempt": true,
+    "portfolios": ["Science & Technology (IC)", "Earth Sciences (IC)", "PMO", "Personnel, Public Grievances & Pensions", "Atomic Energy", "Space"]
+  },
+  "rajasthan|bikaner": {
+    "role": "Minister of State (Independent Charge)",
+    "rank": "MoS (IC)",
+    "attendance_exempt": true,
+    "portfolios": ["Law and Justice (IC)", "Parliamentary Affairs"]
+  },
+  "maharashtra|buldhana": {
+    "role": "Minister of State (Independent Charge)",
+    "rank": "MoS (IC)",
+    "attendance_exempt": true,
+    "portfolios": ["Ayush (IC)", "Health and Family Welfare"]
+  },
+  "uttar-pradesh|pilibhit": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Commerce and Industry", "Electronics & Information Technology"]
+  },
+  "goa|north-goa": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Power", "New and Renewable Energy"]
+  },
+  "uttar-pradesh|maharajganj": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Finance"]
+  },
+  "haryana|faridabad": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Cooperation"]
+  },
+  "bihar|ujiarpur": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Home Affairs"]
+  },
+  "uttar-pradesh|mirzapur": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Health and Family Welfare", "Chemicals and Fertilizers"]
+  },
+  "karnataka|tumkur": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Jal Shakti", "Railways"]
+  },
+  "andhra-pradesh|guntur": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Rural Development", "Communications"]
+  },
+  "uttar-pradesh|agra": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Fisheries, Animal Husbandry & Dairying", "Panchayati Raj"]
+  },
+  "karnataka|bangalore-north": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Micro, Small and Medium Enterprises", "Labour and Employment"]
+  },
+  "uttar-pradesh|gonda": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Environment, Forest and Climate Change", "External Affairs"]
+  },
+  "west-bengal|bangaon": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Ports, Shipping and Waterways"]
+  },
+  "kerala|thrissur": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Petroleum and Natural Gas", "Tourism"]
+  },
+  "uttarakhand|almora": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Road Transport and Highways"]
+  },
+  "telangana|karimnagar": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Home Affairs"]
+  },
+  "uttar-pradesh|bansgaon": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Rural Development"]
+  },
+  "rajasthan|ajmer": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Agriculture and Farmers Welfare"]
+  },
+  "jharkhand|ranchi": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Defence"]
+  },
+  "maharashtra|raver": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Youth Affairs and Sports"]
+  },
+  "west-bengal|balurghat": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Education", "Development of North Eastern Region"]
+  },
+  "madhya-pradesh|dhar": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Women and Child Development"]
+  },
+  "madhya-pradesh|betul": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Tribal Affairs"]
+  },
+  "chhattisgarh|bilaspur": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Housing and Urban Affairs"]
+  },
+  "bihar|muzaffarpur": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Jal Shakti"]
+  },
+  "andhra-pradesh|narasapuram": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Heavy Industries", "Steel"]
+  },
+  "delhi|east-delhi": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Road Transport and Highways", "Corporate Affairs"]
+  },
+  "gujarat|bhavnagar": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Consumer Affairs, Food & Public Distribution"]
+  },
+  "maharashtra|pune": {
+    "role": "Union Minister of State",
+    "rank": "MoS",
+    "attendance_exempt": true,
+    "portfolios": ["Cooperation", "Civil Aviation"]
+  }
+}

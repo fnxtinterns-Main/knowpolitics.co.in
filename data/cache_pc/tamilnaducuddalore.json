@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 84
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 140,
+        "starred_count": 8,
+        "unstarred_count": 132,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Upgradation of Neyveli Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Environmental Safeguards For Heavy Mineral Sand Mining And Rare Earth Minerals",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3948_eNoccO.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Agricultural Input Costs and MSP",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3829_fZQTAf.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Placements for Engineering Graduates",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3543_Y5DBWX.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Lack of Transparency in Pharmaceutical Sector",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3268_NNcIaw.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Installation of Rooftop Solar Systems on Government Offices",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2920_DgMS6O.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Direct and Indirect Jobs in Heavy Industries",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2608_ZIzVoN.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Increasing Gold loans",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2373_6izKef.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Construction of Proposed Mekedatu Reservoir Project across Cauvery River",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1844_kj3uq0.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Identification and Rectification of Black Spots",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1878_LLd9tJ.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Measures to make Agriculture Economically Viable",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1519_9BH2gA.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Passport Applications Fees",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1049_kBm9sF.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Food Processing Projects in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU785_ieXkQe.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Renewable Energy Target",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU591_He24ZH.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Construction of Roads under PMGSY",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU359_JvshGi.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,371,0,2,7",
+        "allocated_cr": 15.02,
+        "expenditure_cr": 8.36,
+        "works_recommended": 138,
+        "works_sanctioned": 111,
+        "works_completed": 74,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2024-2025\/154817-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "To Lay of Cement Road in vadakuthu Panchayat - PTR Nagar",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 10.99,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2024-2025\/166491-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of paver block road for 170 mts at Anbumani nagar of Karuvepalankurichu colony",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2024-2025\/154819-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "To lay tar road in Malikampattu Panchayat Colony,",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2024-2025\/162106-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing BT Road at Melakattu road to Pennadam main road in Peralaiyur Panchayat - 300 mtrs",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2024-2025\/166490-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of Cement road for 100 mts in Ward 2 near veeran temple of Mutharasan kuppam village of Kilmambattu",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2024-2025\/160989-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of Retaining wall on the way to vanamadevi from Tirumanikkuli",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 12.5,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2025-2026\/154833-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "To lay of Cement road in siruvathur panchayat - 2nd street",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 9.83,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2025-2026\/154779-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "To Lay the Cement Road - 200 mtrs in sathiyavadi village near thorupathi amman koil street",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2025-2026\/151951-10.2 Lighting of public spaces",
+                "description": "Installation high mast light of 9 mts height in junction of Perumal erikarai - Metupalayam salai junction (Aiyitharai)",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 4.5,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2025-2026\/151949-10.2 Lighting of public spaces",
+                "description": "Installation of 9 mts high mast light at junction of Perumal erikarai salai and Chintamalai kuppam salai",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 4.5,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2025-2026\/160988-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of 300mts tar Road in nellikuppam ward No 15 on the way to burial road",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 12.5,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2024-2025\/154820-9.6 Providing drains and gutters for public drainage",
+                "description": "construction of strom water drainage with culvert ward no 3 rajiv Gandhi Nagar 5,6,7 th street in nellikuppam Municipality (213m)",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2025-2026\/152002-10.2 Lighting of public spaces",
+                "description": "Installation high mast light of 9 mts height at Kullanchavadi bus stop.",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 4.5,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2025-2026\/151999-10.2 Lighting of public spaces",
+                "description": "Installation of high mast light of 9 mts height at Kothandaramapuram Karaimedu colony",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 4.5,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2025-2026\/151989-10.2 Lighting of public spaces",
+                "description": "Installation of high mast light of 9 mts height at Kayalpattu, Pettodai village near Community hall",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 4.5,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2025-2026\/154783-1.5 Construction of community centers and community halls",
+                "description": "To construction of Ration Shop in sivananthipuram at koranapattu panchayat",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 8.84,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2025-2026\/155033-10.2 Lighting of public spaces",
+                "description": "To provide 9 mtr height of hig mast light in In lakkur panchayat near adhi dravidar mariyamman koil",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 4.5,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2025-2026\/151996-1.5 Construction of community centers and community halls",
+                "description": "Construction of new building for public use at Melpudupettai village",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 9.02,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2025-2026\/163881-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC Road with Drainage on Both Sides at New colony Street in Poolambadi Panchayat - 145 mtrs",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 17.97,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18265\/2025-2026\/151882-10.2 Lighting of public spaces",
+                "description": "Installation of 9 mts height  high mast light Near Raghavendra nagar, Panruti main road ( Anand Agarwal)",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 4.5,
+                "date": "",
+                "letter_no": "LN\/MP18265\/2024-2025\/2"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Cuddalore_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "T. Ramabadra Naidu",
+                "party": "DMK"
+            },
+            {
+                "year": "1967",
+                "member": "V. K. Gounder",
+                "party": "DMK"
+            },
+            {
+                "year": "1971",
+                "member": "S. Radhakrishnan",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "G. Bhuvarahan",
+                "party": "INC"
+            },
+            {
+                "year": "1980",
+                "member": "R. Muthukumaran",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "P. R. S. Venkatesan",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "P. R. S. Venkatesan",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "P. P. Kalia Perumal",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "P. R. S. Venkatesan",
+                "party": "TMC(M)"
+            },
+            {
+                "year": "1998",
+                "member": "M. C. Dhamotharan",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1999",
+                "member": "Adhi Sankar",
+                "party": "DMK"
+            },
+            {
+                "year": "2004",
+                "member": "K. Venkatapathy",
+                "party": "DMK"
+            },
+            {
+                "year": "2009",
+                "member": "K. S. Alagiri",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "A. Arunmozhithevan",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "T. R. V. S. Ramesh",
+                "party": "DMK"
+            },
+            {
+                "year": "2024",
+                "member": "M. K. Vishnu Prasad",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "M. K. Vishnu Prasad",
+                "winner_party": "INC",
+                "winner_votes": 455053,
+                "winner_pct": 44.11,
+                "runner_up": "P. Sivakozhundu",
+                "runner_party": "DMDK",
+                "runner_votes": 269157,
+                "runner_pct": 26.09,
+                "margin_votes": 185896,
+                "margin_pct": 18.02,
+                "nota_votes": 7292,
+                "nota_pct": 0.1,
+                "turnout_pct": 72.57
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "T. R. V. S. Ramesh",
+                "winner_party": "DMK",
+                "winner_votes": 522160,
+                "winner_pct": 50.27,
+                "runner_up": "Dr. R. Govindasamy",
+                "runner_party": "PMK",
+                "runner_votes": 378177,
+                "runner_pct": 36.41,
+                "margin_votes": 143983,
+                "margin_pct": 13.86,
+                "nota_votes": 8725,
+                "nota_pct": 0.84,
+                "turnout_pct": 76.49
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "A. Arunmozhithevan",
+                "winner_party": "AIADMK",
+                "winner_votes": 481429,
+                "winner_pct": 49.42,
+                "runner_up": "K. Nandagopalakrishnan",
+                "runner_party": "DMK",
+                "runner_votes": 278304,
+                "runner_pct": 28.57,
+                "margin_votes": 203125,
+                "margin_pct": 20.85,
+                "nota_votes": 10338,
+                "nota_pct": 1.06,
+                "turnout_pct": 78.94
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "K. S. Alagiri",
+                "winner_party": "INC",
+                "winner_votes": 320473,
+                "winner_pct": 42.81,
+                "runner_up": "M. C. Sampath",
+                "runner_party": "AIADMK",
+                "runner_votes": 296941,
+                "runner_pct": 39.67,
+                "margin_votes": 23532,
+                "margin_pct": 3.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.04
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "K. Venkatapathy",
+                "winner_party": "DMK",
+                "winner_votes": 400059,
+                "winner_pct": 52.63,
+                "runner_up": "R. Rajendran",
+                "runner_party": "AIADMK",
+                "runner_votes": 268707,
+                "runner_pct": 35.35,
+                "margin_votes": 131352,
+                "margin_pct": 17.28,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.99
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Adhi Sankar",
+                "winner_party": "DMK",
+                "winner_votes": 358367,
+                "winner_pct": 50.49,
+                "runner_up": "M. C. Dhamotharan",
+                "runner_party": "AIADMK",
+                "runner_votes": 284414,
+                "runner_pct": 40.07,
+                "margin_votes": 73953,
+                "margin_pct": 10.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.76
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "M. C. Dhamotharan",
+                "winner_party": "AIADMK",
+                "winner_votes": 309985,
+                "winner_pct": 48.84,
+                "runner_up": "P. R. S. Venkatesan",
+                "runner_party": "TMC(M)",
+                "runner_votes": 282856,
+                "runner_pct": 44.56,
+                "margin_votes": 27129,
+                "margin_pct": 4.27,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.17
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "P. R. S. Venkatesan",
+                "winner_party": "TMC(M)",
+                "winner_votes": 389660,
+                "winner_pct": 56.2,
+                "runner_up": "V. Santhamurthy",
+                "runner_party": "INC",
+                "runner_votes": 184456,
+                "runner_pct": 26.6,
+                "margin_votes": 205204,
+                "margin_pct": 29.59,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.97
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "P. P. Kalia Perumal",
+                "winner_party": "INC",
+                "winner_votes": 360445,
+                "winner_pct": 58.44,
+                "runner_up": "G. Bhuvaraghan",
+                "runner_party": "JD",
+                "runner_votes": 152388,
+                "runner_pct": 24.71,
+                "margin_votes": 208057,
+                "margin_pct": 33.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.28
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "P. R. S. Venkatesan",
+                "winner_party": "INC",
+                "winner_votes": 331617,
+                "winner_pct": 50.58,
+                "runner_up": "G. Bhaskaran",
+                "runner_party": "DMK",
+                "runner_votes": 214782,
+                "runner_pct": 32.76,
+                "margin_votes": 116835,
+                "margin_pct": 17.82,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.49
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "P. R. S. Venkatesan",
+                "winner_party": "INC",
+                "winner_votes": 327393,
+                "winner_pct": 61.18,
+                "runner_up": "Ramu T Alias Killivalavan",
+                "runner_party": "DMK",
+                "runner_votes": 195439,
+                "runner_pct": 36.52,
+                "margin_votes": 131954,
+                "margin_pct": 24.66,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.2
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "R. Muthukumaran",
+                "winner_party": "INC(I)",
+                "winner_votes": 262694,
+                "winner_pct": 59.39,
+                "runner_up": "Arvinda Bala Pajanor",
+                "runner_party": "AIADMK",
+                "runner_votes": 154043,
+                "runner_pct": 34.83,
+                "margin_votes": 108651,
+                "margin_pct": 24.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.59
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "G. Bhuvarahan",
+                "winner_party": "INC",
+                "winner_votes": 231128,
+                "winner_pct": 55.75,
+                "runner_up": "S. Radhakrishnan",
+                "runner_party": "INC(O)",
+                "runner_votes": 142071,
+                "runner_pct": 34.27,
+                "margin_votes": 89057,
+                "margin_pct": 21.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.66
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "S. Radhakrishnan",
+                "winner_party": "INC",
+                "winner_votes": 229934,
+                "winner_pct": 54.31,
+                "runner_up": "R. Muthukumaran",
+                "runner_party": "INC(O)",
+                "runner_votes": 193447,
+                "runner_pct": 45.69,
+                "margin_votes": 36487,
+                "margin_pct": 8.62,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.85
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "V. K. Gounder",
+                "winner_party": "DMK",
+                "winner_votes": 225571,
+                "winner_pct": 55.95,
+                "runner_up": "S. Radhakrishnan",
+                "runner_party": "INC",
+                "runner_votes": 177598,
+                "runner_pct": 44.05,
+                "margin_votes": 47973,
+                "margin_pct": 11.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.4
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "T. Ramabadra Naidu",
+                "winner_party": "DMK",
+                "winner_votes": 160811,
+                "winner_pct": 51.38,
+                "runner_up": "T. D. Muthukumaraswami Naidu",
+                "runner_party": "INC",
+                "runner_votes": 125424,
+                "runner_pct": 40.08,
+                "margin_votes": 35387,
+                "margin_pct": 11.31,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.8
+            }
+        }
+    }
+}

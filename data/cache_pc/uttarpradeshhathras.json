@@ -1,0 +1,520 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 73
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 69,
+        "starred_count": 4,
+        "unstarred_count": 65,
+        "recent_questions": [
+            {
+                "date": "05.08.2026",
+                "title": "Decentralised Solar Energy Generation",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2983_sscbSy.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Implementation of e-Jagriti Platform",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2781_hQOpR7.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayat Empowerment & Accountability Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2564_mGei5q.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Declaring Heatwaves as a Natural Disaster",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2541_Ql0SOe.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Jan Aushadhi Kendras in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2242_nCD6fW.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Medical Education",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1008_exVAmW.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Violation of Norms by PUC Centres",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU794_fztwdY.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Stoppage for Swarna Shatabdi Express and Vande Bharat Express at Hathras",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS55_kX7ler.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Swamitva Scheme in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU322_saFgJe.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Promotion of Traditional Indigenous Sports",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU41_uXlc2U.pdf?source=lsapps"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "G Saturation Project in Uncovered Villages",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6183_7nfBu9.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Redevelopment of Railway Stations under PPP Model",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6083_OuA3v5.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Plantation Activities under Green India Mission",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5978_5ftrTV.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Proposal to Develop Five University Townships",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5977_jfsWfl.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Gyan Bharatam Mission for Digitisation of Heritage Manuscript",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5781_7KMJfG.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,497,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 11.27,
+        "works_recommended": 106,
+        "works_sanctioned": 105,
+        "works_completed": 69,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/147978-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Ramanpur Block Hathras mai Ravi Chowhan kai makaan se Jogiya road tak 150 miter interlocking karya",
+                "agency": "HATHRAS(DISTRICT MAGISTRATE HATHRAS_IDA)",
+                "amount_lakh": 22.01,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/147977-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Kalupura Nagla Banjara Block Hasayan mai Dubhaee marg se Indal Banjara kai ghar ki taraf 230 miter interlocking karya",
+                "agency": "HATHRAS(DISTRICT MAGISTRATE HATHRAS_IDA)",
+                "amount_lakh": 16,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/147976-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Shyampur Block Hasayan mai Surendra Nayak kai ghar se Rai Singh kai ghar taraf 210 mier interlocking karya",
+                "agency": "HATHRAS(DISTRICT MAGISTRATE HATHRAS_IDA)",
+                "amount_lakh": 24.96,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/147975-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Barwana Block Sasni mai Pani ki Tanki se Valmiki Basti ki taraf 210 miter interlocking karya",
+                "agency": "HATHRAS(DISTRICT MAGISTRATE HATHRAS_IDA)",
+                "amount_lakh": 16.49,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/147953-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Bharatpur Block Iglas mai Panchyat Ghar se Bablu Valmiki kai ghar tak 150 mitar Interlocking",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 14.85,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/147967-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Biraraka Block Iglas mai Ambedkar Park se Panchyat Ghar ki taraf 210 miter Interlocking karya",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 14.8,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/147974-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Badwamni Block Lodha mai Beethna Modh se Marghat ki taraf 230 miter interlocking karya",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 19.42,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/147971-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Arniyan Kwaza Raju Block Iglas mai Prathmik Vidhyaley se Zila Kesri Shohan Singh Pehlwan kai ghar ki taraf 140 miter interlocking karya",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 17.25,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/147973-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Qutubpur Amarpur Block Akrabad mai Kali Sadhak se Pani ki Tanki ki taraf 210 miter interlocking karya",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 19.55,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/147842-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Ladhauli Block Iglas mai Valmiki Basti sai junior School ki taraf 190 meeter Interloking marg nirman Karya",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 18.46,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/147960-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Taharpur Block Iglas mai Bhu Dev Singh kai ghar se Devi Maa Kai Mandir ki taraf 220 miter Interlocking Karya",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 22.77,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18220\/2024-2025\/157405-2.2 Construction of cycle tracks, cycle stand and segregated non-motorized vehicle (NMV) lanes",
+                "description": "Gram Dhanoti Block Sadabad mai Samudayik Shochaley se Chandra Bhan Singh Fozi kai Ghar ki taraf 150 meeter sadak ka Interlocking work",
+                "agency": "HATHRAS(DISTRICT MAGISTRATE HATHRAS_IDA)",
+                "amount_lakh": 13.43,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/157535-2.2 Construction of cycle tracks, cycle stand and segregated non-motorized vehicle (NMV) lanes",
+                "description": "Gram Nagla Anta Block Mursaan mai Shiv Singh kai Ghar sai Bhuri Singh kai Ghar ki taraf 50 meeter sadak ka Interlocking work",
+                "agency": "HATHRAS(DISTRICT MAGISTRATE HATHRAS_IDA)",
+                "amount_lakh": 4.79,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/157537-2.2 Construction of cycle tracks, cycle stand and segregated non-motorized vehicle (NMV) lanes",
+                "description": "Gram Siyamal Block Mursan mai Amar Singh Kushwaha kai Ghar sai Aganwadi  ki taraf 100 meeter sadak ka Interlocking work.",
+                "agency": "HATHRAS(DISTRICT MAGISTRATE HATHRAS_IDA)",
+                "amount_lakh": 9.97,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18220\/2024-2025\/157403-2.2 Construction of cycle tracks, cycle stand and segregated non-motorized vehicle (NMV) lanes",
+                "description": "Gram Punner Block Hathras mai Holi Chowk se Abnees or Pradeep kai Ghar hote hue \tRoshan kai Ghar ki taraf 180 meter sadak ka Interlocking work",
+                "agency": "HATHRAS(DISTRICT MAGISTRATE HATHRAS_IDA)",
+                "amount_lakh": 17.83,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18220\/2024-2025\/157404-2.2 Construction of cycle tracks, cycle stand and segregated non-motorized vehicle (NMV) lanes",
+                "description": "Gram Garav Garhi Block Sasni mai Nand Prakash kai Makan sai Junior High School ki \ttaraf 200  meter sadak ka Interlocking work.",
+                "agency": "HATHRAS(DISTRICT MAGISTRATE HATHRAS_IDA)",
+                "amount_lakh": 16.01,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/157547-2.2 Construction of cycle tracks, cycle stand and segregated non-motorized vehicle (NMV) lanes",
+                "description": "Gram Odhpura Block Hathras mai Prem Singh Aheriya ke Ghar se Naim Singh kai Ghar ki taraf 150 meter sadak ka Interlocking work.",
+                "agency": "HATHRAS(DISTRICT MAGISTRATE HATHRAS_IDA)",
+                "amount_lakh": 14.08,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/157406-2.2 Construction of cycle tracks, cycle stand and segregated non-motorized vehicle (NMV) lanes",
+                "description": "Gram Hasanpurbaru Block Sehpau mai Hariom kai nohrai se Ambedkar Park ki taraf 140 meeter sadak ka Interlocking work.",
+                "agency": "HATHRAS(DISTRICT MAGISTRATE HATHRAS_IDA)",
+                "amount_lakh": 12.88,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/157684-2.2 Construction of cycle tracks, cycle stand and segregated non-motorized vehicle (NMV) lanes",
+                "description": "Gram Makhdum Nagar Block Gangiree mai Gurukul Marg sai Malkhan Singh kai Ghar ki Taraf 150 Meetar interlocking work",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 13.4,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18220\/2024-2025\/157683-2.2 Construction of cycle tracks, cycle stand and segregated non-motorized vehicle (NMV) lanes",
+                "description": "Gram Hirday ki Nagariya Block Gonda mai Dalveer kai Ghar sai Sukhveer kai Ghar ki taraf 30 meeter interlocking work",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 1.68,
+                "date": "",
+                "letter_no": "LN\/MP18220\/2024-2025\/23"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Hathras_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Nardeo Snatak",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1962",
+                "member": "Joti Saroop",
+                "party": "Republican Party of India"
+            },
+            {
+                "year": "1967",
+                "member": "Nardeo Snatak",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Chandra Pal Shailani",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Ram Prasad Deshmukh",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Chandra Pal Shailani",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1984",
+                "member": "Puran Chand",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Bangali Singh",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Lal Bahadur Rawal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Kishan Lal Diler",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Kishan Lal Diler",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Kishan Lal Diler",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Kishan Lal Diler",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Sarika Baghel",
+                "party": "Rashtriya Lok Dal"
+            },
+            {
+                "year": "2014",
+                "member": "Rajesh Diwakar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Rajvir Singh Diller",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Anoop Pradhan",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Anoop Pradhan",
+                "winner_party": "BJP",
+                "winner_votes": 554746,
+                "winner_pct": 51.24,
+                "runner_up": "Jasveer Valmiki",
+                "runner_party": "SP",
+                "runner_votes": 307428,
+                "runner_pct": 28.39,
+                "margin_votes": 247318,
+                "margin_pct": 22.85,
+                "nota_votes": 6299,
+                "nota_pct": 0.58,
+                "turnout_pct": 55.71
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Rajvir Singh Diler",
+                "winner_party": "BJP",
+                "winner_votes": 684299,
+                "winner_pct": 59.49,
+                "runner_up": "Ram Ji Lal Suman",
+                "runner_party": "SP",
+                "runner_votes": 424091,
+                "runner_pct": 36.87,
+                "margin_votes": 260208,
+                "margin_pct": 22.62,
+                "nota_votes": 8568,
+                "nota_pct": 0.74,
+                "turnout_pct": 61.76
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Rajesh Kumar Diwakar",
+                "winner_party": "BJP",
+                "winner_votes": 544277,
+                "winner_pct": 51.87,
+                "runner_up": "Manoj Kumar Soni",
+                "runner_party": "BSP",
+                "runner_votes": 217891,
+                "runner_pct": 20.77,
+                "margin_votes": 326386,
+                "margin_pct": 31.1,
+                "nota_votes": 5669,
+                "nota_pct": 0.54,
+                "turnout_pct": 59.66
+            }
+        }
+    }
+}

@@ -1,0 +1,547 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 80
+            }
+        ],
+        "total_questions": 159,
+        "starred_count": 11,
+        "unstarred_count": 148,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Status of Van Dhan Vikas Kendra Clusters",
+                "type": "Starred",
+                "ministry": "Tribal Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Funds Allocated To Chhattisgarh Under Bharatnet Project",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3974_jrPqgo.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Revised Target for Construction of Houses under PMAY-G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3698_spRC6K.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Chronic Vacancies for Soft Infrastructure in NCOEs",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3532_1QUcjv.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Requirement of Elemental Sulphur",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3267_Kgwb7A.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Pendency on MSME Samadhaan Portal",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3028_5me0s9.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "NCH and INGRAM",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2788_RUaePV.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Bharat Tex 2026",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2620_eE0ZtV.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Strength of Inspector-cum-Facilitator",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2365_NqbqEf.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Utilization of Fund under PM-ABHIM",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2243_S8uUeS.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Funds allocated under APC Scheme",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1891_MxG0Zi.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Investment in Renewable Energy Sector",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1756_NnrEiQ.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "PM E-DRIVE",
+                "type": "Starred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS126_P0vabx.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Central University Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1283_kZ2ZVL.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Upgradation of State Drug Testing Laboratories under AOGUSY",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1030_V5bndc.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "8,93,0,2,7",
+        "allocated_cr": 15.38,
+        "expenditure_cr": 7.73,
+        "works_recommended": 175,
+        "works_sanctioned": 143,
+        "works_completed": 43,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/135505-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road nirman, kirtu verma ke byara se main road tak, Village Sontara, Block Tilda, Dist Raipur",
+                "agency": "RAIPUR(DISTRICT COLLECTOR RAIPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/135506-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road nirman, Rakesh ke ghar se Hemnath ke ghar tak, Gram Janjgira, Block Tilda, Dist Raipur",
+                "agency": "RAIPUR(DISTRICT COLLECTOR RAIPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/135507-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road nirman, Radheshyam ke ghar se Kadhiya road tak, Gram Bharuwadih kala, Block Tilda, Dist Raipur",
+                "agency": "RAIPUR(DISTRICT COLLECTOR RAIPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/135508-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road nirman, main road se shamshan ghat tak, Gram Kapsada, Block Dharsiwa, Dist Raipur",
+                "agency": "RAIPUR(DISTRICT COLLECTOR RAIPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/147582-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC ROAD NIRMAN- GRAM PANCHAYAT CHANDI ME CC ROAD NIRMAN",
+                "agency": "Balodabazar-Bhatapara(Collector Baloda Bazar_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/147588-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "ATIRIKTA KAKSHA NIRMAN- GRAM KURRA GOVERNMENT ADARSH PRATHMIK SHALA ME ATIRIKTA KAKSHA NIRMAN",
+                "agency": "RAIPUR(DISTRICT COLLECTOR RAIPUR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/147585-1.5 Construction of community centers and community halls",
+                "description": "SAMUDAYIK BHAWAN NIRMAN- GRAM KHAPRIDIH KHURD (CHINGARI) ME SAMUDAYIK BHAWAN NIRMAN",
+                "agency": "RAIPUR(DISTRICT COLLECTOR RAIPUR_IDA)",
+                "amount_lakh": 6.71,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/147587-1.3 Construction of buildings for community cultural activities",
+                "description": "RANG MANCH NIRMAN- GRAM KHAUNA ME",
+                "agency": "RAIPUR(DISTRICT COLLECTOR RAIPUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/147586-1.5 Construction of community centers and community halls",
+                "description": "SAMUDAYIK BHAWAN NIRMAN- GRAM BARONDA ME",
+                "agency": "RAIPUR(DISTRICT COLLECTOR RAIPUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/147603-1.5 Construction of community centers and community halls",
+                "description": "SHED NIRMAN- GRAM PANCHAYAT KANDUL AGANBADI BHAWAN KE PAS SAMUDAYIK BHAWAN ME SHED NIRMAN",
+                "agency": "RAIPUR(DISTRICT COLLECTOR RAIPUR_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/147583-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "AAHTA NIRMAN- GRAM PANCHAYAT DEORI KE PDS BHAWAN ME AAHTA NIRMAN",
+                "agency": "RAIPUR(DISTRICT COLLECTOR RAIPUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/158159-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C.C. ROAD NIRMAN, GRAM PANCHYAT - DONDEKALAN, BLOCK - DHARSIWA, DISTRICT - RAIPUR",
+                "agency": "RAIPUR(DISTRICT COLLECTOR RAIPUR_IDA)",
+                "amount_lakh": 9.87,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/156459-1.5 Construction of community centers and community halls",
+                "description": "SAMUDAYIK BHAWAN NIRMAN - GRAM PANCHAYAT DAMAKHEDA, BLOCK SIMGA, BALODABAZAR",
+                "agency": "Balodabazar-Bhatapara(Collector Baloda Bazar_IDA)",
+                "amount_lakh": 6.5,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/157135-1.5 Construction of community centers and community halls",
+                "description": "SAMUDAYIK BHAWAN NIRMAN - GRAM PANCHAYAT DONGARIYA, BLOCK SIMGA, DIST BALODABAZAR",
+                "agency": "Balodabazar-Bhatapara(Collector Baloda Bazar_IDA)",
+                "amount_lakh": 6.37,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/147581-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "MUKTIDHAM SAMTALIKARAN AWAM PEVAR WORK GRAM PANCHAYAT AMERI BLOCK SIMGA DIST BALODABAZAR",
+                "agency": "Balodabazar-Bhatapara(Collector Baloda Bazar_IDA)",
+                "amount_lakh": 5.99,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/157133-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC ROAD NIRMAN - GRAM PANCHAYAT KOTMI, BLOCK BHATAPARA, DIST BALODABAZAR",
+                "agency": "Balodabazar-Bhatapara(Collector Baloda Bazar_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/157132-1.5 Construction of community centers and community halls",
+                "description": "SAMUDAYIK BHAWAN NIRMAN - GRAM PANCHAYAT MALDI BLOCK BHATAPARA DIST BALODABAZAR",
+                "agency": "Balodabazar-Bhatapara(Collector Baloda Bazar_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/156453-1.5 Construction of community centers and community halls",
+                "description": "SAMUDAYIK BHAWAN NIRMAN- GRAM PANCHAYAT KOHKA, BLOCK TILDA, RAIPUR",
+                "agency": "RAIPUR(DISTRICT COLLECTOR RAIPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/147584-1.5 Construction of community centers and community halls",
+                "description": "HALL NIRMAN- VIPRA VATIKA SMRITI BALMIKI SHUKLA BHAWAN KE PASS SAMUDAYIK BHAWAN ME HALL NIRMAN",
+                "agency": "Balodabazar-Bhatapara(Collector Baloda Bazar_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18336\/2024-2025\/181098-1.5 Construction of community centers and community halls",
+                "description": "NIRMAN KARYA - VIPRA VATIKA SMRITI, BALMIKI SHUKLA BHAWAN KE PASS, BALODABAZAR",
+                "agency": "Balodabazar-Bhatapara(Collector Baloda Bazar_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18336\/2024-2025\/13"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Raipur_Lok_Sabha_constituency",
+        "swing_count": 4,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Keshar Kumari Devi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Lakhan Lal Gupta",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Vidya Charan Shukla",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Purushottam Kaushik",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Keyur Bhushan",
+                "party": ""
+            },
+            {
+                "year": "1984",
+                "member": "Keyur Bhushan",
+                "party": ""
+            },
+            {
+                "year": "1989",
+                "member": "Ramesh Bais",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Vidya Charan Shukla",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Ramesh Bais",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Ramesh Bais",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Ramesh Bais",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Ramesh Bais",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Ramesh Bais",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Ramesh Bais",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Sunil Kumar Soni",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Brijmohan Agrawal",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Brijmohan Agrawal",
+                "winner_party": "BJP",
+                "winner_votes": 1050351,
+                "winner_pct": 66.19,
+                "runner_up": "Vikas Upadhyay",
+                "runner_party": "INC",
+                "runner_votes": 475066,
+                "runner_pct": 29.94,
+                "margin_votes": 575285,
+                "margin_pct": 36.25,
+                "nota_votes": 4448,
+                "nota_pct": 0.28,
+                "turnout_pct": 67
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sunil Kumar Soni",
+                "winner_party": "BJP",
+                "winner_votes": 837902,
+                "winner_pct": 60.01,
+                "runner_up": "Pramod Dubey",
+                "runner_party": "INC",
+                "runner_votes": 489664,
+                "runner_pct": 35.07,
+                "margin_votes": 351238,
+                "margin_pct": 24.94,
+                "nota_votes": 4292,
+                "nota_pct": 0.31,
+                "turnout_pct": 66.16
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ramesh Bais",
+                "winner_party": "BJP",
+                "winner_votes": 654922,
+                "winner_pct": 52.36,
+                "runner_up": "Satya Narayan Sharma",
+                "runner_party": "INC",
+                "runner_votes": 483276,
+                "runner_pct": 38.64,
+                "margin_votes": 171646,
+                "margin_pct": 13.72,
+                "nota_votes": 5796,
+                "nota_pct": 0.46,
+                "turnout_pct": 65.69
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Ramesh Bais",
+                "winner_party": "BJP",
+                "winner_votes": 364943,
+                "winner_pct": 49.19,
+                "runner_up": "Bhupesh Baghel",
+                "runner_party": "INC",
+                "runner_votes": 307042,
+                "runner_pct": 41.39,
+                "margin_votes": 57901,
+                "margin_pct": 7.8,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Ramesh Bais",
+                "winner_party": "BJP",
+                "winner_votes": 376029,
+                "winner_pct": 54.54,
+                "runner_up": "Shyama Charan Shukla",
+                "runner_party": "INC",
+                "runner_votes": 246510,
+                "runner_pct": 35.75,
+                "margin_votes": 129519,
+                "margin_pct": 18.79,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.32
+            }
+        }
+    }
+}

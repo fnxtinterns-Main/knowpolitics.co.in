@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 52
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 103,
+        "starred_count": 2,
+        "unstarred_count": 101,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Metro Rail Project in Tiruchirappalli",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Tiruchirappalli�Karur�Salem Railway Line And Karur�Erode Railway Line",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4045_IPCoBP.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Electric Vehicle Charging Stations at Petrol Pumps in Tiruchirappalli",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3683_yDH8Zn.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Conservation of Protected Monuments in Tiruchirappalli and Pudukkottai",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3529_zYB2Sr.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "AYUSH Hospitals in Tiruchirappalli",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3329_EmWV8E.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Daily Service of Silambu Superfast Express",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2790_Qf3rpi.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Promotion of Trade and Industrial Development in Tiruchirappalli",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2557_hbaPrN.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Establishment of Satellite Campus of Central University of Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2510_16juAZ.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Upgradation of Healthcare Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2109_jkMr0R.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Air Courier Facility at Tiruchirappalli International Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1999_zq8wkZ.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Regularise Train No 07355\/07356 and 06243\/06244",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1758_KlTZ9V.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Mega Handloom Cluster for Tiruchirappalli",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1531_0mQx02.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Inclusion of Srirangam Hospital under PMSSY",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1059_IYs4QR.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Ropecar Facility to Rockfort Temple, Tiruchirappalli",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU691_sDvKZb.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Stoppage of Tiruchirappalli�Mayiladuthurai MEMU at Thiruverumbur Railway Station",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU606_SGwpQS.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,372,0,2,7",
+        "allocated_cr": 15.01,
+        "expenditure_cr": 7.57,
+        "works_recommended": 108,
+        "works_sanctioned": 75,
+        "works_completed": 46,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/163929-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Pudukottai South PU, Thirumalairaya samuthiram VP- Road Construction",
+                "agency": "PUDUKKOTTAI(DISTRICT COLLECTOR PUDUKKOTTAI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/163729-10.2 Lighting of public spaces",
+                "description": "High Mass light installation- Junction of South 4th street and West 4th street- Pudukottai Corporation",
+                "agency": "PUDUKKOTTAI(DISTRICT COLLECTOR PUDUKKOTTAI_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/166170-10.2 Lighting of public spaces",
+                "description": "Mini High Mast Light on Trichy- Thanjavur NH- near Uzhavar Santhai (Ward no 8)",
+                "agency": "TIRUCHIRAPPALLI(DISTRICT COLLECTOR TIRUCHIRAPPALLI_IDA)",
+                "amount_lakh": 4.25,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/166171-10.2 Lighting of public spaces",
+                "description": "Mini High Mast Light in Ward no 18 Ravothaan Road Bhel Nagar approach road",
+                "agency": "TIRUCHIRAPPALLI(DISTRICT COLLECTOR TIRUCHIRAPPALLI_IDA)",
+                "amount_lakh": 4.25,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/163930-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Pudukottai PU, Thondaiman viduthi VP, Bus stop in Vadavalam- Pudupatti Road (Adi Dravidar Colony)",
+                "agency": "PUDUKKOTTAI(DISTRICT COLLECTOR PUDUKKOTTAI_IDA)",
+                "amount_lakh": 7.99,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/163728-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Bus shelter construction at Karuppudayanpatti Pt- school near Kalaiyarangam (opp.) (Pudukottai Block)",
+                "agency": "PUDUKKOTTAI(DISTRICT COLLECTOR PUDUKKOTTAI_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/154890-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of PDS centre at Ward no: 43 at KK Nagar Burma Colony in TCC (2024-25).",
+                "agency": "TIRUCHIRAPPALLI(DISTRICT COLLECTOR TIRUCHIRAPPALLI_IDA)",
+                "amount_lakh": 18.32,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/154887-9.5 Installing tube-wells and borewells",
+                "description": "New borewell with power pump and syntax tank at Karuvadupettai, Ward no: 18 in TCC (2024-25).",
+                "agency": "TIRUCHIRAPPALLI(DISTRICT COLLECTOR TIRUCHIRAPPALLI_IDA)",
+                "amount_lakh": 4.92,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/154884-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Anganwadi (ICDS) near Subramaniyapuram reservoir at Ward no:47 in TCC (2024-25).",
+                "agency": "TIRUCHIRAPPALLI(DISTRICT COLLECTOR TIRUCHIRAPPALLI_IDA)",
+                "amount_lakh": 15.75,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/154889-9.5 Installing tube-wells and borewells",
+                "description": "New borewell with power pump and syntax tank at Varakaneri Muslim Mettu Street, Ward no: 30 in TCC (2024-25).",
+                "agency": "TIRUCHIRAPPALLI(DISTRICT COLLECTOR TIRUCHIRAPPALLI_IDA)",
+                "amount_lakh": 4.89,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/154886-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of PDS centre at Ward no: 50 at Kajapettai Puthu Street in TCC (2024-25).",
+                "agency": "TIRUCHIRAPPALLI(DISTRICT COLLECTOR TIRUCHIRAPPALLI_IDA)",
+                "amount_lakh": 15.83,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/163932-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Pudukottai PU, Vadavalam VP, Ichhadi - Bus shed",
+                "agency": "PUDUKKOTTAI(DISTRICT COLLECTOR PUDUKKOTTAI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/163730-1.5 Construction of community centers and community halls",
+                "description": "Kalaiyarangam construction at Maravapatti (Kavinadu West)",
+                "agency": "PUDUKKOTTAI(DISTRICT COLLECTOR PUDUKKOTTAI_IDA)",
+                "amount_lakh": 6.99,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/163725-1.5 Construction of community centers and community halls",
+                "description": "PDS Shop construction at Sengamedu Panchayat- Pathuthaku",
+                "agency": "PUDUKKOTTAI(DISTRICT COLLECTOR PUDUKKOTTAI_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/181187-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of PDS Shop in Ward No 59, Mannarpuram Middle street,  Near Old RTO Office",
+                "agency": "TIRUCHIRAPPALLI(DISTRICT COLLECTOR TIRUCHIRAPPALLI_IDA)",
+                "amount_lakh": 16.91,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/169638-1.5 Construction of community centers and community halls",
+                "description": "Naadaka Kalaiyarankam near Gandarvakottai Komapuram Kovil",
+                "agency": "PUDUKKOTTAI(DISTRICT COLLECTOR PUDUKKOTTAI_IDA)",
+                "amount_lakh": 7.99,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/181247-2.1 Construction of bus-sheds or bus-stops",
+                "description": "construction of Payaniyar nilar kudai (Bus shed) in Thuvakudi municipality, near the Government Arts College",
+                "agency": "TIRUCHIRAPPALLI(DISTRICT COLLECTOR TIRUCHIRAPPALLI_IDA)",
+                "amount_lakh": 7.5,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/224359-8.5 Purchase of hospital equipment",
+                "description": "Purchase of Defibrillator with External Pacemaker and Defibrillator with External Pacemaker With Real time CPR medical equipment for Thiruvarangam Government Hospital",
+                "agency": "TIRUCHIRAPPALLI(DISTRICT COLLECTOR TIRUCHIRAPPALLI_IDA)",
+                "amount_lakh": 5.88,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/163726-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Anganwadi building construction at Sundampatti Pt.",
+                "agency": "PUDUKKOTTAI(DISTRICT COLLECTOR PUDUKKOTTAI_IDA)",
+                "amount_lakh": 13.99,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18312\/2025-2026\/187832-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of Anganwadi Center in Pudukottai Union, Vadavalam Panchayat, Vadavalam Mela Theru",
+                "agency": "PUDUKKOTTAI(DISTRICT COLLECTOR PUDUKKOTTAI_IDA)",
+                "amount_lakh": 6.5,
+                "date": "",
+                "letter_no": "LN\/MP18312\/2024-2025\/14"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Tiruchirappalli_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "K. Ananda Nambiar",
+                "party": "CPI"
+            },
+            {
+                "year": "1967",
+                "member": "K. Ananda Nambiar",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "1971",
+                "member": "M. Kalyanasundaram",
+                "party": "CPI"
+            },
+            {
+                "year": "1977",
+                "member": "M. Kalyanasundaram",
+                "party": "CPI"
+            },
+            {
+                "year": "1980",
+                "member": "N. Selvaraj",
+                "party": "DMK"
+            },
+            {
+                "year": "1984",
+                "member": "L. Adaikalaraj",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "L. Adaikalaraj",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "L. Adaikalaraj",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "L. Adaikalaraj",
+                "party": "TMC(M)"
+            },
+            {
+                "year": "1998",
+                "member": "Rangarajan Kumaramangalam",
+                "party": "BJP"
+            },
+            {
+                "year": "1999",
+                "member": "Rangarajan Kumaramangalam",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "L. Ganesan",
+                "party": "MDMK"
+            },
+            {
+                "year": "2009",
+                "member": "P. Kumar",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2014",
+                "member": "P. Kumar",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "Su. Thirunavukkarasar",
+                "party": "INC"
+            },
+            {
+                "year": "2024",
+                "member": "Durai Vaiko",
+                "party": "MDMK"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Durai Vaiyapuri",
+                "winner_party": "DMK",
+                "winner_votes": 542213,
+                "winner_pct": 51.35,
+                "runner_up": "P. Karuppaiah",
+                "runner_party": "ADMK",
+                "runner_votes": 229119,
+                "runner_pct": 21.7,
+                "margin_votes": 313094,
+                "margin_pct": 29.65,
+                "nota_votes": 13849,
+                "nota_pct": 1.31,
+                "turnout_pct": 67.51
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Su. Thirunavukkarasar",
+                "winner_party": "INC",
+                "winner_votes": 621285,
+                "winner_pct": 59.7,
+                "runner_up": "Dr. V. Elangovan",
+                "runner_party": "DMDK",
+                "runner_votes": 161999,
+                "runner_pct": 15.57,
+                "margin_votes": 459286,
+                "margin_pct": 44.13,
+                "nota_votes": 14437,
+                "nota_pct": 1.39,
+                "turnout_pct": 69.5
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "P. Kumar",
+                "winner_party": "AIADMK",
+                "winner_votes": 458478,
+                "winner_pct": 47.49,
+                "runner_up": "Mu. Anbhalagan",
+                "runner_party": "DMK",
+                "runner_votes": 308002,
+                "runner_pct": 31.9,
+                "margin_votes": 150476,
+                "margin_pct": 15.59,
+                "nota_votes": 22848,
+                "nota_pct": 2.37,
+                "turnout_pct": 71.28
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "P. Kumar",
+                "winner_party": "AIADMK",
+                "winner_votes": 298710,
+                "winner_pct": 41.65,
+                "runner_up": "Charubala Tondaiman",
+                "runner_party": "INC",
+                "runner_votes": 294375,
+                "runner_pct": 41.05,
+                "margin_votes": 4335,
+                "margin_pct": 0.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.33
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "L. Ganesan",
+                "winner_party": "MDMK",
+                "winner_votes": 450907,
+                "winner_pct": 63.68,
+                "runner_up": "M. Paranjothi",
+                "runner_party": "AIADMK",
+                "runner_votes": 234182,
+                "runner_pct": 33.07,
+                "margin_votes": 216725,
+                "margin_pct": 30.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.48
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Rangarajan Kumaramangalam",
+                "winner_party": "BJP",
+                "winner_votes": 377450,
+                "winner_pct": 54.61,
+                "runner_up": "L. Adaikalaraj",
+                "runner_party": "INC",
+                "runner_votes": 288253,
+                "runner_pct": 41.71,
+                "margin_votes": 89197,
+                "margin_pct": 12.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.4
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Rangarajan Kumaramangalam",
+                "winner_party": "BJP",
+                "winner_votes": 305233,
+                "winner_pct": 48.39,
+                "runner_up": "L. Adaikalaraj",
+                "runner_party": "TMC(M)",
+                "runner_votes": 293778,
+                "runner_pct": 46.57,
+                "margin_votes": 11455,
+                "margin_pct": 1.82,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.97
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "L. Adaikalaraj",
+                "winner_party": "TMC(M)",
+                "winner_votes": 434149,
+                "winner_pct": 62.65,
+                "runner_up": "Dr. K. Gopal",
+                "runner_party": "INC",
+                "runner_votes": 169441,
+                "runner_pct": 24.45,
+                "margin_votes": 264708,
+                "margin_pct": 38.2,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.31
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "L. Adaikalaraj",
+                "winner_party": "INC",
+                "winner_votes": 414628,
+                "winner_pct": 63.99,
+                "runner_up": "T. K. Rangarajan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 204922,
+                "runner_pct": 31.63,
+                "margin_votes": 209706,
+                "margin_pct": 32.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.17
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "L. Adaikalaraj",
+                "winner_party": "INC",
+                "winner_votes": 429185,
+                "winner_pct": 61.06,
+                "runner_up": "T. K. Rangarajan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 259219,
+                "runner_pct": 36.88,
+                "margin_votes": 169966,
+                "margin_pct": 24.18,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.7
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "L. Adaikalaraj",
+                "winner_party": "INC",
+                "winner_votes": 337786,
+                "winner_pct": 58.05,
+                "runner_up": "N. Selvaraj",
+                "runner_party": "DMK",
+                "runner_votes": 234881,
+                "runner_pct": 40.37,
+                "margin_votes": 102905,
+                "margin_pct": 17.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.07
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "N. Selvaraj",
+                "winner_party": "DMK",
+                "winner_votes": 278485,
+                "winner_pct": 54.32,
+                "runner_up": "T. K. Rangarajan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 204886,
+                "runner_pct": 39.96,
+                "margin_votes": 73599,
+                "margin_pct": 14.35,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.94
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "M. Kalyanasundaram",
+                "winner_party": "CPI",
+                "winner_votes": 276390,
+                "winner_pct": 57.1,
+                "runner_up": "Y. Venkateswara Dikshidar",
+                "runner_party": "INC(O)",
+                "runner_votes": 200345,
+                "runner_pct": 41.39,
+                "margin_votes": 76045,
+                "margin_pct": 15.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.94
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "M. Kalyanasundaram",
+                "winner_party": "CPI",
+                "winner_votes": 217677,
+                "winner_pct": 49.34,
+                "runner_up": "S. P. Thangavelu",
+                "runner_party": "INC(O)",
+                "runner_votes": 197127,
+                "runner_pct": 44.69,
+                "margin_votes": 20550,
+                "margin_pct": 4.66,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.55
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "K. Ananda Nambiar",
+                "winner_party": "CPI(M)",
+                "winner_votes": 202879,
+                "winner_pct": 50.32,
+                "runner_up": "V. A. Muthiah",
+                "runner_party": "INC",
+                "runner_votes": 200334,
+                "runner_pct": 49.68,
+                "margin_votes": 2545,
+                "margin_pct": 0.63,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.07
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "K. Ananda Nambiar",
+                "winner_party": "CPI",
+                "winner_votes": 156706,
+                "winner_pct": 47.8,
+                "runner_up": "M. K. M. Abdul Salam",
+                "runner_party": "INC",
+                "runner_votes": 147332,
+                "runner_pct": 44.94,
+                "margin_votes": 9374,
+                "margin_pct": 2.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.6
+            }
+        }
+    }
+}

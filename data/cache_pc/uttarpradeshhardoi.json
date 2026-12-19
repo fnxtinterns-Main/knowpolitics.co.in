@@ -1,0 +1,520 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 83,
+        "starred_count": 1,
+        "unstarred_count": 82,
+        "recent_questions": [
+            {
+                "date": "06.08.2026",
+                "title": "Assessment on Post-Harvest Losses",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2998_2ua2FY.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Redevelopment of Hardoi Railway Station under ABSS",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2864_mXasdx.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "MSP Reforms",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2667_H8pALN.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Declining Competitiveness of Indian Football",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2350_ovNRhL.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Requirement of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2071_FtG8Xt.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Assessment of National Power Grid",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2035_gPKzwe.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Vacant Posts in Railways",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS148_G3vDLO.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Strengthening Agriculture Cooperatives",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1426_OkoEsX.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Assessment of the Quality of Forest Cover",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1264_bYoOZK.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Indian Fishermen Detained Abroad",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU945_7Im49t.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Filling of Vacant Posts",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1031_c89T91.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Availability of Fuel Variants",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU771_cNZLA6.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "National e-Vidhan Application (NeVA)",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU687_iff5P6.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Nuclear Energy Mission for Viksit Bharat",
+                "type": "Unstarred",
+                "ministry": "Prime Minister'S Office",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU528_j0xhTB.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Phase-wise Construction of Rural Roads under PMGSY",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU244_aq6qmK.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,425,0,2,7",
+        "allocated_cr": 14.73,
+        "expenditure_cr": 9.36,
+        "works_recommended": 33,
+        "works_sanctioned": 25,
+        "works_completed": 3,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2024-2025\/136732-10.2 Lighting of public spaces",
+                "description": "39 ?? 170-200 ??? 06 ?? ???????? ???? ?? ????????? ?????",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 85.24,
+                "date": "",
+                "letter_no": "LN\/MP792\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2024-2025\/154172-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Interlocking and Naali work",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 11.87,
+                "date": "",
+                "letter_no": "LN\/MP792\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/225857-10.2 Lighting of public spaces",
+                "description": "Lighting of public spaces",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 92.28,
+                "date": "",
+                "letter_no": "LN\/MP792\/2025-2026\/54"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2026-2027\/225856-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of rooms and halls in school and colleges",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 9.8,
+                "date": "14-May-2026",
+                "letter_no": "LN\/MP792\/2025-2026\/53"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/245674-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Contruction of rooms",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 5.42,
+                "date": "23-Jan-2026",
+                "letter_no": "LN\/MP792\/2025-2026\/64"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/225877-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Purchase of furniture and fixtures for educational purposes",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 1.5,
+                "date": "22-Aug-2025",
+                "letter_no": "LN\/MP792\/2025-2026\/61"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/225859-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 10.91,
+                "date": "13-Aug-2025",
+                "letter_no": "LN\/MP792\/2025-2026\/55"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2024-2025\/154171-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Interlocking and Naali work",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 15.55,
+                "date": "18-Dec-2024",
+                "letter_no": "LN\/MP792\/2024-2025\/45"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/176424-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "INTERLOCKING AND NALI",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 23,
+                "date": "22-Apr-2025",
+                "letter_no": "LN\/MP792\/2024-2025\/48"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/225886-11.1 Construction of culverts and bridges",
+                "description": "Construction of culverts and bridges",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 10.99,
+                "date": "11-Nov-2025",
+                "letter_no": "LN\/MP792\/2025-2026\/63"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/225860-10.2 Lighting of public spaces",
+                "description": "Lighting of public spaces",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 69.69,
+                "date": "13-Aug-2025",
+                "letter_no": "LN\/MP792\/2025-2026\/56"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/225862-10.2 Lighting of public spaces",
+                "description": "Lighting of public spaces",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 60.97,
+                "date": "04-Oct-2025",
+                "letter_no": "LN\/MP792\/2025-2026\/57"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/225863-10.2 Lighting of public spaces",
+                "description": "Lighting of public spaces",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 95.82,
+                "date": "04-Oct-2025",
+                "letter_no": "LN\/MP792\/2025-2026\/58"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/225864-10.2 Lighting of public spaces",
+                "description": "Lighting of public spaces",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 27.87,
+                "date": "26-Sep-2025",
+                "letter_no": "LN\/MP792\/2025-2026\/59"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/225865-10.2 Lighting of public spaces",
+                "description": "Lighting of public spaces",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 87.11,
+                "date": "15-Sep-2025",
+                "letter_no": "LN\/MP792\/2025-2026\/60"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2024-2025\/176431-10.2 Lighting of public spaces",
+                "description": "50 NO 200 WATT LIGHT",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 85.94,
+                "date": "30-Mar-2025",
+                "letter_no": "LN\/MP792\/2024-2025\/49"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/176438-10.2 Lighting of public spaces",
+                "description": "12 NO 200 WATT LIGHT",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 21.94,
+                "date": "22-Apr-2025",
+                "letter_no": "LN\/MP792\/2024-2025\/50"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/188276-10.2 Lighting of public spaces",
+                "description": "Lighting of public spaces",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 36.57,
+                "date": "22-Apr-2025",
+                "letter_no": "LN\/MP792\/2024-2025\/51"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2025-2026\/188277-10.2 Lighting of public spaces",
+                "description": "Lighting of public spaces",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 6.97,
+                "date": "13-Aug-2025",
+                "letter_no": "LN\/MP792\/2024-2025\/52"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP792\/2024-2025\/136735-10.2 Lighting of public spaces",
+                "description": "26 ??  170-200 ??? 06 ?? ???????? ???? ?? ????????? ?????",
+                "agency": "HARDOI(DISTRICT MAGISTRATE HARDOI_IDA)",
+                "amount_lakh": 55.8,
+                "date": "04-Nov-2024",
+                "letter_no": "LN\/MP792\/2024-2025\/41"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Hardoi_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Kinder Lal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Kinder Lal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Kinder Lal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Parmai Lal",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Manni Lal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Kinder Lal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Parmai Lal",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1990",
+                "member": "Chaudhary Chand Ram",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Jai Prakash Rawat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Jai Prakash Rawat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Usha Verma",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "1999",
+                "member": "Jai Prakash Rawat",
+                "party": "Akhil Bharatiya Loktantrik Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Usha Verma",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "Usha Verma",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2014",
+                "member": "Anshul Verma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Jai Prakash Rawat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Jai Prakash Rawat",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Jai Prakash",
+                "winner_party": "BJP",
+                "winner_votes": 486798,
+                "winner_pct": 44.25,
+                "runner_up": "Usha Verma",
+                "runner_party": "SP",
+                "runner_votes": 458942,
+                "runner_pct": 41.72,
+                "margin_votes": 27856,
+                "margin_pct": 2.53,
+                "nota_votes": 8814,
+                "nota_pct": 0.8,
+                "turnout_pct": 57.52
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Jai Prakash",
+                "winner_party": "BJP",
+                "winner_votes": 568143,
+                "winner_pct": 53.72,
+                "runner_up": "Usha Verma",
+                "runner_party": "SP",
+                "runner_votes": 435669,
+                "runner_pct": 41.2,
+                "margin_votes": 132474,
+                "margin_pct": 8.36,
+                "nota_votes": 11024,
+                "nota_pct": 1.04,
+                "turnout_pct": 58.54
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Anshul Verma",
+                "winner_party": "BJP",
+                "winner_votes": 360501,
+                "winner_pct": 37.05,
+                "runner_up": "Shive Prasad Verma",
+                "runner_party": "BSP",
+                "runner_votes": 279158,
+                "runner_pct": 28.69,
+                "margin_votes": 81343,
+                "margin_pct": 8.36,
+                "nota_votes": 7660,
+                "nota_pct": 0.79,
+                "turnout_pct": 56.75
+            }
+        }
+    }
+}

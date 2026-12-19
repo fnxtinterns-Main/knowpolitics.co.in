@@ -1,0 +1,273 @@
+{
+    "questions": null,
+    "mplads": {
+        "combo": "2,16,0,2,7",
+        "allocated_cr": 18.58,
+        "expenditure_cr": 0,
+        "works_recommended": 1,
+        "works_sanctioned": 1,
+        "works_completed": 0,
+        "works": [
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18012\/2026-2027\/277368-1.5 Construction of community centers and community halls",
+                "description": "Construction of Multipurpose Community Hall at Bhaggeswaram Village in Palacole Mandal",
+                "agency": "WEST GODAVARI(DISTRICT COLLECTOR WEST GODAVARI_IDA)",
+                "amount_lakh": 120,
+                "date": "14-May-2026",
+                "letter_no": "LN\/MP18012\/2026-2027\/1"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Narasapuram_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Datla Balaramaraju",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Datla Balaramaraju",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "M. T. Raju",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Subhash Chandra Bose Alluri",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Subhash Chandra Bose Alluri",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Bhupathiraju Vijayakumar Raju",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "Bhupathiraju Vijayakumar Raju",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1991",
+                "member": "Bhupathiraju Vijayakumar Raju",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1996",
+                "member": "Kothapalli Subbarayudu",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1998",
+                "member": "Kanumuri Bapi Raju",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Krishnam Raju",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Chegondi Harirama Jogaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Kanumuri Bapi Raju",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Gokaraju Ganga Raju",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Raghu Rama Krishna Raju",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "Bhupathi Raju Srinivasa Varma",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Bhupathi Raju Srinivasa Varma",
+                "winner_party": "BJP",
+                "winner_votes": 707343,
+                "winner_pct": 57.46,
+                "runner_up": "Guduri Umabala",
+                "runner_party": "YCP",
+                "runner_votes": 430541,
+                "runner_pct": 34.98,
+                "margin_votes": 276802,
+                "margin_pct": 22.48,
+                "nota_votes": 7677,
+                "nota_pct": 0.62,
+                "turnout_pct": 83.63
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Raghu Rama Krishna Raju",
+                "winner_party": "YSRCP",
+                "winner_votes": 447594,
+                "winner_pct": 38.11,
+                "runner_up": "Vetukuri Venkata Siva Rama Raju",
+                "runner_party": "TDP",
+                "runner_votes": 415685,
+                "runner_pct": 35.39,
+                "margin_votes": 31909,
+                "margin_pct": 2.72,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.9
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Gokaraju Ganga Raju",
+                "winner_party": "BJP",
+                "winner_votes": 540306,
+                "winner_pct": 49.61,
+                "runner_up": "Vanka Ravindranath",
+                "runner_party": "YSRCP",
+                "runner_votes": 454955,
+                "runner_pct": 41.77,
+                "margin_votes": 85351,
+                "margin_pct": 7.84,
+                "nota_votes": 8004,
+                "nota_pct": 0.73,
+                "turnout_pct": 82.19
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Kanumuri Bapiraju",
+                "winner_party": "INC",
+                "winner_votes": 389422,
+                "winner_pct": 39.3,
+                "runner_up": "Thota Sita Rama Lakshmi",
+                "runner_party": "TDP",
+                "runner_votes": 274732,
+                "runner_pct": 27.72,
+                "margin_votes": 114690,
+                "margin_pct": 11.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 84.47
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Chegondi Venkata Harirama Jogaiah",
+                "winner_party": "INC",
+                "winner_votes": 402761,
+                "winner_pct": 52.41,
+                "runner_up": "Uppalapati Venkata Krishnam Raju",
+                "runner_party": "BJP",
+                "runner_votes": 338349,
+                "runner_pct": 44.02,
+                "margin_votes": 64412,
+                "margin_pct": 8.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.15
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Uppalapati Venkata Krishnam Raju",
+                "winner_party": "BJP",
+                "winner_votes": 421099,
+                "winner_pct": 59.78,
+                "runner_up": "Kanumuri Bapiraju",
+                "runner_party": "INC",
+                "runner_votes": 255151,
+                "runner_pct": 36.22,
+                "margin_votes": 165948,
+                "margin_pct": 23.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.04
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Kanumuri Bapiraju",
+                "winner_party": "INC",
+                "winner_votes": 368630,
+                "winner_pct": 50.66,
+                "runner_up": "Kothapalli Subbarayudu",
+                "runner_party": "TDP",
+                "runner_votes": 320660,
+                "runner_pct": 44.07,
+                "margin_votes": 47970,
+                "margin_pct": 6.59,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.86
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Kothapalli Subbarayudu",
+                "winner_party": "TDP",
+                "winner_votes": 304536,
+                "winner_pct": 42.91,
+                "runner_up": "Kanumuri Bapiraju",
+                "runner_party": "INC",
+                "runner_votes": 286190,
+                "runner_pct": 40.43,
+                "margin_votes": 17626,
+                "margin_pct": 2.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.53
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Bhupathiraju Vijayakumar Raju",
+                "winner_party": "TDP",
+                "winner_votes": 317703,
+                "winner_pct": 51.93,
+                "runner_up": "Uppalapati Venkata Krishnam Raju",
+                "runner_party": "INC",
+                "runner_votes": 259154,
+                "runner_pct": 42.36,
+                "margin_votes": 58549,
+                "margin_pct": 9.57,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.53
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Bhupathiraju Vijayakumar Raju",
+                "winner_party": "TDP",
+                "winner_votes": 334215,
+                "winner_pct": 50.31,
+                "runner_up": "Nachu Seshagiri Rao",
+                "runner_party": "INC",
+                "runner_votes": 320413,
+                "runner_pct": 48.23,
+                "margin_votes": 13802,
+                "margin_pct": 2.08,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.29
+            }
+        }
+    }
+}

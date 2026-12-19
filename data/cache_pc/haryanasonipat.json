@@ -1,0 +1,516 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 176,
+        "starred_count": 15,
+        "unstarred_count": 161,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Setting up of Food Processing Startups",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Construction Of Rob At Thaske Wali Railway Level Crossing",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3954_VJ2F7q.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Crop Diversification in Haryana",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3778_dJrdwr.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Direct Benefit Transfer under MGNREGS",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3884_SBZE5p.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Upgradation of Schools under PM-and PM-POSHAN Schemes",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3484_9xup5B.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Employment Opportunities in Local Industries and Institutions",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3488_PFz45l.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Shortage of Essential Medicines",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3254_QtGFLs.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Overloaded Transformers in Sonipat",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3079_52UL75.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "National Consumer Helpline",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2911_xt6XUL.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Equipment to Modernise Telecom and Postal Service",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2932_HPGfad.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Status of MSP Procurement",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2560_2exXeH.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Textile Micro, Small and Medium Units",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2665_fPSJbX.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Waiver of Teacher Eligibility Test",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2389_vk9UVz.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Implementation of Nutritional Schemes in Sonipat and Hisar",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2127_c3xrhf.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "MSMEs in Sonipat",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1885_xphr6q.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "14,133,0,2,7",
+        "allocated_cr": 15.31,
+        "expenditure_cr": 5.33,
+        "works_recommended": 201,
+        "works_sanctioned": 142,
+        "works_completed": 19,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/191352-1.5 Construction of community centers and community halls",
+                "description": "Const. of Hall in front of Ravidass Chaupal in GP Rorh.",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 6.94,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2025-2026\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/214183-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Const. of field Rasta from Hansi Road to Rajbaha No. 8 behind krishna Suman and Anju filed.",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 19.95,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/193219-1.5 Construction of community centers and community halls",
+                "description": "Development work of Tod wali Chaupal",
+                "agency": "SONIPAT(DEPUTY COMMISSIONER SONEPAT_IDA)",
+                "amount_lakh": 3.22,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2025-2026\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/193221-1.5 Construction of community centers and community halls",
+                "description": "Development works of Prthan wali Chaupal",
+                "agency": "SONIPAT(DEPUTY COMMISSIONER SONEPAT_IDA)",
+                "amount_lakh": 3.34,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2025-2026\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/214215-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Const. of Chabutra with marble flooring, outing land block tile flooring, Repair of Rasta and public toilet repair.",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 5.43,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/214185-1.5 Construction of community centers and community halls",
+                "description": "Const. of Shed and Block Flooring in Shamshan Ghat Dharouli Road village Gangoli",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 7.99,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/178881-4.4 Construction of shelters for animals",
+                "description": "Development work in Gaushala village Muana",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/214182-1.5 Construction of community centers and community halls",
+                "description": "Const. of Rasta from PWD road to ajobsingh so surat singh, Malak singh So Surat singh and kulbir singh so Surat singh home in village Nimnabad",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 9.94,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/179184-1.5 Construction of community centers and community halls",
+                "description": "Development works in Bhag Khera Village",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 4.08,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/179185-1.5 Construction of community centers and community halls",
+                "description": "Development works in Dharoli Village",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 3.53,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/180213-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Installation of Shed 30x60 in Village Kalwa",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 4.48,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/179189-4.4 Construction of shelters for animals",
+                "description": "Installation of Shed in Dharoli Gaushala",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/193185-1.5 Construction of community centers and community halls",
+                "description": "Const. of Chaupal in Vill. Brahmcanwas",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 7.96,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2025-2026\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/179186-1.5 Construction of community centers and community halls",
+                "description": "Development works in Hadwa Village",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/227280-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Const. of Nala from Dhanak Samaj Basti to Main PWD Road",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 4.86,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/178924-1.5 Construction of community centers and community halls",
+                "description": "Development work in Aggarwal Bhawan Library",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 4.96,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/227276-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Const. of Street from Vaktanand Aashram to parikrma marg",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 5.89,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/227278-1.5 Construction of community centers and community halls",
+                "description": "Const. of Nala from Bank wali gali to Bade Govt. School",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 3.28,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/251796-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Const. of Street from main gali to satish s.o satbir home",
+                "agency": "JIND(DEPUTY COMMISSIONER JIND)",
+                "amount_lakh": 1.61,
+                "date": "",
+                "letter_no": "LN\/MP18067\/2025-2026\/37"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18067\/2025-2026\/134322-1.5 Construction of community centers and community halls",
+                "description": "Development works in Ravidas chaupal vill. Badota, Gohana",
+                "agency": "SONIPAT(DEPUTY COMMISSIONER SONEPAT_IDA)",
+                "amount_lakh": 4.99,
+                "date": "08-May-2025",
+                "letter_no": "LN\/MP18067\/2024-2025\/1"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Sonipat_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1977",
+                "member": "Mukhtiar Singh Malik",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Ch. Devi Lal",
+                "party": "Janata Party (Secular)"
+            },
+            {
+                "year": "1984",
+                "member": "Dharampal Singh Malik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Kapil Dev Shastri",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Dharampal Singh Malik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Arvind Sharma",
+                "party": "Independent"
+            },
+            {
+                "year": "1998",
+                "member": "Rana Kaushal Singh Chauhan",
+                "party": "Indian National Lok Dal"
+            },
+            {
+                "year": "1999",
+                "member": "Rana Kaushal Singh Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Rana Kaushal Singh Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Jitender Singh Malik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Ramesh Chander Kaushik",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Ramesh Chander Kaushik",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Satpal Brahamchari",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Satpal Brahamchari",
+                "winner_party": "INC",
+                "winner_votes": 548682,
+                "winner_pct": 48.82,
+                "runner_up": "Mohan Lal Badoli",
+                "runner_party": "BJP",
+                "runner_votes": 526866,
+                "runner_pct": 46.88,
+                "margin_votes": 21816,
+                "margin_pct": 1.94,
+                "nota_votes": 2320,
+                "nota_pct": 0.21,
+                "turnout_pct": 63.42
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ramesh Chander Kaushik",
+                "winner_party": "BJP",
+                "winner_votes": 587664,
+                "winner_pct": 52.03,
+                "runner_up": "Bhupinder Singh Hooda",
+                "runner_party": "INC",
+                "runner_votes": 422800,
+                "runner_pct": 37.43,
+                "margin_votes": 164864,
+                "margin_pct": 14.6,
+                "nota_votes": 2464,
+                "nota_pct": 0.22,
+                "turnout_pct": 71.03
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ramesh Chander Kaushik",
+                "winner_party": "BJP",
+                "winner_votes": 347203,
+                "winner_pct": 35.19,
+                "runner_up": "Jagbir Singh Malik",
+                "runner_party": "INC",
+                "runner_votes": 269789,
+                "runner_pct": 27.35,
+                "margin_votes": 77414,
+                "margin_pct": 7.84,
+                "nota_votes": 2403,
+                "nota_pct": 0.24,
+                "turnout_pct": 69.55
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Jitender Singh Malik",
+                "winner_party": "INC",
+                "winner_votes": 338795,
+                "winner_pct": 47.56,
+                "runner_up": "Kishan Singh Sangwan",
+                "runner_party": "BJP",
+                "runner_votes": 177511,
+                "runner_pct": 24.92,
+                "margin_votes": 161284,
+                "margin_pct": 22.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.75
+            }
+        }
+    }
+}

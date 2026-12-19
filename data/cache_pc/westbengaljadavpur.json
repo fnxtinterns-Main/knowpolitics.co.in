@@ -1,0 +1,665 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 42
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 107,
+        "starred_count": 2,
+        "unstarred_count": 105,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "UDAN Scheme for West Bengal",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Defective Products By Quick Commerce Platforms",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4041_1jbDze.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Implementation of PM Gati Shakti",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3815_aemLG7.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Women in Corporate Leadership",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3578_Ka0l8V.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Promotion of International Yoga Day",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3356_mGPI5p.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Subsidised LPG Refills under PMUY",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3151_0ZImcK.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Delhi�Varanasi�Siliguri High-Speed Rail Corridor",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2868_OQZnLM.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Illegal Trade and Cruelty to Birds and Animals",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2661_Aydljf.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Implementation of Employment Generation Schemes in West Bengal",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2473_bcC9Ia.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Repeal of Obsolete and Redundant Laws",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2232_7ZwTnv.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Urban Flood Management in Metropolitan Cities",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1847_x29brZ.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Status of Major e-Governance Platforms",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1781_nvUxaL.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cell Broadcast Alert System for Disaster Warnings",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1544_Kq73Xs.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Ragging Complaints in Higher Educational Institutions",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1302_0GHkpp.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Low Levels of Processing of Agricultural Produce",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6280_xriK8K.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "34,525,0,2,7",
+        "allocated_cr": 15.06,
+        "expenditure_cr": 6.15,
+        "works_recommended": 214,
+        "works_sanctioned": 210,
+        "works_completed": 133,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/156591-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CONCRETE ROAD & UNDERGROUND DWC PIPE DRAIN AT SAHAPARA FROM H\/O BASUDEV NASKAR TO H\/O SUBRATA HALDER AT WARD NO. 07 UNDER BARUIPUR MUNICIPALITY IN BARUIPUR PASCHIM AC",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.98,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/134"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/156593-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CONCRETE ROAD & UNDERGROUND DWC PIPE DRAIN AT NABIN CHANDRA ROAD (RAMHARI PALLY) FROM H\/O REKHA HALDER TO H\/O MAHADEB BAIDYA AT WARD NO. 08 UNDER BARUIPUR MUNICIPALITY IN BARUIPUR PASCHIM AC",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.97,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/135"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/156596-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CONCRETE ROAD & UNDERGROUND DWC PIPE DRAIN FROM H\/O MURARI MONDAL TO H\/O CHINMOY BOSE & H\/O ANUPAM GHOSH TO SITALA MANDIR AT WARD NO. 11 UNDER BARUIPUR MUNICIPALITY IN BARUIPUR PASCHIM AC",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/136"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/156598-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CONCRETE ROAD & UNDERGROUND DWC PIPE DRAIN AT PAYLA DANGA FROM H\/O JAHAR DUTTA TO VINAYAK APARTMENT AT WARD NO. 14 UNDER BARUIPUR MUNICIPALITY IN BARUIPUR PASCHIM AC",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.96,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/137"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/156599-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CONCRETE ROAD & UNDERGROUND DWC PIPE DRAIN AT UKIL PARA FROM H\/O MADHUMITA NAIYA TO H\/O ASIT NANDY AT WARD NO. 15 UNDER BARUIPUR MUNICIPALITY IN BARUIPUR PASCHIM AC",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.98,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/138"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/156585-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CONCRETE ROAD & UNDERGROUND DWC PIPE DRAIN AT NALGARA ROAD FROM H\/O SAMSUR ALI SEKH TO H\/O AJGAR SEKH AT WARD NO. 05 UNDER BARUIPUR MUNICIPALITY IN BARUIPUR PASCHIM AC",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.98,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/133"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/156580-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CONCRETE ROAD & UNDERGROUND DWC PIPE DRAIN AT PANCHANANTALA FROM H\/O ANUPAM PAIN TO H\/O SUSANTA SARDAR AT WARD NO. 04 UNDER BARUIPUR MUNICIPALITY IN BARUIPUR PASCHIM AC",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/132"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/158041-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CC CONCRETE ROAD AT VILL-SHIBSUTI FROM H\/O AMULYA SARDAR  TO H\/O BISWAJIT NASKAR VIA H\/O GANESH NASKAR & KESHTO NASKAR UNDER SIKHARBALI I GP UNDER BARUIPUR PASCHIM AC",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/148"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/155515-10.6 Street lights",
+                "description": "INSTALLATION OF 1 NO. OF SOLAR STREET LIGHT (WITH 6 MTR. G.I. POLE & 1 NO. 20 WATT LED BULB) NEAR KUSHBERIA CHAKIPARA MANDIR",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 0.34,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/155514-10.6 Street lights",
+                "description": "INSTALLATION OF 1 NO. OF SOLAR STREET LIGHT (WITH 6 MTR. G.I. POLE & 1 NO. 20 WATT LED BULB) NEAR BENIABOW SHIV MANDIR",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 0.34,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/156616-10.6 Street lights",
+                "description": "INSTALLATION OF 15 NOS. OF SOLAR STREET LIGHT (WITH 6 MTR. G.I. POLE & 1 NO. 20 WATT LED BULB) AT VILLAGE SANKARPUR, NOR, DURGA, RAJGHARA, GANGADUARA, BALBALIA, AND KESHABPUR UNDER BARUIPUR PASCHIM AC",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 5.18,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/145"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/158039-10.6 Street lights",
+                "description": "SUPPLY AND INSTALLATION OF 200 NOS. OF LED STREET LIGHT BULBS (45W) IN THE FOLLOWING VILLAGES:\n1) BHURKUL\n2) BATTALA\n3) KALITALA\n4) NAZIRPUR\n5) TAGARBERIA\n6) KALINAGAR\n7) BALBON\n8) MAJERHAT\n9) ATGHARA\n\nUNDER MADARAT GP U",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/147"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/155513-10.6 Street lights",
+                "description": "INSTALLATION OF 1 NO. OF SOLAR STREET LIGHT (WITH 6 MTR. G.I. POLE & 1 NO. 20 WATT LED BULB) NEAR SAHEBPUR SARDARPARA SITALA MANDIR",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 0.34,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/155512-10.6 Street lights",
+                "description": "INSTALLATION OF 1 NO. OF SOLAR STREET LIGHT (WITH 6 MTR. G.I. POLE & 1 NO. 20 WATT LED BULB) NEAR SAHEBPUR KATHPOLE NEAR KALIMANDIR",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 0.34,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/155507-10.6 Street lights",
+                "description": "INSTALLATION OF 1 NO. OF SOLAR STREET LIGHT (WITH 6 MTR. G.I. POLE & 1 NO. 20 WATT LED BULB) NEAR SAHEBPUR JAGANNATH MANDIR",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 0.34,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/155506-10.6 Street lights",
+                "description": "INSTALLATION OF 1 NO. OF SOLAR STREET LIGHT (WITH 6 MTR. G.I. POLE & 1 NO. 20 WATT LED BULB) NEAR SAHEBPUR GHOSHPARA SITALA MANDIR",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 0.34,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/155505-10.6 Street lights",
+                "description": "INSTALLATION OF 1 NO. OF SOLAR STREET LIGHT (WITH 6 MTR. G.I. POLE & 1 NO. 20 WATT LED BULB) NEAR PASCHIM BAMANGACHI ROY PARA",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 0.34,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/155504-10.6 Street lights",
+                "description": "INSTALLATION OF 1 NO. OF SOLAR STREET LIGHT (WITH 6 MTR. G.I. POLE & 1 NO. 20 WATT LED BULB) NEAR PASCHIM BAMANGACHI MONDAL PARA",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 0.34,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/155503-10.6 Street lights",
+                "description": "INSTALLATION OF 1 NO. OF SOLAR STREET LIGHT (WITH 6 MTR. G.I. POLE & 1 NO. 20 WATT LED BULB) NEAR KAMLAT BARA THAKURTALA",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 0.34,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18251\/2024-2025\/155502-10.6 Street lights",
+                "description": "INSTALLATION OF 1 NO. OF SOLAR STREET LIGHT (WITH 6 MTR. G.I. POLE & 1 NO. 20 WATT LED BULB) NEAR KAMLAT FP SCHOOL",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 0.34,
+                "date": "",
+                "letter_no": "LN\/MP18251\/2024-2025\/31"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Jadavpur_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "All India Trinamool Congress",
+        "timeline": [
+            {
+                "year": "1977",
+                "member": "till 1977 : Constituency did not exist",
+                "party": "till 1977 : Constituency did not exist"
+            },
+            {
+                "year": "1977",
+                "member": "Somnath Chatterjee",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1980",
+                "member": "Somnath Chatterjee",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1984",
+                "member": "Mamata Banerjee",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Malini Bhattacharya",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1991",
+                "member": "Malini Bhattacharya",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1996",
+                "member": "Krishna Bose",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Krishna Bose",
+                "party": "All India Trinamool Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Krishna Bose",
+                "party": "All India Trinamool Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Sujan Chakraborty",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2009",
+                "member": "Kabir Suman",
+                "party": "All India Trinamool Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Sugata Bose",
+                "party": "All India Trinamool Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Mimi Chakraborty",
+                "party": "All India Trinamool Congress"
+            },
+            {
+                "year": "2024",
+                "member": "Saayoni Ghosh",
+                "party": "All India Trinamool Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Saayoni Ghosh",
+                "winner_party": "OTH",
+                "winner_votes": 717899,
+                "winner_pct": 45.83,
+                "runner_up": "Anirban Ganguly",
+                "runner_party": "BJP",
+                "runner_votes": 459698,
+                "runner_pct": 29.35,
+                "margin_votes": 258201,
+                "margin_pct": 16.48,
+                "nota_votes": 7415,
+                "nota_pct": 0.47,
+                "turnout_pct": 76.68
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Mimi Chakraborty",
+                "winner_party": "AITC",
+                "winner_votes": 688472,
+                "winner_pct": 47.91,
+                "runner_up": "Anupam Hazra",
+                "runner_party": "BJP",
+                "runner_votes": 393233,
+                "runner_pct": 27.36,
+                "margin_votes": 295239,
+                "margin_pct": 20.54,
+                "nota_votes": 15541,
+                "nota_pct": 1.08,
+                "turnout_pct": 79.09
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Dr. Sugata Bose",
+                "winner_party": "AITC",
+                "winner_votes": 584244,
+                "winner_pct": 45.83,
+                "runner_up": "Dr. Sujan Chakraborty",
+                "runner_party": "CPI(M)",
+                "runner_votes": 459041,
+                "runner_pct": 36.01,
+                "margin_votes": 125203,
+                "margin_pct": 9.82,
+                "nota_votes": 15667,
+                "nota_pct": 1.23,
+                "turnout_pct": 79.74
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Kabir Suman",
+                "winner_party": "AITC",
+                "winner_votes": 540667,
+                "winner_pct": 49.84,
+                "runner_up": "Dr. Sujan Chakraborty",
+                "runner_party": "CPI(M)",
+                "runner_votes": 484400,
+                "runner_pct": 44.65,
+                "margin_votes": 56267,
+                "margin_pct": 4.22,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.47
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Dr. Sujan Chakraborty",
+                "winner_party": "CPI(M)",
+                "winner_votes": 505396,
+                "winner_pct": 49.6,
+                "runner_up": "Krishna Bose",
+                "runner_party": "AITC",
+                "runner_votes": 415728,
+                "runner_pct": 40.8,
+                "margin_votes": 89668,
+                "margin_pct": 8.77,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 10
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Krishna Bose",
+                "winner_party": "AITC",
+                "winner_votes": 485366,
+                "winner_pct": 48.97,
+                "runner_up": "Kanti Ganguly",
+                "runner_party": "CPI(M)",
+                "runner_votes": 418601,
+                "runner_pct": 41.6,
+                "margin_votes": 66765,
+                "margin_pct": 6.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.6
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Krishna Bose",
+                "winner_party": "AITC",
+                "winner_votes": 534338,
+                "winner_pct": 48.9,
+                "runner_up": "Malini Bhattacharya",
+                "runner_party": "CPI(M)",
+                "runner_votes": 436137,
+                "runner_pct": 40.9,
+                "margin_votes": 98201,
+                "margin_pct": 7.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.4
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Krishna Bose",
+                "winner_party": "INC",
+                "winner_votes": 499254,
+                "winner_pct": 47.4,
+                "runner_up": "Malini Bhattacharya",
+                "runner_party": "CPI(M)",
+                "runner_votes": 486216,
+                "runner_pct": 46.2,
+                "margin_votes": 13038,
+                "margin_pct": 1.2,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.9
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Malini Bhattacharya",
+                "winner_party": "CPI(M)",
+                "winner_votes": 398896,
+                "winner_pct": 46.82,
+                "runner_up": "Santosh Bhattacharya",
+                "runner_party": "INC",
+                "runner_votes": 348595,
+                "runner_pct": 40.92,
+                "margin_votes": 50301,
+                "margin_pct": 5.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.9
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Malini Bhattacharya",
+                "winner_party": "CPI(M)",
+                "winner_votes": 441188,
+                "winner_pct": 50.19,
+                "runner_up": "Mamata Banerjee",
+                "runner_party": "INC",
+                "runner_votes": 410288,
+                "runner_pct": 46.67,
+                "margin_votes": 30900,
+                "margin_pct": 3.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 78.88
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Mamata Banerjee",
+                "winner_party": "INC",
+                "winner_votes": 331618,
+                "winner_pct": 50.87,
+                "runner_up": "Somnath Chatterjee",
+                "runner_party": "CPI(M)",
+                "runner_votes": 311958,
+                "runner_pct": 47.85,
+                "margin_votes": 19660,
+                "margin_pct": 3.02,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.42
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Somnath Chatterjee",
+                "winner_party": "CPI(M)",
+                "winner_votes": 309094,
+                "winner_pct": 59.99,
+                "runner_up": "Sachinath Mitra",
+                "runner_party": "INC(I)",
+                "runner_votes": 162979,
+                "runner_pct": 31.63,
+                "margin_votes": 146115,
+                "margin_pct": 28.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.21
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Somnath Chatterjee",
+                "winner_party": "CPI(M)",
+                "winner_votes": 236085,
+                "winner_pct": 68.01,
+                "runner_up": "Mohammad Elias",
+                "runner_party": "CPI",
+                "runner_votes": 97450,
+                "runner_pct": 28.07,
+                "margin_votes": 138635,
+                "margin_pct": 39.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.13
+            }
+        }
+    }
+}

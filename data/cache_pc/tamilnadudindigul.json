@@ -1,0 +1,744 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 111,
+        "starred_count": 13,
+        "unstarred_count": 98,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Water Storage Capacity of Reservoirs",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Bharat Sanchar Nigam Limited (Bsnl) Engages",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4111_qV6zNE.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Crop Insurance Schemes",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3895_ZsFLoF.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Status of Unemployment",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3668_sGby2i.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Recommendations of the Supreme Court Collegium",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3423_PG0vfz.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Central Excise Duty on Petrol and Diesel",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3010_F03aNM.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Preparedness for EI Nino Conditions",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2973_ciCkhd.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Reduction in Budget Allocations for Social Sectors",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2503_FkLfkr.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Fertilizer Subsidy Policy",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2268_oXPpbj.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Enrolment and Dropouts of Minority Students",
+                "type": "Starred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS141_cJqlYg.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Work Days under MGNREGS",
+                "type": "Starred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS136_RuFnLS.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Implementation of POSHAN",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1124_7BGkEP.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "PMJVK Scheme in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU677_BaKCz4.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Cooperative University",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU402_Lpmk22.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Vacancies in Cordite Factory in TN",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU188_LtWK6A.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,386,0,2,7",
+        "allocated_cr": 15.12,
+        "expenditure_cr": 9.32,
+        "works_recommended": 134,
+        "works_sanctioned": 80,
+        "works_completed": 50,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/139956-9.5 Installing tube-wells and borewells",
+                "description": "Installing Vellodu - Narasingapuram Government higher Secondary school - bore well (Purpose Drinking water)",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/146590-2.7 Providing CCTV camera system for security of public areas",
+                "description": "Providing CCTV camera system for security in Palani Municipality (CCTV Camera Maintanance Control: Deputy Superintentdent of police, Palani)",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 49.99,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/142553-1.8 Construction of public libraries and reading rooms",
+                "description": "Construction of public libraries BUILDING @ Kolumakondan Near periyar ninaivu kattitam arukil nulaga kattitam",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 14.83,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/139946-6.1 Construction of buildings for creches and anganwadies",
+                "description": "CONSTRUCTION OF Kullalagundu @ Kalladipatty ANGANWADI BUILDING",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 16.52,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/139718-6.1 Construction of buildings for creches and anganwadies",
+                "description": "CONSTRUCTION OF SEMMETTUPATTI ANGANWADI BUILDING",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 16.54,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/140269-10.2 Lighting of public spaces",
+                "description": "Lighting of public spaces in Natham Ward No: 7 Mariyamman kovil high mast light",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/139957-1.3 Construction of buildings for community cultural activities",
+                "description": "CONSTRUCTION OF DRAMA STAGE  Dhomaiyarpuram @ Adiyanuthu",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 8.49,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/142537-10.2 Lighting of public spaces",
+                "description": "Keeranur ward No: 1 bus Stand high Mast Light",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/142538-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "Keeranur - Ward No: 15, Madhurai veeran kovil Street Ration Shop BUILDING",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/140385-10.2 Lighting of public spaces",
+                "description": "Lighting of public spaces in Sirumalai @palaiyur high mast light",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/142550-1.3 Construction of buildings for community cultural activities",
+                "description": "CONSTRUCTION OF DRAMA STAGE West Parai Street @ Thangachiammapatty",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/142544-10.2 Lighting of public spaces",
+                "description": "Oddanchatram Municipality - Ward No: 4 - old Gandhi Market Complex @ Three High Mast light",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 30,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/142552-1.3 Construction of buildings for community cultural activities",
+                "description": "CONSTRUCTION OF DRAMA STAGE Malligapuram @ Puliyamarathukottai",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2025-2026\/176962-1.8 Construction of public libraries and reading rooms",
+                "description": "Palani Ayakudi Town Panchayat 10th ward, Sandai pettai, Near Ration shop, District Branch Library building allot",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 25,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/140224-6.1 Construction of buildings for creches and anganwadies",
+                "description": "CONSTRUCTION OF KATTAKAMANPATTY ANGANWADI BUILDING",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 16.55,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2024-2025\/140258-9.9 Providing supply pipelines for drinking water",
+                "description": "05.001 - Installing tube-wells and borewells in Eluvanampatty @ uchchampatty (supply pipelines for drinking water)",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2025-2026\/192963-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "Dindigul Corporation 12th ward Government Medical College And Hospital Maternity ward opposite Male Waiting Hall with Toilet",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 11.99,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2025-2026\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2025-2026\/181966-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "Dindigul Government college and hospital Maternity ward opposite waiting Hall all facilities (Womens)",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 11.98,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2025-2026\/198922-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Balakrishnapuram panchayat acharajakkapatty half time Ration Shop",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 9.82,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2025-2026\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18176\/2025-2026\/198934-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Periyakottai Panchayat kovukavundanpatty half time Ration Shop",
+                "agency": "DINDIGUL(DISTRICT COLLECTOR DINDIGUL_IDA)",
+                "amount_lakh": 9.82,
+                "date": "",
+                "letter_no": "LN\/MP18176\/2025-2026\/37"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Dindigul_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "AIADMK",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "T. S. Soundram",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "N. Anbuchezhian",
+                "party": "DMK"
+            },
+            {
+                "year": "1971",
+                "member": "M. Rajangam",
+                "party": "DMK"
+            },
+            {
+                "year": "1973",
+                "member": "K. Maya Thevar",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1977",
+                "member": "Maya Thevar",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1980",
+                "member": "Maya Thevar",
+                "party": "DMK"
+            },
+            {
+                "year": "1984",
+                "member": "K. R. Natarajan",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1989",
+                "member": "Dindigul C. Srinivasan",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1991",
+                "member": "Dindigul C. Srinivasan",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1996",
+                "member": "N. S. V. Chitthan",
+                "party": "TMC(M)"
+            },
+            {
+                "year": "1998",
+                "member": "Dindigul C. Srinivasan",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1999",
+                "member": "Dindigul C. Srinivasan",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2004",
+                "member": "N. S. V. Chitthan",
+                "party": "INC"
+            },
+            {
+                "year": "2009",
+                "member": "N. S. V. Chitthan",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "M. Udhayakumar",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "P. Velusamy",
+                "party": "DMK"
+            },
+            {
+                "year": "2024",
+                "member": "R. Sachidanandam",
+                "party": "CPI(M)"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "R. Sachidanandam",
+                "winner_party": "CPI(M)",
+                "winner_votes": 670149,
+                "winner_pct": 58.29,
+                "runner_up": "Mhd. Mubarak",
+                "runner_party": "ADMK",
+                "runner_votes": 226328,
+                "runner_pct": 19.69,
+                "margin_votes": 443821,
+                "margin_pct": 38.6,
+                "nota_votes": 22120,
+                "nota_pct": 1.92,
+                "turnout_pct": 71.14
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "P. Velusamy",
+                "winner_party": "DMK",
+                "winner_votes": 746523,
+                "winner_pct": 64.6,
+                "runner_up": "K. Jothimuthu",
+                "runner_party": "PMK",
+                "runner_votes": 207551,
+                "runner_pct": 17.96,
+                "margin_votes": 538972,
+                "margin_pct": 46.64,
+                "nota_votes": 14177,
+                "nota_pct": 1.23,
+                "turnout_pct": 74.95
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "M. Udhayakumar",
+                "winner_party": "AIADMK",
+                "winner_votes": 510462,
+                "winner_pct": 47.58,
+                "runner_up": "S. Gandhirajan",
+                "runner_party": "DMK",
+                "runner_votes": 382617,
+                "runner_pct": 35.67,
+                "margin_votes": 127845,
+                "margin_pct": 11.92,
+                "nota_votes": 10591,
+                "nota_pct": 0.99,
+                "turnout_pct": 76.6
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "N. S. V. Chitthan",
+                "winner_party": "INC",
+                "winner_votes": 361545,
+                "winner_pct": 44.1,
+                "runner_up": "P. Baalasubramani",
+                "runner_party": "AIADMK",
+                "runner_votes": 307198,
+                "runner_pct": 37.47,
+                "margin_votes": 54347,
+                "margin_pct": 6.63,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.51
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "N. S. V. Chitthan",
+                "winner_party": "INC",
+                "winner_votes": 407116,
+                "winner_pct": 58.98,
+                "runner_up": "M. Jeyaraman",
+                "runner_party": "AIADMK",
+                "runner_votes": 251945,
+                "runner_pct": 36.5,
+                "margin_votes": 155171,
+                "margin_pct": 22.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.69
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Dindigul C. Srinivasan",
+                "winner_party": "AIADMK",
+                "winner_votes": 294794,
+                "winner_pct": 43.78,
+                "runner_up": "S. Chandrasekar",
+                "runner_party": "DMK",
+                "runner_votes": 274451,
+                "runner_pct": 40.76,
+                "margin_votes": 20343,
+                "margin_pct": 3.02,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.46
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Dindigul C. Srinivasan",
+                "winner_party": "AIADMK",
+                "winner_votes": 276106,
+                "winner_pct": 46.55,
+                "runner_up": "N. S. V. Chitthan",
+                "runner_party": "TMC(M)",
+                "runner_votes": 260907,
+                "runner_pct": 43.98,
+                "margin_votes": 15199,
+                "margin_pct": 2.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.47
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "N. S. V. Chitthan",
+                "winner_party": "TMC(M)",
+                "winner_votes": 444858,
+                "winner_pct": 63.97,
+                "runner_up": "Dindigul C. Srinivasan",
+                "runner_party": "AIADMK",
+                "runner_votes": 176944,
+                "runner_pct": 25.45,
+                "margin_votes": 267914,
+                "margin_pct": 38.53,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.48
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Dindigul C. Srinivasan",
+                "winner_party": "AIADMK",
+                "winner_votes": 416652,
+                "winner_pct": 67.04,
+                "runner_up": "Maya Thevar",
+                "runner_party": "DMK",
+                "runner_votes": 192235,
+                "runner_pct": 30.93,
+                "margin_votes": 224417,
+                "margin_pct": 36.11,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.8
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Dindigul C. Srinivasan",
+                "winner_party": "AIADMK",
+                "winner_votes": 434966,
+                "winner_pct": 67.24,
+                "runner_up": "N. Varatharajan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 199598,
+                "runner_pct": 30.86,
+                "margin_votes": 235368,
+                "margin_pct": 36.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.41
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "K. R. Natarajan",
+                "winner_party": "AIADMK",
+                "winner_votes": 343571,
+                "winner_pct": 61.79,
+                "runner_up": "Maya Thevar",
+                "runner_party": "DMK",
+                "runner_votes": 202253,
+                "runner_pct": 36.38,
+                "margin_votes": 141318,
+                "margin_pct": 25.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.22
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Maya Thevar",
+                "winner_party": "DMK",
+                "winner_votes": 244669,
+                "winner_pct": 51.78,
+                "runner_up": "V. Rajan Chellappa",
+                "runner_party": "AIADMK",
+                "runner_votes": 217923,
+                "runner_pct": 46.12,
+                "margin_votes": 26746,
+                "margin_pct": 5.66,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.57
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Maya Thevar",
+                "winner_party": "AIADMK",
+                "winner_votes": 283341,
+                "winner_pct": 59.6,
+                "runner_up": "A. Balasumbramaniam",
+                "runner_party": "CPI(M)",
+                "runner_votes": 114117,
+                "runner_pct": 24,
+                "margin_votes": 169224,
+                "margin_pct": 35.59,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.06
+            },
+            "1973": {
+                "year": 1973,
+                "winner": "K. Maya Thevar",
+                "winner_party": "AIADMK",
+                "winner_votes": 260824,
+                "winner_pct": 52,
+                "runner_up": "V. C. Sitthan",
+                "runner_party": "INC(O)",
+                "runner_votes": 119032,
+                "runner_pct": 20.1,
+                "margin_votes": 141792,
+                "margin_pct": 31.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 6
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "M. Rajangam",
+                "winner_party": "DMK",
+                "winner_votes": 248638,
+                "winner_pct": 59.88,
+                "runner_up": "K. Chemachamy",
+                "runner_party": "SWA",
+                "runner_votes": 151003,
+                "runner_pct": 36.36,
+                "margin_votes": 97635,
+                "margin_pct": 23.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.95
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "N. Anbuchezhian",
+                "winner_party": "DMK",
+                "winner_votes": 260065,
+                "winner_pct": 62.4,
+                "runner_up": "T. S. S. Ramachndran",
+                "runner_party": "INC",
+                "runner_votes": 156719,
+                "runner_pct": 37.6,
+                "margin_votes": 103346,
+                "margin_pct": 24.8,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.01
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "T. S. Soundram",
+                "winner_party": "INC",
+                "winner_votes": 138574,
+                "winner_pct": 43.23,
+                "runner_up": "M. S. Abdul Khader",
+                "runner_party": "DMK",
+                "runner_votes": 84921,
+                "runner_pct": 26.49,
+                "margin_votes": 53653,
+                "margin_pct": 16.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.9
+            }
+        }
+    }
+}

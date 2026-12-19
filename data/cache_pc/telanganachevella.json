@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 72,
+        "starred_count": 6,
+        "unstarred_count": 66,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Aquifer Mapping and Aquifer Management Plans for Telangana",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Construction Of Robs And Rubs In Telangana",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4101_3FD5GP.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Livestock Insurance under National Livestock Mission",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3882_r4Lcud.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "GST Impact on Livestock Insurance Coverage",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3678_rvI2s1.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Projects under CRIF in Telangana",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3207_kpDSPx.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Inclusion of Banjara Language",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2732_jfrTUd.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Mega Food Parks and Food Processing Projects",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1967_mHdiDR.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Establishment of an ESI Hospital at Tandur",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1376_06AJxw.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Anganwadi Infrastructure in Telangana",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1133_yuq1qK.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Expansion of City Gas Distribution Network in Telangana",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU866_XCShh4.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Greenfield and Brownfield Sports Infrastructure Projects",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU181_mkKeOw.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Groundwater Rejuvenation in Chevella",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6383_yZ6fRr.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Impact of PM-KUSUM in De-dieselisation of Farm Mechanisation",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6157_ncGz1c.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Regulatory Framework for Deep-Tech and Hardware Startups",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5962_rLFm2x.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Eligibility under PMAY-G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5247_70yNFL.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "129,407,0,2,7",
+        "allocated_cr": 23.38,
+        "expenditure_cr": 7.85,
+        "works_recommended": 570,
+        "works_sanctioned": 525,
+        "works_completed": 188,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2024-2025\/155207-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Internal Underground Drain & CC Road in Chityal Village of Pargi Mandal",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2024-2025\/149986-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from B.Anjaiah House to V.Yadaiah House and D.Balaiah House to Karre Narsimlu House at Kondapur Kalan Village of Dharur Mandal",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2024-2025\/154582-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from Bodapothula Narayana House to Ramchandra Reddy House at Devuni Yerravally Village of Chevella Mandal",
+                "agency": "RANGA REDDY(DISTRICT COLLECTOR RANGAREDDY_IDA)",
+                "amount_lakh": 4.24,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2024-2025\/154600-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from Syed Siddika House to Masjid at Malkapur Village of Chevella Mandal",
+                "agency": "RANGA REDDY(DISTRICT COLLECTOR RANGAREDDY_IDA)",
+                "amount_lakh": 4.24,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/159664-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from Main Road  to Crematorium at Rampur   Village of Kotepally Mandal",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/171"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/159665-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road in S.C.Colony at Rampur   Village of Kotepally Mandal",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/171"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/159667-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from P.Malla Reddy (H) to Boini Laxmaiah (H) at Kankanalapally (V), Kotepally (M)",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/171"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/159666-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from Sanjeeva Reddy (H) to Mala Bavi at Mothukupally (V), Kotepally (M)",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/171"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/190042-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from Bhaskar Rao (H) to Eshwar Temple near Bhaskar Polish Machine at Gouthapur (V) of Tandur (M)",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2025-2026\/187"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2024-2025\/154611-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from Ponamoni Pochaiah House to Sangamla Anjaneyulu House at Kummariguda Village of Shabad Mandal",
+                "agency": "RANGA REDDY(DISTRICT COLLECTOR RANGAREDDY_IDA)",
+                "amount_lakh": 4.01,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/154671-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from Idyamma Temple to Narmada House at Navalga Village of Basheerabad Mandal",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 1.99,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/154673-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from Talari Pedda Narsimulu House to Dulla Sayamma House at Neelapally Village of Basheerabad Mandal",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/154675-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from H.No.1-1-2\/7B to 1\/1\/6\/B Sujatha Nurse House in Ward No.24 in Tandur Municipality",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 4.78,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/155206-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from Uradi Anjilaiah House to Edula Balaiah House at Ibrahimpur Village of Pargi Mandal",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/159328-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from M. Malanna (H) to Abraham (H) at Nagwaram (V), Bantwaram (M)",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/108"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/149972-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from K.Narsimulu House to D.Ramulu House at Rompally Village of Bantwaram Mandal",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/159335-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from Darga to Sai Ram (H) at Mangraspally (V), Bantwaram (M)",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/159320-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from M. Maneppa (H) to B. Ananthi (H) at Rompally (V), Bantwaram (M)",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 1.24,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/103"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/159317-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from K.Narsimulu (H) to OHSR Tank at Rompally (V), Bantwaram (M)",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 2.48,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/102"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18188\/2025-2026\/159330-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road at Balaji Temple in Turmamidi (V), Bantwaram (M)",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18188\/2024-2025\/110"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Chevella_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "Bharat Rashtra Samiti",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Sudini Jaipal Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Konda Vishweshwar Reddy",
+                "party": "Bharat Rashtra Samiti"
+            },
+            {
+                "year": "2019",
+                "member": "G. Ranjith Reddy",
+                "party": "Bharat Rashtra Samiti"
+            },
+            {
+                "year": "2024",
+                "member": "Konda Vishweshwar Reddy",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Konda Vishweshwar Reddy",
+                "winner_party": "BJP",
+                "winner_votes": 809882,
+                "winner_pct": 48.34,
+                "runner_up": "G. Ranjith Reddy",
+                "runner_party": "INC",
+                "runner_votes": 636985,
+                "runner_pct": 38.02,
+                "margin_votes": 172897,
+                "margin_pct": 10.32,
+                "nota_votes": 6423,
+                "nota_pct": 0.38,
+                "turnout_pct": 56.4
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "G. Ranjith Reddy",
+                "winner_party": "TRS",
+                "winner_votes": 528148,
+                "winner_pct": 40.62,
+                "runner_up": "Konda Vishweshwar Reddy",
+                "runner_party": "INC",
+                "runner_votes": 513831,
+                "runner_pct": 39.5,
+                "margin_votes": 14317,
+                "margin_pct": 1.12,
+                "nota_votes": 9244,
+                "nota_pct": 0.71,
+                "turnout_pct": 53.25
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Konda Vishweshwar Reddy",
+                "winner_party": "TRS",
+                "winner_votes": 435077,
+                "winner_pct": 33.06,
+                "runner_up": "Patlolla Kartik Reddy",
+                "runner_party": "INC",
+                "runner_votes": 362054,
+                "runner_pct": 27.51,
+                "margin_votes": 73023,
+                "margin_pct": 5.55,
+                "nota_votes": 10018,
+                "nota_pct": 0.76,
+                "turnout_pct": 60.51
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Jaipal Reddy",
+                "winner_party": "INC",
+                "winner_votes": 420807,
+                "winner_pct": 38.78,
+                "runner_up": "A. P. Jithender Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 402275,
+                "runner_pct": 37.08,
+                "margin_votes": 18532,
+                "margin_pct": 1.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.52
+            }
+        }
+    }
+}

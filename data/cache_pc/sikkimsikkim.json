@@ -1,0 +1,639 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 84
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 48,
+        "starred_count": 4,
+        "unstarred_count": 44,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Reservation for Limboo and Tamang Scheduled Tribes",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Implementation Of Futures Kills Prime Programme",
+                "type": "Starred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS342_oUpWVT.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "National Programme for Organic Production",
+                "type": "Starred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS322_mEe9P2.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Implementation of Old Pension Scheme",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3637_8RdLnL.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Aftercare Support for Children",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3409_DgjY5y.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Employment in Textile and Apparel Sector",
+                "type": "Starred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS140_YJzRZA.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Child Care Centers in North East Region",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1147_3U0iCX.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Operational Status of Pakyong Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU898_8Bojjz.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Settlement of Insurance Claims under PMFBY",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU444_nR8iSD.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Economic impact of the Surge in Tourism in Himalayan Region",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU197_bjwvLL.pdf?source=lsapps"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "Earthquake Vulnerability and Steps taken to Mitigate the Risk",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5499_fYsQfj.pdf?source=pqals"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Overseas Employment for Youth",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5030_pe2q7W.pdf?source=pqals"
+            },
+            {
+                "date": "19.03.2026",
+                "title": "New National Highway Connecting Sikkim to Siliguri",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4594_IRal7I.pdf?source=pqals"
+            },
+            {
+                "date": "16.03.2026",
+                "title": "NSS impact on Youth Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs And Sports",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3688_I8JQeh.pdf?source=pqals"
+            },
+            {
+                "date": "13.03.2026",
+                "title": "Fertiliser Subsidy for Organic Farmers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3662_JJka30.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "29,359,0,2,7",
+        "allocated_cr": 15.21,
+        "expenditure_cr": 13.71,
+        "works_recommended": 131,
+        "works_sanctioned": 106,
+        "works_completed": 38,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/136719-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of dry wall and boundary wall for protection of agriculture crops from wild animals within Tomki estate at Middle Luing under Luing Parbing GPU",
+                "agency": "Gangtok(DISTRICT COLLECTOR EAST DISTRICT_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/58"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/137238-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of drainage system from Pakyong road to Lower Senti at Chubba khola under Senti",
+                "agency": "Pakyong(DISTRICT COLLECTOR PAKYONG_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/60"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/137237-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of drainage system at Ambakey jhora under Chamlathang GPU",
+                "agency": "Pakyong(DISTRICT COLLECTOR PAKYONG_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP013\/2024-2025\/137612-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "restoration of protective work at  Rumtek Arigaon under Kagyud ward",
+                "agency": "Gangtok(DISTRICT COLLECTOR EAST DISTRICT_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/64"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/143926-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of protective wall at Sharchock under Lachung Dzomsa",
+                "agency": "Mangan(DISTRICT COLLECTOR MANGAN_IDA)",
+                "amount_lakh": 34.51,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/69"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/137611-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Anti erosion work at Kayathang rumtek under Kayathang Rumtek",
+                "agency": "Gangtok(DISTRICT COLLECTOR EAST DISTRICT_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/141729-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Boundary and protection railing at Sichey near SBS traffic point",
+                "agency": "Gangtok(DISTRICT COLLECTOR EAST DISTRICT_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/68"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/141726-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Protective wall near PMGSY road at Upper Luing",
+                "agency": "Gangtok(DISTRICT COLLECTOR EAST DISTRICT_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/65"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/151026-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of protective wall near Ani Gumpa Takshe",
+                "agency": "Gangtok(DISTRICT COLLECTOR EAST DISTRICT_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/79"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP013\/2024-2025\/137609-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Upgradation and repiar & restoration of Nawadaya SHG's envelope manufacturing plant",
+                "agency": "Gangtok(DISTRICT COLLECTOR EAST DISTRICT_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/146441-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of protective wall for village footpath near the house of Mr.P.T Bhutia at Middle Luing",
+                "agency": "Gangtok(DISTRICT COLLECTOR EAST DISTRICT_IDA)",
+                "amount_lakh": 32,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/73"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/137610-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of RCC footpath at Christain burial ground,Chandmari",
+                "agency": "Gangtok(DISTRICT COLLECTOR EAST DISTRICT_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/151021-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Supply and installation of  PC system, printers ,copiers, needed electronic devices, books and furniture for various schools in Gyalshing district",
+                "agency": "Gyalshing(DISTRICT COLLECTOR GYALSHING_IDA)",
+                "amount_lakh": 30,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/74"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/151022-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Supply and installation of PC system, printers, copiers, needed electronic devices, books and furniture for various schools in Gyalshing district",
+                "agency": "Gyalshing(DISTRICT COLLECTOR GYALSHING_IDA)",
+                "amount_lakh": 30,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/151023-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Supply and installation of PC system,printers,copiers,projectors,needed electronic devices,books and furniture for various schools in Gyalshing district",
+                "agency": "Gyalshing(DISTRICT COLLECTOR GYALSHING_IDA)",
+                "amount_lakh": 30,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/76"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/151024-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Supply and installation of PC system,printers,copiers,projectors,needed electronic devices books and furniture for varios schools in Gyalshung district",
+                "agency": "Gyalshing(DISTRICT COLLECTOR GYALSHING_IDA)",
+                "amount_lakh": 30,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/77"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/151025-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Supply and installation of interactive digital board through NDA,Gangtok",
+                "agency": "Gangtok(DISTRICT COLLECTOR EAST DISTRICT_IDA)",
+                "amount_lakh": 50,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/78"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/141727-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Protective wall at Navey-Shotak",
+                "agency": "Mangan(DISTRICT COLLECTOR MANGAN_IDA)",
+                "amount_lakh": 29.32,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/66"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2025-2026\/175645-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Supply and installation of needed furnitures at newly shifted RTO office at Jalipool",
+                "agency": "Gangtok(DISTRICT COLLECTOR EAST DISTRICT_IDA)",
+                "amount_lakh": 27.45,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/80"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP013\/2024-2025\/145805-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction and renovation of approach road at Sharchock below Lachung Monastery",
+                "agency": "Mangan(DISTRICT COLLECTOR MANGAN_IDA)",
+                "amount_lakh": 29.96,
+                "date": "",
+                "letter_no": "LN\/MP013\/2024-2025\/72"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Sikkim_Lok_Sabha_constituency",
+        "swing_count": 4,
+        "dominant_party": "SDF",
+        "timeline": [
+            {
+                "year": "1980",
+                "member": "Pahal Man Subba",
+                "party": "SJP"
+            },
+            {
+                "year": "1984",
+                "member": "Nar Bahadur Bhandari",
+                "party": "IND"
+            },
+            {
+                "year": "1989",
+                "member": "Nandu Thapa",
+                "party": "SSP"
+            },
+            {
+                "year": "1991",
+                "member": "Dil Kumari Bhandari",
+                "party": "SSP"
+            },
+            {
+                "year": "1996",
+                "member": "Bhim Prasad Dahal",
+                "party": "SDF"
+            },
+            {
+                "year": "1998",
+                "member": "Bhim Pd. Dahal",
+                "party": "SDF"
+            },
+            {
+                "year": "1999",
+                "member": "Bhim Pd. Dahal",
+                "party": "SDF"
+            },
+            {
+                "year": "2004",
+                "member": "Nakul Das Rai",
+                "party": "SDF"
+            },
+            {
+                "year": "2009",
+                "member": "Prem Das Rai",
+                "party": "SDF"
+            },
+            {
+                "year": "2014",
+                "member": "Prem Das Rai",
+                "party": "SDF"
+            },
+            {
+                "year": "2019",
+                "member": "Indra Hang Subba",
+                "party": "SKM"
+            },
+            {
+                "year": "2024",
+                "member": "Indra Hang Subba",
+                "party": "SKM"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Indra Hang Subba",
+                "winner_party": "SKM",
+                "winner_votes": 164396,
+                "winner_pct": 42.99,
+                "runner_up": "Bharat Basnett",
+                "runner_party": "CAP(S)",
+                "runner_votes": 83566,
+                "runner_pct": 21.85,
+                "margin_votes": 80830,
+                "margin_pct": 21.14,
+                "nota_votes": 2527,
+                "nota_pct": 0.66,
+                "turnout_pct": 82.93
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Indra Hang Subba",
+                "winner_party": "SKM",
+                "winner_votes": 166922,
+                "winner_pct": 47.46,
+                "runner_up": "Dek Bahadur Katwal",
+                "runner_party": "SDF",
+                "runner_votes": 154489,
+                "runner_pct": 43.92,
+                "margin_votes": 12433,
+                "margin_pct": 3.54,
+                "nota_votes": 2279,
+                "nota_pct": 0.65,
+                "turnout_pct": 81.41
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Prem Das Rai",
+                "winner_party": "SDF",
+                "winner_votes": 163698,
+                "winner_pct": 52.98,
+                "runner_up": "Tek Nath Dhakal",
+                "runner_party": "SKM",
+                "runner_votes": 121956,
+                "runner_pct": 39.47,
+                "margin_votes": 41742,
+                "margin_pct": 13.51,
+                "nota_votes": 4332,
+                "nota_pct": 1.4,
+                "turnout_pct": 83.37
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Prem Das Rai",
+                "winner_party": "SDF",
+                "winner_votes": 159351,
+                "winner_pct": 63.3,
+                "runner_up": "Kharananda Upreti",
+                "runner_party": "INC",
+                "runner_votes": 74483,
+                "runner_pct": 29.59,
+                "margin_votes": 84868,
+                "margin_pct": 33.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Nakul Das Rai",
+                "winner_party": "SDF",
+                "winner_votes": 153409,
+                "winner_pct": 69.84,
+                "runner_up": "Biraj Adhikari",
+                "runner_party": "INC",
+                "runner_votes": 60258,
+                "runner_pct": 27.43,
+                "margin_votes": 93151,
+                "margin_pct": 42.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.95
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Bhim Pd. Dahal",
+                "winner_party": "SDF",
+                "winner_votes": 107828,
+                "winner_pct": 52.56,
+                "runner_up": "Satish Chandra Rai",
+                "runner_party": "SSP",
+                "runner_votes": 86466,
+                "runner_pct": 42.15,
+                "margin_votes": 21362,
+                "margin_pct": 10.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.71
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Bhim Pd. Dahal",
+                "winner_party": "SDF",
+                "winner_votes": 102440,
+                "winner_pct": 65.72,
+                "runner_up": "Sanchaman Subba",
+                "runner_party": "INC",
+                "runner_votes": 51611,
+                "runner_pct": 33.11,
+                "margin_votes": 50829,
+                "margin_pct": 32.61,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.14
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Bhim Prasad Dahal",
+                "winner_party": "SDF",
+                "winner_votes": 124218,
+                "winner_pct": 72.15,
+                "runner_up": "Nar Bahadur Bhandari",
+                "runner_party": "SSP",
+                "runner_votes": 42175,
+                "runner_pct": 24.5,
+                "margin_votes": 82043,
+                "margin_pct": 47.65,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.43
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Dil Kumari Bhandari",
+                "winner_party": "SSP",
+                "winner_votes": 103970,
+                "winner_pct": 90.12,
+                "runner_up": "Phur Tshering Lepcha",
+                "runner_party": "IND",
+                "runner_votes": 3759,
+                "runner_pct": 3.26,
+                "margin_votes": 100211,
+                "margin_pct": 86.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.75
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Nandu Thapa",
+                "winner_party": "SSP",
+                "winner_votes": 91608,
+                "winner_pct": 68.52,
+                "runner_up": "Dil Kumari Bhandari",
+                "runner_party": "INC",
+                "runner_votes": 28822,
+                "runner_pct": 21.56,
+                "margin_votes": 62786,
+                "margin_pct": 46.96,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.01
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Nar Bahadur Bhandari",
+                "winner_party": "IND",
+                "winner_votes": 56614,
+                "winner_pct": 68.5,
+                "runner_up": "Pahalman Subba",
+                "runner_party": "INC",
+                "runner_votes": 21327,
+                "runner_pct": 25.81,
+                "margin_votes": 35287,
+                "margin_pct": 42.69,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.64
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Pahal Man Subba",
+                "winner_party": "SJP",
+                "winner_votes": 31750,
+                "winner_pct": 61.65,
+                "runner_up": "R. C. Paudyal",
+                "runner_party": "SC (R)",
+                "runner_votes": 11632,
+                "runner_pct": 22.59,
+                "margin_votes": 20118,
+                "margin_pct": 39.06,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 44.74
+            }
+        }
+    }
+}

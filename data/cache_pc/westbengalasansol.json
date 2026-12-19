@@ -1,0 +1,686 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 55
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 74
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 53
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 0
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 69
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 50
+            }
+        ],
+        "total_questions": 6,
+        "starred_count": 0,
+        "unstarred_count": 6,
+        "recent_questions": [
+            {
+                "date": "05.12.2025",
+                "title": "Non-Functional AIIMS",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU971_3L90MX.pdf?source=pqals"
+            },
+            {
+                "date": "04.12.2025",
+                "title": "Women-led MSMEs",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU755_oHVS7d.pdf?source=pqals"
+            },
+            {
+                "date": "04.12.2025",
+                "title": "Status of PMAY-U",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU806_pccytE.pdf?source=pqals"
+            },
+            {
+                "date": "03.12.2025",
+                "title": "Overcrowding in Kolkata Metro",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU649_fVnZbw.pdf?source=pqals"
+            },
+            {
+                "date": "02.12.2025",
+                "title": "Census Proforma",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU262_Ntnu5z.pdf?source=pqals"
+            },
+            {
+                "date": "01.12.2025",
+                "title": "ED Cases",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU75_MXDirm.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "34,542,0,2,7",
+        "allocated_cr": 15.74,
+        "expenditure_cr": 7.53,
+        "works_recommended": 46,
+        "works_sanctioned": 27,
+        "works_completed": 20,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/194318-10.6 Street lights",
+                "description": "Suppy and Installation of Solar Street Lights at different places under Raniganj, Jamuria, Barabani, Salanpur Blocks.",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 87.57,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/209095-10.2 Lighting of public spaces",
+                "description": "Supply and Installation of 12.5 Mtr. Electric High Mast Lights (03 Nos.)",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 14.45,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/209094-10.2 Lighting of public spaces",
+                "description": "Supply and Installation of 12.5 Mtr. Electric High Mast Lights (07 Nos.)",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 33.72,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/194319-10.2 Lighting of public spaces",
+                "description": "Supply and Installation of Solar High Mast Light",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 87.75,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/214128-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Upgradation Works of Roof Shed",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 11.99,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/214130-13.5 Development of playfields and sports grounds",
+                "description": "Upgradation Works for ADPC Sports cum Recreation Facility",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 14,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/189525-10.2 Lighting of public spaces",
+                "description": "Supply and Installation of  4 nos 12 mtr. Electric high mast light at different places within Jamuria P.S. under Paschim Bardhaman District (Each Light cost Rs. 4.82 Lac)",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 19.27,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/209080-10.2 Lighting of public spaces",
+                "description": "Supply and Installation of 12.5 Mtr. Electric High Mast Lights (05 Nos.)",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 24.09,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/214129-10.2 Lighting of public spaces",
+                "description": "Supply and Installation of 02 nos 12.5 Mtr High Mast Lights",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 9.63,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2024-2025\/152397-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of New CC Road starting from Ushagram Kumarpara to Old Church to New Church",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 15.73,
+                "date": "",
+                "letter_no": "LN\/MP827\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/209066-10.6 Street lights",
+                "description": "Supply and Installation of Electric Street Lights (70 Nos.)",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 53.88,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/189521-10.2 Lighting of public spaces",
+                "description": "Supply and Installation of  17 nos 12 mtr. Electric high mast light at different places within Pandaveswar P.S. under Paschim Bardhaman District (Each Light cost Rs. 4.82 Lac)",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 81.91,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/189522-10.2 Lighting of public spaces",
+                "description": "Supply and Installation of  5 nos 12 mtr. Electric high mast light at different places within Pandaveswar P.S. under Paschim Bardhaman District (Each Light cost Rs. 4.82 Lac)",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 24.09,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/209067-10.6 Street lights",
+                "description": "Supply and Installation of Electric Street Lights (80 Nos.)",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 61.54,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2024-2025\/152396-10.2 Lighting of public spaces",
+                "description": "Installation of 50 numbers of LED lights along with Poles at various places of ward no - 98",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 11.61,
+                "date": "",
+                "letter_no": "LN\/MP827\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/209081-10.2 Lighting of public spaces",
+                "description": "Supply and Installation of 9.0 Mtr. Electric High Mast Lights (05 Nos.)",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 10.99,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/189524-10.2 Lighting of public spaces",
+                "description": "Supply and Installation of  5 nos 12 mtr. Electric high mast light at different places within Asansol Municipal Corporation (AMC) under Paschim Bardhaman District (Each Light cost Rs. 4.82 Lac)",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 24.09,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2025-2026\/189523-10.2 Lighting of public spaces",
+                "description": "Supply and Installation of  10 nos 12 mtr. Electric high mast light at different places within Jamuria-I and Jamuria-II P.S. under Paschim Bardhaman District (Each Light cost Rs. 4.82 Lac)",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 48.18,
+                "date": "",
+                "letter_no": "LN\/MP827\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP827\/2024-2025\/152964-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of Cultural Shed",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 8.34,
+                "date": "",
+                "letter_no": "LN\/MP827\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP827\/2024-2025\/152967-12.5 Renovation of ponds and lakes",
+                "description": "Construction and Beautification of existing pond.",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 8.7,
+                "date": "",
+                "letter_no": "LN\/MP827\/2024-2025\/16"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Asansol_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "Communist Party of India (Marxist)",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Atulya Ghosh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Deben Sen",
+                "party": "Samyukta Socialist Party"
+            },
+            {
+                "year": "1971",
+                "member": "Robin Sen",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1977",
+                "member": "Robin Sen",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1980",
+                "member": "Ananda Gopal Mukherjee",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Ananda Gopal Mukherjee",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Haradhan Roy",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1991",
+                "member": "Haradhan Roy",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1996",
+                "member": "Haradhan Roy",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1998",
+                "member": "Bikash Chowdhury",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1999",
+                "member": "Bikash Chowdhury",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2004",
+                "member": "Bikash Chowdhury",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2005",
+                "member": "Bansa Gopal Chowdhury",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2009",
+                "member": "Bansa Gopal Chowdhury",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2014",
+                "member": "Babul Supriyo",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Babul Supriyo",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2022",
+                "member": "Shatrughan Sinha",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2024",
+                "member": "Shatrughan Sinha",
+                "party": "Trinamool Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Shatrughan Sinha",
+                "winner_party": "AITC",
+                "winner_votes": 605645,
+                "winner_pct": 46.53,
+                "runner_up": "S. S. Ahluwalia",
+                "runner_party": "BJP",
+                "runner_votes": 546081,
+                "runner_pct": 41.96,
+                "margin_votes": 59564,
+                "margin_pct": 4.78,
+                "nota_votes": 15510,
+                "nota_pct": 1.19,
+                "turnout_pct": 73.27
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Babul Supriyo Baral",
+                "winner_party": "BJP",
+                "winner_votes": 633378,
+                "winner_pct": 51.16,
+                "runner_up": "Moon Moon Sen",
+                "runner_party": "AITC",
+                "runner_votes": 435741,
+                "runner_pct": 35.19,
+                "margin_votes": 197637,
+                "margin_pct": 15.97,
+                "nota_votes": 14447,
+                "nota_pct": 1.17,
+                "turnout_pct": 76.62
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Babul Supriyo",
+                "winner_party": "BJP",
+                "winner_votes": 419983,
+                "winner_pct": 36.75,
+                "runner_up": "Dola Sen",
+                "runner_party": "AITC",
+                "runner_votes": 349503,
+                "runner_pct": 30.58,
+                "margin_votes": 70480,
+                "margin_pct": 6.17,
+                "nota_votes": 11479,
+                "nota_pct": 1,
+                "turnout_pct": 77.73
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Bansa Gopal Chowdhury",
+                "winner_party": "CPI(M)",
+                "winner_votes": 435161,
+                "winner_pct": 48.69,
+                "runner_up": "Moloy Ghatak",
+                "runner_party": "AITC",
+                "runner_votes": 362205,
+                "runner_pct": 40.53,
+                "margin_votes": 72956,
+                "margin_pct": 8.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.49
+            },
+            "2005": {
+                "year": 2005,
+                "winner": "Bansa Gopal Chowdhury",
+                "winner_party": "CPI(M)",
+                "winner_votes": 410740,
+                "winner_pct": 61.33,
+                "runner_up": "Moloy Ghatak",
+                "runner_party": "AITC",
+                "runner_votes": 180799,
+                "runner_pct": 27,
+                "margin_votes": 229941,
+                "margin_pct": 60,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47.69
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Bikash Chowdhury",
+                "winner_party": "CPI(M)",
+                "winner_votes": 369832,
+                "winner_pct": 51,
+                "runner_up": "Moloy Ghatak",
+                "runner_party": "AITC",
+                "runner_votes": 245514,
+                "runner_pct": 33.86,
+                "margin_votes": 124318,
+                "margin_pct": 17.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 725
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Bikash Chowdhury",
+                "winner_party": "CPI(M)",
+                "winner_votes": 377265,
+                "winner_pct": 46.27,
+                "runner_up": "Ajit Ghatak (Moloy Ghatak)",
+                "runner_party": "AITC",
+                "runner_votes": 339401,
+                "runner_pct": 41.63,
+                "margin_votes": 37864,
+                "margin_pct": 4.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.52
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Bikash Chowdhury",
+                "winner_party": "CPI(M)",
+                "winner_votes": 355382,
+                "winner_pct": 41.09,
+                "runner_up": "Ajit Kumar Ghatak",
+                "runner_party": "AITC",
+                "runner_votes": 329233,
+                "runner_pct": 38.07,
+                "margin_votes": 26149,
+                "margin_pct": 3.02,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.12
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Haradhan Roy",
+                "winner_party": "CPI(M)",
+                "winner_votes": 376806,
+                "winner_pct": 46.37,
+                "runner_up": "Sukumar Bandyopadhyay",
+                "runner_party": "INC",
+                "runner_votes": 329856,
+                "runner_pct": 40.6,
+                "margin_votes": 46950,
+                "margin_pct": 5.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.69
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Haradhan Roy",
+                "winner_party": "CPI(M)",
+                "winner_votes": 316504,
+                "winner_pct": 45.13,
+                "runner_up": "Deba Prasad Roy",
+                "runner_party": "INC",
+                "runner_votes": 221646,
+                "runner_pct": 31.61,
+                "margin_votes": 94858,
+                "margin_pct": 13.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.13
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Haradhan Roy",
+                "winner_party": "CPI(M)",
+                "winner_votes": 374281,
+                "winner_pct": 49.59,
+                "runner_up": "Pradip Bhattacharjee",
+                "runner_party": "INC",
+                "runner_votes": 332044,
+                "runner_pct": 43.99,
+                "margin_votes": 42237,
+                "margin_pct": 5.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.86
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Anada Gopal Mukherjee",
+                "winner_party": "INC",
+                "winner_votes": 334212,
+                "winner_pct": 55.18,
+                "runner_up": "Bamapada Mukherjee",
+                "runner_party": "CPI(M)",
+                "runner_votes": 247546,
+                "runner_pct": 40.87,
+                "margin_votes": 86666,
+                "margin_pct": 14.31,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.94
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Ananda Gopal Mukhopadhya",
+                "winner_party": "INC(I)",
+                "winner_votes": 175703,
+                "winner_pct": 42.91,
+                "runner_up": "Robin Sen",
+                "runner_party": "CPI(M)",
+                "runner_votes": 166051,
+                "runner_pct": 40.55,
+                "margin_votes": 9652,
+                "margin_pct": 2.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.52
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Robin Sen",
+                "winner_party": "CPI(M)",
+                "winner_votes": 163492,
+                "winner_pct": 59.07,
+                "runner_up": "Syed Mohammad Jalal",
+                "runner_party": "INC",
+                "runner_votes": 91265,
+                "runner_pct": 32.97,
+                "margin_votes": 72227,
+                "margin_pct": 26.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 44.38
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Robin Sen",
+                "winner_party": "CPI(M)",
+                "winner_votes": 132268,
+                "winner_pct": 49.38,
+                "runner_up": "Narayan Choudhury",
+                "runner_party": "INC",
+                "runner_votes": 98608,
+                "runner_pct": 36.81,
+                "margin_votes": 33660,
+                "margin_pct": 12.57,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.64
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "D. Sen",
+                "winner_party": "SSP",
+                "winner_votes": 99276,
+                "winner_pct": 40.56,
+                "runner_up": "J. N. Mukhopadhyay",
+                "runner_party": "INC",
+                "runner_votes": 92284,
+                "runner_pct": 37.71,
+                "margin_votes": 6992,
+                "margin_pct": 2.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.56
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Atulya Ghosh",
+                "winner_party": "INC",
+                "winner_votes": 70835,
+                "winner_pct": 38.84,
+                "runner_up": "Ket Narayan Misra",
+                "runner_party": "CPI",
+                "runner_votes": 61991,
+                "runner_pct": 33.99,
+                "margin_votes": 8844,
+                "margin_pct": 4.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.56
+            }
+        }
+    }
+}

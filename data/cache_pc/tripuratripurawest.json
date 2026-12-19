@@ -1,0 +1,728 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 39
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 80
+            }
+        ],
+        "total_questions": 131,
+        "starred_count": 9,
+        "unstarred_count": 122,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Status of NH Projects in Tripura",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Non-Power Applications Of Nuclear Technology In Tripura And The North-Eastern States",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4114_Ckt25g.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Status of PM-MKSSY",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3749_a60y5m.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Revival of Closed Fertilizer Units",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3410_9tPKnX.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Assistance and Incentives under PM SVANidhi Scheme",
+                "type": "Starred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS276_EDWC48.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expansion of Natural Gas Access",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3150_Lxawdf.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Mining Sector Reforms and Mineral Exploration",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2854_1M4TT5.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Rail Neer",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2937_qccLX7.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Loans Sanctioned under Pradhan Mantri Mudra Yojana",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2415_6LDSf5.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Samagra Shiksha Scheme in Tripura",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2505_NzHt0M.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Regularization in Fertilizer Distribution",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2110_cIpBmK.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Atal Beemit Vyakti Kalyan Yojana",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1337_3pDOsE.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Implementation of Integrated ISO Standards",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU986_wFaZzL.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Policy to Reduce Over-dependence on Coal",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU730_H8AHWs.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Scheme for Special Assistance to States for Capital Investment",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU11_UsDzGN.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "31,416,0,2,7",
+        "allocated_cr": 14.96,
+        "expenditure_cr": 7,
+        "works_recommended": 34,
+        "works_sanctioned": 24,
+        "works_completed": 7,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2025-2026\/180894-8.4 Purchase of hearse van (Four, Three and Two wheelers)",
+                "description": "Purchase of mortuary van for Blue Lotus Club, Dhaleswar Road No. 1-3, Agartala West, Tripura",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 7.98,
+                "date": "",
+                "letter_no": "LN\/MP18197\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2025-2026\/197844-1.5 Construction of community centers and community halls",
+                "description": "Construction of Market Shed at Murabari Bazar of Balurbandh VC, Hezamara RD Block, West Tripura District.",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 48.15,
+                "date": "",
+                "letter_no": "LN\/MP18197\/2025-2026\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2025-2026\/174766-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of open market shed at Jampuijala market Takarjala sub zone under west zone within ADC area.",
+                "agency": "Sepahijala(DISTRICT MAGISTRATE and COLLECTOR SIPAHIJALA_IDA)",
+                "amount_lakh": 48.61,
+                "date": "",
+                "letter_no": "LN\/MP18197\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2025-2026\/210299-8.4 Purchase of hearse van (Four, Three and Two wheelers)",
+                "description": "Additional amount for purchase of mortuary van for Blue Lotus Club. Dhaleshwar, Agartala",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 0.2,
+                "date": "",
+                "letter_no": "LN\/MP18197\/2025-2026\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2025-2026\/194520-9.3 Installing community drinking water plants",
+                "description": "Installation of water treatment plants in 19 high schools under Takarjala AC and Golaghati AC at the rate of Rs six lakhs each including maintenance for three years as per detail in letter No 4502 dated 5 April 2025 from",
+                "agency": "Sepahijala(DISTRICT MAGISTRATE and COLLECTOR SIPAHIJALA_IDA)",
+                "amount_lakh": 113.23,
+                "date": "",
+                "letter_no": "LN\/MP18197\/2025-2026\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2025-2026\/232636-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Providing of ten number of 75 inch interactive panels for classrooms in Kendriya Vidyalaya, ONGC Agartala at the rate of Rs.2.20 lakhs each.",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 19.87,
+                "date": "",
+                "letter_no": "LN\/MP18197\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2026-2027\/262127-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Providing of Electric Tri-scooter to Sh Sidhartha Choudhuri son of Sh Manik Lal Chouduri, East Dhaleswar, Road No.2, Banamalipur, Ward No. 25, Agartala, Tripura.",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 1.18,
+                "date": "",
+                "letter_no": "LN\/MP18197\/2025-2026\/24"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2026-2027\/177533-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Chandrapur near Tata Kalibari Road under Ward No. 10 East Zone, Agartala.",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 33.49,
+                "date": "31-Aug-2026",
+                "letter_no": "LN\/MP18197\/2024-2025\/4"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2025-2026\/180904-1.5 Construction of community centers and community halls",
+                "description": "Construction of community guest house at Sri Sri Santikali Sevashram, Chintaram Kobra Para, Champaknagar, Jhirania, Tripura West Pin 799045",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 66.83,
+                "date": "30-Dec-2025",
+                "letter_no": "LN\/MP18197\/2024-2025\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2025-2026\/221826-1.5 Construction of community centers and community halls",
+                "description": "Construction of RCC single storied framed structure building at Medical Service Centre Niramay under Ramkrishna Mission, Viveknagar, Dukli  Agartala, West Tripura",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 100,
+                "date": "06-Sep-2025",
+                "letter_no": "LN\/MP18197\/2025-2026\/14"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2025-2026\/225179-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at 79 Tilla, Kunjaban under Ward No.5, AMC, Agartala",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 49.47,
+                "date": "28-Jan-2026",
+                "letter_no": "LN\/MP18197\/2025-2026\/16"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2026-2027\/232615-1.5 Construction of community centers and community halls",
+                "description": "Construction of Mukth Manch near Sekerkote Market under Dukli RD Block, Kamla Sagar, West Tripura, Tripura 799102.",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 29.67,
+                "date": "15-Jul-2026",
+                "letter_no": "LN\/MP18197\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2025-2026\/244067-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community shed at near Thanda Kalibari under Durgapur GP, Jirania RD Block, West Tripura",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 35,
+                "date": "05-Feb-2026",
+                "letter_no": "LN\/MP18197\/2025-2026\/21"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2026-2027\/247599-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of boundary wall including entrance gate around the Gaja para School under Twisa Mungkwrwi VC Hezamara RD Block within ADC Area, West Tripura.",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 36.48,
+                "date": "15-Jul-2026",
+                "letter_no": "LN\/MP18197\/2025-2026\/22"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2026-2027\/262123-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Providing of school furniture, playground sports equipment and furniture for Teachers Training Centre in the Tripureshwari Shishu Mandir, Ramnagar, Agartala, Tripura.",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 10,
+                "date": "08-Oct-2026",
+                "letter_no": "LN\/MP18197\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2024-2025\/164140-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of RCC road beside Pragati School, Ward No.18, AMC, West Tripura",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 46.02,
+                "date": "21-Mar-2025",
+                "letter_no": "LN\/MP18197\/2024-2025\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2026-2027\/279415-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "1. Construction of CC and  RCC road with cover slab St from A.A Main Road H.o Bhajan chakraborty near Chandrapur Tata Bridge under Ward   No. 25, AMC.   2, Construction of pucca drain with RCC slab, brick soling and CC r",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 10.89,
+                "date": "09-Dec-2026",
+                "letter_no": "LN\/MP18197\/2026-2027\/26"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2026-2027\/295124-11.2 Construction of foot over bridge (FOB)",
+                "description": "sanction of additional fund  in connection with construction of RCC foot bridge from Baldakhal to Kashipur over the river Howrah under 5 Khayerpur AC.",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 26.07,
+                "date": "14-Sep-2026",
+                "letter_no": "LN\/MP18197\/2026-2027\/32"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2026-2027\/221829-13.8 Installation of multi-gym equipment",
+                "description": "Installation of three open gymnasium in Mohanpur Assembly Constituency.",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 37.5,
+                "date": "14-Jul-2026",
+                "letter_no": "LN\/MP18197\/2025-2026\/15"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18197\/2026-2027\/273223-13.5 Development of playfields and sports grounds",
+                "description": "Providing of budget for meeting expenses of Sansad Khel Mahotsav held on 25.12.2025 in Badharghat, West District Tripura.",
+                "agency": "West Tripura(DISTRICT MAGISTRATE WEST TRIPURA_IDA)",
+                "amount_lakh": 7.33,
+                "date": "07-Jul-2026",
+                "letter_no": "LN\/MP18197\/2025-2026\/25"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Tripura_West_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "Communist Party of India (Marxist)",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Birendra Chandra Dutta",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1967",
+                "member": "J. K. Chaudhury",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Birendra Chandra Dutta",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1977",
+                "member": "Sachindra Lal Singh",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Ajoy Biswas",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1984",
+                "member": "Ajoy Biswas",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1989",
+                "member": "Santosh Mohan Dev",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Santosh Mohan Dev",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Badal Choudhury",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1998",
+                "member": "Samar Chowdhury",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1999",
+                "member": "Samar Chowdhury",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2002",
+                "member": "Khagen Das",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2004",
+                "member": "Khagen Das",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2009",
+                "member": "Khagen Das",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2014",
+                "member": "Sankar Prasad Datta",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2019",
+                "member": "Pratima Bhoumik",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Biplab Kumar Deb",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Biplab Kumar Deb",
+                "winner_party": "BJP",
+                "winner_votes": 881341,
+                "winner_pct": 73.74,
+                "runner_up": "Asish Kumar Saha",
+                "runner_party": "INC",
+                "runner_votes": 269763,
+                "runner_pct": 22.57,
+                "margin_votes": 611578,
+                "margin_pct": 51.17,
+                "nota_votes": 14612,
+                "nota_pct": 1.21,
+                "turnout_pct": 82.66
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Pratima Bhoumik",
+                "winner_party": "BJP",
+                "winner_votes": 573532,
+                "winner_pct": 51.77,
+                "runner_up": "Subal Bhowmik",
+                "runner_party": "INC",
+                "runner_votes": 267843,
+                "runner_pct": 24.18,
+                "margin_votes": 305689,
+                "margin_pct": 27.59,
+                "nota_votes": 11960,
+                "nota_pct": 1.08,
+                "turnout_pct": 81.88
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Sankar Prasad Datta",
+                "winner_party": "CPI(M)",
+                "winner_votes": 671665,
+                "winner_pct": 62.61,
+                "runner_up": "Arunoday Saha",
+                "runner_party": "INC",
+                "runner_votes": 168179,
+                "runner_pct": 15.68,
+                "margin_votes": 503486,
+                "margin_pct": 46.93,
+                "nota_votes": 12699,
+                "nota_pct": 1.18,
+                "turnout_pct": 86.17
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Khagen Das",
+                "winner_party": "CPI(M)",
+                "winner_votes": 563799,
+                "winner_pct": 60.14,
+                "runner_up": "Sudip Roy Barman",
+                "runner_party": "INC",
+                "runner_votes": 315250,
+                "runner_pct": 33.63,
+                "margin_votes": 248549,
+                "margin_pct": 26.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 85.71
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Khagen Das",
+                "winner_party": "CPI(M)",
+                "winner_votes": 496843,
+                "winner_pct": 70.86,
+                "runner_up": "Nirmala Dasgupta",
+                "runner_party": "INC",
+                "runner_votes": 112207,
+                "runner_pct": 16,
+                "margin_votes": 384636,
+                "margin_pct": 54.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 701
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Samar Chowdhury",
+                "winner_party": "CPI(M)",
+                "winner_votes": 372553,
+                "winner_pct": 57.46,
+                "runner_up": "Sudhir Ranjan Majumdar",
+                "runner_party": "AITC",
+                "runner_votes": 174154,
+                "runner_pct": 26.86,
+                "margin_votes": 198399,
+                "margin_pct": 30.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.05
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Samar Chowdhury",
+                "winner_party": "CPI(M)",
+                "winner_votes": 347970,
+                "winner_pct": 47.48,
+                "runner_up": "Radhika Ranjan Gupta",
+                "runner_party": "INC",
+                "runner_votes": 329094,
+                "runner_pct": 44.91,
+                "margin_votes": 18876,
+                "margin_pct": 2.57,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 82.4
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Badal Choudhury",
+                "winner_party": "CPI(M)",
+                "winner_votes": 346457,
+                "winner_pct": 50.7,
+                "runner_up": "Ashok Kumar Bhattacharyya",
+                "runner_party": "INC",
+                "runner_votes": 265646,
+                "runner_pct": 38.88,
+                "margin_votes": 80811,
+                "margin_pct": 11.82,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.41
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Santosh Mohan Dev",
+                "winner_party": "INC",
+                "winner_votes": 464743,
+                "winner_pct": 83.47,
+                "runner_up": "Manik Sarkar",
+                "runner_party": "CPI(M)",
+                "runner_votes": 35759,
+                "runner_pct": 6.42,
+                "margin_votes": 428984,
+                "margin_pct": 77.05,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.05
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Santosh Mohan Dev",
+                "winner_party": "INC",
+                "winner_votes": 410904,
+                "winner_pct": 60.95,
+                "runner_up": "Manik Sarkar",
+                "runner_party": "CPI(M)",
+                "runner_votes": 244749,
+                "runner_pct": 36.31,
+                "margin_votes": 166155,
+                "margin_pct": 24.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 85.75
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Ajoy Biswas",
+                "winner_party": "CPI(M)",
+                "winner_votes": 232339,
+                "winner_pct": 48.68,
+                "runner_up": "Sudhir Ranjan Majumdar",
+                "runner_party": "INC",
+                "runner_votes": 228819,
+                "runner_pct": 47.94,
+                "margin_votes": 3520,
+                "margin_pct": 0.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 78.23
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Ajoy Biswas",
+                "winner_party": "CPI(M)",
+                "winner_votes": 198335,
+                "winner_pct": 46.83,
+                "runner_up": "Ashok Kr. Bhattacharya",
+                "runner_party": "INC(I)",
+                "runner_votes": 142990,
+                "runner_pct": 33.76,
+                "margin_votes": 55345,
+                "margin_pct": 13.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.55
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Sachindra Lal Singh",
+                "winner_party": "JP",
+                "winner_votes": 104858,
+                "winner_pct": 34.14,
+                "runner_up": "Mohan Dasgupta Tarit",
+                "runner_party": "INC",
+                "runner_votes": 99811,
+                "runner_pct": 32.5,
+                "margin_votes": 5047,
+                "margin_pct": 1.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.27
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Biren Dutta",
+                "winner_party": "CPI(M)",
+                "winner_votes": 88264,
+                "winner_pct": 45.18,
+                "runner_up": "Anil Kumar Sen",
+                "runner_party": "INC",
+                "runner_votes": 80026,
+                "runner_pct": 40.96,
+                "margin_votes": 8238,
+                "margin_pct": 4.22,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.94
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "J. K. Choudhury",
+                "winner_party": "INC",
+                "winner_votes": 125965,
+                "winner_pct": 57.75,
+                "runner_up": "Biren Dutta",
+                "runner_party": "CPI(M)",
+                "runner_votes": 92143,
+                "runner_pct": 42.25,
+                "margin_votes": 33822,
+                "margin_pct": 15.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.52
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Biren Dutta",
+                "winner_party": "CPI",
+                "winner_votes": 86084,
+                "winner_pct": 52.12,
+                "runner_up": "Sukhamoy Sen Gupta",
+                "runner_party": "INC",
+                "runner_votes": 69095,
+                "runner_pct": 41.83,
+                "margin_votes": 16989,
+                "margin_pct": 10.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.09
+            }
+        }
+    }
+}

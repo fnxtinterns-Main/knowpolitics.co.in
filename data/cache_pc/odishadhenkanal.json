@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 77
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 71
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 76
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 58
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 41,
+        "starred_count": 3,
+        "unstarred_count": 38,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Functional EMRSs",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Stoppage For Humsafar Express In Dhenkanal",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4057_Yl55u1.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Financial Assistance under NMEO-OP",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3875_JFVh1A.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Compensation for Damage due to Wild Animal attacks",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3600_8H81ZM.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Set up of Medical Colleges in Odisha",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3313_jD34FI.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Construction Work of NTPC Power Generation Plant in Odisha",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3172_CFynh4.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Talcher-Bimlagarh Rail Project",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2890_zrzq3I.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Cooperative Spinning Mill",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2744_bCUuMA.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Birth Centenary of Martyr Baji Rout",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2357_RvhbZg.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Hidising Irrigation Project",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6329_tR9dRz.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Railway Project between Talcher-Gopalpur",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6098_tdey8B.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Enhancement of Pension under EPS-95",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5914_j8PwNG.pdf?source=pqals"
+            },
+            {
+                "date": "13.02.2026",
+                "title": "National Waterway-5",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2497_PM8qxN.pdf?source=pqals"
+            },
+            {
+                "date": "19.12.2025",
+                "title": "Development Work on National Waterway-5",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "18.12.2025",
+                "title": "Ownership of NTPC of NH-53",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU3114_FvTEeZ.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "25,318,0,2,7",
+        "allocated_cr": 15.72,
+        "expenditure_cr": 1.29,
+        "works_recommended": 118,
+        "works_sanctioned": 42,
+        "works_completed": 3,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2025-2026\/243336-1.5 Construction of community centers and community halls",
+                "description": "Construction of community mandap at Saradhapur",
+                "agency": "Anugola(DISTRICT COLLECTORANGUL_IDA)",
+                "amount_lakh": 4.08,
+                "date": "",
+                "letter_no": "LN\/MP18141\/2025-2026\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18141\/2026-2027\/281090-12.5 Renovation of ponds and lakes",
+                "description": "Renovation of Panchakhanda Bandha at Nuamauja Village",
+                "agency": "Anugola(DISTRICT COLLECTORANGUL_IDA)",
+                "amount_lakh": 4.82,
+                "date": "",
+                "letter_no": "LN\/MP18141\/2026-2027\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2025-2026\/239829-4.4 Construction of shelters for animals",
+                "description": "Construction of Shelter for Cow at Shree Gopala Gosala Rantalei",
+                "agency": "Anugola(DISTRICT COLLECTORANGUL_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18141\/2025-2026\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2025-2026\/239833-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community centere at OSAP,1st Battalion,Dhenkanal",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 10,
+                "date": "26-Mar-2026",
+                "letter_no": "LN\/MP18141\/2025-2026\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2026-2027\/242330-1.5 Construction of community centers and community halls",
+                "description": "Construction of Rest room near Kamakshyanagar court and Tehsil",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 10,
+                "date": "19-Sep-2026",
+                "letter_no": "LN\/MP18141\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2026-2027\/250785-1.5 Construction of community centers and community halls",
+                "description": "Jatribrishramagara at Kangeilo ,Jaganathpur",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 7,
+                "date": "19-Sep-2026",
+                "letter_no": "LN\/MP18141\/2025-2026\/10"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2026-2027\/268501-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sambadika bhabana at Baghadharia",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 5,
+                "date": "10-Sep-2026",
+                "letter_no": "LN\/MP18141\/2025-2026\/15"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2026-2027\/268502-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community center at Alusingh NAC ward.15 work Excutive agency Hindol Block",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 5,
+                "date": "17-Nov-2026",
+                "letter_no": "LN\/MP18141\/2025-2026\/15"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2026-2027\/277286-1.5 Construction of community centers and community halls",
+                "description": "Construction of community center at Bali Sahi Bidharpur",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 5,
+                "date": "10-Sep-2026",
+                "letter_no": "LN\/MP18141\/2026-2027\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2026-2027\/277289-1.5 Construction of community centers and community halls",
+                "description": "Construction of cricket community center at Oranda",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 5,
+                "date": "10-Sep-2026",
+                "letter_no": "LN\/MP18141\/2026-2027\/19"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2026-2027\/277292-1.5 Construction of community centers and community halls",
+                "description": "Construction of community center at Belamaliaa Dasamanapatana",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 5,
+                "date": "10-Sep-2026",
+                "letter_no": "LN\/MP18141\/2026-2027\/19"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2026-2027\/277294-1.5 Construction of community centers and community halls",
+                "description": "Construction of community center at Tumuda Sahi Mangalpur",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 6,
+                "date": "16-Oct-2026",
+                "letter_no": "LN\/MP18141\/2026-2027\/20"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2026-2027\/277350-1.5 Construction of community centers and community halls",
+                "description": "Pangatira Community center for chasa Samaj at Pangatira",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 10,
+                "date": "09-Dec-2026",
+                "letter_no": "LN\/MP18141\/2026-2027\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2025-2026\/242339-1.5 Construction of community centers and community halls",
+                "description": "Construction of Mandap at Kanheipal khairasahi near Tarini Mandir",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 8.6,
+                "date": "10-Mar-2026",
+                "letter_no": "LN\/MP18141\/2025-2026\/3"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2026-2027\/242340-1.5 Construction of community centers and community halls",
+                "description": "Construction of community center at bamuan near Sitaram Mahaveer Matha",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 8.6,
+                "date": "03-Aug-2026",
+                "letter_no": "LN\/MP18141\/2025-2026\/3"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2026-2027\/310612-1.5 Construction of community centers and community halls",
+                "description": "Construction of krusak bhaban at Mahulapada near sustha samaj medicinal plant garden",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 7.7,
+                "date": "16-Oct-2026",
+                "letter_no": "LN\/MP18141\/2026-2027\/32"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2026-2027\/242332-1.8 Construction of public libraries and reading rooms",
+                "description": "Construction of Community Library at Saranga Near sishumandir",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 10,
+                "date": "28-Jul-2026",
+                "letter_no": "LN\/MP18141\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18141\/2025-2026\/250782-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Renovation of Kothaghara Asurabandha",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 7,
+                "date": "10-Mar-2026",
+                "letter_no": "LN\/MP18141\/2025-2026\/10"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18141\/2025-2026\/239835-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of boundary wall and Renovation of Smasan at Kukudibhag",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 5,
+                "date": "26-Mar-2026",
+                "letter_no": "LN\/MP18141\/2025-2026\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18141\/2026-2027\/239836-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Repair and Renovation of Smasan at Similia ward No.19",
+                "agency": "DHENKANAL(DISTRICT COLLECTOR DHENKANAL_IDA)",
+                "amount_lakh": 6,
+                "date": "11-Jun-2026",
+                "letter_no": "LN\/MP18141\/2025-2026\/1"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Dhenkanal_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Baishnab Charan Patnaik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Kamakhya Prasad Singh Deo",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1971",
+                "member": "Devendra Satpathy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Devendra Satpathy",
+                "party": "Bharatiya Lok Dal"
+            },
+            {
+                "year": "1980",
+                "member": "Kamakhya Prasad Singh Deo",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Kamakhya Prasad Singh Deo",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Bhajaman Behara",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Kamakhya Prasad Singh Deo",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Kamakhya Prasad Singh Deo",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Tathagata Satpathy",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "1999",
+                "member": "Kamakhya Prasad Singh Deo",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Tathagata Satpathy",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2009",
+                "member": "Tathagata Satpathy",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2014",
+                "member": "Tathagata Satpathy",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2019",
+                "member": "Mahesh Sahoo",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2024",
+                "member": "Rudra Narayan Pany",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Rudra Narayan Pany",
+                "winner_party": "BJP",
+                "winner_votes": 598721,
+                "winner_pct": 50.24,
+                "runner_up": "Avinash Samal",
+                "runner_party": "BJD",
+                "runner_votes": 522154,
+                "runner_pct": 43.82,
+                "margin_votes": 76567,
+                "margin_pct": 6.42,
+                "nota_votes": 13777,
+                "nota_pct": 1.16,
+                "turnout_pct": 78.01
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Mahesh Sahoo",
+                "winner_party": "BJD",
+                "winner_votes": 522884,
+                "winner_pct": 46.21,
+                "runner_up": "Rudra Narayan Pany",
+                "runner_party": "BJP",
+                "runner_votes": 487472,
+                "runner_pct": 43.08,
+                "margin_votes": 35412,
+                "margin_pct": 3.13,
+                "nota_votes": 11254,
+                "nota_pct": 0.99,
+                "turnout_pct": 75.33
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Tathagata Satpathy",
+                "winner_party": "BJD",
+                "winner_votes": 453277,
+                "winner_pct": 43.5,
+                "runner_up": "Rudra Narayan Pany",
+                "runner_party": "BJP",
+                "runner_votes": 315937,
+                "runner_pct": 30.32,
+                "margin_votes": 137340,
+                "margin_pct": 13.18,
+                "nota_votes": 13205,
+                "nota_pct": 1.27,
+                "turnout_pct": 76.43
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Tathagata Satpathy",
+                "winner_party": "BJD",
+                "winner_votes": 398568,
+                "winner_pct": 31.05,
+                "runner_up": "Chandra Sekhar Tripathi",
+                "runner_party": "INC",
+                "runner_votes": 211981,
+                "runner_pct": 16.51,
+                "margin_votes": 186587,
+                "margin_pct": 21.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.74
+            }
+        }
+    }
+}

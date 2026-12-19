@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 73
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 71
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 76
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 49,
+        "starred_count": 3,
+        "unstarred_count": 46,
+        "recent_questions": [
+            {
+                "date": "27.07.2026",
+                "title": "Status of Employment among Youth",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1328_jfXwD1.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Strengthening of Government Hospitals in Punjab",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1129_HiU7TZ.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Delays in the Implementation of MPLADS Works",
+                "type": "Starred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS44_hNPX9H.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Functioning of Panchayati Raj Institutions",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU445_I14zU7.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Special Financial Assistance Package to Punjab",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU178_u8kX2e.pdf?source=lsapps"
+            },
+            {
+                "date": "13.02.2026",
+                "title": "Posting Policy in Autonomous Bodies",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2525_2XfJK4.pdf?source=pqals"
+            },
+            {
+                "date": "10.02.2026",
+                "title": "Crop Diversification",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1816_JokOOA.pdf?source=pqals"
+            },
+            {
+                "date": "19.12.2025",
+                "title": "Nutritional Intake in Women",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "18.12.2025",
+                "title": "Routes under UDAN Scheme",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU3211_QfOwtC.pdf?source=pqals"
+            },
+            {
+                "date": "17.12.2025",
+                "title": "Weather Forecasting Technology and Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2911_aT5ESb.pdf?source=pqals"
+            },
+            {
+                "date": "17.12.2025",
+                "title": "Bio-safety Laboratories",
+                "type": "Unstarred",
+                "ministry": "Science And Technology",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2881_vWBnM3.pdf?source=pqals"
+            },
+            {
+                "date": "11.08.2025",
+                "title": "Old Pension Scheme for PSUs and PSBs",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AU3657_wK9vEW.pdf?source=pqals"
+            },
+            {
+                "date": "08.08.2025",
+                "title": "Retention of Bonded Specialist Doctors",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AU3431_nnBV4I.pdf?source=pqals"
+            },
+            {
+                "date": "06.08.2025",
+                "title": "Tools to Track Government Service Timelines",
+                "type": "Starred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AS260_SgTeYX.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2025",
+                "title": "Premium paid to Insurance Companies",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/184\/AU5027_GOHtsZ.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "1,328,0,2,7",
+        "allocated_cr": 15.09,
+        "expenditure_cr": 6.82,
+        "works_recommended": 519,
+        "works_sanctioned": 359,
+        "works_completed": 83,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2024-2025\/141824-6.3 Construction of toilet blocks",
+                "description": "Construction of one toilet in Govt Middle School Fatehpur",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 0.8,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2024-2025\/141777-6.3 Construction of toilet blocks",
+                "description": "Construction of two female toilets in Freedom Fighter Ujagar Singh Govt High Smart School Nardu",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2024-2025\/141790-6.3 Construction of toilet blocks",
+                "description": "Construction of two toilets in Govt Senior Secondary School Bhedwal",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2024-2025\/141789-6.3 Construction of toilet blocks",
+                "description": "Construction of two toilets in Govt High School Lalochi",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2024-2025\/176988-6.3 Construction of toilet blocks",
+                "description": "Construction of toilet block for girls in Govt. High School Behra, Derabassi",
+                "agency": "S.A.S Nagar(DEPUTY COMMISSIONER SAHIBZADA AJIT SINGH NAGAR MOHALI_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2025-2026\/176998-6.3 Construction of toilet blocks",
+                "description": "Construction of two toilet blocks in Govt. Sen. Sec. School Laut Patiala",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 1.75,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2025-2026\/176957-6.3 Construction of toilet blocks",
+                "description": "Construction of two bathrooms, one for boys and the other for girls in Govt. Middle School, Village Baras, Tehsil Patran,",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 1.75,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18158\/2025-2026\/192642-6.3 Construction of toilet blocks",
+                "description": "Repair and renovation of bathrooms in Govt.Sen Sec. School Bazidpur.",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 1.75,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2025-2026\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18158\/2025-2026\/192615-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Repair and Renovation of boundary wall of Govt. Sen Sec. Smart School Bazidpur",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2025-2026\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2025-2026\/191241-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of Mid Day Meal Shed in Govt. High School Nardu, block Patiala.",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2025-2026\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2025-2026\/191127-6.3 Construction of toilet blocks",
+                "description": "Construction of Two Toilet Blocks for the students of Govt. High School Village Thuhi, Nabha, Patiala",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 1.75,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2025-2026\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2025-2026\/191116-6.15 Setting up of kitchen and pantries",
+                "description": "Construction of Mid Day Meal Shed at Govt Sen Sec School Uksi Sainiyan Block Rajpura,Patiala",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2025-2026\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2025-2026\/194530-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Covering of dried open drain in new officer colony patiala",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 2.55,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2025-2026\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2025-2026\/196947-13.6 Development of public parks",
+                "description": "Upgradation of zig-zag of tracks of environment park passy road patiala and upgradation of indoor gym in the park",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 2.93,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2025-2026\/64"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2025-2026\/194595-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of boundary wall of dhobi ghat, nabha gate patiala ward no 46",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 3.95,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2025-2026\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2025-2026\/186022-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road, link road in village Shamaspur, Tehsil Samrala, District Ludhiana",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2025-2026\/192885-6.2 Construction of rooms and halls in school and colleges",
+                "description": "New Flooring of 6-7 rooms in Govt. Sen Sec. Smart School in village dialpura, derabassi, SAS Nagar.",
+                "agency": "S.A.S Nagar(DEPUTY COMMISSIONER SAHIBZADA AJIT SINGH NAGAR MOHALI_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2025-2026\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2025-2026\/207980-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of Shed in SC Dharamshala in Sundar Basti Patran Ward No 15",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 1.93,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2025-2026\/132"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2025-2026\/194736-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "interlock tiles from canal to house of Bhupinder Singh son of Kashmir Singh length 150 feet and width 10 feet and secondly from canal to house of dera gurnam singh son of santokh singh  length 120 feet and width 10 feet.",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 1.93,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2025-2026\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18158\/2025-2026\/222964-6.3 Construction of toilet blocks",
+                "description": "Construction of Two toilet blocks in Govt Sen Sec Smart School Devigarh Patiala",
+                "agency": "PATIALA(DEPUTY COMMISSIONER PATIALA_IDA)",
+                "amount_lakh": 1.75,
+                "date": "",
+                "letter_no": "LN\/MP18158\/2025-2026\/152"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Patiala_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Preneet Kaur",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Dharamvir Gandhi",
+                "party": "AAP"
+            },
+            {
+                "year": "2019",
+                "member": "Preneet Kaur",
+                "party": "INC"
+            },
+            {
+                "year": "2024",
+                "member": "Dharamvir Gandhi",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Dharamvir Gandhi",
+                "winner_party": "INC",
+                "winner_votes": 305616,
+                "winner_pct": 26.52,
+                "runner_up": "Balbir Singh",
+                "runner_party": "AAP",
+                "runner_votes": 290785,
+                "runner_pct": 25.24,
+                "margin_votes": 14831,
+                "margin_pct": 1.28,
+                "nota_votes": 6681,
+                "nota_pct": 0.58,
+                "turnout_pct": 63.6
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Preneet Kaur",
+                "winner_party": "INC",
+                "winner_votes": 532027,
+                "winner_pct": 45.17,
+                "runner_up": "Surjit Singh Rakhra",
+                "runner_party": "SAD",
+                "runner_votes": 369309,
+                "runner_pct": 31.35,
+                "margin_votes": 162718,
+                "margin_pct": 13.82,
+                "nota_votes": 11110,
+                "nota_pct": 0.94,
+                "turnout_pct": 67.77
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Dharamvir Gandhi",
+                "winner_party": "AAP",
+                "winner_votes": 365671,
+                "winner_pct": 32.62,
+                "runner_up": "Preneet Kaur",
+                "runner_party": "INC",
+                "runner_votes": 344729,
+                "runner_pct": 30.75,
+                "margin_votes": 20942,
+                "margin_pct": 1.86,
+                "nota_votes": 3008,
+                "nota_pct": 0.27,
+                "turnout_pct": 70.94
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Preneet Kaur",
+                "winner_party": "INC",
+                "winner_votes": 474188,
+                "winner_pct": 50.66,
+                "runner_up": "Prem Singh Chandumajra",
+                "runner_party": "SAD",
+                "runner_votes": 376799,
+                "runner_pct": 40.26,
+                "margin_votes": 97389,
+                "margin_pct": 10.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.6
+            }
+        }
+    }
+}

@@ -1,0 +1,643 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 74
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 60
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 45,
+        "starred_count": 1,
+        "unstarred_count": 44,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Pending Work on NH-552",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Bsnl Towers In Sheopur",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4100_wMqGdQ.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Ek Ped Maa Ke Naam Campaign",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3511_6JEFtj.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "National Livestock Mission and Dairy Development",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2579_owNrz4.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Reduction in Dependence on Imports of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2088_6H6hN3.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cyber Crime Mitigation Centre",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1431_aEhUf7.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "One Nation One Fertilizer Scheme",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU944_vor0Tn.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Strengthening Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU228_PpCP2E.pdf?source=lsapps"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Integration of CBDC Tokens into Public Distribution System (PDS)",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5758_ZJXHTe.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Status of Lakhpati Didi",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5066_CwB6w4.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "Status of NMR and U5MR",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4619_0GpANm.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "Screening Tribal People under NSCEM",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4603_sLewt1.pdf?source=pqals"
+            },
+            {
+                "date": "16.03.2026",
+                "title": "NMMA and Museum Grants Scheme",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3719_JEtKDt.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "20,217,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 2.43,
+        "works_recommended": 119,
+        "works_sanctioned": 62,
+        "works_completed": 28,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/142103-11.1 Construction of culverts and bridges",
+                "description": "GRAM PANCHAYAT LADPURA, JANPAD PANCHAYAT VIJAYPUR, COLLAGE WALE RASTE PER",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/142099-11.1 Construction of culverts and bridges",
+                "description": "GRAM MLAPURA, GRAM PANCHYAT IKLAUD, JANPAD PANCHAYAT VIJAYPUR BHAGWANT KE KHET KE PASS",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/142119-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "gram panchayat parwati baroda, janpad vijaypur, dhoret mandir se manfool kushwah ke makan tak",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/142125-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "gram panchayat dehari, janpad panchayat vijaypur, gram ladar mai aadivasi basti mai",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/147187-11.1 Construction of culverts and bridges",
+                "description": "gram panchayat shyampur, janpad panchayat beerpur, khade ke raste per",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178281-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat benipura, tahsil vijaypur mai 1 g.i. water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178282-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat laxmanpura, tahsil vijaypur, mai 1 g.i. water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178283-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat kishanpura, tahsil vijaypur, mai 1 g.i. water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/47"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178284-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat chentikheda, tahsil vijaypur, mai 1 gi water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178285-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat simrai, tahsil vijaypur, mai 1 gi water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178286-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat sarangpur, tahsil vijaypur, mai 1 gi water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178288-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat nerkheda, tahsil vijaypur, mai 1 gi water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178287-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat sahsram, tahsil vijaypur, mai 1 gi water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178289-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat kinjari, tahsil vijaypur, mai 1 gi water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178290-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat badagaon, tahsil veerpur, mai 1 gi water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178292-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat pancho, tahsil beerpur, mai 1 gi water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178291-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat nitanwas, tahsil vijaypur, mai 1 gi water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178293-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat jakher, tahsil beerpur, mai 1 gi water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178294-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat farara, tahsil vijaypur, mai 1 gi water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/58"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18106\/2024-2025\/178295-9.12 Purchase of mobile water tankers",
+                "description": "gram panchayat parashta, tahsil beerpur, mai 1 gi water tanker",
+                "agency": "SHEOPUR(District Collector Sheopur_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18106\/2024-2025\/59"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Morena_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Suraj Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Atamdas",
+                "party": "Independent"
+            },
+            {
+                "year": "1971",
+                "member": "Hukam Chand Kachwai",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1977",
+                "member": "Chhaviram Argal",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Babulal Solanki",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Kammodilal Jatav",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Chhaviram Argal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Barelal Jatav",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Ashok Argal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Ashok Argal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Ashok Argal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Ashok Argal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Narendra Singh Tomar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Anoop Mishra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Narendra Singh Tomar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Shivmangal Singh Tomar",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Shivmangal Singh Tomar",
+                "winner_party": "BJP",
+                "winner_votes": 515477,
+                "winner_pct": 43.41,
+                "runner_up": "Neetu Satyapal Singh Sikarwar",
+                "runner_party": "INC",
+                "runner_votes": 462947,
+                "runner_pct": 38.99,
+                "margin_votes": 52530,
+                "margin_pct": 4.42,
+                "nota_votes": 4914,
+                "nota_pct": 0.41,
+                "turnout_pct": 58.97
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Narendra Singh Tomar",
+                "winner_party": "BJP",
+                "winner_votes": 541689,
+                "winner_pct": 47.63,
+                "runner_up": "Ramnivas Rawat",
+                "runner_party": "INC",
+                "runner_votes": 428348,
+                "runner_pct": 37.66,
+                "margin_votes": 113981,
+                "margin_pct": 9.97,
+                "nota_votes": 2098,
+                "nota_pct": 0.18,
+                "turnout_pct": 61.96
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Anoop Mishra",
+                "winner_party": "BJP",
+                "winner_votes": 375567,
+                "winner_pct": 43.96,
+                "runner_up": "Brindawan Singh Sikarwar",
+                "runner_party": "BSP",
+                "runner_votes": 242586,
+                "runner_pct": 28.4,
+                "margin_votes": 132981,
+                "margin_pct": 15.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.18
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Narendra Singh Tomar",
+                "winner_party": "BJP",
+                "winner_votes": 300648,
+                "winner_pct": 42.3,
+                "runner_up": "Ramniwas Rawat",
+                "runner_party": "INC",
+                "runner_votes": 199650,
+                "runner_pct": 28.09,
+                "margin_votes": 100997,
+                "margin_pct": 14.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.04
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Ashok Chhaviram Argal",
+                "winner_party": "BJP",
+                "winner_votes": 261337,
+                "winner_pct": 49.32,
+                "runner_up": "Barelal Jatav",
+                "runner_party": "INC",
+                "runner_votes": 114017,
+                "runner_pct": 21.51,
+                "margin_votes": 147320,
+                "margin_pct": 27.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 5
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Ashok Chhaviram Argal",
+                "winner_party": "BJP",
+                "winner_votes": 261337,
+                "winner_pct": 53.6,
+                "runner_up": "Barelal Jatav",
+                "runner_party": "INC",
+                "runner_votes": 114017,
+                "runner_pct": 23.4,
+                "margin_votes": 147320,
+                "margin_pct": 30.22,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 33.97
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Ashok Chhabbiram Argal",
+                "winner_party": "BJP",
+                "winner_votes": 277499,
+                "winner_pct": 43.44,
+                "runner_up": "Dr. Pritam Prasad Chaudhary",
+                "runner_party": "BSP",
+                "runner_votes": 209378,
+                "runner_pct": 32.77,
+                "margin_votes": 68121,
+                "margin_pct": 10.67,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Ashok Argal",
+                "winner_party": "BJP",
+                "winner_votes": 172675,
+                "winner_pct": 42.58,
+                "runner_up": "Dr. Pritam Prasad Chaudhary",
+                "runner_party": "BSP",
+                "runner_votes": 134696,
+                "runner_pct": 33.21,
+                "margin_votes": 37979,
+                "margin_pct": 9.37,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Barelal Jatav",
+                "winner_party": "INC",
+                "winner_votes": 116227,
+                "winner_pct": 35.89,
+                "runner_up": "Chhaviram Argal",
+                "runner_party": "BJP",
+                "runner_votes": 99482,
+                "runner_pct": 30.72,
+                "margin_votes": 16745,
+                "margin_pct": 5.17,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Chhaviram Argal",
+                "winner_party": "BJP",
+                "winner_votes": 209381,
+                "winner_pct": 50.38,
+                "runner_up": "Kammodilal Jatav",
+                "runner_party": "INC",
+                "runner_votes": 121520,
+                "runner_pct": 29.24,
+                "margin_votes": 87861,
+                "margin_pct": 21.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Kammodilal Jatav",
+                "winner_party": "INC",
+                "winner_votes": 157683,
+                "winner_pct": 47.92,
+                "runner_up": "Munsilal Jatav",
+                "runner_party": "BJP",
+                "runner_votes": 136115,
+                "runner_pct": 41.37,
+                "margin_votes": 21568,
+                "margin_pct": 6.55,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            }
+        }
+    }
+}

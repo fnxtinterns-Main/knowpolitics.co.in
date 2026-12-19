@@ -1,0 +1,660 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 80
+            }
+        ],
+        "total_questions": 79,
+        "starred_count": 5,
+        "unstarred_count": 74,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Educational Support and Scholarship Schemes for Students in Ladakh",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "High-Speed Mobile Connectivity In Remote\/Border Villages Of Ladakh",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4014_Yd6VnN.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "High Altitude Medicinal Plants in Ladakh",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3250_4CdN18.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "PMEGP in Union Territory of Ladakh",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3048_nxxkHD.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Implementation of NLM-EDP",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2654_k8pwxL.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Institution of Buckwheat Flower Festival in Ladakh",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2400_hX4lBl.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Impact of Climate Changes on Changpa Tribal Community in Ladakh",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2049_Rht8pd.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Space Technology for Disaster Management in Ladakh",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1808_GuTWsJ.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "EV Charging Infrastructure in Ladakh",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1541_xbhPOD.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Cancer Cases and Care Facilities in Ladakh",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1106_fMr0oG.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Support for Seabuckthorn and Apricot-based Entrepreneurship in Ladakh",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU839_WC2GLq.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "State and District Consumer Disputes Redressal Commissions in Ladakh",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU625_854h4m.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Seats at NIFT Srinagar",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU356_Waycqf.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Banking and Financial Access in Ladakh",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU110_umBb59.pdf?source=lsapps"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Special CBSE Examination Schedule for Ladakh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5826_PnkwAR.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "130,214,0,2,7",
+        "allocated_cr": 17.68,
+        "expenditure_cr": 1.08,
+        "works_recommended": 55,
+        "works_sanctioned": 37,
+        "works_completed": 3,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2025-2026\/264600-1.11 Retrofitting in essential lifeline buildings",
+                "description": "Purchase of 2400 W oscillating heat pillar with two heat setting for community halls minjee, community hall minjee gond, community hall archu community hall skambo, community hall apati, community hall gongma minjee, com",
+                "agency": "KARGIL(Deputy CommissionerKargil)",
+                "amount_lakh": 3.99,
+                "date": "",
+                "letter_no": "LN\/MP18360\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2025-2026\/264605-1.11 Retrofitting in essential lifeline buildings",
+                "description": "Purchase of knotted carpet of best quality for Community Hall Minjee, Community Hall Trespone, Community Hall Changchik.",
+                "agency": "KARGIL(Deputy CommissionerKargil)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18360\/2025-2026\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2025-2026\/264609-1.11 Retrofitting in essential lifeline buildings",
+                "description": "Purchase and providing of chain saw 4 hp petrol engine 2 stroke chain cutter type carbide tip chain speed 12-15 on community base of trespone village, choskore village and apati  village, baroo village, pashkum village, ",
+                "agency": "KARGIL(Deputy CommissionerKargil)",
+                "amount_lakh": 7.93,
+                "date": "",
+                "letter_no": "LN\/MP18360\/2025-2026\/19"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/297260-1.5 Construction of community centers and community halls",
+                "description": "Construction of SLTG centre at shey leh",
+                "agency": "LEH LADAKH(DEPUTY COMMISSIONER LEH_IDA)",
+                "amount_lakh": 5,
+                "date": "15-Sep-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/54"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/297261-1.5 Construction of community centers and community halls",
+                "description": "Construction of Gathering Hall cum Library near Anjuman e Imamia woman wing Leh Plam Chuchot.",
+                "agency": "LEH LADAKH(DEPUTY COMMISSIONER LEH_IDA)",
+                "amount_lakh": 5,
+                "date": "18-Nov-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/55"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/297266-1.5 Construction of community centers and community halls",
+                "description": "Construction of Committee Hall at Mohalla Shamarong",
+                "agency": "LEH LADAKH(DEPUTY COMMISSIONER LEH_IDA)",
+                "amount_lakh": 5,
+                "date": "18-Nov-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/57"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/297202-1.11 Retrofitting in essential lifeline buildings",
+                "description": "Construction of Kitchen setup at CIDS Karzok Leh",
+                "agency": "LEH LADAKH(DEPUTY COMMISSIONER LEH_IDA)",
+                "amount_lakh": 4,
+                "date": "18-Nov-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/51"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/297257-1.11 Retrofitting in essential lifeline buildings",
+                "description": "Flooring work near Al Zahra Office Leh",
+                "agency": "LEH LADAKH(DEPUTY COMMISSIONER LEH_IDA)",
+                "amount_lakh": 5,
+                "date": "18-Nov-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/52"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/297273-1.11 Retrofitting in essential lifeline buildings",
+                "description": "Inter-locking tiles near Mahila Mandal Office Skara Leh",
+                "agency": "LEH LADAKH(DEPUTY COMMISSIONER LEH_IDA)",
+                "amount_lakh": 5,
+                "date": "18-Nov-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/62"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/297278-1.11 Retrofitting in essential lifeline buildings",
+                "description": "Kitchen setup for Samstangling Gonpa Nubra",
+                "agency": "LEH LADAKH(DEPUTY COMMISSIONER LEH_IDA)",
+                "amount_lakh": 2,
+                "date": "21-Oct-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/64"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/297272-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of culvert at Tarchenmo shey Yokma",
+                "agency": "LEH LADAKH(DEPUTY COMMISSIONER LEH_IDA)",
+                "amount_lakh": 5,
+                "date": "15-Sep-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/61"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/286631-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of approach Link Road to Tourist facility Centre Village Ichar from NPD road",
+                "agency": "KARGIL(Deputy CommissionerKargil)",
+                "amount_lakh": 3.5,
+                "date": "19-Sep-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/29"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/286639-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of footpath to Chomo Sorong from Icher Tokpo Zanskar.",
+                "agency": "KARGIL(Deputy CommissionerKargil)",
+                "amount_lakh": 3.5,
+                "date": "19-Sep-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/31"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/286666-13.6 Development of public parks",
+                "description": "Construction of Community Park near Noorbu Guest House Purne Longnak Zanskar.",
+                "agency": "KARGIL(Deputy CommissionerKargil)",
+                "amount_lakh": 3,
+                "date": "19-Sep-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/32"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/287104-1.11 Retrofitting in essential lifeline buildings",
+                "description": "Purchase of Sofa set furniture and chairs for community Noon Library Choskorethang",
+                "agency": "KARGIL(Deputy CommissionerKargil)",
+                "amount_lakh": 10,
+                "date": "09-Oct-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/47"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/287105-1.11 Retrofitting in essential lifeline buildings",
+                "description": "Purchase of Carpet at Community Hall Youkma Pa, Taisuru",
+                "agency": "KARGIL(Deputy CommissionerKargil)",
+                "amount_lakh": 10,
+                "date": "09-Oct-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/48"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/286619-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "6 No 65-inch Interactive Panel for Govt School Lankore and Govt School titiChumik Kargil",
+                "agency": "KARGIL(Deputy CommissionerKargil)",
+                "amount_lakh": 9.4,
+                "date": "22-Jul-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/26"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/286623-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "5 No HP All in One PC i5 24 inch 8gb 512gb SSD, 5 No HP Printer, 1 No Work Station i7 with latest configuration and 1 No HP MFP Printer for Govt School Gramthang, Govt School Lankore and Govt School Titichumik Kargil.",
+                "agency": "KARGIL(Deputy CommissionerKargil)",
+                "amount_lakh": 9.5,
+                "date": "22-Jul-2026",
+                "letter_no": "LN\/MP18360\/2026-2027\/27"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2025-2026\/252374-6.13 Purchase of vans and buses for educational institutions",
+                "description": "27 seater high altitude school bus with antimicrobic fabric seat with SGS lab certificate. for school of Agriculture Science and Technology Kurbathang, Kargil, university of Ladakh",
+                "agency": "KARGIL(Deputy CommissionerKargil)",
+                "amount_lakh": 24,
+                "date": "06-Feb-2026",
+                "letter_no": "LN\/MP18360\/2025-2026\/4"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18360\/2026-2027\/255240-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "5 No of 3-1-1 Sofa Set with Centre table and 1 No of 3-1-1 Premium Quality Sofa Set with centre table, 2 No Officer Table with Office Chair and 25  No of comfortable Chair for Govt. Model Middle School, titichumik and Go",
+                "agency": "KARGIL(Deputy CommissionerKargil)",
+                "amount_lakh": 9.89,
+                "date": "19-May-2026",
+                "letter_no": "LN\/MP18360\/2025-2026\/8"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Ladakh_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "IND",
+        "timeline": [
+            {
+                "year": "1971",
+                "member": "Kushok Bakula",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Parvati Devi",
+                "party": "INC"
+            },
+            {
+                "year": "1980",
+                "member": "Phuntsog Namgyal",
+                "party": "IND"
+            },
+            {
+                "year": "1984",
+                "member": "Phuntsog Namgyal",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Mohd. Hassan",
+                "party": "IND"
+            },
+            {
+                "year": "1996",
+                "member": "Phuntsog Namgyal",
+                "party": "INC"
+            },
+            {
+                "year": "1998",
+                "member": "Syed Hussain",
+                "party": "JKNC"
+            },
+            {
+                "year": "1999",
+                "member": "Hassan Khan",
+                "party": "JKNC"
+            },
+            {
+                "year": "2004",
+                "member": "Thupstan Chhewang",
+                "party": "IND"
+            },
+            {
+                "year": "2009",
+                "member": "Hassan Khan",
+                "party": "IND"
+            },
+            {
+                "year": "2014",
+                "member": "Thupstan Chhewang",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Jamyang Tsering Namgyal",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Mohmad Haneefa",
+                "party": "IND"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Mohmad Haneefa",
+                "winner_party": "IND",
+                "winner_votes": 65259,
+                "winner_pct": 48.48,
+                "runner_up": "Tsering Namgyal",
+                "runner_party": "INC",
+                "runner_votes": 37397,
+                "runner_pct": 27.78,
+                "margin_votes": 27862,
+                "margin_pct": 20.7,
+                "nota_votes": 912,
+                "nota_pct": 0.67,
+                "turnout_pct": 71.19
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Jamyang Tsering Namgyal",
+                "winner_party": "BJP",
+                "winner_votes": 42914,
+                "winner_pct": 33.94,
+                "runner_up": "Sajjad Hussain",
+                "runner_party": "IND",
+                "runner_votes": 31984,
+                "runner_pct": 25.3,
+                "margin_votes": 10930,
+                "margin_pct": 8.64,
+                "nota_votes": 922,
+                "nota_pct": 0.73,
+                "turnout_pct": 71.05
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Thupstan Chhewang",
+                "winner_party": "BJP",
+                "winner_votes": 31111,
+                "winner_pct": 26.36,
+                "runner_up": "Ghulam Raza",
+                "runner_party": "IND",
+                "runner_votes": 31075,
+                "runner_pct": 26.33,
+                "margin_votes": 36,
+                "margin_pct": 0.03,
+                "nota_votes": 1207,
+                "nota_pct": 1.02,
+                "turnout_pct": 71.4
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Hassan Khan",
+                "winner_party": "IND",
+                "winner_votes": 32701,
+                "winner_pct": 29.84,
+                "runner_up": "Phuntsog Namgyal",
+                "runner_party": "INC",
+                "runner_votes": 29017,
+                "runner_pct": 26.48,
+                "margin_votes": 3684,
+                "margin_pct": 3.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.86
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Thupstan Chhewang",
+                "winner_party": "IND",
+                "winner_votes": 66839,
+                "winner_pct": 51.84,
+                "runner_up": "Hassan Khan",
+                "runner_party": "JKNC",
+                "runner_votes": 41126,
+                "runner_pct": 31.9,
+                "margin_votes": 25713,
+                "margin_pct": 19.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.52
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Hassan Khan",
+                "winner_party": "JKNC",
+                "winner_votes": 52187,
+                "winner_pct": 45.04,
+                "runner_up": "Thupstan Chhewang",
+                "runner_party": "INC",
+                "runner_votes": 50097,
+                "runner_pct": 43.24,
+                "margin_votes": 2090,
+                "margin_pct": 1.8,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.88
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Syed Hussain",
+                "winner_party": "JKNC",
+                "winner_votes": 62432,
+                "winner_pct": 59.94,
+                "runner_up": "Phuntsog Namgyal",
+                "runner_party": "INC",
+                "runner_votes": 31875,
+                "runner_pct": 30.61,
+                "margin_votes": 30557,
+                "margin_pct": 29.33,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.36
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Phuntsog Namgyal",
+                "winner_party": "INC",
+                "winner_votes": 54592,
+                "winner_pct": 52.1,
+                "runner_up": "Qamar Ali Akhoon",
+                "runner_party": "IND",
+                "runner_votes": 44457,
+                "runner_pct": 42.43,
+                "margin_votes": 10135,
+                "margin_pct": 9.67,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.93
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Mohd. Hassan",
+                "winner_party": "IND",
+                "winner_votes": 45151,
+                "winner_pct": 52.65,
+                "runner_up": "Phuntsong Namgyal",
+                "runner_party": "INC",
+                "runner_votes": 40612,
+                "runner_pct": 47.35,
+                "margin_votes": 4539,
+                "margin_pct": 5.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 86.36
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Phuntsog Namgyal",
+                "winner_party": "INC",
+                "winner_votes": 33037,
+                "winner_pct": 55.59,
+                "runner_up": "Qamar Ali",
+                "runner_party": "JKNC",
+                "runner_votes": 25060,
+                "runner_pct": 42.17,
+                "margin_votes": 7977,
+                "margin_pct": 13.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.29
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Phuntsog Namgyal",
+                "winner_party": "IND",
+                "winner_votes": 20314,
+                "winner_pct": 44.47,
+                "runner_up": "Kacho Habib Ullah Khan",
+                "runner_party": "JKNC",
+                "runner_votes": 14262,
+                "runner_pct": 31.22,
+                "margin_votes": 6052,
+                "margin_pct": 13.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.83
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Parvati Devi",
+                "winner_party": "INC",
+                "winner_votes": 23130,
+                "winner_pct": 53.32,
+                "runner_up": "Mohammad Ali alias Ali Kargil",
+                "runner_party": "IND",
+                "runner_votes": 20253,
+                "runner_pct": 46.68,
+                "margin_votes": 2877,
+                "margin_pct": 6.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.44
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Kushok Bakula",
+                "winner_party": "INC",
+                "winner_votes": 20783,
+                "winner_pct": 55.41,
+                "runner_up": "Sonam Wahgdus",
+                "runner_party": "IND",
+                "runner_votes": 16726,
+                "runner_pct": 44.59,
+                "margin_votes": 4057,
+                "margin_pct": 10.82,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.26
+            }
+        }
+    }
+}

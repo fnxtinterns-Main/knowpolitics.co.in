@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 61
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 58
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 80
+            }
+        ],
+        "total_questions": 105,
+        "starred_count": 7,
+        "unstarred_count": 98,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Implementation Of The National Blockchain Framework",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3917_s9EMsL.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Commercialisation of Agricultural Technologies",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3714_3wr1un.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Workers engaged in NTFP",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3473_R4YOmu.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Projects approved under PLISFPI Scheme",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3071_p1hWKH.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Implementation of the IndiaAI Mission",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2825_fr5jdH.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Fertilizer Capacity Expansion in Odisha",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2193_GwcCo0.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "UDAN Helicopter Scheme in Odisha",
+                "type": "Starred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS175_eGmg7f.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Coal-to-Ammonium Nitrate Project",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1655_5sOLA8.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Products under DEH",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1462_gLQ7hs.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Promotion of Folk Arts and Cultural Traditions of Western Odisha",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1262_hPQZWu.pdf?source=lsapps"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Strengthening Cyclone Forecasting and Early Warning Systems",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6031_0lKdRt.pdf?source=pqals"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Development of Chemical and Petrochemical Industries in Odisha",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5542_EAowCk.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Promotion and Marketing of Traditional Handloom Textiles in Odisha",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5196_MsFoUp.pdf?source=pqals"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Scholarships Processed and Disbursed through the NSP to Reserved Categories",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4932_5hFrEN.pdf?source=pqals"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Safeguarding Artists and Cultural Livelihoods in Odisha",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4980_15CFIb.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "25,303,0,2,7",
+        "allocated_cr": 14.72,
+        "expenditure_cr": 1.11,
+        "works_recommended": 228,
+        "works_sanctioned": 198,
+        "works_completed": 18,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2025-2026\/255738-1.5 Construction of community centers and community halls",
+                "description": "Construction of CC near Shirdi Sai Mandir near Neelachakra Nagar, Ward No. 8",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2025-2026\/249716-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Concrete road at Lehsunpada",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2025-2026\/255739-1.5 Construction of community centers and community halls",
+                "description": "Completion of Mandap at Kanijuri in Bhalegaon GP",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2025-2026\/249707-1.5 Construction of community centers and community halls",
+                "description": "Construction of CC near Jagannath Mandir",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2025-2026\/249720-1.5 Construction of community centers and community halls",
+                "description": "Construction of CC near Radha Krishna Mandir",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 0,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2026-2027\/276163-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Chandanpali School to Badbahal Chowk in Chandanpali Village of Chinched GP of Guvella Block",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2026-2027\/276161-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Rajkel Village of Ghuna GP in Gudvela Block",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2026-2027\/276164-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Cc Road at kanakpadar Basti in Kanakpadar village of Rusuda GP in Guvella block",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2025-2026\/249714-1.5 Construction of community centers and community halls",
+                "description": "Construction of CC near Prahari Mandap at Narihapada",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2025-2026\/249721-1.5 Construction of community centers and community halls",
+                "description": "Construction of CC near Bhandari Samaj Bhawan at Bongomunda",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2026-2027\/275819-1.5 Construction of community centers and community halls",
+                "description": "Construction of CC near Perraguda Mandir in Gharla village in Jamkhunta GP",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2026-2027\/276173-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Centre near Girgobardhan Mandir at Chaulsukha village of Chaulsukha GP in Turkela Block",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2026-2027\/276134-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Centre in Rampur village of Bendra GP",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2026-2027\/276302-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Centre near Shiva Mandir",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP373\/2026-2027\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2025-2026\/250098-1.5 Construction of community centers and community halls",
+                "description": "Construction of CC near Baba Matha at Gurujibhata",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2026-2027\/276145-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from Tihikupali to Lepta in Bhaler GP",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2026-2027\/276166-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Jhuman Patarphadi to Kalinga Jor in Rakshibhata village of Gambhariguda GP of Gudvella block",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP373\/2025-2026\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2026-2027\/278893-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of Shed near Sabskrutik Sansad Durga Mandap at Palace line, Ward no - 20, Balangir",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP373\/2026-2027\/55"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2025-2026\/249696-1.5 Construction of community centers and community halls",
+                "description": "Construction of CC near Shiva mandir",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 3,
+                "date": "26-Feb-2026",
+                "letter_no": "LN\/MP373\/2025-2026\/36"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP373\/2025-2026\/249698-1.5 Construction of community centers and community halls",
+                "description": "Construction of CC near Ghasian Devi Mandir",
+                "agency": "BALANGIR(DISTRICT COLLECTOR BOLANGIR_IDA)",
+                "amount_lakh": 3,
+                "date": "26-Feb-2026",
+                "letter_no": "LN\/MP373\/2025-2026\/36"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bolangir_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Hrushikesh Mahanand",
+                "party": "Ganatantra Parishad"
+            },
+            {
+                "year": "1967",
+                "member": "Raj Raj Singh Deo",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1971",
+                "member": "Raj Raj Singh Deo",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1977",
+                "member": "Ainthu Sahoo",
+                "party": "Bharatiya Lok Dal"
+            },
+            {
+                "year": "1980",
+                "member": "Nityananda Misra",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Nityananda Misra",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Balgopal Mishra",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Sarat Pattanayak",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Sarat Pattanayak",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Sangeeta Kumari Singh Deo",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Sangeeta Kumari Singh Deo",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Sangeeta Kumari Singh Deo",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Kalikesh Narayan Singh Deo",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2014",
+                "member": "Kalikesh Narayan Singh Deo",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2019",
+                "member": "Sangeeta Kumari Singh Deo",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Sangeeta Kumari Singh Deo",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Sangeeta Kumari Singh Deo",
+                "winner_party": "BJP",
+                "winner_votes": 617744,
+                "winner_pct": 44.12,
+                "runner_up": "Surendra Singh Bhoi",
+                "runner_party": "BJD",
+                "runner_votes": 485080,
+                "runner_pct": 34.64,
+                "margin_votes": 132664,
+                "margin_pct": 9.48,
+                "nota_votes": 16064,
+                "nota_pct": 1.15,
+                "turnout_pct": 77.52
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sangeeta Kumari Singh Deo",
+                "winner_party": "BJP",
+                "winner_votes": 498086,
+                "winner_pct": 38.12,
+                "runner_up": "Kalikesh Narayan Singh Deo",
+                "runner_party": "BJD",
+                "runner_votes": 478570,
+                "runner_pct": 36.62,
+                "margin_votes": 19516,
+                "margin_pct": 1.5,
+                "nota_votes": 16001,
+                "nota_pct": 1.22,
+                "turnout_pct": 74.91
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Kalikesh Narayan Singh Deo",
+                "winner_party": "BJD",
+                "winner_votes": 453519,
+                "winner_pct": 38.74,
+                "runner_up": "Sangeeta Kumari Singh Deo",
+                "runner_party": "BJP",
+                "runner_votes": 349220,
+                "runner_pct": 29.83,
+                "margin_votes": 104299,
+                "margin_pct": 8.91,
+                "nota_votes": 21043,
+                "nota_pct": 1.79,
+                "turnout_pct": 74.92
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Kalikesh Narayan Singh Deo",
+                "winner_party": "BJD",
+                "winner_votes": 430150,
+                "winner_pct": 29.8,
+                "runner_up": "Narasingha Mishra",
+                "runner_party": "INC",
+                "runner_votes": 339315,
+                "runner_pct": 23.51,
+                "margin_votes": 90835,
+                "margin_pct": 8.98,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.11
+            }
+        }
+    }
+}

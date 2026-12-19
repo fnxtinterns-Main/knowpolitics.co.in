@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 59
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 61
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 53
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 65
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 60
+            }
+        ],
+        "total_questions": 153,
+        "starred_count": 8,
+        "unstarred_count": 145,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Passenger Amenities At Badlapur Railway Station In Maharashtra",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS341_fjk9kI.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Animal Welfare Board",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3798_CddoHb.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Promotion of Folk Art and Music in Bhiwandi",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3479_lE0vGB.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Strengthening of Infrastructure in Mumbai Port",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3332_rjk943.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "FHTCs under JJM in Thane District",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3105_c9IWK1.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Digital India Internship Scheme in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2800_Qpo2V9.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Training by Krishi Vigyan Kendras",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2693_aht0hu.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "New Skill Training Courses in Bhiwandi",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2362_e3EWSR.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Ayurveda Day",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2181_w11kcC.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Challenges faced by MSMEs",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2045_g0jtuz.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Network Coverage Problems in Bhiwandi",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1720_sKGfgo.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cyber Awareness Programmes for Cyber Frauds",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1417_TIBonD.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Special Tourist Police and Helpline Mechanism at Tourist Places",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1299_510Xy0.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Palna Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1075_gBpUPw.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Functioning of EMRSs in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU754_EYDycg.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,289,0,2,7",
+        "allocated_cr": 14.95,
+        "expenditure_cr": 8.07,
+        "works_recommended": 160,
+        "works_sanctioned": 100,
+        "works_completed": 11,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18116\/2025-2026\/185875-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction internal Road,Khodiar mata mandir, at yewai naka, Tal.Bhiwandi.",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 21,
+                "date": "",
+                "letter_no": "LN\/MP18116\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2025-2026\/192298-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of Paver Block at Dada Saheb Dandekar Highschool front side ward no.9, Bhiwandi",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18116\/2025-2026\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2025-2026\/192299-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of Paver Block at Dada Saheb Dandekar Highschool Back side, Ward No.9, Bhiwandi",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18116\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2025-2026\/192300-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Compound wall at Dada Saheb Dandekar Highschool, Ward No.9, Bhiwandi",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18116\/2025-2026\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18116\/2025-2026\/202343-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Paver Block, Gutter and create pathway at ward no.4, near Nitin Apartment area.",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 14.99,
+                "date": "",
+                "letter_no": "LN\/MP18116\/2025-2026\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2025-2026\/192284-11.3 Construction of footpaths and pedestrian ways",
+                "description": "PAVER BLOCK AND FOOTHPATHS WORKS AT AKSHACHE ALUNR SCHOOL, MILLATNAGAR, WARD NO.2",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 14.64,
+                "date": "",
+                "letter_no": "LN\/MP18116\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18116\/2025-2026\/202759-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of an internal village road at group grampanchayat Malbidi, Suryanagar.",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18116\/2025-2026\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18116\/2025-2026\/202771-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of an internal village road at Suryanagar, Bhiwandi.",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18116\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18116\/2025-2026\/186699-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Fixing paver block at Karivali Village, Tal. Bhiwandi",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP18116\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2025-2026\/228146-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Paver block work under Grampanchayat Gove.",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18116\/2025-2026\/71"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2025-2026\/228144-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Paver block work under groupgrampanchayat Pimpalghar ranjnoli.",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18116\/2025-2026\/70"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2026-2027\/220965-11.3 Construction of footpaths and pedestrian ways",
+                "description": "NEW ROAD WORK AT DEVGAON VILLAGE WADA",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "07-Apr-2026",
+                "letter_no": "LN\/MP18116\/2025-2026\/55"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2026-2027\/220968-11.3 Construction of footpaths and pedestrian ways",
+                "description": "INTERNAL PAVER BLOCK WORK AT DUPAREPADA VIJAYPUR WADA",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "07-Apr-2026",
+                "letter_no": "LN\/MP18116\/2025-2026\/56"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2026-2027\/220975-2.10 Security gates in streets \/ public place for safety purpose",
+                "description": "INTERNAL SECURITY WALL WORK AT SHIRSAD VILLAGE WADA",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "07-Apr-2026",
+                "letter_no": "LN\/MP18116\/2025-2026\/57"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2026-2027\/232150-13.1 Construction of buildings for multi-gym",
+                "description": "Construction of building for gym at khoni, khadipar.",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 25,
+                "date": "07-Aug-2026",
+                "letter_no": "LN\/MP18116\/2025-2026\/79"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2025-2026\/235817-10.2 Lighting of public spaces",
+                "description": "HIGH MAST WORK AT KABRASTAN KOTARGATE",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 10,
+                "date": "02-Feb-2026",
+                "letter_no": "LN\/MP18116\/2025-2026\/94"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2026-2027\/209822-10.2 Lighting of public spaces",
+                "description": "Installation of Solar High Mast under Lavale Gram Panchayat in front of Hanuman Temple.",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 5,
+                "date": "22-Jun-2026",
+                "letter_no": "LN\/MP18116\/2025-2026\/30"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2026-2027\/209824-10.2 Lighting of public spaces",
+                "description": "Installation of Solar High Mast under Lavale Gram Panchayat in front of Grampanchayat Office and in front of Smashanbhumi.",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 5,
+                "date": "22-Jun-2026",
+                "letter_no": "LN\/MP18116\/2025-2026\/31"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2026-2027\/211811-10.6 Street lights",
+                "description": "Installation of high mast at grampanchayat Chilharwadi",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 5,
+                "date": "22-Jun-2026",
+                "letter_no": "LN\/MP18116\/2025-2026\/36"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18116\/2026-2027\/211813-10.6 Street lights",
+                "description": "Installation of High mast under grampanchayat sakadbav, Shahapur",
+                "agency": "THANE(DISTRICT COLLECTOR THANE_IDA)",
+                "amount_lakh": 5,
+                "date": "22-Jun-2026",
+                "letter_no": "LN\/MP18116\/2025-2026\/37"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bhiwandi_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Suresh Taware",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Kapil Patil",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Kapil Patil",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Suresh G. Mhatre",
+                "party": "NCP-SP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Suresh Mhatre",
+                "winner_party": "NCP(SP)",
+                "winner_votes": 499464,
+                "winner_pct": 39.8,
+                "runner_up": "Kapil Patil",
+                "runner_party": "BJP",
+                "runner_votes": 433343,
+                "runner_pct": 34.54,
+                "margin_votes": 66121,
+                "margin_pct": 5.26,
+                "nota_votes": 9347,
+                "nota_pct": 0.75,
+                "turnout_pct": 60.04
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Kapil Patil",
+                "winner_party": "BJP",
+                "winner_votes": 523583,
+                "winner_pct": 52.09,
+                "runner_up": "Suresh Kashinath Taware",
+                "runner_party": "INC",
+                "runner_votes": 367254,
+                "runner_pct": 36.54,
+                "margin_votes": 156329,
+                "margin_pct": 15.55,
+                "nota_votes": 16397,
+                "nota_pct": 1.63,
+                "turnout_pct": 53.2
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Kapil Patil",
+                "winner_party": "BJP",
+                "winner_votes": 411070,
+                "winner_pct": 46.95,
+                "runner_up": "Patil Vishwanath Ramchandra",
+                "runner_party": "INC",
+                "runner_votes": 301620,
+                "runner_pct": 34.45,
+                "margin_votes": 109450,
+                "margin_pct": 12.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.62
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Suresh Taware",
+                "winner_party": "INC",
+                "winner_votes": 182789,
+                "winner_pct": 31.29,
+                "runner_up": "Jagannath Patil",
+                "runner_party": "BJP",
+                "runner_votes": 141425,
+                "runner_pct": 24.21,
+                "margin_votes": 41364,
+                "margin_pct": 7.08,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 39.29
+            }
+        }
+    }
+}

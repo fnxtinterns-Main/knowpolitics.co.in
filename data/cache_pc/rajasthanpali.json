@@ -1,0 +1,552 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 299,
+        "starred_count": 14,
+        "unstarred_count": 285,
+        "recent_questions": [
+            {
+                "date": "11.08.2026",
+                "title": "Financial Performance of Central Public Sector Enterprises",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3703_Jk9sQt.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Emergency Credit Line Guarantee Scheme 5 0",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3454_l9Xo6M.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Indian Culture Portal Version 2 0",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3481_XwTTpM.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Scientific and Technology-based Systems for Wildlife Conservation",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3508_LRNAsy.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Central Adoption Resource Authority",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3279_zhtmCq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expansion of National Gas Grid and CGD Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3002_WgvZci.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Bhoomi Rashi Portal for Land Acquisition",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3006_jMQaRJ.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "DBT in Implementation of Scholarship Schemes for Tribals",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3091_8zhQNN.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Star Rating Policy for Coal and Lignite Mines",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2789_uqRRgb.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Disposal of Legacy Dumps",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2798_u7Irjd.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Prototype Fast Breeder Reactor",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2906_BUdxrX.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayat Empowerment & Accountability Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2564_mGei5q.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo Bharat Niti and Grassroots Sports Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2336_tQOJ0B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "28,358,0,2,7",
+        "allocated_cr": 15.42,
+        "expenditure_cr": 1.86,
+        "works_recommended": 44,
+        "works_sanctioned": 43,
+        "works_completed": 16,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/181326-11.3 Construction of footpaths and pedestrian ways",
+                "description": "C.C. BLOCK NIRMAN KARYA, JAIN MANDIR SE GURU MANDIR KI AUR, DUJANA, SUMERPUR",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP389\/2024-2025\/228"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/195538-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "TIN SHED NIRMAN VISTAR KARYA, RAJKIYA UCCH MADHYAMIK VIDHYALAY, SONAI MANJHI",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP389\/2025-2026\/233"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/195533-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "TIN SHED NIRMAN KARYA, RAJKIYA BANGAR UCCH MADHYAMIK VIDHYALAY PALI CITY",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP389\/2025-2026\/230"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/213116-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "TIN SHED NIRMAN KARYA, RAJKIYA UCHH PRATHMIK VIDHYALAY, GRAM CHANGWA, GP KIRWA, PS RANI",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 4.52,
+                "date": "",
+                "letter_no": "LN\/MP389\/2025-2026\/239"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/213113-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "TIN SHED NIRMAN KARYA, RAJKIYA UCHH MADHYAMIK VIDHYALAY, MADRI,  GP DAYALPURA",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 3.9,
+                "date": "",
+                "letter_no": "LN\/MP389\/2025-2026\/238"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/213100-1.5 Construction of community centers and community halls",
+                "description": "TIN SHED NIRMAN KARYA, SARVJANIK STHAN ,GRAM  MUTHANA,GP GUDA JATAN, PS DESURI",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 6.7,
+                "date": "",
+                "letter_no": "LN\/MP389\/2025-2026\/237"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/213687-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "TIN SHED NIRMAN KARYA, RAJKIYA UCHH MADHYAMIK VIDHYALAY, BHAGWANPURA, GP ITENDRA CHARNAN, PS RANI",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 4.48,
+                "date": "",
+                "letter_no": "LN\/MP389\/2025-2026\/245"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/213690-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "TIN SHED NIRMAN KARYA, RAJKIYA UCHH MADHYAMIK VIDHYALAY, MANIHARI,PS PALI",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP389\/2025-2026\/246"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/213802-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "TIN SHED NIRMAN KARYA, RAJKIYA UCHH MADHYAMIK VIDHYALAY,GADHWADA,PS ROHAT",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 6.67,
+                "date": "",
+                "letter_no": "LN\/MP389\/2025-2026\/247"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/255111-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "TIN SHED NIRMAN KARYA, SARVJANIK STHAN, DEVNARAYAN CHOWK, MALPURIYA KALLA",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 6.99,
+                "date": "",
+                "letter_no": "LN\/MP389\/2025-2026\/258"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/230316-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Tin Shade Nirman Kary  Govt.Sr. Sec. School, Bhaiser Kotwali Ps Tinwari",
+                "agency": "JODHPUR(DISTRICT COLLECTOR JODHPUR IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP389\/2025-2026\/252"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/213668-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "TIN SHED NIRMAN KARYA, SARVJANIK SHAMSHAN, SHANI MANDIR KE PAS, GHANERAO, PS DESURI",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP389\/2025-2026\/243"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/245253-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "TIN SHED NIRMAN KARYA, SHARVJANIK SHAMSHAN BHUMI, MANDAWAS",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 4.3,
+                "date": "",
+                "letter_no": "LN\/MP389\/2025-2026\/253"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/213845-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C.C. SADAK NIRMAN KARYA, PICHKA SE BADER CHOWK, GRAM GADANA ,PS MARWAR JN.",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 7.81,
+                "date": "",
+                "letter_no": "LN\/MP389\/2025-2026\/248"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2026-2027\/305525-6.2 Construction of rooms and halls in school and colleges",
+                "description": "TIN SHED NIRMAN KARYA, RAJKIYA UCCH PRATHMIK VIDHYALAY, BASNI MUTHA, RENDRI, SOJAT",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 6.99,
+                "date": "",
+                "letter_no": "LN\/MP389\/2026-2027\/273"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2026-2027\/318756-6.2 Construction of rooms and halls in school and colleges",
+                "description": "TIN SHED NIRMAN KARYA, RAJKIYA UCCH MADYAMIK VIDYALAY, BILAWAS, SOJAT",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP389\/2026-2027\/277"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2026-2027\/308337-6.2 Construction of rooms and halls in school and colleges",
+                "description": "TIN SHED NIRMAN KARYA, RAJKIYA UCHH MADYAMIK VIDYALAY, MANDIYAI KHURD, PS TINWARI",
+                "agency": "JODHPUR(DISTRICT COLLECTOR JODHPUR IDA)",
+                "amount_lakh": 11,
+                "date": "17-Dec-2026",
+                "letter_no": "LN\/MP389\/2026-2027\/275"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2026-2027\/294816-6.2 Construction of rooms and halls in school and colleges",
+                "description": "TIN SHED NIRMAN KARYA, BALURAM DAGA MAHATMA GANDHI RAJKIYA VIDHYALAY MATHANIYA (ENGLISH MEDIUM) PS TINWARI, JODHPUR",
+                "agency": "JODHPUR(DISTRICT COLLECTOR JODHPUR IDA)",
+                "amount_lakh": 10,
+                "date": "17-Dec-2026",
+                "letter_no": "LN\/MP389\/2026-2027\/269"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/189567-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C.C. ROAD NIRMAN KARYA, PANCH MOKHA PULIYA SE  RAMDEV MANDIR LODIYA TALAB ROAD PART- B 110 MTR. SE 200 MTR. TAK PALI CITY",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 10,
+                "date": "25-Jun-2025",
+                "letter_no": "LN\/MP389\/2025-2026\/229"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP389\/2025-2026\/213649-6.2 Construction of rooms and halls in school and colleges",
+                "description": "HALL NIRMAN KARYA, RAJKIYA UCHH MADHYAMIK VIDHYALAY, THAKURLA, PS PALI",
+                "agency": "PALI(DISTRICT COLLECTOR PALI_IDA)",
+                "amount_lakh": 7,
+                "date": "21-Nov-2025",
+                "letter_no": "LN\/MP389\/2025-2026\/240"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Pali_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Jaswantraj Mehta",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "S K Tapuriah",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1971",
+                "member": "Mool Chand Daga",
+                "party": "Indian National Congress (R)"
+            },
+            {
+                "year": "1977",
+                "member": "Amrit Nahata",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Mool Chand Daga",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Mool Chand Daga",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1988",
+                "member": "Shankar Lal Sharma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Guman Mal Lodha",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Guman Mal Lodha",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Guman Mal Lodha",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Mitha Lal Jain",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Pusp Jain",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Pusp Jain",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Badri Ram Jakhar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "P. P. Chaudhary",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "P. P. Chaudhary",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "P. P. Chaudhary",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "P. P. Chaudhary",
+                "winner_party": "BJP",
+                "winner_votes": 757389,
+                "winner_pct": 55.94,
+                "runner_up": "Sangeeta Beniwal",
+                "runner_party": "INC",
+                "runner_votes": 512038,
+                "runner_pct": 37.82,
+                "margin_votes": 245351,
+                "margin_pct": 18.12,
+                "nota_votes": null,
+                "nota_pct": 1.02,
+                "turnout_pct": 57.19
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "P. P. Chaudhary",
+                "winner_party": "BJP",
+                "winner_votes": 900149,
+                "winner_pct": 66.2,
+                "runner_up": "Badri Ram Jakhar",
+                "runner_party": "INC",
+                "runner_votes": 418552,
+                "runner_pct": 30.78,
+                "margin_votes": 481597,
+                "margin_pct": 35.42,
+                "nota_votes": 15180,
+                "nota_pct": 1.12,
+                "turnout_pct": 62.98
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "P. P. Chaudhary",
+                "winner_party": "BJP",
+                "winner_votes": 711772,
+                "winner_pct": 64.87,
+                "runner_up": "Munni Devi Godara",
+                "runner_party": "INC",
+                "runner_votes": 312733,
+                "runner_pct": 28.5,
+                "margin_votes": 399039,
+                "margin_pct": 36.37,
+                "nota_votes": 17703,
+                "nota_pct": 1.61,
+                "turnout_pct": 57.69
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Badri Ram Jakhar",
+                "winner_party": "INC",
+                "winner_votes": 387604,
+                "winner_pct": 53.62,
+                "runner_up": "Pusp Jain",
+                "runner_party": "BJP",
+                "runner_votes": 190887,
+                "runner_pct": 26.41,
+                "margin_votes": 196717,
+                "margin_pct": 27.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 42.96
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Pusp Jain",
+                "winner_party": "BJP",
+                "winner_votes": 264114,
+                "winner_pct": 48.66,
+                "runner_up": "Surendra Kumar Surana",
+                "runner_party": "INC",
+                "runner_votes": 200876,
+                "runner_pct": 37.01,
+                "margin_votes": 63238,
+                "margin_pct": 11.65,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 45.46
+            }
+        }
+    }
+}

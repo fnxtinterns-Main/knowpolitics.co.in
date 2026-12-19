@@ -1,0 +1,415 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 130,
+        "starred_count": 13,
+        "unstarred_count": 117,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Toll Plazas on National Highways",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Non-Operational Lifts, Escalators And Foot Over Bridges At Railway Stations Of Western Railway",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS345_1fI3uM.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Absence of Elected Legislative Body",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3838_0krYGR.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Restoration of Daman Ganga River",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3462_MA83Yy.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Capital Dredging Projects for Diu Port",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3224_A90Xke.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Construction of Railway Over Bridge",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3038_VB7DCs.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "MPLADS Monitoring Centre",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2863_Dw4n55.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Women Representatives in Panchayati Raj Institutions",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2534_a6MdYB.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Recruitment of Teachers in Government English-Medium Schools",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2486_iYe17f.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "PG Courses in Government Medical Colleges",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS197_rN1GDF.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Detection of Pollutants in Groundwater",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1841_Rtii3q.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "MPLADS Facilitation Centres",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1679_09jEzt.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Subsidy on Diesel to Fishermen",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1514_yaBNIb.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Compliance of Waste Management Rules by Industries",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1154_sHnSxO.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "High Risk Public Health Surveillance Zone",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1144_vFPqwq.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "10,97,0,2,7",
+        "allocated_cr": 24.51,
+        "expenditure_cr": 1.24,
+        "works_recommended": 50,
+        "works_sanctioned": 13,
+        "works_completed": 3,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18195\/2026-2027\/265332-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of hearing aid",
+                "agency": "DIU(Collector Diu)",
+                "amount_lakh": 24,
+                "date": "",
+                "letter_no": "LN\/MP18195\/2025-2026\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18195\/2026-2027\/288055-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of Public Transport buses",
+                "agency": "DIU(Collector Diu)",
+                "amount_lakh": 70.27,
+                "date": "",
+                "letter_no": "LN\/MP18195\/2026-2027\/91"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18195\/2026-2027\/259456-8.3 Purchase of ambulances (Four, Three and Two wheelers)",
+                "description": "Purchase of ELS Ambulance",
+                "agency": "DIU(Collector Diu)",
+                "amount_lakh": 30,
+                "date": "",
+                "letter_no": "LN\/MP18195\/2025-2026\/37"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18195\/2026-2027\/288457-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Boundary walls towards the south west and north west direction of the sports ground of shaheed raj singh bijarniya government higher secondary school norangpura",
+                "agency": "JHUNJHUNU(DISTRICT COLLECTOR JHUNJHUNU_IDA)",
+                "amount_lakh": 10,
+                "date": "13-Aug-2026",
+                "letter_no": "LN\/MP18195\/2026-2027\/95"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18195\/2026-2027\/327611-6.5 Purchase of books and periodicals for libraries \/ digitization of library books",
+                "description": "PUBLIC",
+                "agency": "DIU(Collector Diu)",
+                "amount_lakh": 2.5,
+                "date": "12-Nov-2026",
+                "letter_no": "LN\/MP18195\/2026-2027\/122"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18195\/2026-2027\/259454-8.3 Purchase of ambulances (Four, Three and Two wheelers)",
+                "description": "Purchase of Ambulance",
+                "agency": "DIU(Collector Diu)",
+                "amount_lakh": 15,
+                "date": "23-Sep-2026",
+                "letter_no": "LN\/MP18195\/2025-2026\/36"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18195\/2026-2027\/280078-8.4 Purchase of hearse van (Four, Three and Two wheelers)",
+                "description": "Purchase of hearse van",
+                "agency": "DIU(Collector Diu)",
+                "amount_lakh": 10,
+                "date": "12-Nov-2026",
+                "letter_no": "LN\/MP18195\/2026-2027\/84"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18195\/2026-2027\/277695-9.12 Purchase of mobile water tankers",
+                "description": "Purchase 1 water tanker for Diu Municipal Council area",
+                "agency": "DIU(Collector Diu)",
+                "amount_lakh": 5,
+                "date": "12-Nov-2026",
+                "letter_no": "LN\/MP18195\/2026-2027\/57"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18195\/2026-2027\/282142-9.10 Purchase of mobile sanitation equipment",
+                "description": "Purchase of Tractor, Trailer and Vaccum 8 Nos. Each for Each PAnchayat in DIu",
+                "agency": "DIU(Collector Diu)",
+                "amount_lakh": 80,
+                "date": "12-Nov-2026",
+                "letter_no": "LN\/MP18195\/2026-2027\/87"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18195\/2026-2027\/289420-11.1 Construction of culverts and bridges",
+                "description": "Construction of Weigh bridge 16x3 mtrs, 100 Tons",
+                "agency": "DIU(Collector Diu)",
+                "amount_lakh": 25,
+                "date": "13-Nov-2026",
+                "letter_no": "LN\/MP18195\/2026-2027\/100"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18195\/2026-2027\/327615-13.2 Construction of buildings for sports facilities",
+                "description": "DIU DISTRICT",
+                "agency": "DIU(Collector Diu)",
+                "amount_lakh": 60,
+                "date": "12-Nov-2026",
+                "letter_no": "LN\/MP18195\/2026-2027\/124"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18195\/2026-2027\/327617-13.2 Construction of buildings for sports facilities",
+                "description": "diu district",
+                "agency": "DIU(Collector Diu)",
+                "amount_lakh": 105,
+                "date": "12-Nov-2026",
+                "letter_no": "LN\/MP18195\/2026-2027\/125"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18195\/2026-2027\/318279-13.5 Development of playfields and sports grounds",
+                "description": "Providing proper equipments in padmabhushan sports complex diu",
+                "agency": "DIU(Collector Diu)",
+                "amount_lakh": 15,
+                "date": "06-Nov-2026",
+                "letter_no": "LN\/MP18195\/2026-2027\/115"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Daman_and_Diu_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2004",
+                "member": "Patel Dahyabhai Vallabhbhai",
+                "party": "INC"
+            },
+            {
+                "year": "2009",
+                "member": "Lalubhai Patel",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Lalubhai Patel",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Lalubhai Patel",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Patel Umeshbhai Babubhai",
+                "party": "IND"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Umeshbhai Patel",
+                "winner_party": "IND",
+                "winner_votes": 42523,
+                "winner_pct": 46.51,
+                "runner_up": "Lalubhai Babubhai Patel",
+                "runner_party": "BJP",
+                "runner_votes": 36298,
+                "runner_pct": 39.7,
+                "margin_votes": 6225,
+                "margin_pct": 6.81,
+                "nota_votes": 978,
+                "nota_pct": 1.06,
+                "turnout_pct": 68.77
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Lalubhai Patel",
+                "winner_party": "BJP",
+                "winner_votes": 37597,
+                "winner_pct": 42.98,
+                "runner_up": "Ketan Patel",
+                "runner_party": "INC",
+                "runner_votes": 27655,
+                "runner_pct": 31.62,
+                "margin_votes": 9942,
+                "margin_pct": 11.36,
+                "nota_votes": 1487,
+                "nota_pct": 1.7,
+                "turnout_pct": 71.85
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Lalubhai Patel",
+                "winner_party": "BJP",
+                "winner_votes": 46960,
+                "winner_pct": 53.83,
+                "runner_up": "Ketan Patel",
+                "runner_party": "INC",
+                "runner_votes": 37738,
+                "runner_pct": 43.26,
+                "margin_votes": 9222,
+                "margin_pct": 10.57,
+                "nota_votes": 1316,
+                "nota_pct": 1.51,
+                "turnout_pct": 78.01
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Lalubhai Patel",
+                "winner_party": "BJP",
+                "winner_votes": 44546,
+                "winner_pct": 65.48,
+                "runner_up": "Patel Dahyabhai Vallabhbhai",
+                "runner_party": "INC",
+                "runner_votes": 19708,
+                "runner_pct": 28.97,
+                "margin_votes": 24838,
+                "margin_pct": 36.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.32
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Patel Dahyabhai Vallabhbhai",
+                "winner_party": "INC",
+                "winner_votes": 27523,
+                "winner_pct": 49.51,
+                "runner_up": "Gopal K. Tandel",
+                "runner_party": "BJP",
+                "runner_votes": 26916,
+                "runner_pct": 48.42,
+                "margin_votes": 607,
+                "margin_pct": 1.09,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.16
+            }
+        }
+    }
+}

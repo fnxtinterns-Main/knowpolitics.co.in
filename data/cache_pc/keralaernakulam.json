@@ -1,0 +1,513 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 35
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 125,
+        "starred_count": 6,
+        "unstarred_count": 119,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Road Connectivity to NH 966A under Moolampilly Rehabilitation Package",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Ernakulam�Ksr Bengaluru Vande Bharat Express",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3930_o6Qf5S.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Status of Revival of HMT Unit at Kalamassery",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3785_e8eulA.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Kumbalam-Thevara Bridge Project",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3404_dQjaU1.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Widening of Aroor to Edappally Stretch on NH-66",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3001_LMQzIT.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Development of Ernakulam Marshalling Yard as a New Railway Terminal",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2831_NTBA41.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "MSC Elsa 3",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2722_qSG6QN.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Restoration and Upgradation of ESI Medical Institutions in Ernakulam",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2332_nymvyn.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Stagnation of Kochi Harbour Development Project",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2113_CK4V3k.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Ernakulam Bypass Project",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1960_t0TX36.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Train Service between Thiruvananthapuram and Hyderabad",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1653_SJfa9F.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "PMMSY in Kerala",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1455_D0smOJ.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Irregularities in Utilisation of Samagra Shiksha Funds",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1294_hAEoSU.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Accountability and Compensation in MSC Elsa 3 Incident",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1070_iq1Mxk.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Progress and Finalisation of Third and Fourth Phases of Kochi Metro",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU705_Wd8zdj.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "36,199,0,2,7",
+        "allocated_cr": 16.55,
+        "expenditure_cr": 4.03,
+        "works_recommended": 137,
+        "works_sanctioned": 84,
+        "works_completed": 29,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2024-2025\/142697-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Purchase of 4 Laptops & 1 Projector for PC LP School,Perumbilly",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 1.72,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2024-2025\/142687-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Purchase of 10 Laptops for St.Sebastian HSS, Thoppumpady",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 3.52,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2024-2025\/142694-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Purchase of 2 Laptops for St.Peters LP School, Kumbalangy",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 0.7,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2024-2025\/142693-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Purchase of 10 Laptops for SN HSS, Ayyappan kavu",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 3.52,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2024-2025\/142700-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Purchase of 4 Laptops for St.marys LP School, Chellanam",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 1.41,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2024-2025\/142692-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Purchase of 10 Laptops for St.marys AIHS, Fortkochi",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 3.52,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2025-2026\/164278-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Blaikadavu Sub Road, Ward17, Cheranallu GP",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 14.21,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/73"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2025-2026\/143151-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of School bus For St.Marys UP School, West Cheranalloor",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 21.96,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2024-2025\/142706-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Purchase of 5 Laptops for Govt.HSS Eloor",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 1.76,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2025-2026\/140054-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of a School bus for St.Joseph U P School, Karithala",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 24.73,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2025-2026\/140055-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of a school bus for St.Marys CGHS, Ernakulam",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 22.57,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2025-2026\/142707-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Purchase of 4 Laptops & 1 Projector  for St.Joseph LP school, Kannamali",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 1.72,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2025-2026\/163423-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Completion work of Govt.Boys HSS, North Paravur",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 8.73,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2025-2026\/199096-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of School bus For SNV Sanskrit HSS, North Paravur",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 24.19,
+                "date": "",
+                "letter_no": "LN\/MP352\/2025-2026\/119"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2025-2026\/135862-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Smart Anganwadi at Ward 21, Chellanam Grama Panchayath",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 23.63,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2025-2026\/156734-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Puthiyakavu temple link road, ward 2, Udayamperoor GP",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 12.49,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2025-2026\/203044-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of School bus For HMYS HSS, Kottuvallikkad",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 23.97,
+                "date": "",
+                "letter_no": "LN\/MP352\/2025-2026\/123"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2024-2025\/142703-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Purchase of 5 Laptops for Holy Infants Boys HS, Varapuzha",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 1.76,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/47"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2025-2026\/149707-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Coastal Road  at Ward 6, Kadamakudy Gramapanchayath",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 14.07,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP352\/2025-2026\/163429-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of NithyaSahayaMatha Rd, Ward 14, Puthenvelikkara GP",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 9.44,
+                "date": "",
+                "letter_no": "LN\/MP352\/2024-2025\/58"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Ernakulam_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1999",
+                "member": "Adv. George Eden",
+                "party": "INC"
+            },
+            {
+                "year": "2003",
+                "member": "Sebastian Paul",
+                "party": "LDF"
+            },
+            {
+                "year": "2009",
+                "member": "Sebastian Paul",
+                "party": "LDF"
+            },
+            {
+                "year": "2014",
+                "member": "K.V. Thomas",
+                "party": "INC"
+            },
+            {
+                "year": "2019",
+                "member": "Hibi Eden",
+                "party": "INC"
+            },
+            {
+                "year": "2024",
+                "member": "Hibi Eden",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Hibi Eden",
+                "winner_party": "INC",
+                "winner_votes": 482317,
+                "winner_pct": 52.97,
+                "runner_up": "K. J. Shine",
+                "runner_party": "CPI(M)",
+                "runner_votes": 231932,
+                "runner_pct": 25.47,
+                "margin_votes": 250385,
+                "margin_pct": 27.5,
+                "nota_votes": 7758,
+                "nota_pct": 0.85,
+                "turnout_pct": 68.77
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Hibi Eden",
+                "winner_party": "INC",
+                "winner_votes": 491263,
+                "winner_pct": 50.79,
+                "runner_up": "P Rajeev",
+                "runner_party": "CPI(M)",
+                "runner_votes": 322210,
+                "runner_pct": 33.3,
+                "margin_votes": 169053,
+                "margin_pct": 17.48,
+                "nota_votes": 5378,
+                "nota_pct": 0.56,
+                "turnout_pct": 77.64
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "K.V. Thomas",
+                "winner_party": "INC",
+                "winner_votes": 353841,
+                "winner_pct": 41.58,
+                "runner_up": "Christy Fernandez",
+                "runner_party": "LDF",
+                "runner_votes": 266794,
+                "runner_pct": 31.35,
+                "margin_votes": 87047,
+                "margin_pct": 10.23,
+                "nota_votes": 9735,
+                "nota_pct": 1.14,
+                "turnout_pct": 73.56
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Sebastian Paul",
+                "winner_party": "LDF",
+                "winner_votes": 323042,
+                "winner_pct": 49.03,
+                "runner_up": "Edward Edezhath",
+                "runner_party": "INC",
+                "runner_votes": 252943,
+                "runner_pct": 38.39,
+                "margin_votes": 70099,
+                "margin_pct": 10.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.06
+            },
+            "2003": {
+                "year": 2003,
+                "winner": "Sebastian Paul",
+                "winner_party": "LDF",
+                "winner_votes": 335308,
+                "winner_pct": 45.88,
+                "runner_up": "M. O. Jhon",
+                "runner_party": "INC",
+                "runner_votes": 313176,
+                "runner_pct": 42.85,
+                "margin_votes": 22132,
+                "margin_pct": 3.03,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 730
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Adv. George Eden",
+                "winner_party": "INC",
+                "winner_votes": 394058,
+                "winner_pct": 50.78,
+                "runner_up": "Manu Thomas Vithayathil",
+                "runner_party": "LDF",
+                "runner_votes": 282753,
+                "runner_pct": 36.44,
+                "margin_votes": 111305,
+                "margin_pct": 14.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.7
+            }
+        }
+    }
+}

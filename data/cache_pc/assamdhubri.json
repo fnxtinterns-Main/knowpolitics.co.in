@@ -1,0 +1,622 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 26
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 113,
+        "starred_count": 6,
+        "unstarred_count": 107,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Damage to NHs in Assam",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Railway Connectivity In Western Assam",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4022_fKpftS.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Participation of SC, ST and Minorities in PRIs",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3811_iirehi.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Apprenticeship Opportunities in Assam",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3626_gbY2FP.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Establishment of Additional Cancer Hospital in Assam",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3392_vhkp40.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Damage to Irrigation Infrastructure due to Floods",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2999_hnfQxl.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "NESIDS and PM-DevINE for Flood Control",
+                "type": "Unstarred",
+                "ministry": "Development Of North Eastern Region",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2791_q90N5x.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Cooperative based Organic Farming",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2728_2gGc1m.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Financial Allocation for Tourism Development in Assam",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2397_hLUA2d.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Land Allocation for AIIMS in Assam",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2135_doAoRG.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Riverbank Erosion in Assam",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1945_DDTE8Y.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Impact of Coal Mining on Environment",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1797_9AzNIx.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Projects under PMGSY in Assam",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1570_8CRl4x.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Closure of Primary and Higher Secondary Schools in Assam",
+                "type": "Starred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS108_7iBwAV.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "AYUSH Healthcare Infrastructure in Assam",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1006_qNJMMd.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "5,37,0,2,7",
+        "allocated_cr": 14.77,
+        "expenditure_cr": 5.3,
+        "works_recommended": 208,
+        "works_sanctioned": 147,
+        "works_completed": 26,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2024-2025\/143221-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Boundary Wall of Balarchar Matraghola High School",
+                "agency": "BONGAIGAON(Deputy Commissioner Bongaigaon_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2024-2025\/143225-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Boundary Wall of Play ground near Chatpara char Kabaristhan",
+                "agency": "BONGAIGAON(Deputy Commissioner Bongaigaon_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2024-2025\/143231-1.8 Construction of public libraries and reading rooms",
+                "description": "Construction & Renovation of Central Library cum Auditorium Hall at Jaleswar",
+                "agency": "GOALPARA(Deputy Commissioner Goalpara_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2024-2025\/143237-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "Construction of Boundary Wall at Joypur MPHC under Roumari GP",
+                "agency": "GOALPARA(Deputy Commissioner Goalpara_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/169111-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Bamboo protection work at Namachala area",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2024-2025\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2024-2025\/169124-8.3 Purchase of ambulances (Four, Three and Two wheelers)",
+                "description": "Porviding One Abbulance Facilities for Hatsingimari Civil Hospital",
+                "agency": "SOUTH SALMARA MANCACHAR(Deputy Commissioner South Salmara Mankachar_IDA)",
+                "amount_lakh": 9,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/205615-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Pro-siltation  measures to protect Wahab Bazar area by dumping Geo Bags from the erosion of river Brahmaputra phase I under MPLADs fund 2024-25",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 7.5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2025-2026\/93"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/205616-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Pro-siltation  measures to protect Wahab Bazar area by dumping Geo Bags from the erosion of river Brahmaputra phase II under MPLADs fund 2024-25",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 7.5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2025-2026\/94"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/214949-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Pro-siltation  measures to protect  US of Wahab Bazar area by dumping geo bags from the erosion of river Brahmaputra Phase III under MPLAD",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2025-2026\/126"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/214929-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Pro-siltation  measures to protect Singimari village from erosion of river Gangadhar under MPLAD 2024-25",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 4.5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2025-2026\/117"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/214944-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Pro-siltation  measures to protect Jalikura area from erosion of river Champamati under MPLAD 2024-25",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2025-2026\/124"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/214940-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Pro-siltation  measures to protect Tarangapur pt- I area from erosion of river Champamati under MPLAD 2024-25",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2025-2026\/123"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/214922-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Pro-siltation measures to protect Swasterghat pt - II (Abuler Char) near Tekkamari BOP from erosion of river Gangadhar under MPLAD 2024-25",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2025-2026\/114"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/214925-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Pro-siltation  measures to protect Kaim Bhashani area from erosion of river Brahmaputra under MPLAD",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2025-2026\/116"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/181460-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Bamboo protection in the village Lohajani ( Gangadhar River)",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/214950-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Pro-siltation  measures to protect Bura Buri Than areas from erosion of river Brahmaputra under MPLAD 2024-25",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2025-2026\/127"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/212049-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of  Bank Restoration measures to protect Patamari and its adjoining areas from the erosion of river Brahmaputra",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2025-2026\/105"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/214948-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Pro-siltation  measures to protect Bhalukmari and Paikandhara area from erosion of river Tipkai under MPLAD",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 5.5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2025-2026\/125"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/212050-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of Bank Restoration measures to protect Silghari Pt I and its adjoining areas from the erosion of river Brahmaputra",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2025-2026\/106"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18021\/2025-2026\/214924-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Pro-siltation  measures to protect Borbilla village near Motirchar from erosion of river Brahmaputra under MPLAD 2024-25",
+                "agency": "DHUBRI(DEPUTY COMMISSIONER DHUBRI_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18021\/2025-2026\/115"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Dhubri_Lok_Sabha_constituency",
+        "swing_count": 4,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Ghyasuddin Ahmad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Jahan Uddin Ahmed",
+                "party": "Praja Socialist Party"
+            },
+            {
+                "year": "1971",
+                "member": "Sanjay Ghandhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Ahmed Hussain",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Nurul Islam",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Abdul Hamid",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Nurul Islam",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Nurul Islam",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Abdul Hamid",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Abdul Hamid",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Anwar Hussain",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Badruddin Ajmal",
+                "party": "All India United Democratic Front"
+            },
+            {
+                "year": "2014",
+                "member": "Badruddin Ajmal",
+                "party": "All India United Democratic Front"
+            },
+            {
+                "year": "2019",
+                "member": "Badruddin Ajmal",
+                "party": "All India United Democratic Front"
+            },
+            {
+                "year": "2024",
+                "member": "Rakibul Hussain",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Rakibul Hussain",
+                "winner_party": "INC",
+                "winner_votes": 1471885,
+                "winner_pct": 60.36,
+                "runner_up": "Mohammed Badruddin Ajmal",
+                "runner_party": "AIUDF",
+                "runner_votes": 459409,
+                "runner_pct": 18.84,
+                "margin_votes": 1012476,
+                "margin_pct": 41.52,
+                "nota_votes": 15015,
+                "nota_pct": 0.61,
+                "turnout_pct": 92.3
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Badruddin Ajmal",
+                "winner_party": "AIUDF",
+                "winner_votes": 718764,
+                "winner_pct": 42.66,
+                "runner_up": "Abu Taher Bepari",
+                "runner_party": "INC",
+                "runner_votes": 492506,
+                "runner_pct": 29.23,
+                "margin_votes": 226258,
+                "margin_pct": 13.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 90.66
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Badruddin Ajmal",
+                "winner_party": "AIUDF",
+                "winner_votes": 592569,
+                "winner_pct": 43.26,
+                "runner_up": "Wazed Ali Choudhury",
+                "runner_party": "INC",
+                "runner_votes": 362839,
+                "runner_pct": 26.49,
+                "margin_votes": 229730,
+                "margin_pct": 16.77,
+                "nota_votes": 5811,
+                "nota_pct": 0.42,
+                "turnout_pct": 88.36
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Abdul Hamid",
+                "winner_party": "INC",
+                "winner_votes": 279812,
+                "winner_pct": 34.58,
+                "runner_up": "Dr. Pannalal Oswal",
+                "runner_party": "BJP",
+                "runner_votes": 258472,
+                "runner_pct": 31.95,
+                "margin_votes": 21340,
+                "margin_pct": 2.63,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 78.58
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Abdul Hamid",
+                "winner_party": "INC",
+                "winner_votes": 374625,
+                "winner_pct": 50.04,
+                "runner_up": "Dr. Pannalal Oswal",
+                "runner_party": "BJP",
+                "runner_votes": 180987,
+                "runner_pct": 24.18,
+                "margin_votes": 193638,
+                "margin_pct": 25.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.65
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Nurul Islam",
+                "winner_party": "INC",
+                "winner_votes": 314594,
+                "winner_pct": 40.1,
+                "runner_up": "Onkarmal Agarwal",
+                "runner_party": "AGP",
+                "runner_votes": 182373,
+                "runner_pct": 23.24,
+                "margin_votes": 132221,
+                "margin_pct": 16.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 87.08
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Nurul Islam",
+                "winner_party": "INC",
+                "winner_votes": 189843,
+                "winner_pct": 26.53,
+                "runner_up": "Dinesh Chandra Sarkar",
+                "runner_party": "BJP",
+                "runner_votes": 140391,
+                "runner_pct": 19.62,
+                "margin_votes": 49452,
+                "margin_pct": 6.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 84.79
+            },
+            "1985": {
+                "year": 1985,
+                "winner": "Abdul Hamid",
+                "winner_party": "IND",
+                "winner_votes": 159945,
+                "winner_pct": 25.91,
+                "runner_up": "Nurul Islam",
+                "runner_party": "INC",
+                "runner_votes": 148127,
+                "runner_pct": 23.99,
+                "margin_votes": 11818,
+                "margin_pct": 1.92,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 86.77
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Ahmmad Hossen",
+                "winner_party": "INC",
+                "winner_votes": 151328,
+                "winner_pct": 45.68,
+                "runner_up": "Zahirul Islam",
+                "runner_party": "JP",
+                "runner_votes": 150738,
+                "runner_pct": 45.5,
+                "margin_votes": 590,
+                "margin_pct": 0.18,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.71
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Moinul Haque Chowdhury",
+                "winner_party": "INC",
+                "winner_votes": 180226,
+                "winner_pct": 69.11,
+                "runner_up": "Jahan Uddin Ahmed",
+                "runner_party": "PSP",
+                "runner_votes": 30478,
+                "runner_pct": 11.69,
+                "margin_votes": 149748,
+                "margin_pct": 57.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.16
+            }
+        }
+    }
+}

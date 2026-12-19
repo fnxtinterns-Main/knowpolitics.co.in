@@ -1,0 +1,5 @@
+# Disable script execution inside uploads/ as defense-in-depth on Apache
+Options -ExecCGI
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|phar|pl|py|jsp|asp|sh|cgi)$">
+    Require all denied
+</FilesMatch>

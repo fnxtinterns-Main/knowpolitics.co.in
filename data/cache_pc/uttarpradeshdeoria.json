@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 57
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 121,
+        "starred_count": 10,
+        "unstarred_count": 111,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Impact of MSE�Cluster Development Programme",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Skill Development In Renewable Energy Sector",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3958_GF4b9q.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Watershed Development Projects under PMKSY-WDC",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3824_Zk7ayb.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Skill Development Centres in Deoria",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3477_eiotpc.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Indian Culture Portal Version 2 0",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3481_XwTTpM.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Upgradation of AYUSH Wellness Centres in Eastern Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3370_raFmrt.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of AMRUT 2 0",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3022_tT0QXq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of City Gas Distribution Network in Eastern Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3127_kKUsq1.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Storage Capacity in Eastern Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2771_ROuFOS.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Strengthening of PACS in Eastern Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2570_EEKEcl.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Allocation of Funds under the Khelo India Mission",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2468_2ImVug.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Deployment of Artificial Intelligence in Public Healthcare",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS186_TDs0LP.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "PM-KUSUM in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1616_kycY8b.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Inland Fisheries Infrastructure under PMMSY",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1394_tAzKmS.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "World�s Largest Grain Storage Plan in the Cooperative Sector",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1458_0rQYN7.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,472,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 9.09,
+        "works_recommended": 135,
+        "works_sanctioned": 114,
+        "works_completed": 64,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/137311-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Sabha - Noniya Patti, Vikas Khand - Fazil Nagar me Junior high School se mandir tak CC road ka nirmaan. lagbhag - 117 meter",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 9.73,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/145513-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram-Sumahi Khurd me Mumtaaz ke ghar se Vijay Prakash Mishra ke ghar tak 115 mtr. tak CC Road ka Nirmaan",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 9.57,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/137310-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Sabha - Bardha Pandey, Vikas Khand - Tamkuhi Raj me Bhuteli Prasad ke ghar se Laxman Gupta ke ghar tak CC road ka nirmaan. Lagbhag - 100 meter",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 8.36,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/137325-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram - Barwapatti, Vikas khand - Dudehi me main pitch road se Virendra Tiwari ke ghar tak CC road ka nirmaan. lagbhag - 148 meter",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 11.67,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/137324-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Sabha- Bichpatwa, Vikas khand- Dudehi me Suresh Tiwari ke ghar se Jawahir ke ghar tak CC road ka nirmaan. lagbhag - 100 meter",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 11.74,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/137322-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Sabha - Bariyarpur, Vikas Khand - Sewrahi me Gaurishankar Mishr ke khet se Suryadev Prasad ke khet tak CC road ka nirmaan. Lagbhag-152 meter",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 11.77,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/137323-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram sabha - Darogadih, Vikas Khand - Dudehi me Durgasthan se Ashok Patel ke ghar tak CC road ka nirmaan. lagbhag-130 meter",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 11.77,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/137321-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Sabha - Tulsi Patti, Vikas Khand- Sewrahi me pitch road se Amarjeet prasad ke ghar tak CC road ka nirmaan. Lagbhag - 150 meter",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 11.77,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/145512-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram-Bhathahi Buzurg me Surendra Shukla ke ghar se Bhola Hazam ke ghar tak 178 mtr. CC Road ka nirmaan",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 14.87,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/137312-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Sabha - Rampur Raja, Vikas Khand - Tamkuhi me Shyam Sunder ke khet se Ramashis ke khet tak CC road ka nirmaan. Lagbhag - 119 meter",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 9.92,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/145470-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram- Rampur (Dubey) me Ashok Mani ke ghar se Degree Singh ke ghar hote hue Deepak Mani ke Jameen tak 170 mtr. mitti evam khadanja nirmaan",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/145469-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram-Chaturbhujpur ke kurmi tola me pitch road se Akshaybar ke ghar tak 135 mtr. CC Road ka nirman",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 12.01,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/145468-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram-Khoraram pitch road se sabhalit vidhyalay tak 115 mtr. CC Road ka nirmaan",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 12.28,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/145463-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram-Pokharbhinda me Vinod Gond ke ghar se Padum ke ghar tak 135 mtr. CC Road ka nirmaan",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 9.35,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/145467-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram-Sohsa me Ashok Rai ke ghar se Rama Yadav ke ghar tak 200 mtr. CC Road ka nirmaan",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 14.46,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/145465-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram-Dubauli me Kamla ke ghar se Chedi Yadav ke ghar tak 85 mtr. CC Road ka nirmaan",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 6.2,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/145464-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Ward no.3 Mehda purva me Ajeet Verma ke makaan se Dinesh Ji, evam Ramjanak ke ghar tak 137 mtr. CC road ka nirmaan",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 8.97,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/145466-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram-haraiya me Hanuman Ji ke mandir se Kali maa ke mandir tak 137 mtr. CC Road ka nirmaan",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.92,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/140375-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram - karanpururf pacafera vikas khand - Deoria me sampat ke makaan se Bhunel ke makaan ki or CC Road lagbhag - 115 mtr",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 9.89,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18211\/2024-2025\/140377-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram - Bhaisadabar, vikas khand - Pathardewa me Ramlaxman ke makaan se Shiv mandir ki or CC Road lagbhag 120 mtr",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18211\/2024-2025\/4"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Deoria_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Bishwanath Rai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Bishwanath Rai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Bishwanath Rai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Ugrasen Singh",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Ramayan Rai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Raj Mangal Pandey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Raj Mangal Pandey",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Mohan Singh",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1996",
+                "member": "Prakash Mani Tripathi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Mohan Singh",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "1999",
+                "member": "Prakash Mani Tripathi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Mohan Singh",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "Gorakh Prasad Jaiswal",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2014",
+                "member": "Kalraj Mishra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Ramapati Ram Tripathi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Shashank Mani Tripathi",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Shashank Mani",
+                "winner_party": "BJP",
+                "winner_votes": 504541,
+                "winner_pct": 48.36,
+                "runner_up": "Akhilesh Pratap Singh",
+                "runner_party": "INC",
+                "runner_votes": 469699,
+                "runner_pct": 45.02,
+                "margin_votes": 34842,
+                "margin_pct": 3.34,
+                "nota_votes": 10212,
+                "nota_pct": 0.98,
+                "turnout_pct": 55.51
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ramapati Ram Tripathi",
+                "winner_party": "BJP",
+                "winner_votes": 580644,
+                "winner_pct": 57.19,
+                "runner_up": "Binod Kumar Jaiswal",
+                "runner_party": "BSP",
+                "runner_votes": 330713,
+                "runner_pct": 32.57,
+                "margin_votes": 249931,
+                "margin_pct": 24.62,
+                "nota_votes": 13421,
+                "nota_pct": 1.32,
+                "turnout_pct": 57.9
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Kalraj Mishra",
+                "winner_party": "BJP",
+                "winner_votes": 496500,
+                "winner_pct": 51.07,
+                "runner_up": "Niyaz Ahamed",
+                "runner_party": "BSP",
+                "runner_votes": 231114,
+                "runner_pct": 23.77,
+                "margin_votes": 265386,
+                "margin_pct": 27.3,
+                "nota_votes": 12405,
+                "nota_pct": 1.28,
+                "turnout_pct": 53.8
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Gorakh Prasad Jaiswal",
+                "winner_party": "BSP",
+                "winner_votes": 219889,
+                "winner_pct": 30.73,
+                "runner_up": "Prakash Mani Tripathi",
+                "runner_party": "BJP",
+                "runner_votes": 178110,
+                "runner_pct": 24.89,
+                "margin_votes": 41779,
+                "margin_pct": 5.84,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 45.4
+            }
+        }
+    }
+}

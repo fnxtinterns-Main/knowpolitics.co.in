@@ -1,0 +1,563 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 64
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 74
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 80
+            }
+        ],
+        "total_questions": 31,
+        "starred_count": 0,
+        "unstarred_count": 31,
+        "recent_questions": [
+            {
+                "date": "11.08.2026",
+                "title": "Soil Conservation",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3909_5oir52.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Development Projects in Ports, Waterways and Shipping",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3411_2pztVP.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "AYUSH Wellness Centre in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2291_icXnQm.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Food Processing Projects sanctioned for Sultanpur",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2026_y0E0oy.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Construction of Hostels in Navodaya Vidyalayas",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1290_iMoSOH.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Uttar Pradesh Mineral Map",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU671_2cRbrp.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Sick Mills",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU451_YH1YJk.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Status of PMKVY in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU183_bY2Z7R.pdf?source=lsapps"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Redevelopment of Dilapidated Quarters",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6158_Xi33vj.pdf?source=pqals"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Recognition of Physiotherapy Professional as Essential Cadre",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5744_CHy8xc.pdf?source=pqals"
+            },
+            {
+                "date": "06.02.2026",
+                "title": "Status of Hospitals\/Dispensaries\/PHCs\/SHCs",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1365_H1B8B8.pdf?source=pqals"
+            },
+            {
+                "date": "04.02.2026",
+                "title": "Environmental Impact Assessment",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU905_hhexgk.pdf?source=pqals"
+            },
+            {
+                "date": "21.08.2025",
+                "title": "Allocation Of Funds Under Pmksy To Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AU4804_OugMLY.pdf?source=pqals"
+            },
+            {
+                "date": "12.08.2025",
+                "title": "Beneficiaries under DDAY",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AU3895_d7kqti.pdf?source=pqals"
+            },
+            {
+                "date": "11.08.2025",
+                "title": "Implementation of UBA 2 0 in UP",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AU3649_ytJ80f.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,495,0,2,7",
+        "allocated_cr": 15.12,
+        "expenditure_cr": 11.56,
+        "works_recommended": 56,
+        "works_sanctioned": 34,
+        "works_completed": 6,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2024-2025\/145618-10.2 Lighting of public spaces",
+                "description": "As per list attached of 44 places of installation of high mast led light - 6 LED for different blocks and villages.",
+                "agency": "SULTANPUR(DISTRICT MAGISTRATE SULTANPUR_IDA)",
+                "amount_lakh": 98.52,
+                "date": "",
+                "letter_no": "LN\/MP18242\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2024-2025\/156952-10.2 Lighting of public spaces",
+                "description": "High Mast Light 9.5 Mtr pole at different locations of 45by Agency Kshetriya PRabandhak Laghu Udyog Nigam Prayagraj",
+                "agency": "SULTANPUR(DISTRICT MAGISTRATE SULTANPUR_IDA)",
+                "amount_lakh": 100.75,
+                "date": "",
+                "letter_no": "LN\/MP18242\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2024-2025\/156949-10.6 Street lights",
+                "description": "High Mast Light 9.5 Mtr pole at different locations of 44 by Agency Kshetriya PRabandhak Laghu Udyog Nigam Prayagraj",
+                "agency": "SULTANPUR(DISTRICT MAGISTRATE SULTANPUR_IDA)",
+                "amount_lakh": 98.51,
+                "date": "",
+                "letter_no": "LN\/MP18242\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2025-2026\/156951-10.2 Lighting of public spaces",
+                "description": "High Mast Light 12.5 Mtr pole at different locations of 17by Samaj Kalyan Nigam (UP Sidko) Sultanpur Prayagraj",
+                "agency": "SULTANPUR(DISTRICT MAGISTRATE SULTANPUR_IDA)",
+                "amount_lakh": 100.46,
+                "date": "",
+                "letter_no": "LN\/MP18242\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2025-2026\/193004-10.2 Lighting of public spaces",
+                "description": "High Mast Street Light 95 mTr, 10 Way LED at different places as per list ( 19 Lights) Agency UPSIC Prayagraj , Uttar Pradesh",
+                "agency": "SULTANPUR(DISTRICT MAGISTRATE SULTANPUR_IDA)",
+                "amount_lakh": 45.2,
+                "date": "",
+                "letter_no": "LN\/MP18242\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2025-2026\/240691-10.6 Street lights",
+                "description": "High Mask Light as per attached list",
+                "agency": "SULTANPUR(DISTRICT MAGISTRATE SULTANPUR_IDA)",
+                "amount_lakh": 99.92,
+                "date": "",
+                "letter_no": "LN\/MP18242\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272738-9.2 Construction of water tanks",
+                "description": "installation of submersible at bypass of fatehabad nearby at neeraj sharma residence",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272739-9.2 Construction of water tanks",
+                "description": "installation of submersible at fatehabad gram panchayat kripalpura nearby at manoj residence",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272740-9.2 Construction of water tanks",
+                "description": "installation of submersible at gram panchayat salempur mudiya ke hardasi ke pura nearby at hotkishore residence",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272741-9.2 Construction of water tanks",
+                "description": "installation of submersible at gram panchayat swara nearby at residence of bhagirath",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272742-9.2 Construction of water tanks",
+                "description": "installation of submersible at  fatehabad nearby at sonu sharma shop",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272743-9.2 Construction of water tanks",
+                "description": "installation of submersible nearby at gram sikandarpur kasturba gandhi school",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272744-9.2 Construction of water tanks",
+                "description": "installation of submersible at gram panchayat mutwayi ke pura nearby residence of pappu kushwaha",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272745-9.2 Construction of water tanks",
+                "description": "installation of submersible at gram panchayatrasulpur bah road nearby residence of pradeep chauhan",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272746-9.2 Construction of water tanks",
+                "description": "installation of submersible at guranpura nearby of bholenath temple",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272747-9.2 Construction of water tanks",
+                "description": "installation of submersible at nagar panchayat nearby residence of natthilal son of vinod kumar",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272748-9.2 Construction of water tanks",
+                "description": "installation of submersible at gram panchayat gadhi dariyav janta inter college nearby residence of sultan singh",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272749-9.2 Construction of water tanks",
+                "description": "installation of submersible at gram panchayat parouli sikarvar nearby residence of satyapal son of udal singh",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272750-9.2 Construction of water tanks",
+                "description": "installation of submersible at gram panchayat dhimshri pashu hat road nearby residence of devi singh",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18242\/2026-2027\/272751-9.2 Construction of water tanks",
+                "description": "installation of submersible at gram panchayat ujhavli expressway nearby asaram plot",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.63,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP18242\/2025-2026\/23"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Sultanpur_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Kunawr Krishna Verma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Ganpat Sahai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Kedar Nath Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Zulfiquarulla",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Giriraj Singh",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Raj Karan Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Ram Singh",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Vishwanath Das Shastri",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Devendra Bahadur Roy",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Devendra Bahadur Roy",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Jai Bhadra Singh",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2004",
+                "member": "Tahir Khan",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2009",
+                "member": "Sanjaya Sinh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Varun Gandhi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Maneka Gandhi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Rambhual Nishad",
+                "party": "Samajwadi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Rambhual Nishad",
+                "winner_party": "SP",
+                "winner_votes": 444330,
+                "winner_pct": 43,
+                "runner_up": "Menaka Gandhi",
+                "runner_party": "BJP",
+                "runner_votes": 401156,
+                "runner_pct": 38.82,
+                "margin_votes": 43174,
+                "margin_pct": 4.18,
+                "nota_votes": 8513,
+                "nota_pct": 0.82,
+                "turnout_pct": 55.63
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Maneka Gandhi",
+                "winner_party": "BJP",
+                "winner_votes": 459196,
+                "winner_pct": 45.91,
+                "runner_up": "Chandra Bhadra Singh",
+                "runner_party": "BSP",
+                "runner_votes": 444670,
+                "runner_pct": 44.43,
+                "margin_votes": 14526,
+                "margin_pct": 1.46,
+                "nota_votes": 9771,
+                "nota_pct": 0.98,
+                "turnout_pct": 56.37
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Feroze Varun Gandhi",
+                "winner_party": "BJP",
+                "winner_votes": 410348,
+                "winner_pct": 42.52,
+                "runner_up": "Pawan Pandey",
+                "runner_party": "BSP",
+                "runner_votes": 231446,
+                "runner_pct": 23.98,
+                "margin_votes": 178902,
+                "margin_pct": 18.54,
+                "nota_votes": 5412,
+                "nota_pct": 0.56,
+                "turnout_pct": 56.66
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Dr. Sanjay Singh",
+                "winner_party": "INC",
+                "winner_votes": 300411,
+                "winner_pct": 42.44,
+                "runner_up": "Mohammad Tahir",
+                "runner_party": "BSP",
+                "runner_votes": 201632,
+                "runner_pct": 28.48,
+                "margin_votes": 98779,
+                "margin_pct": 13.96,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.47
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Mohd. Tahir",
+                "winner_party": "BSP",
+                "winner_votes": 261564,
+                "winner_pct": 36.28,
+                "runner_up": "Shailendra Pratap Singh",
+                "runner_party": "SP",
+                "runner_votes": 159754,
+                "runner_pct": 22.16,
+                "margin_votes": 101810,
+                "margin_pct": 14.12,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 721
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Jai Bhadra Singh",
+                "winner_party": "BSP",
+                "winner_votes": 173558,
+                "winner_pct": 28.43,
+                "runner_up": "Ram Lakhan Verma",
+                "runner_party": "SP",
+                "runner_votes": 158959,
+                "runner_pct": 26.04,
+                "margin_votes": 14599,
+                "margin_pct": 2.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.1
+            }
+        }
+    }
+}

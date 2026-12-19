@@ -100,22 +100,27 @@ include __DIR__ . '/includes/header.php';
                                 <span>📍 <?php echo ($current_lang === 'hi') ? 'पिन कोड से अपना MP और MLA जानें' : 'Find Your MP & MLA by PIN Code'; ?></span>
                                 <span class="px-2 py-0.5 bg-brandOrange text-white text-[10px] rounded-full">INSTANT</span>
                             </span>
-                            <div class="flex items-center gap-1.5 text-[11px]">
+                            <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
                                 <span class="text-slate-400 font-semibold">Try:</span>
                                 <button type="button" data-pin="800001" class="quick-pin-btn px-2 py-0.5 rounded bg-slate-100 hover:bg-orange-100 text-slateNavy font-bold transition-colors">800001 Patna</button>
                                 <button type="button" data-pin="834001" class="quick-pin-btn px-2 py-0.5 rounded bg-slate-100 hover:bg-orange-100 text-slateNavy font-bold transition-colors">834001 Ranchi</button>
-                                <button type="button" data-pin="844101" class="quick-pin-btn px-2 py-0.5 rounded bg-slate-100 hover:bg-orange-100 text-slateNavy font-bold transition-colors">844101 Hajipur</button>
+                                <button type="button" data-pin="110001" class="quick-pin-btn px-2 py-0.5 rounded bg-slate-100 hover:bg-orange-100 text-slateNavy font-bold transition-colors">110001 Delhi</button>
+                                <button type="button" data-pin="560001" class="quick-pin-btn px-2 py-0.5 rounded bg-slate-100 hover:bg-orange-100 text-slateNavy font-bold transition-colors">560001 Bengaluru</button>
+                                <button type="button" data-pin="221001" class="quick-pin-btn px-2 py-0.5 rounded bg-slate-100 hover:bg-orange-100 text-slateNavy font-bold transition-colors">221001 Varanasi</button>
                             </div>
                         </div>
-                        <form id="pin-finder-form" class="flex gap-2">
+                        <form id="pin-finder-form" class="flex flex-wrap sm:flex-nowrap gap-2">
                             <input
                                 type="text"
                                 id="pin-finder-input"
                                 maxlength="6"
                                 inputmode="numeric"
-                                placeholder="<?php echo ($current_lang === 'hi') ? '6 अंकों का PIN कोड डालें (जैसे 800001, 834001)...' : 'Enter 6-digit PIN code (e.g. 800001, 834001, 826001)...'; ?>"
-                                class="flex-1 bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2 text-sm font-semibold text-slateNavy focus:outline-none focus:border-brandOrange"
+                                placeholder="<?php echo ($current_lang === 'hi') ? '6 अंकों का PIN कोड डालें (जैसे 800001, 110001)...' : 'Enter 6-digit PIN code (e.g. 800001, 834001, 110001)...'; ?>"
+                                class="flex-1 min-w-[180px] bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2 text-sm font-semibold text-slateNavy focus:outline-none focus:border-brandOrange"
                             >
+                            <button type="button" id="gps-finder-btn" title="Detect via Browser GPS" class="bg-slate-100 hover:bg-slate-200 text-slateNavy font-bold text-xs px-3 py-2 rounded-xl border border-slate-300 transition-all flex-shrink-0">
+                                🛰️ GPS
+                            </button>
                             <button type="submit" class="bg-brandNavy hover:bg-brandNavyDark text-white font-bold text-xs px-4 py-2 rounded-xl shadow transition-all flex-shrink-0">
                                 <?php echo ($current_lang === 'hi') ? 'नेता खोजें' : 'Find My Neta'; ?>
                             </button>

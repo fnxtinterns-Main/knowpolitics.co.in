@@ -1,0 +1,617 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 0
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 73
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 55
+            },
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 73
+            }
+        ],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "22,293,0,2,7",
+        "allocated_cr": 14.71,
+        "expenditure_cr": 10.37,
+        "works_recommended": 39,
+        "works_sanctioned": 38,
+        "works_completed": 15,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18370\/2024-2025\/156081-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Inter village road from \nS Molhoi Village to Bisanmual village",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 18.8,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2024-2025\/156082-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of inter village road from-\nSangaikot village to G Songgel",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 18.8,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2024-2025\/156085-6.4 Development of playground",
+                "description": "Construction of playground at \nS Mongjang\/Koite Village",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 18.8,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2024-2025\/156086-6.4 Development of playground",
+                "description": "Construction of Mini Playground and retaining wall",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 18.8,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2024-2025\/156088-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Shingling works of internal roads at\n M Songgel Village",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 18.8,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18370\/2024-2025\/156091-13.2 Construction of buildings for sports facilities",
+                "description": "Renovation of badminton court at Peace ground mini sports complex- Tuibong",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 18.8,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2024-2025\/156094-6.4 Development of playground",
+                "description": "Construction of playground at Teiseng Village.",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 18.8,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2024-2025\/156095-12.2 Creation of new ponds",
+                "description": "Construction of Two community ponds at Saikul Village",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 19.78,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2024-2025\/156097-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Shingling works within Thingkangphai Village",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 19.78,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2024-2025\/156098-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Shingling works from Songpi Kholui to Mission Compound",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 18.8,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2024-2025\/156102-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Retaining wall at Deputy Commissioners Residence at Tuibong",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 18.8,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2024-2025\/156104-9.1 Construction of public toilets and bathrooms",
+                "description": "Construction of Public Toilet with water storage at District Training Centre at \nM Songgel",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 18.8,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2024-2025\/169684-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "Construction of Patients\/Public RCC Portico at District Hospital, Thoubal",
+                "agency": "THOUBAL(Deputy Commissioner Thoubal MPLADS_ida)",
+                "amount_lakh": 30,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2025-2026\/199250-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of classrooms for Upper Primary School at Irong Chesaba Mayai",
+                "agency": "KAKCHING(Deputy Commissioner Kakching_ida)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2025-2026\/212614-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Repairing of road from D Minlun Village to Kolhen Village under Henglep Sub-Division",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP18370\/2025-2026\/26"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2026-2027\/308720-13.1 Construction of buildings for multi-gym",
+                "description": "construction of buildings for Multi Gym at wanosa, Danakgre.",
+                "agency": "WEST GARO HILLS(DEPUTY COMMISSIONER WEST GARO HILLS_IDA)",
+                "amount_lakh": 50,
+                "date": "29-Sep-2026",
+                "letter_no": "LN\/MP18370\/2026-2027\/38"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2026-2027\/270031-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Shingling between Tuili Leibul Village and L.Phungchongjang village",
+                "agency": "CHURACHANDPUR(Deputy Commissioner Churachandpur MPLADS_ida)",
+                "amount_lakh": 12,
+                "date": "06-Apr-2026",
+                "letter_no": "LN\/MP18370\/2025-2026\/32"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2025-2026\/205444-1.10 Purchase of books for public libraries \/ digitization of library books",
+                "description": "Purchase off books for Moreh college library.",
+                "agency": "TENGNOUPAL(Deputy Commissioner Tengnoupal MPLADS_ida)",
+                "amount_lakh": 15,
+                "date": "16-Sep-2025",
+                "letter_no": "LN\/MP18370\/2025-2026\/25"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2025-2026\/205440-6.4 Development of playground",
+                "description": "Construction of playground at Lhungjang Village",
+                "agency": "KANGPOKPI(Deputy Commissioner Kangpokpi MPLADS_ida)",
+                "amount_lakh": 25,
+                "date": "28-Aug-2025",
+                "letter_no": "LN\/MP18370\/2025-2026\/24"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18370\/2025-2026\/177662-6.4 Development of playground",
+                "description": "Construction of Playground at Zingsui Village",
+                "agency": "KAMJONG(Deputy Commissioner Kamjong MPLADS_ida)",
+                "amount_lakh": 10,
+                "date": "29-Aug-2025",
+                "letter_no": "LN\/MP18370\/2024-2025\/15"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Outer_Manipur_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Rishang",
+                "party": "Socialist"
+            },
+            {
+                "year": "1967",
+                "member": "P. Haokip",
+                "party": "IND"
+            },
+            {
+                "year": "1971",
+                "member": "Paokai",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Yangmaso Shaiza",
+                "party": "INC"
+            },
+            {
+                "year": "1980",
+                "member": "Gouzagin",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "Meijinlung",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Meijinlung Kamson",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "Meijinlung Kamson",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "Meijinlung Kamson",
+                "party": "INC"
+            },
+            {
+                "year": "1998",
+                "member": "Kim Gangte",
+                "party": "CPI"
+            },
+            {
+                "year": "1999",
+                "member": "Holkhomang",
+                "party": "NCP"
+            },
+            {
+                "year": "2004",
+                "member": "Mani Charenamei",
+                "party": "IND"
+            },
+            {
+                "year": "2009",
+                "member": "Thangso Baite",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Thangso Baite",
+                "party": "INC"
+            },
+            {
+                "year": "2019",
+                "member": "Lorho S. Pfoze",
+                "party": "NPF"
+            },
+            {
+                "year": "2024",
+                "member": "Alfred Kan-Ngam Arthur",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Alfred Kan-Ngam Arthur",
+                "winner_party": "INC",
+                "winner_votes": 384954,
+                "winner_pct": 48.76,
+                "runner_up": "Kachui Timothy Zimik",
+                "runner_party": "NPF",
+                "runner_votes": 299536,
+                "runner_pct": 37.94,
+                "margin_votes": 85418,
+                "margin_pct": 10.82,
+                "nota_votes": 7225,
+                "nota_pct": 0.91,
+                "turnout_pct": 76.15
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Lorho S. Pfoze",
+                "winner_party": "NPF",
+                "winner_votes": 363527,
+                "winner_pct": 42.27,
+                "runner_up": "Houlim Shokhopao Mate",
+                "runner_party": "BJP",
+                "runner_votes": 289745,
+                "runner_pct": 33.69,
+                "margin_votes": 73782,
+                "margin_pct": 8.58,
+                "nota_votes": 2775,
+                "nota_pct": 0.32,
+                "turnout_pct": 83.95
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Thangso Baite",
+                "winner_party": "INC",
+                "winner_votes": 296770,
+                "winner_pct": 38.35,
+                "runner_up": "Soso Lorho",
+                "runner_party": "NPF",
+                "runner_votes": 281133,
+                "runner_pct": 36.33,
+                "margin_votes": 15637,
+                "margin_pct": 2.02,
+                "nota_votes": 2206,
+                "nota_pct": 0.29,
+                "turnout_pct": 83.98
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Thangso Baite",
+                "winner_party": "INC",
+                "winner_votes": 344517,
+                "winner_pct": 45.56,
+                "runner_up": "Mani Charenamei",
+                "runner_party": "PDA",
+                "runner_votes": 224719,
+                "runner_pct": 29.72,
+                "margin_votes": 119798,
+                "margin_pct": 15.84,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 83.14
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Mani Charenamei",
+                "winner_party": "IND",
+                "winner_votes": 229634,
+                "winner_pct": 37.09,
+                "runner_up": "D. Loli Adanee",
+                "runner_party": "BJP",
+                "runner_votes": 147441,
+                "runner_pct": 23.81,
+                "margin_votes": 82193,
+                "margin_pct": 13.28,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 619
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Holkhomang",
+                "winner_party": "NCP",
+                "winner_votes": 120559,
+                "winner_pct": 26.73,
+                "runner_up": "R. K. Theko",
+                "runner_party": "INC",
+                "runner_votes": 91750,
+                "runner_pct": 20.35,
+                "margin_votes": 28809,
+                "margin_pct": 6.38,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.63
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Kim Gangte",
+                "winner_party": "CPI",
+                "winner_votes": 97012,
+                "winner_pct": 30.54,
+                "runner_up": "Hokkhomang Haokip",
+                "runner_party": "BJP",
+                "runner_votes": 94543,
+                "runner_pct": 29.76,
+                "margin_votes": 2469,
+                "margin_pct": 0.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.37
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Meijinlung Kamson",
+                "winner_party": "INC",
+                "winner_votes": 265325,
+                "winner_pct": 48.25,
+                "runner_up": "Kimneilhing Gangte",
+                "runner_party": "IND",
+                "runner_votes": 197217,
+                "runner_pct": 35.87,
+                "margin_votes": 68108,
+                "margin_pct": 12.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 83.4
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Meijinlung Kamson",
+                "winner_party": "INC",
+                "winner_votes": 176428,
+                "winner_pct": 36.86,
+                "runner_up": "R. Luikham",
+                "runner_party": "JD",
+                "runner_votes": 157059,
+                "runner_pct": 32.82,
+                "margin_votes": 19369,
+                "margin_pct": 4.04,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.71
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Meijinlung Kamson",
+                "winner_party": "INC",
+                "winner_votes": 233150,
+                "winner_pct": 49.52,
+                "runner_up": "P. Gante",
+                "runner_party": "KNA",
+                "runner_votes": 108085,
+                "runner_pct": 22.96,
+                "margin_votes": 125065,
+                "margin_pct": 26.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.38
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Meijinlung",
+                "winner_party": "INC",
+                "winner_votes": 189911,
+                "winner_pct": 45.93,
+                "runner_up": "Lhingzaneng",
+                "runner_party": "MPP",
+                "runner_votes": 149019,
+                "runner_pct": 36.04,
+                "margin_votes": 40892,
+                "margin_pct": 9.89,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 85.57
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Gouzagin",
+                "winner_party": "INC(I)",
+                "winner_votes": 106749,
+                "winner_pct": 30.87,
+                "runner_up": "Kaiho",
+                "runner_party": "JP",
+                "runner_votes": 84423,
+                "runner_pct": 24.41,
+                "margin_votes": 22326,
+                "margin_pct": 6.46,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 82.18
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Yangmaso Shaiza",
+                "winner_party": "INC",
+                "winner_votes": 105111,
+                "winner_pct": 48.32,
+                "runner_up": "Sehkhogin",
+                "runner_party": "MPP",
+                "runner_votes": 29049,
+                "runner_pct": 13.35,
+                "margin_votes": 76062,
+                "margin_pct": 34.97,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.44
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Paokai",
+                "winner_party": "INC",
+                "winner_votes": 37041,
+                "winner_pct": 30.85,
+                "runner_up": "Rishang",
+                "runner_party": "IND",
+                "runner_votes": 34999,
+                "runner_pct": 29.15,
+                "margin_votes": 2042,
+                "margin_pct": 1.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47.82
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "P. Haokip",
+                "winner_party": "IND",
+                "winner_votes": 30403,
+                "winner_pct": 26.25,
+                "runner_up": "Rishang",
+                "runner_party": "INC",
+                "runner_votes": 28862,
+                "runner_pct": 24.91,
+                "margin_votes": 1541,
+                "margin_pct": 1.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.66
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Rishang",
+                "winner_party": "Socialist",
+                "winner_votes": 35621,
+                "winner_pct": 29.85,
+                "runner_up": "Sibo Larho",
+                "runner_party": "INC",
+                "runner_votes": 35579,
+                "runner_pct": 29.82,
+                "margin_votes": 42,
+                "margin_pct": 0.03,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.1
+            }
+        }
+    }
+}

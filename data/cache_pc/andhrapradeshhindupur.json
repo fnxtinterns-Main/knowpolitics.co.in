@@ -1,0 +1,627 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 71
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 57
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 65
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 70
+            }
+        ],
+        "total_questions": 192,
+        "starred_count": 11,
+        "unstarred_count": 181,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Clean-Tech Startups under SBM-U",
+                "type": "Starred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Software Technology Parks Scheme",
+                "type": "Starred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS344_pqIjjz.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Reforms in Agricultural Marketing",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3771_6nRqd0.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Free Trade Agreements",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3818_ZZOCLt.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Girls Trained under NAVYA",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3657_cw6Br9.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Cashless Treatment for Road Accident Victims",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3171_BZzjhS.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Promotion of Semiconductor Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2964_XVfghK.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Global Certification for Indian seafood",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2611_Matpcq.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "NICDP",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2649_CHOAGM.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Implementation of Pradhan Mantri Vidyalaxmi Scheme in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2384_sn6le8.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Capacity Building for Service Providers Scheme",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2472_HcqCeu.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Development of Infrastructure for Promotion of Health Research Scheme",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2124_RZzuGB.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Expansion of PNG Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1952_UgNJ5G.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Free of Cost Advanced Semiconductor Tools to Universities",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1626_bkJLst.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Projects under PM Gati Shakti National Master Plan",
+                "type": "Starred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS130_w3s4DU.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "2,3,0,2,7",
+        "allocated_cr": 17.05,
+        "expenditure_cr": 5.09,
+        "works_recommended": 123,
+        "works_sanctioned": 101,
+        "works_completed": 56,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2024-2025\/161194-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "providing street lighting for ward No.12 Venkatapuram village of Nasanakota(GP) at\nRamagiri(M)",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2024-2025\/161192-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing street lighting for ward No.12 Venkatapuram village to R&B road of Nasanakota (GP) at\nRamagiri(M)",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2024-2025\/161190-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing street lighting for ward No.11 Venkatapuram village of Nasanakota(GP) at\nRamagiri (M)",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2024-2025\/154261-1.5 Construction of community centers and community halls",
+                "description": "construction of community hall at survey no:782-2a & 782-2c of somandepalli village",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 79.63,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2024-2025\/169033-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of CC Road from Simhadri house to Kristappa house Jakkasamudram (V)",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2024-2025\/169031-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Chinna Krishna Naik(ST) house to Ramakrishna house of  Budhilivandlapalli(V)",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2024-2025\/169016-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Mala Obulamma(SC) house to Veeranarappa house",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 4.92,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2024-2025\/169013-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Narasimhappa SC house to Moula house of mallapalle village",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2024-2025\/163080-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of road from subbaraopeta to Kandiparthi Road",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2024-2025\/163081-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of road from syanaganipall(v) to subbaraopeta B.T Road (reach-1)",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2024-2025\/163082-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of road from syanaganipall(v) to subbaraopeta B.T Road (reach-2)",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2025-2026\/176736-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from MPP School Muthyalamma gudi Poolaobaiahpalli(V)",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2024-2025\/161404-1.5 Construction of community centers and community halls",
+                "description": "Construction of community hall in Sno.182 B.Yaleru village Atmakuru (M)",
+                "agency": "Ananthapuramu(DISTRICT COLLECTOR ANANTAPUR_IDA)",
+                "amount_lakh": 0,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2025-2026\/191395-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of a borewell at Malasamudram, Gorantla Mandal",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 1.3,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2025-2026\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2025-2026\/181061-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell at Sanjeevini water plant 4th ward Gorantla(V)(M)",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 1.3,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2025-2026\/191388-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of a borewell and providing pumpset and new pipeline at R Maravapalli",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2025-2026\/58"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2025-2026\/201012-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of a borewell and pump set at Narasapuram of Parigi mandal",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 4.88,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2025-2026\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2025-2026\/201014-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of a borewell and pump set at Chinnapalli of Parigi mandal",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 4.88,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2025-2026\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2025-2026\/190696-9.9 Providing supply pipelines for drinking water",
+                "description": "Providing Pipeline from Baila Anjanayaswamy temple to S Gangappa Polam",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2025-2026\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18009\/2024-2025\/152617-10.2 Lighting of public spaces",
+                "description": "providing led bulbs in the public places in Puttaparthi municipality in all the 20 wards",
+                "agency": "Sri Sathya Sai(DISTRICT COLLECTOR SRI SATHYA SAI_IDA)",
+                "amount_lakh": 3.97,
+                "date": "",
+                "letter_no": "LN\/MP18009\/2024-2025\/3"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Hindupur_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "K. V. Ramakrishna Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Neelam Sanjiva Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "P. Bayapa Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "P. Bayapa Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "P. Bayapa Reddy",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "K. Ramachandra Reddy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "S. Gangadhar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "S. Gangadhar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "S. Ramachandra Reddy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1998",
+                "member": "S. Gangadhar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "B. K. Parthasarathi",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2004",
+                "member": "G. Nizamuddin",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Kristappa Nimmala",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2014",
+                "member": "Kristappa Nimmala",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2019",
+                "member": "Kuruva Gorantla Madhav",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "B. K. Parthasarathi",
+                "party": "Telugu Desam Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "B. K. Parthasarathi",
+                "winner_party": "TDP",
+                "winner_votes": 725534,
+                "winner_pct": 51.23,
+                "runner_up": "J. Shantha",
+                "runner_party": "YCP",
+                "runner_votes": 593107,
+                "runner_pct": 41.88,
+                "margin_votes": 132427,
+                "margin_pct": 9.35,
+                "nota_votes": 17971,
+                "nota_pct": 1.27,
+                "turnout_pct": 85.91
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Kuruva Gorantla Madhav",
+                "winner_party": "YSRCP",
+                "winner_votes": 706602,
+                "winner_pct": 52.73,
+                "runner_up": "Kristappa Nimmala",
+                "runner_party": "TDP",
+                "runner_votes": 565854,
+                "runner_pct": 42.23,
+                "margin_votes": 140748,
+                "margin_pct": 10.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 84.91
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Kristappa Nimmala",
+                "winner_party": "TDP",
+                "winner_votes": 604291,
+                "winner_pct": 51.33,
+                "runner_up": "Duddukunta Sreedhar Reddy",
+                "runner_party": "YSRCP",
+                "runner_votes": 506966,
+                "runner_pct": 43.06,
+                "margin_votes": 97325,
+                "margin_pct": 8.27,
+                "nota_votes": 8189,
+                "nota_pct": 0.7,
+                "turnout_pct": 81.39
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Kristappa Nimmala",
+                "winner_party": "TDP",
+                "winner_votes": 435753,
+                "winner_pct": 42.45,
+                "runner_up": "P. Khasim Khan",
+                "runner_party": "INC",
+                "runner_votes": 412918,
+                "runner_pct": 40.23,
+                "margin_votes": 22835,
+                "margin_pct": 2.22,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.51
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "G. Nizamuddin",
+                "winner_party": "INC",
+                "winner_votes": 419744,
+                "winner_pct": 48.35,
+                "runner_up": "B. K. Parthasarathi",
+                "runner_party": "TDP",
+                "runner_votes": 417904,
+                "runner_pct": 48.14,
+                "margin_votes": 1840,
+                "margin_pct": 0.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.61
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "B. K. Parthasarathi",
+                "winner_party": "TDP",
+                "winner_votes": 432575,
+                "winner_pct": 56.25,
+                "runner_up": "S. Gangadhara",
+                "runner_party": "INC",
+                "runner_votes": 297939,
+                "runner_pct": 38.74,
+                "margin_votes": 134636,
+                "margin_pct": 17.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.78
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "S. Gangadhara",
+                "winner_party": "INC",
+                "winner_votes": 284096,
+                "winner_pct": 43.16,
+                "runner_up": "S. Ramachandra Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 257958,
+                "runner_pct": 39.19,
+                "margin_votes": 26138,
+                "margin_pct": 3.97,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.09
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "S. Ramachandra Reddy",
+                "winner_party": "TDP",
+                "winner_votes": 353880,
+                "winner_pct": 51.1,
+                "runner_up": "S. Gangadhar",
+                "runner_party": "INC",
+                "runner_votes": 181458,
+                "runner_pct": 26.2,
+                "margin_votes": 172422,
+                "margin_pct": 24.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.11
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "S. Gangadhara",
+                "winner_party": "INC",
+                "winner_votes": 317078,
+                "winner_pct": 53.14,
+                "runner_up": "S. Ramachandra Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 217965,
+                "runner_pct": 36.53,
+                "margin_votes": 99113,
+                "margin_pct": 16.61,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.53
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "S. Gangadhara",
+                "winner_party": "INC",
+                "winner_votes": 327512,
+                "winner_pct": 50.17,
+                "runner_up": "G. Ramanna Chowdary",
+                "runner_party": "TDP",
+                "runner_votes": 325344,
+                "runner_pct": 49.83,
+                "margin_votes": 2168,
+                "margin_pct": 0.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.28
+            }
+        }
+    }
+}

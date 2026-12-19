@@ -1,0 +1,660 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 6
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 33
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 33
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 58
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 129,
+        "starred_count": 9,
+        "unstarred_count": 120,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Implementation of Intelligent Transport Systems",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Improve Digital And Telecom Connectivity",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4028_jB5hNe.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Industrial Parks in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3792_59gkhm.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Welfare Schemes for Retired Sportspersons in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3509_C0xMKk.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Protection of Rights of Tribal Groups in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3381_XpnUmT.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "LPG Distribution in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3017_5JX9Z7.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Special Initiative to Bridge the Digital Divide in Backward and Rural Districts",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2947_ZsUyNx.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Implementation of Digital Agriculture Mission in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2643_mM0cVD.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Regulation of Private Coaching Centres in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2459_jtFD0B.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Treatment For Chronic and Life-Threatening Diseases",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2157_RZwSJ5.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Safety Improvement Works on NHs in Dharmapuri",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1981_UrsF30.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Community Radio Stations in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1678_VdEQ5e.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Implementation and Impact of PMKSY in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1384_yFq3CO.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Steps to Boost Tourism in Tamil Nadu",
+                "type": "Starred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS118_M5foRm.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Eradication of Chronic Endemic and Vector-Borne Diseases",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1022_zcrkoD.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,389,0,2,7",
+        "allocated_cr": 16.87,
+        "expenditure_cr": 11.41,
+        "works_recommended": 374,
+        "works_sanctioned": 370,
+        "works_completed": 199,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/179447-8.5 Purchase of hospital equipment",
+                "description": "Procurement and supply of Chest X-Ray DR Panel 17x17 ERAY Gold 17x17 Machine 1-No.",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 6.79,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/171233-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and supply of Desk and Bench(80 set) at Govt.Boys.Hr.Sec.School, Palacode",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/171242-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and supply of Desk and Bench(40 set) at Adhiyamankottai Govt.Girls.Hr.Sec.School, Adhiyamankottai, Nallamapalli block",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/171232-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and supply of Desk and Bench(80 set) at Govt.Hr.Sec.School, Palacode block A.Mallalpuram",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/149536-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "Construction of Panchayat office building at Bandahalli panchyat Bandahalli village.(Fund MGNREGS AND MP Fund)",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/171234-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and supply of Desk and Bench(100 set) at Govt.Hr.Sec.School, Krishnapuram",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 12.5,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/171235-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and supply of Desk and Bench(200 set) at Govt.Boys.Hr.Sec.School, Karmangalam",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 25,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/171236-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and supply of Desk and Bench(50 set) at Adhiyaman.Govt.Boys.Hr.Sec.School, Dharmapuri",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/171237-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and supply of Desk and Bench(50 set) at Avvaiyar.Govt.Girls.Hr.Sec.School, Dharmapuri",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/171238-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and supply of Desk and Bench(50 set) at Govt.Hr.Sec.School, Harur Block, Naripalli",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/171239-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and supply of Desk and Bench(50 set) at Govt.Boys.Hr.Sec.School, Kadathur Kadathur Block",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/171240-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and supply of Desk and Bench(50 set) at Govt.Hr.Sec.School, Doddamapatty Morappur Block",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/171241-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and supply of Desk and Bench(50 set) at Arignar Anna .Govt.Hr.Sec.School, Adhiyamankottai, Nallamapalli block",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/158071-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "Construction of Ration shop building at Panjapalli panchayat Oddarthinnai village",
+                "agency": "DHARMAPURI(DISTRICT COLLECTOR DHARMAPURI_IDA)",
+                "amount_lakh": 7.5,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/210960-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Procurement and supply Smart Class (INTRACTIVE PANEL 1 No.) at Panchayat union Middle School at Kolathur",
+                "agency": "SALEM(DISTRICT COLLECTOR SALEM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2025-2026\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/210961-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Procurement and supply Smart Class (INTRACTIVE PANEL 1 No.) at Panchayat union Middle School at Palakad",
+                "agency": "SALEM(DISTRICT COLLECTOR SALEM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2025-2026\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/210962-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Procurement and supply Smart Class (INTRACTIVE PANEL 1 No.) at Panchayat union Middle School at Kachayanur",
+                "agency": "SALEM(DISTRICT COLLECTOR SALEM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2025-2026\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/210963-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Procurement and supply Smart Class (INTRACTIVE PANEL 1 No.) at Panchayat union Middle School at Thethigiripatti",
+                "agency": "SALEM(DISTRICT COLLECTOR SALEM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2025-2026\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/210964-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Procurement and supply Smart Class (INTRACTIVE PANEL 1 No.) at Panchayat union Middle School at Amaram",
+                "agency": "SALEM(DISTRICT COLLECTOR SALEM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2025-2026\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18175\/2025-2026\/210966-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Procurement and supply Smart Class (INTRACTIVE PANEL 1 No.) at Panchayat union Middle School at Thongalanoor",
+                "agency": "SALEM(DISTRICT COLLECTOR SALEM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18175\/2025-2026\/24"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Dharmapuri_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "DMK",
+        "timeline": [
+            {
+                "year": "1977",
+                "member": "Vazhappady K. Ramamurthy",
+                "party": "INC"
+            },
+            {
+                "year": "1980",
+                "member": "K. Arjunan",
+                "party": "DMK"
+            },
+            {
+                "year": "1984",
+                "member": "M. Thambidurai",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1989",
+                "member": "M. G. Sekhar",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1991",
+                "member": "K. V. Thangkabalu",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "P. Theertharaman",
+                "party": "TMC(M)"
+            },
+            {
+                "year": "1998",
+                "member": "K. Pary Mohan",
+                "party": "PMK"
+            },
+            {
+                "year": "1999",
+                "member": "P. D. Elangovan",
+                "party": "PMK"
+            },
+            {
+                "year": "2004",
+                "member": "Dr. R. Senthil",
+                "party": "PMK"
+            },
+            {
+                "year": "2009",
+                "member": "R. Thamaraiselvan",
+                "party": "DMK"
+            },
+            {
+                "year": "2014",
+                "member": "Anbumani Ramadoss",
+                "party": "PMK"
+            },
+            {
+                "year": "2019",
+                "member": "Dr. S. Senthilkumar",
+                "party": "DMK"
+            },
+            {
+                "year": "2024",
+                "member": "Dr. A. Mani",
+                "party": "DMK"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "A. Mani",
+                "winner_party": "DMK",
+                "winner_votes": 432667,
+                "winner_pct": 34.67,
+                "runner_up": "Sowmiya Anbumani",
+                "runner_party": "PMK",
+                "runner_votes": 411367,
+                "runner_pct": 32.97,
+                "margin_votes": 21300,
+                "margin_pct": 1.7,
+                "nota_votes": 9198,
+                "nota_pct": 0.74,
+                "turnout_pct": 81.2
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Dr. S. Senthilkumar",
+                "winner_party": "DMK",
+                "winner_votes": 574988,
+                "winner_pct": 46.96,
+                "runner_up": "Anbumani Ramadoss",
+                "runner_party": "PMK",
+                "runner_votes": 504235,
+                "runner_pct": 41.18,
+                "margin_votes": 70753,
+                "margin_pct": 5.78,
+                "nota_votes": 13379,
+                "nota_pct": 1.09,
+                "turnout_pct": 82.41
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Anbumani Ramadoss",
+                "winner_party": "PMK",
+                "winner_votes": 468194,
+                "winner_pct": 42.46,
+                "runner_up": "P. S. Mohan",
+                "runner_party": "AIADMK",
+                "runner_votes": 391048,
+                "runner_pct": 35.46,
+                "margin_votes": 77146,
+                "margin_pct": 7,
+                "nota_votes": 12693,
+                "nota_pct": 1.15,
+                "turnout_pct": 81.18
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "R. Thamaraiselvan",
+                "winner_party": "DMK",
+                "winner_votes": 365812,
+                "winner_pct": 47.05,
+                "runner_up": "Dr. R. Senthil",
+                "runner_party": "PMK",
+                "runner_votes": 229870,
+                "runner_pct": 29.56,
+                "margin_votes": 135942,
+                "margin_pct": 17.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.69
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Dr. R. Senthil",
+                "winner_party": "PMK",
+                "winner_votes": 397540,
+                "winner_pct": 55.99,
+                "runner_up": "P. D. Elangovan",
+                "runner_party": "BJP",
+                "runner_votes": 181450,
+                "runner_pct": 25.56,
+                "margin_votes": 216090,
+                "margin_pct": 30.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.8
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "P. D. Elangovan",
+                "winner_party": "PMK",
+                "winner_votes": 340162,
+                "winner_pct": 47.52,
+                "runner_up": "K. P. Munusamy",
+                "runner_party": "AIADMK",
+                "runner_votes": 314622,
+                "runner_pct": 43.96,
+                "margin_votes": 25540,
+                "margin_pct": 3.57,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.42
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "K. Pary Mohan",
+                "winner_party": "PMK",
+                "winner_votes": 341917,
+                "winner_pct": 55.04,
+                "runner_up": "P. Theertharaman",
+                "runner_party": "TMC(M)",
+                "runner_votes": 242490,
+                "runner_pct": 39.03,
+                "margin_votes": 99427,
+                "margin_pct": 16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.42
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "P. Theertharaman",
+                "winner_party": "TMC(M)",
+                "winner_votes": 297166,
+                "winner_pct": 42.65,
+                "runner_up": "M. P. Subramaniyam",
+                "runner_party": "INC",
+                "runner_votes": 165920,
+                "runner_pct": 23.82,
+                "margin_votes": 131246,
+                "margin_pct": 18.84,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.83
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "K. V. Thangkabalu",
+                "winner_party": "INC",
+                "winner_votes": 322138,
+                "winner_pct": 51.17,
+                "runner_up": "P. D. Elangovan",
+                "runner_party": "PMK",
+                "runner_votes": 171649,
+                "runner_pct": 27.27,
+                "margin_votes": 150489,
+                "margin_pct": 23.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.98
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "M. G. Sekhar",
+                "winner_party": "AIADMK",
+                "winner_votes": 315921,
+                "winner_pct": 46.52,
+                "runner_up": "P. D. Elangovan",
+                "runner_party": "PMK",
+                "runner_votes": 202901,
+                "runner_pct": 29.88,
+                "margin_votes": 113020,
+                "margin_pct": 16.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.51
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "M. Thambidurai",
+                "winner_party": "AIADMK",
+                "winner_votes": 333427,
+                "winner_pct": 63.33,
+                "runner_up": "Parvathi Krishnan",
+                "runner_party": "CPI",
+                "runner_votes": 182175,
+                "runner_pct": 34.6,
+                "margin_votes": 151252,
+                "margin_pct": 28.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.74
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "K. Arjunan",
+                "winner_party": "DMK",
+                "winner_votes": 209603,
+                "winner_pct": 55.55,
+                "runner_up": "G. Bhuvarahan",
+                "runner_party": "JP",
+                "runner_votes": 142732,
+                "runner_pct": 37.83,
+                "margin_votes": 66871,
+                "margin_pct": 17.72,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.42
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Vazhappady K. Ramamurthy",
+                "winner_party": "INC",
+                "winner_votes": 239908,
+                "winner_pct": 60.25,
+                "runner_up": "P. Ponnuswami",
+                "runner_party": "INC(O)",
+                "runner_votes": 134222,
+                "runner_pct": 33.71,
+                "margin_votes": 105686,
+                "margin_pct": 26.54,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.7
+            }
+        }
+    }
+}

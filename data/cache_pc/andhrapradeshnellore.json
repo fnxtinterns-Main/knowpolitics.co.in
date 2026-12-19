@@ -1,0 +1,637 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 73
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 71
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 70
+            }
+        ],
+        "total_questions": 168,
+        "starred_count": 4,
+        "unstarred_count": 164,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Establishment of Technology Centres and Extension Centres",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "School Safety Programme",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3733_zDxhFy.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Skill India Programme in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3589_S5wCAl.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Honorarium of AWWs and AWHs",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3396_OxWdHZ.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Rectification of Black Spots on NHs in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3115_ew2ysk.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Law for Cyberbullying",
+                "type": "Unstarred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2882_LAnf3W.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Projects Sanctioned for Andhra Pradesh under AIF Scheme",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2676_oWoLV1.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Projects under NCF in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2450_YNsfRG.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Shipbuilding and Repair Centre in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2084_W1iChG.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Development of Dagadarthi Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1997_BA0o6j.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Call Drops of BSNL in Nellore City",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1799_mj4f4c.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Beneficiaries under RSETIs",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1530_JzUOis.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Implementation of PM-ONOS Scheme",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1169_uPiefB.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "District Court Infrastructure in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU997_WSSPMc.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "PNG Connections to Households of Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU751_CAfUb2.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "2,10,0,2,7",
+        "allocated_cr": 17.22,
+        "expenditure_cr": 8.35,
+        "works_recommended": 202,
+        "works_sanctioned": 194,
+        "works_completed": 138,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167382-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road and Construction of CC Culvert From LIG-1-499 to LIG 1-401 at Kallurupalli Housing Board in Division No.24 of Nellore Municipal Corporation",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 19.86,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167546-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Compound Wall and Levelling of Burila Ground in  Kothakonduru SC Colony of Nagayagunta  Grama Panchayath, Buchireddipalem Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 3.5,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167542-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Internal CC Road from Subhashini House to Yakasiri Polaiah House and K. Bangaramma House to Pola Anjamma House at Bhavani Nagar of Indupur Grama Panchyat of Allur Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167541-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Internal CC Road from Sk. Amar Basha Land to Poleramma Temple at  Indupur Grama Panchyat of Allur Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167540-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Internal CC Road from Sk. Amar Basha Land to Cheepinapi Sivaiah House at Indupur Grama Panchyat of Allur Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 4.82,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167430-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Internal CC Roads Bit-I in Redladinne Village and Grama Panchayat, Duttalur Mandal, Udayagiri Assembly Constitiency, SPS Nellore District",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167416-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Internal CC Roads Bit-II in Redladinne Village and Grama Panchayat, Duttalur Mandal, Udayagiri Assembly Constituency, SPS Nellore District",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167417-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Internal CC Roads Bit-III in Redladinne Village and Grama Panchayat, Duttalur Mandal, Udayagiri Assembly Constitiency, SPS Nellore District",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167418-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Internal CC Roads Bit-IV in Redladinne Village and Grama Panchayat, Duttalur Mandal, Udayagiri Assembly Constituency, SPS Nellore District",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167424-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of Open Drain from Devarapalli Ramanareddy House to Devarapalli Ramireddy House in Brahmanakraka Village, Brahmanakraka Grama Panchyat, Jaladanki Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 3.35,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167425-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of Open Drain from Devarapalli Ramanareddy House to Paramkusam Kalyani House  in Brahmanakraka Village, Brahmanakraka Grama Panchyat, Jaladanki Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 3.98,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167423-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of CC Open Drain from Paramkusam Kalyani House to Marri Venkateswarlu House in Brahmanakraka Village in Brahmankraka Grama Panchyat, Jaladanki Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 3.11,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167504-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Internal CC Roads in  Narrawada  Village of Narrawada Grama Panchayat, Duttalur Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167455-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Internal CC Roads in Chandrapadiya Village Bit-1 in Bukkapuram Grama Panchayat in Vinjamur Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167456-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Internal CC Roads in Chandrapadiya Village Bit-2 in Bukkapuram Grama Panchayat in Vinjamur Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167512-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road From Ramanaiah House to Mabbu Chandra House in Gangireddy Palli Village of Kodayapalem Grama Panchayat in Udayagiri Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167511-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road From Uyyala Mallikharjuna House to Ramanaiah House in Gangireddy Palli Village of Kodayapalem Grama Panchayat in Udayagiri Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167547-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Compound Wall to  Burila Ground at   Kondagutta ST Colony of Munulapudi  Grama Panchayath, Buchireddipalem Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 3.5,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167426-9.6 Providing drains and gutters for public drainage",
+                "description": "Constructin of Concrete Drain from Ramala Kota Reddy House to Marri Venkateswarlu  House in Brahmanakraka Village, Brahmanakraka Grama Panchyat, Jaladanki Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 3.31,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18014\/2024-2025\/167469-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road From Chejerla Bhaskar Reddy House to Kavali Udayagiri Road at Vinjamur Gramapanchayat, Village and Mandal",
+                "agency": "Sri Potti Sriramulu Nellore(DISTRICT COLLECTOR NELLORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18014\/2024-2025\/3"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Nellore_Lok_Sabha_constituency",
+        "swing_count": 4,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "B. Anjanappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "B. Anjanappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Doddavarapu Kamakshiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Doddavarapu Kamakshiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Doddavarapu Kamakshiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1983",
+                "member": "Puchalapalli Penchalaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Puchalapalli Penchalaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Puchalapalli Penchalaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Padmashree Kudumula",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Panabaka Lakshmi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Panabaka Lakshmi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Vukkala Rajeswaramma",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2004",
+                "member": "Panabaka Lakshmi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Mekapati Rajamohan Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2012",
+                "member": "Mekapati Rajamohan Reddy",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2014",
+                "member": "Mekapati Rajamohan Reddy",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2019",
+                "member": "Adala Prabhakara Reddy",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "Vemireddy Prabhakar Reddy",
+                "party": "Telugu Desam Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Vemireddy Prabhakar Reddy",
+                "winner_party": "TDP",
+                "winner_votes": 766202,
+                "winner_pct": 55.7,
+                "runner_up": "V. Vijaysai Reddy",
+                "runner_party": "YCP",
+                "runner_votes": 520300,
+                "runner_pct": 37.82,
+                "margin_votes": 245902,
+                "margin_pct": 17.88,
+                "nota_votes": 15577,
+                "nota_pct": 1.13,
+                "turnout_pct": 80.49
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Adala Prabhakara Reddy",
+                "winner_party": "YSRCP",
+                "winner_votes": 683830,
+                "winner_pct": 53.04,
+                "runner_up": "Beeda Masthan Rao",
+                "runner_party": "TDP",
+                "runner_votes": 535259,
+                "runner_pct": 41.52,
+                "margin_votes": 148571,
+                "margin_pct": 11.54,
+                "nota_votes": 17161,
+                "nota_pct": 1.33,
+                "turnout_pct": 76.94
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Mekapati Rajamohan Reddy",
+                "winner_party": "YSRCP",
+                "winner_votes": 576396,
+                "winner_pct": 48.53,
+                "runner_up": "Adala Prabhakara Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 562918,
+                "runner_pct": 47.4,
+                "margin_votes": 13478,
+                "margin_pct": 1.13,
+                "nota_votes": 5549,
+                "nota_pct": 0.47,
+                "turnout_pct": 74.02
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Mekapati Rajamohan Reddy",
+                "winner_party": "INC",
+                "winner_votes": 430235,
+                "winner_pct": 42.92,
+                "runner_up": "Vanteru Venu Gopala Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 375242,
+                "runner_pct": 37.43,
+                "margin_votes": 54993,
+                "margin_pct": 5.49,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.09
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Panabaka Lakshmi",
+                "winner_party": "INC",
+                "winner_votes": 450129,
+                "winner_pct": 53.81,
+                "runner_up": "Balakondaiah Karupotala",
+                "runner_party": "BJP",
+                "runner_votes": 321905,
+                "runner_pct": 38.48,
+                "margin_votes": 128224,
+                "margin_pct": 15.33,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.54
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Vukkala Rajeswaramma",
+                "winner_party": "TDP",
+                "winner_votes": 381166,
+                "winner_pct": 49.51,
+                "runner_up": "Panabaka Lakshmi",
+                "runner_party": "INC",
+                "runner_votes": 340713,
+                "runner_pct": 44.26,
+                "margin_votes": 40453,
+                "margin_pct": 5.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.07
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Panabaka Lakshmi",
+                "winner_party": "INC",
+                "winner_votes": 296731,
+                "winner_pct": 40.06,
+                "runner_up": "Buduru Swarnalatha",
+                "runner_party": "CPI(M)",
+                "runner_votes": 250204,
+                "runner_pct": 33.78,
+                "margin_votes": 46527,
+                "margin_pct": 6.28,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.52
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Panabaka Lakshmi",
+                "winner_party": "INC",
+                "winner_votes": 269498,
+                "winner_pct": 39.62,
+                "runner_up": "T P Bhanu Raju",
+                "runner_party": "CPI(M)",
+                "runner_votes": 201313,
+                "runner_pct": 29.59,
+                "margin_votes": 68185,
+                "margin_pct": 10.03,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.51
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Padmashree Kudumula",
+                "winner_party": "INC",
+                "winner_votes": 268626,
+                "winner_pct": 45.68,
+                "runner_up": "M. Nagabhushanamma",
+                "runner_party": "TDP",
+                "runner_votes": 223769,
+                "runner_pct": 38.05,
+                "margin_votes": 44857,
+                "margin_pct": 7.63,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.1
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Puchalapalli Penchalaiah",
+                "winner_party": "INC",
+                "winner_votes": 377602,
+                "winner_pct": 52.83,
+                "runner_up": "M. Nagabhushanamma",
+                "runner_party": "TDP",
+                "runner_votes": 305763,
+                "runner_pct": 42.78,
+                "margin_votes": 71839,
+                "margin_pct": 10.05,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.15
+            }
+        }
+    }
+}

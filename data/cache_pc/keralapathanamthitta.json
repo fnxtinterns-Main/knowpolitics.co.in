@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 65
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 53
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 80
+            }
+        ],
+        "total_questions": 194,
+        "starred_count": 8,
+        "unstarred_count": 186,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Privatisation of Airports",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Silos In Chhattisgarh Under Hub And Spoke Model",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3939_JCyfDl.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Beneficiaries Selected Under Inspire She",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4056_R251RE.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Houses for Landless under PMAY-G",
+                "type": "Starred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS335_lWPl58.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Promotion of Oil Palm Cultivation",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3754_Tm28IQ.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "UPI-Favara Integration Scheme",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3557_M9h44c.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Students Appearing for NEET-UG and PG",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3377_eui6S7.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "National Highway-183A in Kerala",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3058_25ysTK.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Central Consumer Protection Authority",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2867_fV2uH0.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Multipurpose Primary Agricultural Credit Society",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2659_InzzCv.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "National Sports Development Fund",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2366_BzuCHP.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Use of AI in Indian Judiciary",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2104_DEFmGu.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Approved Cold Chain Projects",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2010_5eWJtV.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Number of Railway Station for Redevelopment under ABSS",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1654_NABbYF.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Rice Diverted for Ethanol Production",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1703_NK6oqZ.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "36,198,0,2,7",
+        "allocated_cr": 15.81,
+        "expenditure_cr": 3.7,
+        "works_recommended": 388,
+        "works_sanctioned": 215,
+        "works_completed": 97,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/134093-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Concreting of Muslim Pally- Kannamthanam Kadavu Road in Erumely Grama Panchayat.",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.94,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142066-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light at 26th Mile Junction in Kanjirappally Grama Panchayat.",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.18,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142333-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light at Edavattam Colony in Kulanada Grama Panchayat (SC)",
+                "agency": "PATHANAMTHITTA(DISTRICT COLLECTOR PATHANAMTHITTA_IDA)",
+                "amount_lakh": 2.2,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/90"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142332-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light at Karimala Colony in Kulanada Grama Panchayat (SC)",
+                "agency": "PATHANAMTHITTA(DISTRICT COLLECTOR PATHANAMTHITTA_IDA)",
+                "amount_lakh": 2.2,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/90"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142086-10.2 Lighting of public spaces",
+                "description": "Providing 10 Meter LED High Mast Light in front of Private Bus Stand in Kanjirappally Grama Panchayat.",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 3.98,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142073-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light at Back Side of St. Antony’s Public School, Anakkal in kanjirappally Grama Panchayat.",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.18,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142370-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light at Cheekkanal Junction in Omalloor Grama Panchayat.",
+                "agency": "PATHANAMTHITTA(DISTRICT COLLECTOR PATHANAMTHITTA_IDA)",
+                "amount_lakh": 2.2,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/91"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142064-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light in front of  St. Mary’s Church, Kanjirappally (Akkarappally) in Kanjirappally Grama Panchayat.",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.18,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142369-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light at Vazhamuttam Junction in Omalloor Grama Panchayat.",
+                "agency": "PATHANAMTHITTA(DISTRICT COLLECTOR PATHANAMTHITTA_IDA)",
+                "amount_lakh": 2.2,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/91"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142069-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light at Sree Mahavishnu Temple Junction in Mundakkayam Grama Panchayat (ST)",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.18,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142062-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meters LED Mini Mast Light at Thumarampara ST Colony (Sahrudaya Bhagam) in Erumely Grama Panchayat. (ST)",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.18,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142060-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light In front of SNDP Gurumandiram, Erumely.",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.18,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/134100-10.2 Lighting of public spaces",
+                "description": "Proving 8 Meter LED Mini Mast Light at Koovakkavu Sree Subhanandasramam Junction in Manimala Grama Panchayat.",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.19,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142070-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light at Vengakkunnu Bhagam in Mundakkayam Grama Panchayat. (SC)",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.18,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/134104-10.2 Lighting of public spaces",
+                "description": "Proving 8 Meter LED Minimast Light at Velathusseri Town in Teekoy Grama Panchayat.",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.2,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142326-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light at Moole Colony in Anicad Grama Panchayat (SC).",
+                "agency": "PATHANAMTHITTA(DISTRICT COLLECTOR PATHANAMTHITTA_IDA)",
+                "amount_lakh": 2.2,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/90"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142306-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light at Malambara Ambedkar Colony in Kottangal Grama Panchayat. (SC)",
+                "agency": "PATHANAMTHITTA(DISTRICT COLLECTOR PATHANAMTHITTA_IDA)",
+                "amount_lakh": 2.2,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/89"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142309-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light at Thuruthumala Thakidi SC Colony in Kaviyoor Grama Panchayat (SC)",
+                "agency": "PATHANAMTHITTA(DISTRICT COLLECTOR PATHANAMTHITTA_IDA)",
+                "amount_lakh": 2.2,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/89"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/134106-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Concreeting of Chakkiyanippady- Pullattupadi Road in Poonjar Thekkekara Grama Panchayat.",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.87,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP632\/2024-2025\/142382-10.2 Lighting of public spaces",
+                "description": "Providing 8 Meter LED Mini Mast Light at Adichippuzha Panampara Colony (ST)",
+                "agency": "PATHANAMTHITTA(DISTRICT COLLECTOR PATHANAMTHITTA_IDA)",
+                "amount_lakh": 2.21,
+                "date": "",
+                "letter_no": "LN\/MP632\/2024-2025\/91"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Pathanamthitta_Lok_Sabha_constituency",
+        "swing_count": 0,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Anto Antony",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Anto Antony",
+                "party": "INC"
+            },
+            {
+                "year": "2019",
+                "member": "Anto Antony",
+                "party": "INC"
+            },
+            {
+                "year": "2024",
+                "member": "Anto Antony",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Anto Antony",
+                "winner_party": "INC",
+                "winner_votes": 367623,
+                "winner_pct": 39.98,
+                "runner_up": "Thomas Isaac",
+                "runner_party": "CPI(M)",
+                "runner_votes": 301504,
+                "runner_pct": 32.79,
+                "margin_votes": 66119,
+                "margin_pct": 7.19,
+                "nota_votes": 8411,
+                "nota_pct": 0.91,
+                "turnout_pct": 64.27
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Anto Antony",
+                "winner_party": "INC",
+                "winner_votes": 380927,
+                "winner_pct": 37.11,
+                "runner_up": "Veena George",
+                "runner_party": "CPI(M)",
+                "runner_votes": 336684,
+                "runner_pct": 32.8,
+                "margin_votes": 44243,
+                "margin_pct": 4.31,
+                "nota_votes": 3352,
+                "nota_pct": null,
+                "turnout_pct": 74.3
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Anto Antony",
+                "winner_party": "INC",
+                "winner_votes": 358842,
+                "winner_pct": 41.19,
+                "runner_up": "Peelipose Thomas",
+                "runner_party": "LDF",
+                "runner_votes": 302651,
+                "runner_pct": 34.74,
+                "margin_votes": 56191,
+                "margin_pct": 6.46,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.01
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Anto Antony",
+                "winner_party": "INC",
+                "winner_votes": 408232,
+                "winner_pct": 51.21,
+                "runner_up": "Adv. K. Anantha Gopan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 297026,
+                "runner_pct": 37.26,
+                "margin_votes": 111206,
+                "margin_pct": 13.95,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.6
+            }
+        }
+    }
+}

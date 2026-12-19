@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 65
+            }
+        ],
+        "total_questions": 101,
+        "starred_count": 4,
+        "unstarred_count": 97,
+        "recent_questions": [
+            {
+                "date": "01.04.2026",
+                "title": "Funds and Project Outcomes under NMEDT",
+                "type": "Starred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS528_nDxfRL.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Publications on Social and Environmental Statistics",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6021_4MsaQh.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Skill India Portal Integration",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5777_1xaS5p.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Plantation Activities under Green India Mission",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5978_5ftrTV.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "Expansion and Cultivation of Medicinal Plants",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4783_XIy7aL.pdf?source=pqals"
+            },
+            {
+                "date": "18.03.2026",
+                "title": "Strengthening Statistical Systems and Reforms in MPLAD Scheme",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4192_GHaxUv.pdf?source=pqals"
+            },
+            {
+                "date": "18.03.2026",
+                "title": "Safety and Health of Workers in Coal Mines",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4222_RKHgPX.pdf?source=pqals"
+            },
+            {
+                "date": "17.03.2026",
+                "title": "Modernisation of Fire Services",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3931_DjUhIe.pdf?source=pqals"
+            },
+            {
+                "date": "17.03.2026",
+                "title": "Long Term Career Progression under DDU-GKY",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3964_UIXOj8.pdf?source=pqals"
+            },
+            {
+                "date": "17.03.2026",
+                "title": "Education and Rehabilitation Services for Persons with Disabilities",
+                "type": "Unstarred",
+                "ministry": "Social Justice And Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4034_UG1JoS.pdf?source=pqals"
+            },
+            {
+                "date": "16.03.2026",
+                "title": "Scholarships Processed and Disbursed through the NSP",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3690_ceyEeK.pdf?source=pqals"
+            },
+            {
+                "date": "16.03.2026",
+                "title": "Pradhan Mantri Mudra Yojana (PMMY)",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3691_GgWvH0.pdf?source=pqals"
+            },
+            {
+                "date": "16.03.2026",
+                "title": "Expenditure on CSR",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3758_KfcB7n.pdf?source=pqals"
+            },
+            {
+                "date": "12.03.2026",
+                "title": "PMEGP in Gujarat",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3361_gOiGiF.pdf?source=pqals"
+            },
+            {
+                "date": "12.02.2026",
+                "title": "Swachh Bharat Mission (Grameen) - Phase II",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2076_yH69Ww.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "27,113,0,2,7",
+        "allocated_cr": 19.43,
+        "expenditure_cr": 3.53,
+        "works_recommended": 367,
+        "works_sanctioned": 289,
+        "works_completed": 94,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/137295-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Paver block work near Swaminarayan Temple at Vankaner Village, Taluka Bardoli, District Surat",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 2.94,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/254"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/137303-10.2 Lighting of public spaces",
+                "description": "the following facility work regarding placing electricity pole near the field in front of the P.S., fixing till commissioning 11.00 M.T.R.G.I. Tuber Light Poles with 150 Volt 6 Flooded LEDs Lights Attachment and Leader w",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/256"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/149783-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Paver block work at the cremation ground at Ranakpore Village, Taluka Mangarol, District Surat",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/314"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/137326-10.2 Lighting of public spaces",
+                "description": "the following facility work regarding placing electricity pole near the field in front of the P.S., fixing till commissioning 11.00 M.T.R.G.I. Tuber Light Poles with 150 Volt 6 Flooded LEDs Lights Attachment and Leader w",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/261"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/137329-10.2 Lighting of public spaces",
+                "description": "The following facility work regarding placing electricity pole near the field in front of the P.S., fixing till commissioning 11.00 M.T.R.G.I. Tuber Light Poles with 150 Volt 6 Flooded LEDs Lights Attachment and Leader w",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/262"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/137330-10.2 Lighting of public spaces",
+                "description": "The following facility work regarding placing electricity pole near the field in front of the P.S., fixing till commissioning 11.00 M.T.R.G.I. Tuber Light Poles with 150 Volt 6 Flooded LEDs Lights Attachment and Leader w",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/263"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/137331-10.2 Lighting of public spaces",
+                "description": "The following facility work regarding placing electricity pole near the field in front of the P.S., fixing till commissioning 11.00 M.T.R.G.I. Tuber Light Poles with 150 Volt 6 Flooded LEDs Lights Attachment and Leader w",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/264"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/137332-10.2 Lighting of public spaces",
+                "description": "The following facility work regarding placing electricity pole near the field in front of the P.S., fixing till commissioning 11.00 M.T.R.G.I. Tuber Light Poles with 150 Volt 6 Flooded LEDs Lights Attachment and Leader w",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/265"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/174837-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Work of RCC road from Gate of Block No. 39 to Main road at Italwa village, Taluka Palasana, District Surat",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/339"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/174832-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Work of RCC Road from the building of Ghanshyamabhai to Vishnu Kiran Store at Italava village Taluka Palsana, District Surat",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/338"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/137308-10.6 Street lights",
+                "description": "Street light work in Vasava Faliya at Choryasi Village, Taluka Kamrej, District Surat",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/258"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/137333-10.2 Lighting of public spaces",
+                "description": "The following facility work regarding placing electricity pole near the field in front of the P.S., fixing till commissioning 11.00 M.T.R.G.I. Tuber Light Poles with 150 Volt 6 Flooded LEDs Lights Attachment and Leader w",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/266"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/147393-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of shed work at Haldhru village, Taluka Kamrej, Surat district",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/304"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/141920-10.2 Lighting of public spaces",
+                "description": "the following facility work regarding placing electricity pole near the field in front of the P.S., fixing till commissioning 11.00 M.T.R.G.I. Tuber Light Poles with 150 Volt 6 Flooded LEDs Lights Attachment and Leader w",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/280"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/141923-10.2 Lighting of public spaces",
+                "description": "the following facility work regarding placing electricity pole near the field in front of the P.S., fixing till commissioning 11.00 M.T.R.G.I. Tuber Light Poles with 150 Volt 6 Flooded LEDs Lights Attachment and Leader w",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/281"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/141926-10.2 Lighting of public spaces",
+                "description": "the following facility work regarding placing electricity pole near the field in front of the P.S., fixing till commissioning 11.00 M.T.R.G.I. Tuber Light Poles with 150 Volt 6 Flooded LEDs Lights Attachment and Leader w",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/282"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/141928-10.2 Lighting of public spaces",
+                "description": "the following facility work regarding placing electricity pole near the field in front of the P.S., fixing till commissioning 11.00 M.T.R.G.I. Tuber Light Poles with 150 Volt 6 Flooded LEDs Lights Attachment and Leader w",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/283"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/149774-9.3 Installing community drinking water plants",
+                "description": "Facility work of R.O. water plant for clean drinking water at Amchak village, Taluka Mahuva  District Surat",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/312"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/145263-10.2 Lighting of public spaces",
+                "description": "the following facility work regarding placing electricity pole near the field in front of the P.S., fixing till commissioning 11.00 M.T.R.G.I. Tuber Light Poles with 150 Volt 6 Flooded LEDs Lights Attachment and Leader w",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/285"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP582\/2024-2025\/141917-10.2 Lighting of public spaces",
+                "description": "the following facility work regarding placing electricity pole near the field in front of the P.S., fixing till commissioning 11.00 M.T.R.G.I. Tuber Light Poles with 150 Volt 6 Flooded LEDs Lights Attachment and Leader w",
+                "agency": "SURAT(DISTRICT COLLECTOR SURAT_IDA)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP582\/2024-2025\/279"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bardoli_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Tushar Amarsinh Chaudhary",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Parbhubhai Vasava",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Parbhubhai Vasava",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Parbhubhai Vasava",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Parbhubhai Vasava",
+                "winner_party": "BJP",
+                "winner_votes": 763950,
+                "winner_pct": 56.86,
+                "runner_up": "Siddharth Chaudhary",
+                "runner_party": "INC",
+                "runner_votes": 533697,
+                "runner_pct": 39.72,
+                "margin_votes": 230253,
+                "margin_pct": 17.14,
+                "nota_votes": 25542,
+                "nota_pct": 1.91,
+                "turnout_pct": 65.58
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Parbhubhai Vasava",
+                "winner_party": "BJP",
+                "winner_votes": 742273,
+                "winner_pct": 55.06,
+                "runner_up": "Tushar Amarsinh Chaudhary",
+                "runner_party": "INC",
+                "runner_votes": 526826,
+                "runner_pct": 39.08,
+                "margin_votes": 215447,
+                "margin_pct": 15.98,
+                "nota_votes": 22914,
+                "nota_pct": 1.7,
+                "turnout_pct": 73.89
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Parbhubhai Vasava",
+                "winner_party": "BJP",
+                "winner_votes": 622769,
+                "winner_pct": 51.63,
+                "runner_up": "Tushar Amarsinh Chaudhary",
+                "runner_party": "INC",
+                "runner_votes": 498885,
+                "runner_pct": 41.36,
+                "margin_votes": 123884,
+                "margin_pct": 10.27,
+                "nota_votes": 19991,
+                "nota_pct": 1.66,
+                "turnout_pct": 74.94
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Tushar Amarsinh Chaudhary",
+                "winner_party": "INC",
+                "winner_votes": 398323,
+                "winner_pct": 47.86,
+                "runner_up": "Riteshkumar Vasava",
+                "runner_party": "BJP",
+                "runner_votes": 339445,
+                "runner_pct": 40.77,
+                "margin_votes": 58878,
+                "margin_pct": 7.09,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.81
+            }
+        }
+    }
+}

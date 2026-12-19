@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 84
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 185,
+        "starred_count": 5,
+        "unstarred_count": 180,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Integration Of Regional Language Models To Strengthen Indiaai Mission",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3915_9G1tSS.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Enhancing the Existing Limit under Interest Subvention Scheme",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2736_JbKGpi.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Refund of depositors� money",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2517_08JNJ0.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Financial Fraud Cases",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2136_e5SWZm.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Irregularities under JJM in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU706_Lr1PPP.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Dharashiv-Beed-Chhatrapati Sambhajinagar New Railway Line Project",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU587_nzIEWk.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Organising a Distribution Camp under ADIP Scheme",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU391_K32k3u.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Assessment of India's Tourism Sector",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU79_2Xyc3f.pdf?source=lsapps"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Digital Life Certificate Campaign",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6155_HdjDOv.pdf?source=pqals"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Transportation of Goods through Ports",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5661_Riy9ot.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Impact of Irregular Rainfall on Farmer's Income",
+                "type": "Starred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS457_4Dmxv7.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "Strengthening of Fertilizers Supply Chain",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4716_lEQJ8W.pdf?source=pqals"
+            },
+            {
+                "date": "19.03.2026",
+                "title": "Implementation of Tribal Welfare Schemes in Beed, Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4486_Qff4Lx.pdf?source=pqals"
+            },
+            {
+                "date": "18.03.2026",
+                "title": "Expansion of PM-KUSUM",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4219_mcad6k.pdf?source=pqals"
+            },
+            {
+                "date": "16.03.2026",
+                "title": "New Branches of Nationalised Banks in Beed",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3882_oN4QzM.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,263,0,2,7",
+        "allocated_cr": 16.59,
+        "expenditure_cr": 4.89,
+        "works_recommended": 100,
+        "works_sanctioned": 53,
+        "works_completed": 35,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157479-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Narsih Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 6.99,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157656-1.5 Construction of community centers and community halls",
+                "description": "Construction of ?Cemetery and Protection Wall in Dalit wasti on Gram Panchayat land.(Special Component Scheme)",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 8.96,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157450-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Tuljabhawani Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157475-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Mahadev Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157437-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Birudev Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157440-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Biroba Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/166009-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Maruti Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.9,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157447-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157456-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Swami Samarth Temple Ghadgewasti.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157622-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Hanuman Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157616-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Bramhanath Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.97,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157446-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Vitthal-Rukmini Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.94,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157541-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Laxman Baba Puri Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157658-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabha Mandap in Dalit wasti on Gram Panchayat land.(Special Component Scheme)",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 8.99,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157606-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Someshwar Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.94,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/166011-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Ganpati Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.94,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/166003-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabha Mandap on Gram Panchayat land  near Sri Kshetra Bhalkeshwar Sansthan Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.93,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157452-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Datta Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.97,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157634-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabha Mandap in Dalit wasti on Gram Panchayat land. (Special Component Scheme)",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18114\/2025-2026\/157492-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sabhamandap on Gram Panchayat land near Sri Kshetra Ganpati Temple.",
+                "agency": "BEED(DISTRICT COLLECTOR BEED_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18114\/2024-2025\/1"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Beed_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Dwarkadasji Motilalji Mantri",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "Nana Patil",
+                "party": "CPI"
+            },
+            {
+                "year": "1971",
+                "member": "Sayajirao Trimbakrao Pandit",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Gangadhar Appa Burande",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "1980",
+                "member": "Kesharbai Kshirsagar",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "Kesharbai Kshirsagar",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Babanrao Dhakne",
+                "party": "JD"
+            },
+            {
+                "year": "1991",
+                "member": "Kesharbai Kshirsagar",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "Rajni Patil",
+                "party": "BJP"
+            },
+            {
+                "year": "1998",
+                "member": "Jaisingrao Gaikwad Patil",
+                "party": "BJP"
+            },
+            {
+                "year": "1999",
+                "member": "Jaisingrao Gaikwad Patil",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "Jaisingrao Gaikwad Patil",
+                "party": "NCP"
+            },
+            {
+                "year": "2009",
+                "member": "Gopinathrao Pandurang Munde",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Gopinathrao Pandurang Munde",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Pritam Gopinathrao Munde",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Bajrang Manohar Sonwane",
+                "party": "NCP-SP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Bajrang Sonwane",
+                "winner_party": "NCP(SP)",
+                "winner_votes": 683950,
+                "winner_pct": 44.86,
+                "runner_up": "Pankaja Munde",
+                "runner_party": "BJP",
+                "runner_votes": 677397,
+                "runner_pct": 44.43,
+                "margin_votes": 6553,
+                "margin_pct": 0.43,
+                "nota_votes": 2087,
+                "nota_pct": 0.14,
+                "turnout_pct": 70.9
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Pritam Gopinathrao Munde",
+                "winner_party": "BJP",
+                "winner_votes": 678175,
+                "winner_pct": 50.15,
+                "runner_up": "Bajrang Manohar Sonwane",
+                "runner_party": "NCP",
+                "runner_votes": 509807,
+                "runner_pct": 37.7,
+                "margin_votes": 168368,
+                "margin_pct": 12.45,
+                "nota_votes": 2500,
+                "nota_pct": 0.18,
+                "turnout_pct": 66.17
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Gopinathrao Pandurang Munde",
+                "winner_party": "BJP",
+                "winner_votes": 635995,
+                "winner_pct": 51.61,
+                "runner_up": "Suresh Ramchandra Dhas",
+                "runner_party": "NCP",
+                "runner_votes": 499541,
+                "runner_pct": 40.54,
+                "margin_votes": 136454,
+                "margin_pct": 11.07,
+                "nota_votes": 2323,
+                "nota_pct": 0.19,
+                "turnout_pct": 68.74
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Gopinathrao Pandurang Munde",
+                "winner_party": "BJP",
+                "winner_votes": 553994,
+                "winner_pct": 51.58,
+                "runner_up": "Rameshrao Baburao Kokate",
+                "runner_party": "NCP",
+                "runner_votes": 413042,
+                "runner_pct": 38.46,
+                "margin_votes": 140952,
+                "margin_pct": 13.12,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.59
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Jaisingrao Gaikwad Patil",
+                "winner_party": "NCP",
+                "winner_votes": 425051,
+                "winner_pct": 48.07,
+                "runner_up": "Prakash Sundarrao Solanke",
+                "runner_party": "BJP",
+                "runner_votes": 377639,
+                "runner_pct": 42.71,
+                "margin_votes": 47412,
+                "margin_pct": 5.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Jaisingrao Gaikwad Patil",
+                "winner_party": "BJP",
+                "winner_votes": 332946,
+                "winner_pct": 41.2,
+                "runner_up": "Radhakrishna Sahebrao Patil",
+                "runner_party": "NCP",
+                "runner_votes": 281756,
+                "runner_pct": 34.87,
+                "margin_votes": 51190,
+                "margin_pct": 6.33,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.42
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Jaisingrao Gaikwad Patil",
+                "winner_party": "BJP",
+                "winner_votes": 300307,
+                "winner_pct": 46.45,
+                "runner_up": "Ashok Patil",
+                "runner_party": "INC",
+                "runner_votes": 294204,
+                "runner_pct": 45.5,
+                "margin_votes": 6103,
+                "margin_pct": 0.95,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.4
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Rajni Patil",
+                "winner_party": "BJP",
+                "winner_votes": 279995,
+                "winner_pct": 43.41,
+                "runner_up": "Kesharbai Kshirsagar",
+                "runner_party": "INC",
+                "runner_votes": 222535,
+                "runner_pct": 34.5,
+                "margin_votes": 57460,
+                "margin_pct": 8.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.51
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Kesharbai Kshirsagar",
+                "winner_party": "INC",
+                "winner_votes": 260035,
+                "winner_pct": 43.55,
+                "runner_up": "Sadashiv Sitaram Munde",
+                "runner_party": "BJP",
+                "runner_votes": 172409,
+                "runner_pct": 28.87,
+                "margin_votes": 87626,
+                "margin_pct": 14.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.69
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Babanrao Dhakne",
+                "winner_party": "JD",
+                "winner_votes": 229496,
+                "winner_pct": 37.79,
+                "runner_up": "Kesharbai Kshirsagar",
+                "runner_party": "INC",
+                "runner_votes": 227511,
+                "runner_pct": 37.46,
+                "margin_votes": 1985,
+                "margin_pct": 0.33,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.28
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Kesharbai Kshirsagar",
+                "winner_party": "INC",
+                "winner_votes": 221421,
+                "winner_pct": 48.54,
+                "runner_up": "Shridharrao Gangaramji Gite",
+                "runner_party": "Independent",
+                "runner_votes": 111059,
+                "runner_pct": 24.35,
+                "margin_votes": 110362,
+                "margin_pct": 24.19,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.64
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Kesharbai Kshirsagar",
+                "winner_party": "INC(I)",
+                "winner_votes": 203870,
+                "winner_pct": 55.26,
+                "runner_up": "Raghunathrao Vyankatrao Munde",
+                "runner_party": "INC(U)",
+                "runner_votes": 136367,
+                "runner_pct": 36.96,
+                "margin_votes": 67503,
+                "margin_pct": 18.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47.38
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Gangadhar Appa Burande",
+                "winner_party": "CPI(M)",
+                "winner_votes": 197497,
+                "winner_pct": 57.56,
+                "runner_up": "Laxman Shankarao Deshmukh",
+                "runner_party": "INC",
+                "runner_votes": 145600,
+                "runner_pct": 42.44,
+                "margin_votes": 51897,
+                "margin_pct": 15.12,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.76
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Sayajirao Trimbakrao Pandit",
+                "winner_party": "INC",
+                "winner_votes": 187132,
+                "winner_pct": 69.5,
+                "runner_up": "Gangadhar Appa Burande",
+                "runner_party": "CPI(M)",
+                "runner_votes": 32551,
+                "runner_pct": 12.09,
+                "margin_votes": 110362,
+                "margin_pct": 57.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.01
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Nana Patil",
+                "winner_party": "CPI",
+                "winner_votes": 125216,
+                "winner_pct": 47.91,
+                "runner_up": "Dawarkadasji M. Mantri",
+                "runner_party": "INC",
+                "runner_votes": 111119,
+                "runner_pct": 42.51,
+                "margin_votes": 14097,
+                "margin_pct": 5.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.34
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Dwarkadasji Motilalji Mantri",
+                "winner_party": "INC",
+                "winner_votes": 95700,
+                "winner_pct": 56.01,
+                "runner_up": "A. H. A. Babar",
+                "runner_party": "CPI",
+                "runner_votes": 75171,
+                "runner_pct": 43.99,
+                "margin_votes": 20529,
+                "margin_pct": 12.02,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.46
+            }
+        }
+    }
+}

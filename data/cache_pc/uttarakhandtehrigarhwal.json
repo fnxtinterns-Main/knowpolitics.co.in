@@ -1,0 +1,541 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 71
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 144,
+        "starred_count": 0,
+        "unstarred_count": 144,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Millet Procurement And Distribution Under The Public Distribution System",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3926_z9wZw4.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Space Vision 2047",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4002_C8N6RL.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "National Aquifer Mapping and Management Programme",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3008_Wk3UzV.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of AMRUT 2 0",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3022_tT0QXq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Parvatmala Pariyojana and Ropeway Projects",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3133_R3YvRP.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "National Household Income Survey",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2782_6gLZ9k.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "National Livestock Mission and Dairy Development",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2579_owNrz4.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Gyan Bharatam Mission and Preservation of Manuscript Heritage",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2307_AmrxnK.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Promotion of Apprenticeship and DBT Support",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2326_DpCjrS.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Key Performance Indicators for Sustainable Tourism Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2348_LIqDf2.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Groundwater Management under Namami Gange Programme",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1894_DZ4eEN.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Implementation of PM-SGMBY",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1612_Zzc0xr.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Women in Science and Engineering-KIRAN (WISE-KIRAN) Programme",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1674_AfY8oo.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "32,501,0,2,7",
+        "allocated_cr": 14.76,
+        "expenditure_cr": 6.68,
+        "works_recommended": 257,
+        "works_sanctioned": 213,
+        "works_completed": 85,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2024-2025\/149449-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Gram Mutawai me Munni devi ke khet se Mahesh Sharam ke Ghar tak C.C mrag Nirman Karya, (Woorking Agency R E S Agra )",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 24.98,
+                "date": "",
+                "letter_no": "LN\/MP478\/2024-2025\/487"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2024-2025\/149448-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Gram Mutawai me Sanjeev Sharma ke makan se Bijasen ki or C.C Mrag nirman karay (Woorking Agency R E S Agra )",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 10.99,
+                "date": "",
+                "letter_no": "LN\/MP478\/2024-2025\/487"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2024-2025\/149447-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Gram Tas Pura me ranpura tas pura samprak mrag se mayaram ke tubwel ki or C.C mrag nirman karya (Woorking Agency R E S agra)",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 13.99,
+                "date": "",
+                "letter_no": "LN\/MP478\/2024-2025\/487"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2024-2025\/154259-11.3 Construction of footpaths and pedestrian ways",
+                "description": "VIKAS KHAND KALSI KE GRAM BANSU ME MUKHYA MARG SE GAON TAK CC MARG NIRMAN KARY,",
+                "agency": "DEHRADUN(DISTRICT MAGISTRATE DEHRADUN_IDA)",
+                "amount_lakh": 1.98,
+                "date": "",
+                "letter_no": "LN\/MP478\/2024-2025\/514"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/176066-13.5 Development of playfields and sports grounds",
+                "description": "CHAKRATA KE GRAM CHANDAU KE KANDOIDHAR, KHAT ATHGAON ME KHEL MAIDAN NIRMAN KARYA,",
+                "agency": "DEHRADUN(DISTRICT MAGISTRATE DEHRADUN_IDA)",
+                "amount_lakh": 9.97,
+                "date": "",
+                "letter_no": "LN\/MP478\/2024-2025\/521"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/176684-10.1 Improvement of electricity distribution infrastructure",
+                "description": "MUSSOORI ROAD NEAR CHAMBA PARKING SE VIDHUT LINE SHIFT KARNE HETU,  (WORKING AGENCY VIDHUT VIBHAG )",
+                "agency": "TEHRI GARHWAL(DISTRICT MAGISTRATE TEHRI GARHWAL_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP478\/2024-2025\/533"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/192771-9.5 Installing tube-wells and borewells",
+                "description": "Gram Rampura ke pura harsukh me bhuri singh, bhagat singh ke ghar ke pass sarvjanik sthan par Samarsevil Pump mai Tanki nirman ( Working agency UP Sidco agra)",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP478\/2025-2026\/566"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/192772-9.5 Installing tube-wells and borewells",
+                "description": "Gram Rampura ke Pura harsukh me Nirpat singh ke ghar ke pass sarvjanik sthan par Samarsevil Pump mai Tanki Nirman ( workin agency UP Sidco agra)",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP478\/2025-2026\/566"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/192768-9.5 Installing tube-wells and borewells",
+                "description": "Gram Mohammadpur me Pohap singh putra atar singh ke ghar ke pass Sarvjanik sthan par Samarsevil Pump mai Tanki Nirman ( working Agency UP Sidco agra)",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP478\/2025-2026\/566"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/192769-9.5 Installing tube-wells and borewells",
+                "description": "Gram Rampura  ke pura harsukh me Vinoda putra Nathilal ke ghar ke pass sarvjanik sthan par Samarsevil Pump mai Tanki Nirman (Working Agency UP Sidco agra)",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP478\/2025-2026\/566"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/192770-9.5 Installing tube-wells and borewells",
+                "description": "Gram Rampura ke Pura harsukh me tukman singh putra Ram singh ke ghar ke pass sarvjanik sthan par Samarsevil Pump mai Tanki Nirman (Working Agency UP Sidco agra)",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP478\/2025-2026\/566"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/192762-9.5 Installing tube-wells and borewells",
+                "description": "Gram Rampura ke pura harsukh me atindra jatav putra rajpati jatav ke ghar ke pass sarvjanik sthan par Samarsevil Pump mai Tanki Nirman ( Working agency UP Sidco agra)",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP478\/2025-2026\/566"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/192763-9.5 Installing tube-wells and borewells",
+                "description": "Gram Rampura ke Dandniya pura me Ramprkash ke ghar ke pass sarvjani sthan par Samarsevil Pump mai Tanki Nirman (working agency UP Sidco agra)",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP478\/2025-2026\/566"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/192764-9.5 Installing tube-wells and borewells",
+                "description": "Gram Rampura ke pura harsukh me kanti kumar ke ghar ke pass sarvjanik sthan par Samarsevil Pump mai Tanki Nirman (working agency UP Sidco agra)",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP478\/2025-2026\/566"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/192765-9.5 Installing tube-wells and borewells",
+                "description": "Gram Chamrauli ke thar Pirothiya me man signgh putra shyamlalke ghar ke pass sarvjanik sthan par Samarsevil Pump mai Tanki Nirman (working agency UP Sidco agra)",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP478\/2025-2026\/566"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/192766-9.5 Installing tube-wells and borewells",
+                "description": "Gram Nagariya ke gadarpura me madho singh bagel ke ghar ke pass sarvjanik sthan par Samarsevil Pump mai Tanki Nirman (working agency UP Sidco agra)",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP478\/2025-2026\/566"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/192767-9.5 Installing tube-wells and borewells",
+                "description": "Gram Wazidpur me Jhapo net ke passSarvjanik Sthan par Samarsevil Pump mai Tanki Nirman (Working Agency UP Sidco agra)",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP478\/2025-2026\/566"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/192761-9.5 Installing tube-wells and borewells",
+                "description": "Gram Rampura ke pura harsukh me chandraprkash putra ramkhiladi ke ghar ke pass sarvjanik sthan par Samarsevil Pamp mai Tanki Nirman (working agency UP Sidco agra)",
+                "agency": "AGRA(DISTRICT MAGISTRAE AGRA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP478\/2025-2026\/566"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2024-2025\/154246-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "GRAM PANCHYAT FULET KE PANCHYAT BHWAN ME TIN SHED NIRMAN KARY,",
+                "agency": "DEHRADUN(DISTRICT MAGISTRATE DEHRADUN_IDA)",
+                "amount_lakh": 1.49,
+                "date": "",
+                "letter_no": "LN\/MP478\/2024-2025\/508"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP478\/2025-2026\/196463-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Ward N0 31 Kaulagarh ke Bajawala me Ashish ke Ghar se Hariyali ke Ghar tak C. C. Road Nirman ( Working Agency Lagu Sinchai Vibhag D Dun)",
+                "agency": "DEHRADUN(DISTRICT MAGISTRATE DEHRADUN_IDA)",
+                "amount_lakh": 2.45,
+                "date": "",
+                "letter_no": "LN\/MP478\/2025-2026\/572"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Tehri_Garhwal_Lok_Sabha_constituency",
+        "swing_count": 5,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Manabendra Shah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Manabendra Shah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Paripoornanand Painuli",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Trepan Singh Negi",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Trepan Singh Negi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Brahm Dutt",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Brahm Dutt",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Manabendra Shah",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Manabendra Shah",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Manabendra Shah",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Manabendra Shah",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Manabendra Shah",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2007",
+                "member": "Vijay Bahuguna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Vijay Bahuguna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2012",
+                "member": "Mala Rajya Laxmi Shah",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Mala Rajya Laxmi Shah",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Mala Rajya Laxmi Shah",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Mala Rajya Laxmi Shah",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Mala Rajya Laxmi Shah",
+                "winner_party": "BJP",
+                "winner_votes": 462603,
+                "winner_pct": 54.13,
+                "runner_up": "Jot Singh Gunsola",
+                "runner_party": "INC",
+                "runner_votes": 190110,
+                "runner_pct": 22.25,
+                "margin_votes": 272493,
+                "margin_pct": 31.88,
+                "nota_votes": 7458,
+                "nota_pct": 0.87,
+                "turnout_pct": 54.5
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Mala Rajya Laxmi Shah",
+                "winner_party": "BJP",
+                "winner_votes": 565333,
+                "winner_pct": 64.53,
+                "runner_up": "Pritam Singh",
+                "runner_party": "INC",
+                "runner_votes": 264747,
+                "runner_pct": 30.22,
+                "margin_votes": 300586,
+                "margin_pct": 34.31,
+                "nota_votes": 6276,
+                "nota_pct": 0.72,
+                "turnout_pct": 58.87
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Mala Rajya Laxmi Shah",
+                "winner_party": "BJP",
+                "winner_votes": 446733,
+                "winner_pct": 57.5,
+                "runner_up": "Saket Bahuguna",
+                "runner_party": "INC",
+                "runner_votes": 254230,
+                "runner_pct": 32.72,
+                "margin_votes": 192503,
+                "margin_pct": 24.68,
+                "nota_votes": 10762,
+                "nota_pct": 1.39,
+                "turnout_pct": 57.39
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Vijay Bahuguna",
+                "winner_party": "INC",
+                "winner_votes": 263083,
+                "winner_pct": 44.97,
+                "runner_up": "Jaspal Rana",
+                "runner_party": "BJP",
+                "runner_votes": 210144,
+                "runner_pct": 35.92,
+                "margin_votes": 52939,
+                "margin_pct": 9.06,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.38
+            }
+        }
+    }
+}

@@ -9,10 +9,11 @@ $map_data = json_decode(file_get_contents(__DIR__ . '/data/india_map_paths.json'
 // Selected state (default to Bihar or from URL query)
 $selected_slug = isset($_GET['state']) ? strtolower(trim($_GET['state'])) : 'bihar';
 
-// Find selected state info
+// Find selected state info using centralized state slug resolver
 $current_state_info = null;
+$lookup_slug = kp_normalize_state_slug($selected_slug);
 foreach ($states as $s) {
-    if ($s['id'] === $selected_slug || strtolower($s['code']) === $selected_slug || strtolower($s['name']) === strtolower(str_replace('-', ' ', $selected_slug))) {
+    if ($s['id'] === $lookup_slug || strtolower($s['code']) === $lookup_slug || kp_normalize_state_slug($s['name']) === $lookup_slug) {
         $current_state_info = $s;
         break;
     }
@@ -253,9 +254,9 @@ include __DIR__ . '/includes/header.php';
                         <a href="mp?state=<?php echo urlencode($current_state_info['name']); ?>" class="flex-1 text-center bg-brandOrange hover:bg-brandOrangeDark text-white text-xs font-black py-2.5 rounded-xl transition-all shadow">
                             View All MPs (<?php echo $current_state_info['ls_seats']; ?>)
                         </a>
-                        <?php if ($current_state_info['vs_seats'] > 0): ?>
+                        <?php if (count($state_mlas) > 0): ?>
                             <a href="mla?state=<?php echo urlencode($current_state_info['name']); ?>" class="flex-1 text-center bg-white/20 hover:bg-white/30 text-white text-xs font-bold py-2.5 rounded-xl transition-all">
-                                View MLAs (<?php echo $current_state_info['vs_seats']; ?>)
+                                View MLAs (<?php echo count($state_mlas); ?>)
                             </a>
                         <?php endif; ?>
                     </div>
@@ -263,6 +264,66 @@ include __DIR__ . '/includes/header.php';
 
             </div>
 
+        </div>
+
+        <!-- INTERACTIVE STATE CONSTITUENCY DRILL-DOWN HEATMAP (PARTY / SCORE / FUND LAYERS) -->
+        <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm mb-8">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-5 pb-4 border-b border-slate-100">
+                <div>
+                    <h3 class="text-xl font-black text-slateNavy">
+                        🗺️ <?php echo htmlspecialchars($current_state_info['name']); ?> — Constituency Drill-Down Heatmap
+                    </h3>
+                    <p class="text-xs text-slate-500 mt-0.5">
+                        Switch visualization layers below • Click any seat tile to open its verified Report Card
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2 text-xs font-bold">
+                    <button type="button" onclick="setHeatmapLayer('party', this)" class="hm-btn px-3.5 py-1.5 rounded-xl bg-brandNavy text-white shadow-sm transition-all">🎨 Party View</button>
+                    <button type="button" onclick="setHeatmapLayer('score', this)" class="hm-btn px-3.5 py-1.5 rounded-xl bg-slate-100 text-slateNavy border border-slate-300 transition-all">🏛️ Verified Score</button>
+                    <button type="button" onclick="setHeatmapLayer('fund', this)" class="hm-btn px-3.5 py-1.5 rounded-xl bg-slate-100 text-slateNavy border border-slate-300 transition-all">⚖️ Clean Record Heatmap</button>
+                </div>
+            </div>
+
+            <?php
+            $seat_source = !empty($state_mps) ? $state_mps : $state_mlas;
+            $seat_is_mp = !empty($state_mps);
+            ?>
+            <div id="constituency-heatmap-grid" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-2.5">
+                <?php foreach ($seat_source as $seat):
+                    $sm = kp_rep_metrics($seat, $seat_is_mp);
+                    $p_code = strtoupper($seat['party_code'] ?? $seat['party'] ?? 'IND');
+                    $party_tile = 'bg-slate-100 border-slate-300 text-slateNavy';
+                    if (strpos($p_code, 'BJP') !== false) $party_tile = 'bg-orange-100 border-orange-300 text-orange-950';
+                    elseif (strpos($p_code, 'INC') !== false) $party_tile = 'bg-sky-100 border-sky-300 text-sky-950';
+                    elseif (strpos($p_code, 'JMM') !== false || strpos($p_code, 'JD(U)') !== false) $party_tile = 'bg-emerald-100 border-emerald-300 text-emerald-950';
+                    elseif (strpos($p_code, 'RJD') !== false || $p_code === 'SP') $party_tile = 'bg-green-100 border-green-300 text-green-950';
+                    elseif (strpos($p_code, 'LJP') !== false || strpos($p_code, 'AJSU') !== false || strpos($p_code, 'TDP') !== false) $party_tile = 'bg-amber-100 border-amber-300 text-amber-950';
+                    elseif (strpos($p_code, 'AITC') !== false || strpos($p_code, 'DMK') !== false) $party_tile = 'bg-indigo-100 border-indigo-300 text-indigo-950';
+
+                    $score_val = $sm['score'] ?? 0;
+                    $score_tile = ($sm['score'] === null) ? 'bg-slate-100 border-slate-300 text-slate-700' : (($score_val >= 80) ? 'bg-emerald-100 border-emerald-400 text-emerald-950' : (($score_val >= 65) ? 'bg-amber-100 border-amber-300 text-amber-950' : 'bg-rose-100 border-rose-300 text-rose-950'));
+                    $cases_val = $sm['criminal_cases'];
+                    $fund_tile = ($cases_val === null) ? 'bg-slate-100 border-slate-300 text-slate-700' : (($cases_val === 0) ? 'bg-emerald-100 border-emerald-400 text-emerald-950' : 'bg-rose-100 border-rose-300 text-rose-950');
+                    $c_label = $seat['constituency_en'] ?? $seat['constituency'];
+                    $seat_url = 'report-card?type=' . ($seat_is_mp ? 'mp' : 'mla') . '&name=' . urlencode($seat['name']) . '&const=' . urlencode($c_label);
+                ?>
+                    <a
+                        href="<?php echo htmlspecialchars($seat_url); ?>"
+                        data-party-cls="<?php echo $party_tile; ?>"
+                        data-score-cls="<?php echo $score_tile; ?>"
+                        data-fund-cls="<?php echo $fund_tile; ?>"
+                        data-party-val="<?php echo htmlspecialchars($p_code); ?>"
+                        data-score-val="<?php echo $sm['score'] !== null ? ('Score ' . $sm['score']) : 'Pending'; ?>"
+                        data-fund-val="<?php echo $cases_val === null ? 'Affidavit N/A' : ($cases_val === 0 ? 'Clean (0)' : $cases_val . ' Case(s)'); ?>"
+                        class="hm-tile p-2.5 rounded-xl border text-left transition-all hover:scale-[1.03] shadow-sm <?php echo $party_tile; ?>"
+                        title="<?php echo htmlspecialchars($c_label . ' — ' . $seat['name']); ?>"
+                    >
+                        <div class="text-[10px] font-black opacity-75">#<?php echo htmlspecialchars((string)($seat['no'] ?? $seat['constituency_no'] ?? '')); ?></div>
+                        <div class="text-xs font-extrabold truncate"><?php echo htmlspecialchars($c_label); ?></div>
+                        <div class="hm-metric text-[10px] font-black mt-0.5 truncate"><?php echo htmlspecialchars($p_code); ?></div>
+                    </a>
+                <?php endforeach; ?>
+            </div>
         </div>
 
         <!-- REPRESENTATIVES OF SELECTED STATE WITH PHOTOS & REPORT CARDS -->
@@ -275,7 +336,7 @@ include __DIR__ . '/includes/header.php';
                         Elected Representatives from <?php echo htmlspecialchars($current_state_info['name']); ?>
                     </h3>
                     <p class="text-xs text-slate-500 mt-0.5">
-                        Click on any representative to inspect their verified photos, fund expenditure, and development works report.
+                        Click on any representative to inspect verified photos, ECI disclosures, and PRS activity.
                     </p>
                 </div>
 
@@ -329,6 +390,23 @@ include __DIR__ . '/includes/header.php';
 </main>
 
 <script>
+function setHeatmapLayer(layer, btn) {
+    document.querySelectorAll('.hm-btn').forEach(b => {
+        b.classList.remove('bg-brandNavy', 'text-white', 'shadow-sm');
+        b.classList.add('bg-slate-100', 'text-slateNavy', 'border', 'border-slate-300');
+    });
+    btn.classList.remove('bg-slate-100', 'text-slateNavy', 'border', 'border-slate-300');
+    btn.classList.add('bg-brandNavy', 'text-white', 'shadow-sm');
+
+    const allCls = ['bg-slate-100','border-slate-300','text-slateNavy','bg-orange-100','border-orange-300','text-orange-950','bg-sky-100','border-sky-300','text-sky-950','bg-emerald-100','border-emerald-300','border-emerald-400','text-emerald-950','bg-green-100','border-green-300','text-green-950','bg-amber-100','border-amber-300','text-amber-950','bg-indigo-100','border-indigo-300','text-indigo-950','bg-rose-100','border-rose-300','text-rose-950'];
+    document.querySelectorAll('.hm-tile').forEach(tile => {
+        tile.classList.remove(...allCls);
+        const cls = tile.dataset[layer + 'Cls'].split(' ');
+        tile.classList.add(...cls);
+        tile.querySelector('.hm-metric').textContent = tile.dataset[layer + 'Val'];
+    });
+}
+
 // Handle SVG interactive state hover tooltip and clicks
 document.addEventListener('DOMContentLoaded', () => {
     const paths = document.querySelectorAll('.state-path');

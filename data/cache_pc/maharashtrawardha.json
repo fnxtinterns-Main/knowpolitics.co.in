@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 53
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 136,
+        "starred_count": 1,
+        "unstarred_count": 135,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Application Of Radiation Technologies For Agriculture And Food Security",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3919_jfNIAh.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "National Quantum Mission",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3940_24zlhI.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Advanced Marine Station For Ocean Biology",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3993_s2wBfD.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Star Rating Policy for Coal and Lignite Mines",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2789_uqRRgb.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "CPGRAMS & Digital Pension Reforms",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2872_VEeX1H.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "MPLADS Funds",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2887_YqZH4s.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayat Empowerment & Accountability Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2564_mGei5q.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "National Livestock Mission and Dairy Development",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2579_owNrz4.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Fisheries Cooperatives",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2598_wx05z4.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo Bharat Niti and Grassroots Sports Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2336_tQOJ0B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Reduction in Dependence on Imports of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2088_6H6hN3.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Installation of FGD System in TPPs",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1886_cU8znr.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Development of Offshore Wind Energy",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1676_3FSzw1.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,257,0,2,7",
+        "allocated_cr": 14.77,
+        "expenditure_cr": 3.88,
+        "works_recommended": 122,
+        "works_sanctioned": 56,
+        "works_completed": 29,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/167489-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cement road and drain from Sri Prahlad Dhonge to Zilla Parishad School at Mauja Wadala Ta Ashti",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/167487-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cement road from Shri Sant Gajanan Maharaj Mandir to Shri Vikas Raut House in Court Colony at Mauja Navin Ashti, Ta Ashti",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/167492-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cement road from Shri Shankarao Kuyte to Mrs. Padmabai Vidhale house at Mauja Tekoda Ta Ashti",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/165692-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Mauja Borgaon (Meghe) T. Dist. Ward No. 5 at Wardha.  Laying of paving blocks from Mangrulkar Complex to Chandan Mates house",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 9.46,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/186384-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Pandan road from the farm of Mr. Ganpat Masram to the farm of Dilip Vandile and Venutai Zade at Yelakeli Selu Road in Selu Taluka",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 9.88,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/165241-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Mauja Dahegaon (Gosavi)T Selu Dist At Wardha Mr.Bharat Bangde to Shri.Santosh Raut house Construction of cement road",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 6.98,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/165694-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Mauja Deulgaon Selu Dist Wardha Construction of cement road from Hamdapur Road to Satish Sonpitale to Gajanan Patle house at Wardha",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 11.96,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/165242-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Mauja Alodi Dist Wardha  Cementing the road in front of Mr.Akhtar Pathan house",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/165244-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Mauja Nalwadi, Dist. Wardha Construction of cement road Dilip Bokde to Chandrakant Tapase house",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 5.98,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/165243-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Mauja Alodi, Dist.Wardha Mr. Dhanorkar to Shri.Baba Rao Phukte Construction of Cementing road",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 7.45,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/176829-2.3 Fitting of sitting RCC Benches in public places",
+                "description": "Installation of cement concrete benches in open spaces at Mauja Savangi (Meghe), Sindi (Meghe), Nalvadi, Borgaon (Meghe), Alodi, Pipri (Meghe), Sevagram, Pawanar villages in Wardha",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 6.96,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/180113-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Installation of paving blocks on both sides of the road from Mr. Jha to Mr. Akhtar Pathan house in Padmavati Nagar, Mauja Alodi, Taluka Dist. Wardha",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 1.49,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/218115-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community Hall in Siddharth Nagar Colony, Mouja Bhatkuli Renkapur, Taluka Dhamangaon Railway",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 9.85,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2025-2026\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/185988-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Earthworks and graveling work from Mr. Panse farm to Mr.Madhavrao Mude farm at Hingani, Taluka Selu, Junewani Shivar",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 9.91,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/216856-1.5 Construction of community centers and community halls",
+                "description": "Construction of hall in the open space at Ward No. 5, Ayodhya Nagar, Nandori Road, Samudrapur, Taluka.",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/167493-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from Shri Ghanshyam Mundada to Shri Gajanan Maharaj Temple at Mauja Talegaon Sha. Pan. Ta Ashti",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/167490-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cement road and drain from Shri Bharat Singh Bhada to Zilla Parishad School at Mauja Manikwada, Ta Ashti",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/204530-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Under Nagar Panchayat Karanja, Ward No. 16, to carry out stone paving and asphalting from Gopal Kamble to Gangadhar Yavle houses.",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 9.92,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2025-2026\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/179020-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of a road from Mr. Swapnil Bhagat to Mr. Siddharth Nagarale house in Mouja Ganeshpur. Length 150 m (SC)",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 2.98,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18136\/2025-2026\/179863-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road in Dalit settlement from Shri. Shuddhodhan Thul to Shri. Parankhade house in Sindi Meghe",
+                "agency": "WARDHA(DISTRICT COLLECTOR WARDHA_IDA)",
+                "amount_lakh": 9.97,
+                "date": "",
+                "letter_no": "LN\/MP18136\/2024-2025\/4"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Wardha_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Datta Meghe",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Ramdas Tadas",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Ramdas Tadas",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Amar Sharadrao Kale",
+                "party": "NCP-SP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Amar Kale",
+                "winner_party": "NCP(SP)",
+                "winner_votes": 533106,
+                "winner_pct": 48.61,
+                "runner_up": "Ramdas Tadas",
+                "runner_party": "BJP",
+                "runner_votes": 451458,
+                "runner_pct": 41.17,
+                "margin_votes": 81648,
+                "margin_pct": 7.44,
+                "nota_votes": 4634,
+                "nota_pct": 0.42,
+                "turnout_pct": 65.01
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ramdas Tadas",
+                "winner_party": "BJP",
+                "winner_votes": 578364,
+                "winner_pct": 53.92,
+                "runner_up": "Charulata Tokas",
+                "runner_party": "INC",
+                "runner_votes": 391173,
+                "runner_pct": 36.47,
+                "margin_votes": 187191,
+                "margin_pct": 17.45,
+                "nota_votes": 6510,
+                "nota_pct": 0.61,
+                "turnout_pct": 61.53
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ramdas Tadas",
+                "winner_party": "BJP",
+                "winner_votes": 537518,
+                "winner_pct": 53.04,
+                "runner_up": "Sagar Datta Meghe",
+                "runner_party": "INC",
+                "runner_votes": 321735,
+                "runner_pct": 31.75,
+                "margin_votes": 215783,
+                "margin_pct": 21.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.79
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Datta Meghe",
+                "winner_party": "INC",
+                "winner_votes": 352853,
+                "winner_pct": 45.88,
+                "runner_up": "Suresh Waghmare",
+                "runner_party": "BJP",
+                "runner_votes": 256935,
+                "runner_pct": 33.4,
+                "margin_votes": 95918,
+                "margin_pct": 12.47,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.6
+            }
+        }
+    }
+}

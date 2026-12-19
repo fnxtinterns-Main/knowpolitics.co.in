@@ -1,0 +1,584 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "6,59,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 6.77,
+        "works_recommended": 149,
+        "works_sanctioned": 101,
+        "works_completed": 69,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/204183-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Mahua Block, Panchayat Hasanapur Osti Ke Gram Hasanapur Osti ke Ward Number 4 me Sanjay Kumar Ke Ghar se Dakshin ki or Jane Wali Sadak Hote Hue Lala Paswan Ke Dalan se Umesh Paswan Ke Ghar Tak PCC Sadak Ka Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.91,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/212008-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Bhagwanpur, Panchayat Madhopur Ram Ke Gram Bishunpur Andu Ke Ward No. 4 Me Baiju Pandit Ke Ghar Se Uttar Paschim Dharamdev Prasad Singh Ke Ghar Tak PCC Sadak Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.87,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/221122-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Bhagwanpur, Panchayat Madhopur Mahodat Ke  Gram Shambhupatti Ke Ward No. 11 Me Dukhan Paswan Ke Ghar Se Tasveer Alam Ke Ghar Tak PCC Sadak Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.86,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/212364-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Lalganj, Panchayat Kartaha Bujurg Ke Gram Pach Damia ke Ward No. 2 me Rajesh Singh ke Ghar Se Ram Lal Singh Ke Ghar Tak PCC Sadak Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 7.75,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/221552-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Hajipur, Panchayat Afjalpur Dhobghatti ke Gram Karimabad  Ke Ward No. 7 me Ghajiram Ke Ghar se Jitendra Singh (Pokhraira) ke ghar tak PCC Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.94,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/47"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/211405-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block, Panchayat, Gram-Biddupur Ke Ward No. 4 Me Main Road Se Shivji Sharma Ke Dukan Se Rana Ranjit Singh Ke  Ghar hote hue Munna Singh Ke Ghar Tak PCC Road Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.87,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/221056-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Bhagwanpur, Panchayat Asoi Lachhiram Ke Gram Asoi Ragho Ke Ward No. 12 Me Utkramit Madhya Vidhyalaya Se Bisundeo Singh Ke ghar Tak PCC Sadak Ka Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 7.95,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/204197-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Hajipur Nagar Parishad Ke Ward No. 31, Yusufpur me Sudhir Kumar ke Ghar ke Najdik Se Prabhash Kumar Ke Ghar Hote Hue Dharmendra Paswan ke Ghar Tak PCC Sadak Ka Nirman.",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.93,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/221561-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Hajipur Nagar Parishad, Ward No. 15 Ke Hela Bazar me Late Fatuk Paswan ke Ghar se Arvind Paswan Ke Ghar tak PCC Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 5.94,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/204205-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Hajipur Block ke Panchayat Dayalpur ke Gram Dayalpur Antargat Ward No. 1 me Bhupendra Patel ke Ghar Se Sirdev Paswan Ke Dalaan Hote Hue Sugarat Das Ke Ghar Tak PCC Sadak Ka Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.88,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/212369-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Lalganj, Panchayat Sirsa Biran Ke Gram Sirsa Biran, Ward No. 1 Me Jaleshwar Paswan ke Ghar Se Arun Patel Ke Ghar Tak PCC Sadak Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.87,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/220999-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Raja Pakar Ke Panchayat Bhalui Ke Gram Madhopur Basu Urf Alipur Ke Ward No. 11 Me Nagendra Prasad Singh Ke Ghar Se Banbira Dev Narayan Singh Ke Ghar tak PCC Sadak ka Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.9,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/211825-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Desri Ke Panchayat Jafarbad ke Gram Khoksa Kalyan Ward No. 1 me Nagina Paswan ke Ghar Se Dinesh Paswan ke Ghar Tak PCC Sadak Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.88,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/221588-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Raja Pakar, Gram Panchayat Bhalui Ke Ward No. 3 Me Ashok Sah Ke Ghar Se Ram Das Ram Ke Ghar Tak PCC Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.89,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/212021-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Bhagwanpur, Panchayat Wafapur Banthu, Gram Mohamadpur Hari, Ward No. 8 Me NH-22 Se B Ed. College Tak PCC Sadak Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.86,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/211423-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Hajipur Nagar Parishad Ke Ward No. 38 Me Jadua Brahm Asthan Se Sanjay Singh Ke Ghar Hote Hue Matbalba Akhada Chauraha Tak PCC Sadak Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.94,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/221533-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Bidupur, Village Bidupur Ke Ward No. 10 Me Kuldeep Rai ke Ghar Se Kantu Paswan Ke ghar tak PCC Road Ka Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.9,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18034\/2025-2026\/212356-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Lalganj Nagar Parishad Ke Ward No. 6 Me Sharda Sadan Pustakalaya Bhawan Ka Jirnodhar",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.84,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/25"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/212027-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Hajipur Nagar Parishad ke Ward No. 21, Pokhra Mohalla Me Judagi Ji Ke ghar Mahendra Paswan Ke Ghar Se Hote Hue Butan Paswan ke Ghar Tak PCC Sadak Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.9,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18034\/2025-2026\/221035-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Raghopur, Panchayat Saidabad Ke Gram Ibrahimabad ke Ward No. 12 Me PCC Main Sadak Se Sanjay Rai Ke Ghar Hote Hue Gulab Chand Rai Ke Ghar tak PCC Sadak Ka Nirman",
+                "agency": "VAISHALI(DISTRICT PLANNING OFFICER VAISHALI_IDA)",
+                "amount_lakh": 9.9,
+                "date": "",
+                "letter_no": "LN\/MP18034\/2025-2026\/37"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Hajipur_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "JD",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Rajeshwar Patel",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "V. Chaudhary",
+                "party": "INC"
+            },
+            {
+                "year": "1971",
+                "member": "Digvijay Narain Singh",
+                "party": "INC(O)"
+            },
+            {
+                "year": "1977",
+                "member": "Ram Vilas Paswan",
+                "party": "JP"
+            },
+            {
+                "year": "1980",
+                "member": "Ram Vilas Paswan",
+                "party": "JP(S)"
+            },
+            {
+                "year": "1984",
+                "member": "Ram Ratan Ram",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Ram Vilas Paswan",
+                "party": "JD"
+            },
+            {
+                "year": "1991",
+                "member": "Ram Sunder Das",
+                "party": "JD"
+            },
+            {
+                "year": "1996",
+                "member": "Ram Vilas Paswan",
+                "party": "JD"
+            },
+            {
+                "year": "1998",
+                "member": "Ram Vilas Paswan",
+                "party": "JD"
+            },
+            {
+                "year": "1999",
+                "member": "Ram Vilas Paswan",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2004",
+                "member": "Ram Vilas Paswan",
+                "party": "LJP"
+            },
+            {
+                "year": "2009",
+                "member": "Ram Sundar Das",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2014",
+                "member": "Ram Vilas Paswan",
+                "party": "LJP"
+            },
+            {
+                "year": "2019",
+                "member": "Pashupati Kumar Paras",
+                "party": "LJP"
+            },
+            {
+                "year": "2024",
+                "member": "Chirag Paswan",
+                "party": "LJP(RV)"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री चिराग पासवान (Chirag Paswan)",
+                "winner_party": "LJP(RV)",
+                "winner_votes": 615718,
+                "winner_pct": 53.29,
+                "runner_up": "Shiv Chandra Ram",
+                "runner_party": "RJD",
+                "runner_votes": 445613,
+                "runner_pct": 38.57,
+                "margin_votes": 170105,
+                "margin_pct": 14.72,
+                "nota_votes": 32967,
+                "nota_pct": 3.2,
+                "turnout_pct": 58.43
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Pashupati Kumar Paras",
+                "winner_party": "LJP",
+                "winner_votes": 541310,
+                "winner_pct": 53.76,
+                "runner_up": "Shiv Chandra Ram",
+                "runner_party": "RJD",
+                "runner_votes": 335861,
+                "runner_pct": 33.36,
+                "margin_votes": 205449,
+                "margin_pct": 20.4,
+                "nota_votes": 25256,
+                "nota_pct": 2.51,
+                "turnout_pct": 55.26
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ram Vilas Paswan",
+                "winner_party": "LJP",
+                "winner_votes": 455652,
+                "winner_pct": 50.31,
+                "runner_up": "Sanjeev Prasad Toni",
+                "runner_party": "INC",
+                "runner_votes": 230152,
+                "runner_pct": 25.41,
+                "margin_votes": 225500,
+                "margin_pct": 24.9,
+                "nota_votes": 15047,
+                "nota_pct": 1.66,
+                "turnout_pct": 54.85
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Ram Sundar Das",
+                "winner_party": "JD(U)",
+                "winner_votes": 246715,
+                "winner_pct": 44.44,
+                "runner_up": "Ram Vilas Paswan",
+                "runner_party": "LJP",
+                "runner_votes": 208761,
+                "runner_pct": 37.61,
+                "margin_votes": 37954,
+                "margin_pct": 6.83,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.83
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Ram Vilas Paswan",
+                "winner_party": "LJP",
+                "winner_votes": 477495,
+                "winner_pct": 61.72,
+                "runner_up": "Chhedi Paswan",
+                "runner_party": "JD(U)",
+                "runner_votes": 239694,
+                "runner_pct": 30.98,
+                "margin_votes": 237801,
+                "margin_pct": 30.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Ram Vilas Paswan",
+                "winner_party": "JD(U)",
+                "winner_votes": 434609,
+                "winner_pct": 55.75,
+                "runner_up": "Ramai Ram",
+                "runner_party": "RJD",
+                "runner_votes": 329105,
+                "runner_pct": 42.21,
+                "margin_votes": 105504,
+                "margin_pct": 13.54,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.27
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Ram Vilas Paswan",
+                "winner_party": "JD",
+                "winner_votes": 486350,
+                "winner_pct": 60.58,
+                "runner_up": "Ram Sunder Das",
+                "runner_party": "SJP(R)",
+                "runner_votes": 308789,
+                "runner_pct": 38.46,
+                "margin_votes": 177561,
+                "margin_pct": 22.12,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.19
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Ram Vilas Paswan",
+                "winner_party": "JD",
+                "winner_votes": 387781,
+                "winner_pct": 51.59,
+                "runner_up": "Ram Sundar Das",
+                "runner_party": "SAP",
+                "runner_votes": 341550,
+                "runner_pct": 45.44,
+                "margin_votes": 46231,
+                "margin_pct": 6.15,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.8
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Ram Sunder Das",
+                "winner_party": "JD",
+                "winner_votes": 489105,
+                "winner_pct": 65.76,
+                "runner_up": "Dasai Choudhary",
+                "runner_party": "JP",
+                "runner_votes": 121353,
+                "runner_pct": 16.32,
+                "margin_votes": 367752,
+                "margin_pct": 49.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.48
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Ram Vilas Paswan",
+                "winner_party": "JD",
+                "winner_votes": 615129,
+                "winner_pct": 84.08,
+                "runner_up": "Mahabir Paswan",
+                "runner_party": "INC",
+                "runner_votes": 110681,
+                "runner_pct": 15.13,
+                "margin_votes": 504448,
+                "margin_pct": 68.95,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.34
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Ram Ratan Ram",
+                "winner_party": "INC",
+                "winner_votes": 314725,
+                "winner_pct": 53.61,
+                "runner_up": "Ram Vilas Paswan",
+                "runner_party": "LKD",
+                "runner_votes": 263509,
+                "runner_pct": 44.89,
+                "margin_votes": 51216,
+                "margin_pct": 8.72,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.19
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Ram Vilas Paswan",
+                "winner_party": "JP(S)",
+                "winner_votes": 266428,
+                "winner_pct": 57.77,
+                "runner_up": "Medni Paswan",
+                "runner_party": "JP",
+                "runner_votes": 120589,
+                "runner_pct": 26.15,
+                "margin_votes": 145839,
+                "margin_pct": 31.62,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.1
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Ram Vilas Paswan",
+                "winner_party": "JP",
+                "winner_votes": 469007,
+                "winner_pct": 89.3,
+                "runner_up": "Baleshwar Ram",
+                "runner_party": "INC",
+                "runner_votes": 44462,
+                "runner_pct": 8.47,
+                "margin_votes": 424545,
+                "margin_pct": 80.83,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.07
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Digvijay Narain Singh",
+                "winner_party": "INC(O)",
+                "winner_votes": 142771,
+                "winner_pct": 35.84,
+                "runner_up": "Valmiki Chaudhary",
+                "runner_party": "INC",
+                "runner_votes": 135687,
+                "runner_pct": 34.06,
+                "margin_votes": 7084,
+                "margin_pct": 1.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.51
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "V. Chaudhary",
+                "winner_party": "INC",
+                "winner_votes": 100645,
+                "winner_pct": 30.25,
+                "runner_up": "S. Rai",
+                "runner_party": "SSP",
+                "runner_votes": 72115,
+                "runner_pct": 21.68,
+                "margin_votes": 28530,
+                "margin_pct": 8.57,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.73
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Rajeshwar Patel",
+                "winner_party": "INC",
+                "winner_votes": 104351,
+                "winner_pct": 41.63,
+                "runner_up": "Achhaibat Rai",
+                "runner_party": "Socialist",
+                "runner_votes": 82501,
+                "runner_pct": 32.92,
+                "margin_votes": 21850,
+                "margin_pct": 8.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.65
+            }
+        }
+    }
+}

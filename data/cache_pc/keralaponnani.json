@@ -1,0 +1,660 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 64
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 61
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 65
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 129,
+        "starred_count": 0,
+        "unstarred_count": 129,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Hike in Airfares",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Maulana Azad Education Foundation",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3933_Qvve6v.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Homes for Beggar",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3735_ZrGil0.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Dedicated Climate Resilient Ageing Policy",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3476_7xZPDF.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Microplastics in Packaged and Processed Foods",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3226_OdBjxT.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Financial, Technical and Logistical Assistance to Kerala under AMRUT",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3107_rrCdct.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Proposals for Development of Minorities",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2898_2knOoG.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "ASCAD",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2626_x7E83i.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Recognition and Integration of Kalarichikitsa",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2214_iatJxH.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Proposed RGIPT Centre in Kerala",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1961_9izccW.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Revision of MPLADS",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1744_l2YMUj.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Traditional Fisheries",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1396_Luu3bW.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "New Policy to Promote Food Processing Sector",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6362_ACO8BB.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Development in Nuclear Energy",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5984_BIabQP.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Transparency in Coal Block Auction",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6181_xLtwnk.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "36,204,0,2,7",
+        "allocated_cr": 18.52,
+        "expenditure_cr": 3.8,
+        "works_recommended": 350,
+        "works_sanctioned": 273,
+        "works_completed": 86,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/186112-10.2 Lighting of public spaces",
+                "description": "installation of minimast light at Pallikkara Thekkumuri",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 1.75,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/144"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/186110-10.2 Lighting of public spaces",
+                "description": "Installation of minimast light at Naranippuzha Centre",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/143"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/185494-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction ot Parappathil Padi ayyanmukkiI  Road",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 4.19,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/186108-10.2 Lighting of public spaces",
+                "description": "installation of minimast light at Chelakkadavu pulinchode Padam Road",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/141"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/185891-10.2 Lighting of public spaces",
+                "description": "Installation of minimast light at  Udinu Parambu",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/126"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/185895-10.2 Lighting of public spaces",
+                "description": "installation of minimast light  at Palappatty",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/129"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/186107-10.2 Lighting of public spaces",
+                "description": "installation of minimast light at ainichode Thengil laksham veedu Colony",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/140"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/185889-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Pallath  road Kakkidikkal",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 3.91,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/124"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/185870-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of  KoomanKallu Road",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 1.6,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/118"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/185867-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of hamsa ravuther Padi  illathu valappu Road",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 1.6,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/116"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/186114-10.2 Lighting of public spaces",
+                "description": "installation of minimast light at Srayil Kadavu priyadarshini colony",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/146"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/185890-10.2 Lighting of public spaces",
+                "description": "Installation of minimast light at  Kolikkara",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/125"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/186109-10.2 Lighting of public spaces",
+                "description": "installation of minimast light at Pallikkara Valappil Centre",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 1.75,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/142"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/187708-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of TKA Road",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 7.31,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/203"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/185869-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of  CH Moothedath Road",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 1.61,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/117"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/185458-10.2 Lighting of public spaces",
+                "description": "installlation of minimast  Kozhikkara Eravakkad Road",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.57,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/185472-10.2 Lighting of public spaces",
+                "description": "Installation of minimast light in  front of South thrithala juma musjid",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.57,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/69"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/185464-10.2 Lighting of public spaces",
+                "description": "Installation of minimast light at Moorkkathazham",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.57,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/185851-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction  of Alingal P H C Juma masjid Road",
+                "agency": "MALAPPURAM(DISTRICT COLLECTOR MALAPPURAM_IDA)",
+                "amount_lakh": 4.58,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/108"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18306\/2025-2026\/185481-10.2 Lighting of public spaces",
+                "description": "installation minimast light at Irumbaksheri  centre",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.57,
+                "date": "",
+                "letter_no": "LN\/MP18306\/2024-2025\/74"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Ponnani_Lok_Sabha_constituency",
+        "swing_count": 0,
+        "dominant_party": "IUML",
+        "timeline": [
+            {
+                "year": "1977",
+                "member": "G.M. Banatwalla",
+                "party": "IUML"
+            },
+            {
+                "year": "1980",
+                "member": "G.M. Banatwalla",
+                "party": "IUML"
+            },
+            {
+                "year": "1984",
+                "member": "G.M. Banatwalla",
+                "party": "IUML"
+            },
+            {
+                "year": "1989",
+                "member": "G.M. Banatwalla",
+                "party": "IUML"
+            },
+            {
+                "year": "1991",
+                "member": "Ebrahim Sulaiman Sait",
+                "party": "IUML"
+            },
+            {
+                "year": "1996",
+                "member": "G.M. Banatwalla",
+                "party": "IUML"
+            },
+            {
+                "year": "1998",
+                "member": "G.M. Banatwalla",
+                "party": "IUML"
+            },
+            {
+                "year": "1999",
+                "member": "G.M. Banatwalla",
+                "party": "IUML"
+            },
+            {
+                "year": "2004",
+                "member": "E. Ahamed",
+                "party": "IUML"
+            },
+            {
+                "year": "2009",
+                "member": "E.T. Mohammed Basheer",
+                "party": "IUML"
+            },
+            {
+                "year": "2014",
+                "member": "E.T. Mohammed Basheer",
+                "party": "IUML"
+            },
+            {
+                "year": "2019",
+                "member": "E. T. Mohammed Basheer",
+                "party": "IUML"
+            },
+            {
+                "year": "2024",
+                "member": "M. P. Abdussamad Samadani",
+                "party": "IUML"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "M. P. Abdussamad Samadani",
+                "winner_party": "IUML",
+                "winner_votes": 562516,
+                "winner_pct": 54.81,
+                "runner_up": "K. S. Hamza",
+                "runner_party": "CPI(M)",
+                "runner_votes": 326756,
+                "runner_pct": 31.84,
+                "margin_votes": 235760,
+                "margin_pct": 22.97,
+                "nota_votes": 6561,
+                "nota_pct": 0.64,
+                "turnout_pct": 69.78
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "E. T. Mohammed Basheer",
+                "winner_party": "IUML",
+                "winner_votes": 521824,
+                "winner_pct": 51.3,
+                "runner_up": "P. V. Anvar",
+                "runner_party": "LDF",
+                "runner_votes": 328551,
+                "runner_pct": 32.3,
+                "margin_votes": 193273,
+                "margin_pct": 19,
+                "nota_votes": 6231,
+                "nota_pct": 0.61,
+                "turnout_pct": 74.98
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "E.T. Mohammed Basheer",
+                "winner_party": "IUML",
+                "winner_votes": 378503,
+                "winner_pct": 43.43,
+                "runner_up": "V. Abdurahman",
+                "runner_party": "LDF",
+                "runner_votes": 353093,
+                "runner_pct": 40.51,
+                "margin_votes": 25410,
+                "margin_pct": 2.92,
+                "nota_votes": 7494,
+                "nota_pct": 0.86,
+                "turnout_pct": 73.83
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "E.T. Mohammed Basheer",
+                "winner_party": "IUML",
+                "winner_votes": 385801,
+                "winner_pct": 50.14,
+                "runner_up": "Hussain Randathani",
+                "runner_party": "LDF",
+                "runner_votes": 303117,
+                "runner_pct": 39.4,
+                "margin_votes": 82684,
+                "margin_pct": 10.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 7
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "E. Ahamed",
+                "winner_party": "IUML",
+                "winner_votes": 354051,
+                "winner_pct": 48.48,
+                "runner_up": "P. P. Suneer",
+                "runner_party": "CPI",
+                "runner_votes": 251293,
+                "runner_pct": 34.41,
+                "margin_votes": 102758,
+                "margin_pct": 14.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 7
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "G.M. Banatwalla",
+                "winner_party": "IUML",
+                "winner_votes": 372572,
+                "winner_pct": 54.08,
+                "runner_up": "P. P. Suneer",
+                "runner_party": "CPI",
+                "runner_votes": 243094,
+                "runner_pct": 35.29,
+                "margin_votes": 129478,
+                "margin_pct": 18.79,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.63
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "G.M. Banatwalla",
+                "winner_party": "IUML",
+                "winner_votes": 344461,
+                "winner_pct": 50.23,
+                "runner_up": "Minu Mumthas",
+                "runner_party": "CPI",
+                "runner_votes": 240217,
+                "runner_pct": 35.03,
+                "margin_votes": 104190,
+                "margin_pct": 15.2,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.63
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "G.M. Banatwalla",
+                "winner_party": "IUML",
+                "winner_votes": 354808,
+                "winner_pct": 49.63,
+                "runner_up": "Mokkath Rahmathullah",
+                "runner_party": "CPI",
+                "runner_votes": 275513,
+                "runner_pct": 38.54,
+                "margin_votes": 79295,
+                "margin_pct": 11.09,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.21
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Ebrahim Sulaiman Sait",
+                "winner_party": "IUML",
+                "winner_votes": 339766,
+                "winner_pct": 53.08,
+                "runner_up": "Kattisseri Hamza Kunhu",
+                "runner_party": "CPI",
+                "runner_votes": 244060,
+                "runner_pct": 38.13,
+                "margin_votes": 95706,
+                "margin_pct": 14.95,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.21
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "G.M. Banatwalla",
+                "winner_party": "IUML",
+                "winner_votes": 378347,
+                "winner_pct": 53.69,
+                "runner_up": "M. Rahmatullah",
+                "runner_party": "CPI",
+                "runner_votes": 270828,
+                "runner_pct": 38.44,
+                "margin_votes": 107519,
+                "margin_pct": 15.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.67
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "G.M. Banatwalla",
+                "winner_party": "IUML",
+                "winner_votes": 288216,
+                "winner_pct": 58.47,
+                "runner_up": "Koladi Govindankutty",
+                "runner_party": "CPI",
+                "runner_votes": 185890,
+                "runner_pct": 37.71,
+                "margin_votes": 102326,
+                "margin_pct": 20.76,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.47
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "G.M. Banatwalla",
+                "winner_party": "IUML",
+                "winner_votes": 222834,
+                "winner_pct": 55.53,
+                "runner_up": "Aryadan Muhammed",
+                "runner_party": "LDF",
+                "runner_votes": 171971,
+                "runner_pct": 42.86,
+                "margin_votes": 50863,
+                "margin_pct": 12.67,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.39
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "G.M. Banatwalla",
+                "winner_party": "IUML",
+                "winner_votes": 269491,
+                "winner_pct": 63.95,
+                "runner_up": "M. Moideen Kutty Haji",
+                "runner_party": "LDF",
+                "runner_votes": 151945,
+                "runner_pct": 36.05,
+                "margin_votes": 117546,
+                "margin_pct": 27.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.19
+            }
+        }
+    }
+}

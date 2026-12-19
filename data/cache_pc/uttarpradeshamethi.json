@@ -1,0 +1,712 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 34,
+        "starred_count": 3,
+        "unstarred_count": 31,
+        "recent_questions": [
+            {
+                "date": "10.08.2026",
+                "title": "Employment Generation and Unemployment Trends",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3676_RhElXy.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Impact of Climate Change on Hydropower Generation",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3147_h5O0ux.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Import Restrictions on Goods Produced using Forced Labour",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2603_cqHmpr.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Bharat Taxi",
+                "type": "Starred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS223_whdWlj.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Rise in Premature Surrender of Life Insurance Policies",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2526_P4PSrG.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Inter-AIIMS Transfer Policy",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2284_hNIJ77.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Sale of unsafe Food Products through Online Delivery Platforms",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2074_Kkic0n.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Unauthorized Constructions on Public Land",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2013_09cnXA.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Delay in Implementation of River Linking Projects",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1907_71x5YK.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Renewable Energy Capacity",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1668_etN8vp.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Assessment of India's Fiscal and Inflation Outlook",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1359_moMimG.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Operationalisation of the CDM Portal",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1243_rO7br5.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Impact of Geopolitical Tensions on Fertilizer Imports",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1085_6pZRmi.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Universal Access to AYUSH Healthcare",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1041_6OkVSb.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Exemption to Chinese Companies to participate in Power Projects",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU860_swj6FF.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,458,0,2,7",
+        "allocated_cr": 18.54,
+        "expenditure_cr": 10.63,
+        "works_recommended": 119,
+        "works_sanctioned": 74,
+        "works_completed": 21,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2024-2025\/176400-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of drainage system on the request of Shri Gopal Krishan Sharma (Mobile No. 9868215292) at Village Jalakar(Kitpal) from the backside of his house towards north side and south side  to be connected with Nalas.",
+                "agency": "HAMIRPUR(DEPUTY COMMISSIONER HAMIRPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/189492-10.2 Lighting of public spaces",
+                "description": "Installation of 9 (Nine) high mast electric lights as per the list attached",
+                "agency": "RAE BARELI(DISTRICT MAGISTRATE RAE BARELI_IDA)",
+                "amount_lakh": 17.46,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/160334-10.1 Improvement of electricity distribution infrastructure",
+                "description": "For the purchase of a new 250 KVA transformer with a suitable trolley for use in the Electricity Distribution Division, Tiloi, District Amethi, U.P.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 10.85,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/179435-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Electrification work up to Animesh Singh House in Pure Kashiram of Village Panchayat Lodhwariya, Block Tiloi, Amethi.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 0.57,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/160333-10.1 Improvement of electricity distribution infrastructure",
+                "description": "For the purchase of a new 250 KVA transformer with a suitable trolley for use in the Electricity Distribution Division, Gauriganj, District Amethi, U.P",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 9.71,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/160332-10.1 Improvement of electricity distribution infrastructure",
+                "description": "For the purchase of a new 250 KVA transformer with a suitable trolley for use in the Electricity Distribution Division, Amethi, District Amethi, U.P.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 9.71,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/179437-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Electrification work in Pure Khan Jahan of Village Panchayat Ghatkaur, Block- Bhetua, Amethi.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/179438-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Electrification work in Pure Gosain of Village Panchayat Jangal Ramnagar, Block-Amethi, Amethi.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 0.6,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/169648-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of a 100-meter C.C. Road from Amethi-Durgapur Road to Gayatri Mahayagya Karyakram Sthal at Village Parsauli, Block Amethi, District Amethi, Uttar Pradesh.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 9.73,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/179441-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Electrification work in Village Panchayat Bagmira (Satthin Road), Block-Jagdishpur, Amethi.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/179439-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Transformer installation work near Bhatmau Tiraha in Gram Panchayat Bhatmau, Block-Bazar Shukul, Amethi.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 1.87,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/160335-10.1 Improvement of electricity distribution infrastructure",
+                "description": "For the purchase of a new 250 KVA transformer with a suitable trolley for use in the Electricity Distribution Division, Jagdishpur, District Amethi, U.P.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 9.71,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/179436-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Electrification work in Pure Ganeshlal of Village Panchayat Bhretha, Block-Bhetua, Amethi.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 2.17,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/186473-8.5 Purchase of hospital equipment",
+                "description": "Purchase of Ventilator Machine for Sanjay Gandhi Hospital, Munshiganj, District Amethi, Uttar Pradesh.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 12,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/228662-10.5 Setting up public non-conventional energy plants",
+                "description": "Installation of 275(Two Hundred Seventy Five) solar street lights, as per the list attached (Previous Letter No.19).",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 59.1,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2025-2026\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/189481-10.5 Setting up public non-conventional energy plants",
+                "description": "Installation of 39 (Thirty Nine) solar street lights, as per the list attached",
+                "agency": "SULTANPUR(DISTRICT MAGISTRATE SULTANPUR_IDA)",
+                "amount_lakh": 8.38,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2025-2026\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/203488-10.5 Setting up public non-conventional energy plants",
+                "description": "Installation of 245 (Two Hundred Forty Five ) solar street lights at various locations in Block Amethi,Sangrampur,Bhadar and Bhetua as per the attached list.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 52.65,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2025-2026\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/203486-10.5 Setting up public non-conventional energy plants",
+                "description": "Installation of 370 (Three Hundred Seventy ) solar street lights at various locations in Block Gauriganj,Jamo,Shahgarh and Musafirkhana as per the attached list.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 79.08,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2025-2026\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/194086-6.13 Purchase of vans and buses for educational institutions",
+                "description": "For the purchase of a 32-seater bus for Sainik School, Kauhar, Block Shahgarh, District Amethi, Uttar Pradesh.",
+                "agency": "Amethi(DISTRICT MAGISTRAE AMETHI_IDA)",
+                "amount_lakh": 23.76,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2025-2026\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18200\/2025-2026\/189884-10.5 Setting up public non-conventional energy plants",
+                "description": "Installation of 24 (Twenty Four) solar street lights, as per the list attached",
+                "agency": "SULTANPUR(DISTRICT MAGISTRATE SULTANPUR_IDA)",
+                "amount_lakh": 3.14,
+                "date": "",
+                "letter_no": "LN\/MP18200\/2025-2026\/20"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Amethi_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1967",
+                "member": "Vidya Dhar Bajpai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Vidya Dhar Bajpai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Ravindra Pratap Singh",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Sanjay Gandhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1981",
+                "member": "Rajiv Gandhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Rajiv Gandhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Rajiv Gandhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Rajiv Gandhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Satish Sharma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Satish Sharma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Sanjaya Sinh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Sonia Gandhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Rahul Gandhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Rahul Gandhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Rahul Gandhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Smriti Irani",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Kishori Lal Sharma",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Kishori Lal Sharma",
+                "winner_party": "INC",
+                "winner_votes": 539228,
+                "winner_pct": 54.99,
+                "runner_up": "Smriti Irani",
+                "runner_party": "BJP",
+                "runner_votes": 372032,
+                "runner_pct": 37.94,
+                "margin_votes": 167196,
+                "margin_pct": 17.05,
+                "nota_votes": 9383,
+                "nota_pct": 0.96,
+                "turnout_pct": 54.34
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Smriti Irani",
+                "winner_party": "BJP",
+                "winner_votes": 468514,
+                "winner_pct": 49.71,
+                "runner_up": "Rahul Gandhi",
+                "runner_party": "INC",
+                "runner_votes": 413394,
+                "runner_pct": 43.86,
+                "margin_votes": 55120,
+                "margin_pct": 5.85,
+                "nota_votes": 3940,
+                "nota_pct": 0.42,
+                "turnout_pct": 54.08
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Rahul Gandhi",
+                "winner_party": "INC",
+                "winner_votes": 408651,
+                "winner_pct": 46.72,
+                "runner_up": "Smriti Irani",
+                "runner_party": "BJP",
+                "runner_votes": 300748,
+                "runner_pct": 34.39,
+                "margin_votes": 107903,
+                "margin_pct": 12.33,
+                "nota_votes": 1784,
+                "nota_pct": 0.2,
+                "turnout_pct": 52.39
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Rahul Gandhi",
+                "winner_party": "INC",
+                "winner_votes": 464191,
+                "winner_pct": 71.78,
+                "runner_up": "Asheesh Shukla",
+                "runner_party": "BSP",
+                "runner_votes": 93997,
+                "runner_pct": 14.54,
+                "margin_votes": 370194,
+                "margin_pct": 57.24,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 45.16
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Rahul Gandhi",
+                "winner_party": "INC",
+                "winner_votes": 390179,
+                "winner_pct": 66.18,
+                "runner_up": "Chandra Parkash Mishra",
+                "runner_party": "BSP",
+                "runner_votes": 99326,
+                "runner_pct": 16.85,
+                "margin_votes": 290853,
+                "margin_pct": 49.33,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 44.5
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Sonia Gandhi",
+                "winner_party": "INC",
+                "winner_votes": 418960,
+                "winner_pct": 67.12,
+                "runner_up": "Sanjay Singh",
+                "runner_party": "BJP",
+                "runner_votes": 118948,
+                "runner_pct": 19.06,
+                "margin_votes": 300012,
+                "margin_pct": 48.06,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.46
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Sanjay Singh",
+                "winner_party": "BJP",
+                "winner_votes": 205025,
+                "winner_pct": 35.08,
+                "runner_up": "Satish Sharma",
+                "runner_party": "INC",
+                "runner_votes": 181755,
+                "runner_pct": 31.1,
+                "margin_votes": 23270,
+                "margin_pct": 3.98,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.73
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Satish Sharma",
+                "winner_party": "INC",
+                "winner_votes": 157868,
+                "winner_pct": 38.81,
+                "runner_up": "Raja Mohan Singh",
+                "runner_party": "BJP",
+                "runner_votes": 117725,
+                "runner_pct": 28.94,
+                "margin_votes": 40143,
+                "margin_pct": 9.87,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 38.71
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Rajiv Gandhi",
+                "winner_party": "INC",
+                "winner_votes": 187138,
+                "winner_pct": 53.23,
+                "runner_up": "Ravindra Pratap Singh",
+                "runner_party": "BJP",
+                "runner_votes": 75053,
+                "runner_pct": 21.35,
+                "margin_votes": 112085,
+                "margin_pct": 31.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 40.97
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Rajiv Gandhi",
+                "winner_party": "INC",
+                "winner_votes": 271407,
+                "winner_pct": 67.43,
+                "runner_up": "Rajmohan Gandhi",
+                "runner_party": "JD",
+                "runner_votes": 69269,
+                "runner_pct": 17.21,
+                "margin_votes": 202138,
+                "margin_pct": 50.22,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.78
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Rajiv Gandhi",
+                "winner_party": "INC",
+                "winner_votes": 365041,
+                "winner_pct": 83.67,
+                "runner_up": "Maneka Gandhi",
+                "runner_party": "IND",
+                "runner_votes": 50163,
+                "runner_pct": 11.5,
+                "margin_votes": 314878,
+                "margin_pct": 72.17,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.25
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Sanjay Gandhi",
+                "winner_party": "INC(I)",
+                "winner_votes": 186990,
+                "winner_pct": 57.11,
+                "runner_up": "Ravindra Pratap Singh",
+                "runner_party": "JP",
+                "runner_votes": 58445,
+                "runner_pct": 17.85,
+                "margin_votes": 128545,
+                "margin_pct": 39.26,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.1
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Ravindra Pratap Singh",
+                "winner_party": "JP",
+                "winner_votes": 176410,
+                "winner_pct": 60.47,
+                "runner_up": "Sanjay Gandhi",
+                "runner_party": "INC",
+                "runner_votes": 100566,
+                "runner_pct": 34.47,
+                "margin_votes": 75844,
+                "margin_pct": 26,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.59
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Vidya Dhar Bajpai",
+                "winner_party": "INC",
+                "winner_votes": 96312,
+                "winner_pct": 62.13,
+                "runner_up": "Gokul Prasad Pathak",
+                "runner_party": "ABJS",
+                "runner_votes": 21335,
+                "runner_pct": 13.76,
+                "margin_votes": 74977,
+                "margin_pct": 48.37,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 30.05
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Vidya Dhar Bajpai",
+                "winner_party": "INC",
+                "winner_votes": 63231,
+                "winner_pct": 35.81,
+                "runner_up": "Gokul Prasad Pathak",
+                "runner_party": "ABJS",
+                "runner_votes": 59566,
+                "runner_pct": 33.74,
+                "margin_votes": 3665,
+                "margin_pct": 2.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 37.34
+            }
+        }
+    }
+}

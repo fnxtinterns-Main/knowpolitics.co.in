@@ -1,0 +1,691 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 29
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 103,
+        "starred_count": 2,
+        "unstarred_count": 101,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Medical Evacuations from Lakshadweep",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Revival of Tourism Infrastructure in Kadmat",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3647_lIkmse.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Upgradation of Community Health Centre (CHC) at Kadmat Island",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3420_BG4Qhp.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Transportation Subsidy for LPG Cylinders in Lakshadweep",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3213_3PqEgc.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Schemes in Lakshadweep",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1814_aKJXA5.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "PMMSY in UTs",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1560_chowok.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Poor Healthcare Facility at Bitra Island",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1119_u9ejMt.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Establishment of Aerodrome at Androth Island",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU879_wEyDP1.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Central Government Schemes for Minority Communities",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU650_PJKxOB.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Sanitation Workers under PRIs",
+                "type": "Starred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS21_8L7VGz.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Promotion of Sports in Lakshadweep",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU203_LaB0B9.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Road Construction and Upgradation Works in Lakshadweep",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6434_6rf5gI.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Weather Forecasting and Cyclone Warning in Lakshadweep",
+                "type": "Starred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS532_6Uc2yw.pdf?source=pqals"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Health infrastructure in Lakshadweep",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5747_Hjy7A1.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "Government Press Units in Lakshadweep",
+                "type": "Unstarred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5509_AEtgna.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "19,215,0,2,7",
+        "allocated_cr": 15.39,
+        "expenditure_cr": 4.25,
+        "works_recommended": 32,
+        "works_sanctioned": 30,
+        "works_completed": 2,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/213950-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Providing 60 Nos Tab for PMSHRI Jawahar Navodaya Vidyalaya, Minicoy island.",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 14.39,
+                "date": "",
+                "letter_no": "LN\/MP18279\/2025-2026\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/224097-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Providing 2 Nos laser jet M635 h Printers to Government Senior Secondary School Kiltan",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 1.94,
+                "date": "",
+                "letter_no": "LN\/MP18279\/2025-2026\/17"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/224092-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "providing 25 Nos laptops to Government Senior Secondary school Kiltan",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 12.3,
+                "date": "06-Aug-2025",
+                "letter_no": "LN\/MP18279\/2025-2026\/15"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/224094-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "providing 16 Nos All in One Desktops to Government Schools Kiltan",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 9.68,
+                "date": "06-Aug-2025",
+                "letter_no": "LN\/MP18279\/2025-2026\/16"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/219333-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Providing 80 Nos Novella Plastic Chair to Jawahar Navodaya Vidyalaya Minicoy",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 2.45,
+                "date": "25-Sep-2025",
+                "letter_no": "LN\/MP18279\/2025-2026\/14"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/213952-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Providing Library Central table for PMSHRI Jawahar Navodaya Vidyalaya, Minicoy Island.",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 6.37,
+                "date": "25-Sep-2025",
+                "letter_no": "LN\/MP18279\/2025-2026\/4"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/213955-8.5 Purchase of hospital equipment",
+                "description": "Procurement of Ultra Sound Machine to Rajiv Gandhi Speciality Hospital, Agatti",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 20.5,
+                "date": "06-Aug-2025",
+                "letter_no": "LN\/MP18279\/2025-2026\/5"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/213956-8.5 Purchase of hospital equipment",
+                "description": "Procurement of 2 Nos Operation Theatre light to Rajiv Gandhi Speciality Hospital,Agatti.",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 3,
+                "date": "06-Aug-2025",
+                "letter_no": "LN\/MP18279\/2025-2026\/6"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/213957-8.5 Purchase of hospital equipment",
+                "description": "Procurement of Hemo Dialysis Unit to Rajiv Gandhi Speciality Hospital,Agatti",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 9,
+                "date": "06-Aug-2025",
+                "letter_no": "LN\/MP18279\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/213958-8.5 Purchase of hospital equipment",
+                "description": "Adjustable Patient Shifting 5 function trolly to Rajiv Gandhi Speciality Hospital,Agatti.",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 1.2,
+                "date": "06-Aug-2025",
+                "letter_no": "LN\/MP18279\/2025-2026\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/213959-8.5 Purchase of hospital equipment",
+                "description": "Medicine Dispensable Trolly with drawer to Rajiv Gandhi Speciality Hospital,Agatti.",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 1,
+                "date": "08-Jul-2025",
+                "letter_no": "LN\/MP18279\/2025-2026\/9"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/213960-8.5 Purchase of hospital equipment",
+                "description": "Multi para meter cardiac monitor, 3 Nos to Rajiv Gandhi Speciality Hospital,Agatti.",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 10.5,
+                "date": "08-Jul-2025",
+                "letter_no": "LN\/MP18279\/2025-2026\/10"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/213961-8.5 Purchase of hospital equipment",
+                "description": "Thermal Patient warmer with Trolley, 2 Nos Rajiv Gandhi Speciality Hospital, Agatti.",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 3.6,
+                "date": "08-Jul-2025",
+                "letter_no": "LN\/MP18279\/2025-2026\/11"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/213962-8.5 Purchase of hospital equipment",
+                "description": "Procurement of DvT Pump Machine to Rajiv Gandhi Speciality Hospital, Agatti.",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 1.2,
+                "date": "08-Jul-2025",
+                "letter_no": "LN\/MP18279\/2025-2026\/12"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2025-2026\/216827-8.5 Purchase of hospital equipment",
+                "description": "Procurement of a 32 slice CT Scan Machine to to Indira Gandhi Hospital,Kavaratti",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 450,
+                "date": "06-Aug-2025",
+                "letter_no": "LN\/MP18279\/2025-2026\/13"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2026-2027\/270040-8.5 Purchase of hospital equipment",
+                "description": "Procurement of Dental X ray Machine to Ayushman Arogya Mandir Amini",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 2.85,
+                "date": "24-Jul-2026",
+                "letter_no": "LN\/MP18279\/2025-2026\/21"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2026-2027\/313188-8.5 Purchase of hospital equipment",
+                "description": "Procurement of Ultra sound scanning machine to AAM Androth",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 25,
+                "date": "23-Sep-2026",
+                "letter_no": "LN\/MP18279\/2026-2027\/31"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2026-2027\/313195-8.5 Purchase of hospital equipment",
+                "description": "Procurement of hospital equipment to AAM Chetlat",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 1.79,
+                "date": "23-Sep-2026",
+                "letter_no": "LN\/MP18279\/2026-2027\/32"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2026-2027\/316107-8.5 Purchase of hospital equipment",
+                "description": "Providing Prothrombin Analyser to AAM Chetlat",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 0.84,
+                "date": "23-Sep-2026",
+                "letter_no": "LN\/MP18279\/2026-2027\/33"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18279\/2026-2027\/316112-8.5 Purchase of hospital equipment",
+                "description": "Providing Hospital equipments to Govt Hospital Minicoy",
+                "agency": "LAKSHADWEEP DISTRICT(COLLECTOR CUM DEV COMMISSIONER LAKSHADWEEP_IDA)",
+                "amount_lakh": 34.61,
+                "date": "23-Sep-2026",
+                "letter_no": "LN\/MP18279\/2026-2027\/34"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Lakshadweep_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "K. Nalla Koya Thangal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "P. M. Sayeed",
+                "party": "Independent"
+            },
+            {
+                "year": "1971",
+                "member": "P. M. Sayeed",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "P. M. Sayeed",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "P. M. Sayeed",
+                "party": "Indian National Congress (U)"
+            },
+            {
+                "year": "1984",
+                "member": "P. M. Sayeed",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "P. M. Sayeed",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "P. M. Sayeed",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "P. M. Sayeed",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "P. M. Sayeed",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "P. M. Sayeed",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "P. Pookunhi Koya",
+                "party": "Janata Dal (United)"
+            },
+            {
+                "year": "2009",
+                "member": "Muhammed Hamdulla Sayeed",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Mohammed Faizal Padippura",
+                "party": "Nationalist Congress Party"
+            },
+            {
+                "year": "2019",
+                "member": "Mohammed Faizal Padippura",
+                "party": "Nationalist Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "Muhammed Hamdulla Sayeed",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Muhammed Hamdulla Sayeed",
+                "winner_party": "INC",
+                "winner_votes": 25726,
+                "winner_pct": 52.43,
+                "runner_up": "Mohammed Faizal Pp",
+                "runner_party": "NCP(SP)",
+                "runner_votes": 23079,
+                "runner_pct": 47.04,
+                "margin_votes": 2647,
+                "margin_pct": 5.39,
+                "nota_votes": 133,
+                "nota_pct": 0.27,
+                "turnout_pct": 85.14
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Md. Faizal P. P.",
+                "winner_party": "NCP",
+                "winner_votes": 22851,
+                "winner_pct": 48.61,
+                "runner_up": "Md. Hamdulla Sayeed",
+                "runner_party": "INC",
+                "runner_votes": 22028,
+                "runner_pct": 46.86,
+                "margin_votes": 823,
+                "margin_pct": 1.75,
+                "nota_votes": 100,
+                "nota_pct": 0.21,
+                "turnout_pct": 85.21
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Md. Faizal P. P.",
+                "winner_party": "NCP",
+                "winner_votes": 21665,
+                "winner_pct": 50.11,
+                "runner_up": "Md. Hamdulla Sayeed",
+                "runner_party": "INC",
+                "runner_votes": 20130,
+                "runner_pct": 46.56,
+                "margin_votes": 1535,
+                "margin_pct": 3.55,
+                "nota_votes": 123,
+                "nota_pct": 0.28,
+                "turnout_pct": 86.61
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Md. Hamdulla Sayeed",
+                "winner_party": "INC",
+                "winner_votes": 20492,
+                "winner_pct": 51.88,
+                "runner_up": "P. Pookunhi Koya",
+                "runner_party": "NCP",
+                "runner_votes": 18294,
+                "runner_pct": 46.32,
+                "margin_votes": 2198,
+                "margin_pct": 5.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 85.9
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "P. Pookunhi Koya",
+                "winner_party": "JD(U)",
+                "winner_votes": 15597,
+                "winner_pct": 49.02,
+                "runner_up": "P. M. Sayeed",
+                "runner_party": "INC",
+                "runner_votes": 15526,
+                "runner_pct": 48.79,
+                "margin_votes": 71,
+                "margin_pct": 0.23,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.52
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "P. M. Sayeed",
+                "winner_party": "INC",
+                "winner_votes": 16113,
+                "winner_pct": 53.96,
+                "runner_up": "Dr. K. P. Muthukoya",
+                "runner_party": "JD(U)",
+                "runner_votes": 12924,
+                "runner_pct": 43.28,
+                "margin_votes": 3189,
+                "margin_pct": 10.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.21
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "P. M. Sayeed",
+                "winner_party": "INC",
+                "winner_votes": 16014,
+                "winner_pct": 51.55,
+                "runner_up": "Mohammed Koya Kunnamkalam",
+                "runner_party": "JD",
+                "runner_votes": 15050,
+                "runner_pct": 48.45,
+                "margin_votes": 964,
+                "margin_pct": 3.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 85.1
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "P. M. Sayeed",
+                "winner_party": "INC",
+                "winner_votes": 15611,
+                "winner_pct": 51.71,
+                "runner_up": "Mohammed Koya Kunnamkalam",
+                "runner_party": "JD",
+                "runner_votes": 14577,
+                "runner_pct": 48.29,
+                "margin_votes": 1034,
+                "margin_pct": 3.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 89.04
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "P. M. Sayeed",
+                "winner_party": "INC",
+                "winner_votes": 12801,
+                "winner_pct": 50.55,
+                "runner_up": "Mohammed Koya Kunnamkalam",
+                "runner_party": "JD",
+                "runner_votes": 12520,
+                "runner_pct": 49.45,
+                "margin_votes": 281,
+                "margin_pct": 1.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.37
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "P. M. Sayeed",
+                "winner_party": "INC",
+                "winner_votes": 13323,
+                "winner_pct": 52.27,
+                "runner_up": "Mohammed Koya Kunnamkalam",
+                "runner_party": "IND",
+                "runner_votes": 12167,
+                "runner_pct": 47.73,
+                "margin_votes": 1156,
+                "margin_pct": 4.54,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 84.99
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "P. M. Sayeed",
+                "winner_party": "INC",
+                "winner_votes": 10361,
+                "winner_pct": 54.47,
+                "runner_up": "Mohammed Koya Kunnamkalam",
+                "runner_party": "IND",
+                "runner_votes": 8662,
+                "runner_pct": 45.53,
+                "margin_votes": 1699,
+                "margin_pct": 8.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 86.98
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "P. M. Sayeed",
+                "winner_party": "INC(U)",
+                "winner_votes": 10018,
+                "winner_pct": 56.37,
+                "runner_up": "Mohammed Koya Kunnamkalam",
+                "runner_party": "JP",
+                "runner_votes": 7069,
+                "runner_pct": 39.78,
+                "margin_votes": 2949,
+                "margin_pct": 16.59,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 88.78
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "P. M. Sayeed",
+                "winner_party": "INC",
+                "winner_votes": 9600,
+                "winner_pct": 58.59,
+                "runner_up": "Md. Koya Kunnamkalam",
+                "runner_party": "IND",
+                "runner_votes": 6786,
+                "runner_pct": 41.41,
+                "margin_votes": 2814,
+                "margin_pct": 17.18,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 84.64
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "P. M. Sayeed",
+                "winner_party": "IND",
+                "winner_votes": 4151,
+                "winner_pct": 35.16,
+                "runner_up": "A. T. Arnakad",
+                "runner_party": "IND",
+                "runner_votes": 3765,
+                "runner_pct": 31.89,
+                "margin_votes": 386,
+                "margin_pct": 3.27,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 82.02
+            }
+        }
+    }
+}

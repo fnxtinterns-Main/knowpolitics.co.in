@@ -1,0 +1,476 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 94
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 88,
+        "starred_count": 13,
+        "unstarred_count": 75,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Silos In Chhattisgarh Under Hub And Spoke Model",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3939_JCyfDl.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Assessment of Skill Development Initiatives",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3504_wwywmm.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Shortage of Fertilizers in Chhattisgarh",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3436_RaJBM6.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Strengthening of Power Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3060_V6HMZ4.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Operation of Trains in South East Central Railway Zone",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS250_VXzE1D.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayats Extension to Scheduled Areas Act",
+                "type": "Starred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS232_CjdlNW.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Retention Rates in School Education",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2390_b2433r.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Conservation and Maintenance of Protected Monuments",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2331_JmA9TO.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Poshan Tracker Compliance",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2235_oULDIf.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Development of Chabahar Port",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2080_0HOHCk.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Supply of Drinking Water under JJM",
+                "type": "Starred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS166_mInSrU.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "TRIFED Procurement of MFP",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1846_6Vkscg.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Auction of Commercial Coal Mines",
+                "type": "Starred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS144_2RJqPo.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Grants to PRIs",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1437_E6Cgv1.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Production Linked Incentive Scheme for Food Processing Industry",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6439_MNpEdM.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "8,87,0,2,7",
+        "allocated_cr": 15.52,
+        "expenditure_cr": 8.99,
+        "works_recommended": 368,
+        "works_sanctioned": 334,
+        "works_completed": 158,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/140550-11.1 Construction of culverts and bridges",
+                "description": "Puliya (Culvert) construction from Khamli khurd to Thhihayi Pahuch Marg in Gram Panchayat Pandripani, Vikas Khand - Gaurella",
+                "agency": "Gaurela-Pendra-Marwahi(Collector GPM_IDA)",
+                "amount_lakh": 9,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/140551-11.1 Construction of culverts and bridges",
+                "description": "Puliya (Culvert) construction on Dumarchhapra Pahuch Marg in Gram Panchayat Salheghori, Vikas Khand - Gaurella",
+                "agency": "Gaurela-Pendra-Marwahi(Collector GPM_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/143350-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of Shed near Bhaina Samaj Samudayik Bhawan at Gram Panchayat - Sonbacharwar, Vikas Khand - Pendra",
+                "agency": "Gaurela-Pendra-Marwahi(Collector GPM_IDA)",
+                "amount_lakh": 5.84,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/143351-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of shed near Rashan Dukan at Gram Panchayat - Ghaghra, Vikas Khand - Pendra.",
+                "agency": "Gaurela-Pendra-Marwahi(Collector GPM_IDA)",
+                "amount_lakh": 3.99,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/146726-12.5 Renovation of ponds and lakes",
+                "description": "Pachri construction (2 units) at Bhadbhad Talaab in Gram Panchayat - Parsada, VIkas Khand - Pali",
+                "agency": "KORBA(Collector-Korba)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/143880-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of Interlocking Pavement Flooring at Primary School in Bandhapali. Gram Panchayat - Bandhapali, Vikas Khand - Kartala",
+                "agency": "KORBA(Collector-Korba)",
+                "amount_lakh": 1.98,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/143878-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of Interlocking Pavement Flooring at Primary School in Gram Purri Katra.\nGram Panchayat - Kotmer, Vikas Khand - Kartala",
+                "agency": "KORBA(Collector-Korba)",
+                "amount_lakh": 2.96,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/143352-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of Pavement at Primary School in Gram Panchayat Kotmer, Vikas Khand - Kartala.",
+                "agency": "KORBA(Collector-Korba)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/142111-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road construction from Samund Singh ghar towards Gothan at Sajapani Gram Panchayat.\nVikas Khand - Kartala",
+                "agency": "KORBA(Collector-Korba)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/141157-1.5 Construction of community centers and community halls",
+                "description": "Construction of Chhatdaar Manch in Gram Panchayat - Pahadgaon, Vikas Khand - Kartala",
+                "agency": "KORBA(Collector-Korba)",
+                "amount_lakh": 3.5,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/141156-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of Chhatdaar chabutra in Gram Panchayat - Tilaidand, Vikas Khand - Korba.",
+                "agency": "KORBA(Collector-Korba)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/144851-12.5 Renovation of ponds and lakes",
+                "description": "Construction of Pachri at Gadhiya Talab in Gram Panchayat - Silli, Vikas Khand - Pali",
+                "agency": "KORBA(Collector-Korba)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/144849-12.5 Renovation of ponds and lakes",
+                "description": "Construction of Pachri at Budhan Talab in Gram Panchayat - Kodar, Vikas Khand - Pali.",
+                "agency": "KORBA(Collector-Korba)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/144850-12.5 Renovation of ponds and lakes",
+                "description": "Construction of Pachri at Gangasagar Talab in Gram Panchayat - Pulali Kala, Vikas Khand - Pali.",
+                "agency": "KORBA(Collector-Korba)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/140677-1.5 Construction of community centers and community halls",
+                "description": "Samudayik Bhawan Construction at Sadak Para, Gram Panchayat - Amarpur, Vikas Khand - Pedra",
+                "agency": "Gaurela-Pendra-Marwahi(Collector GPM_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/140687-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Shed construction in Gram Panchayat - Latkoni, Janpad - Pendra",
+                "agency": "Gaurela-Pendra-Marwahi(Collector GPM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/140683-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Shed construction at Gram Panchayat Deori Kalan, Janpad - Pendra",
+                "agency": "Gaurela-Pendra-Marwahi(Collector GPM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/140684-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Shed construction in Gram Panchayat - Nawagaon, Janpad - Pendra",
+                "agency": "Gaurela-Pendra-Marwahi(Collector GPM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/140682-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Shed construction at Gram Panchayat Damdam, Janpad - Pendra",
+                "agency": "Gaurela-Pendra-Marwahi(Collector GPM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP429\/2024-2025\/140552-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Sarvajanik Shed Construction at Ward no.-6 near Majar, Gram Panchayat - Semara, Vikas Khand - Gaurela",
+                "agency": "Gaurela-Pendra-Marwahi(Collector GPM_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP429\/2024-2025\/38"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Korba_Lok_Sabha_constituency",
+        "swing_count": 3,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Till 2009 : Constituency did not exist",
+                "party": "Till 2009 : Constituency did not exist"
+            },
+            {
+                "year": "2009",
+                "member": "Charan Das Mahant",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Banshilal Mahto",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Jyotsna Mahant",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2024",
+                "member": "Jyotsna Mahant",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Jyotsna Mahant",
+                "winner_party": "INC",
+                "winner_votes": 570182,
+                "winner_pct": 46.53,
+                "runner_up": "Saroj Pandey",
+                "runner_party": "BJP",
+                "runner_votes": 526899,
+                "runner_pct": 43,
+                "margin_votes": 43283,
+                "margin_pct": 3.53,
+                "nota_votes": 6097,
+                "nota_pct": 0.5,
+                "turnout_pct": 75.73
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Jyotsna Charan Das Mahant",
+                "winner_party": "INC",
+                "winner_votes": 523410,
+                "winner_pct": 46.03,
+                "runner_up": "Jyoti Nand Dubey",
+                "runner_party": "BJP",
+                "runner_votes": 497061,
+                "runner_pct": 43.72,
+                "margin_votes": 26349,
+                "margin_pct": 2.31,
+                "nota_votes": 19305,
+                "nota_pct": 1.7,
+                "turnout_pct": 75.38
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Dr. Banshilal Mahto",
+                "winner_party": "BJP",
+                "winner_votes": 439002,
+                "winner_pct": 40.7,
+                "runner_up": "Charan Das Mahant",
+                "runner_party": "INC",
+                "runner_votes": 434737,
+                "runner_pct": 40.31,
+                "margin_votes": 4265,
+                "margin_pct": 0.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.95
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Charan Das Mahant",
+                "winner_party": "INC",
+                "winner_votes": 314616,
+                "winner_pct": 42.19,
+                "runner_up": "Karuna Shukla",
+                "runner_party": "BJP",
+                "runner_votes": 293879,
+                "runner_pct": 39.41,
+                "margin_votes": 20737,
+                "margin_pct": 2.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.41
+            }
+        }
+    }
+}

@@ -1,0 +1,435 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 41
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 10
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 13
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 14
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 29
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 27
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 12
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 10
+            }
+        ],
+        "total_questions": 7,
+        "starred_count": 0,
+        "unstarred_count": 7,
+        "recent_questions": [
+            {
+                "date": "17.12.2025",
+                "title": "Annual Growth Rate of Railways",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2950_0I7iRq.pdf?source=pqals"
+            },
+            {
+                "date": "12.12.2025",
+                "title": "National Family Health Survey",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2204_B9MKNz.pdf?source=pqals"
+            },
+            {
+                "date": "11.12.2025",
+                "title": "MSMEs in Manufacturing Sector",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU1990_TsutcB.pdf?source=pqals"
+            },
+            {
+                "date": "10.12.2025",
+                "title": "Extension of Kolkata Metro to Kalyani AIIMS",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU1744_VWluiS.pdf?source=pqals"
+            },
+            {
+                "date": "09.12.2025",
+                "title": "Jute Packaging Material",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU1421_w4MYqm.pdf?source=pqals"
+            },
+            {
+                "date": "08.12.2025",
+                "title": "Child Labourers",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU1276_zGqa3Q.pdf?source=pqals"
+            },
+            {
+                "date": "06.08.2024",
+                "title": "Jute Industry in Bengal",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/182\/AU2512_P6JQIu.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "34,536,0,2,7",
+        "allocated_cr": 14.86,
+        "expenditure_cr": 4.58,
+        "works_recommended": 32,
+        "works_sanctioned": 13,
+        "works_completed": 4,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18249\/2025-2026\/212414-8.5 Purchase of hospital equipment",
+                "description": "Procurement of Operation Table of Matrisadan under Naihati Municipality (IA - Naihati Municipality)",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 9.15,
+                "date": "",
+                "letter_no": "LN\/MP18249\/2025-2026\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18249\/2025-2026\/144807-1.5 Construction of community centers and community halls",
+                "description": "Construction of Tin shade for Auditorium of \"Unity Malancha\"\n(IA- E.O Barrackpore -I Panchyat Samity)",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 6.99,
+                "date": "",
+                "letter_no": "LN\/MP18249\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18249\/2025-2026\/187616-2.7 Providing CCTV camera system for security of public areas",
+                "description": "SITC of CCTV Cameras for Jagaddal Police Station areas under Bhatpara Municipality, (scope of work under ward no 18 -35)",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 41.5,
+                "date": "",
+                "letter_no": "LN\/MP18249\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18249\/2026-2027\/246167-8.5 Purchase of hospital equipment",
+                "description": "Purchase of Hospital Equipments for Dr. B.N Bose Sub Divisional Hospital Barrackpore (IA - Rogi Kalyan Samity Dr. B.N Bose Sub Divisional Hospital Barrackpore)",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18249\/2025-2026\/12"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18249\/2026-2027\/226808-1.8 Construction of public libraries and reading rooms",
+                "description": "Development of Oikatan Mancha underNaihati Municipality",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 25,
+                "date": "29-Sep-2026",
+                "letter_no": "LN\/MP18249\/2025-2026\/9"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18249\/2026-2027\/259254-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction ofBoundary Wall of Katapukur Burial Ground under Bhatpara Municipality",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 10,
+                "date": "22-Jun-2026",
+                "letter_no": "LN\/MP18249\/2025-2026\/14"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18249\/2025-2026\/187617-2.7 Providing CCTV camera system for security of public areas",
+                "description": "SITC of CCTV Cameras for Bhatpara Police Station areas under Bhatpara Municipality, (scope of work under ward no 1 -17)",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 41.5,
+                "date": "07-Mar-2026",
+                "letter_no": "LN\/MP18249\/2024-2025\/5"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18249\/2025-2026\/153601-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "Development of Naihati State General Hospital.",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 200,
+                "date": "18-Aug-2025",
+                "letter_no": "LN\/MP18249\/2024-2025\/3"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18249\/2025-2026\/153603-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "Development of Bhatpara State General Hospital.",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 200,
+                "date": "18-Aug-2025",
+                "letter_no": "LN\/MP18249\/2024-2025\/4"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18249\/2026-2027\/226809-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development of Bituminious Road at Old Calcutta Road starting from 14 no. Railway to Boro Pole , wARD nO. 9,10 11 12 LENGTH - 1150 mtrs, WIDTH 7 mtrs under Barrackpore Municipality.",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 50,
+                "date": "01-Sep-2026",
+                "letter_no": "LN\/MP18249\/2025-2026\/9"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18249\/2025-2026\/212417-13.2 Construction of buildings for sports facilities",
+                "description": "Construction of Dressing Room at Jonepur Stadium under Kancharapara Municipality",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 29,
+                "date": "04-Dec-2025",
+                "letter_no": "LN\/MP18249\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18249\/2025-2026\/212416-13.5 Development of playfields and sports grounds",
+                "description": "Development of Jonepur Stadium, under Kancharapara Municiplaity (IA - Kancharapara Municipality)",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 24,
+                "date": "04-Dec-2025",
+                "letter_no": "LN\/MP18249\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18249\/2026-2027\/212373-13.5 Development of playfields and sports grounds",
+                "description": "Development of Nebadhai Play Ground under Kashimpur GP, Barasat - I Dev. Block",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 72.35,
+                "date": "08-Sep-2026",
+                "letter_no": "LN\/MP18249\/2025-2026\/6"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Barrackpore_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Communist Party of India (Marxist)",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Renu Chakravartty",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1967",
+                "member": "Mohammed Ismail",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1971",
+                "member": "Mohammed Ismail",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1977",
+                "member": "Saugata Roy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Mohammad Ismail",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1984",
+                "member": "Debi Ghosal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Tarit Baran Topdar",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1991",
+                "member": "Tarit Baran Topdar",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1996",
+                "member": "Tarit Baran Topdar",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1998",
+                "member": "Tarit Baran Topdar",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1999",
+                "member": "Tarit Baran Topdar",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2004",
+                "member": "Tarit Baran Topdar",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2009",
+                "member": "Barrackpur (since 2009)",
+                "party": "Barrackpur (since 2009)"
+            },
+            {
+                "year": "2009",
+                "member": "Dinesh Trivedi",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Dinesh Trivedi",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Arjun Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Partha Bhowmick",
+                "party": "Trinamool Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Partha Bhowmick",
+                "winner_party": "OTH",
+                "winner_votes": 520231,
+                "winner_pct": 46.01,
+                "runner_up": "Arjun Singh",
+                "runner_party": "BJP",
+                "runner_votes": 455793,
+                "runner_pct": 40.31,
+                "margin_votes": 64438,
+                "margin_pct": 5.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 1
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Arjun Singh",
+                "winner_party": "BJP",
+                "winner_votes": 472994,
+                "winner_pct": 42.82,
+                "runner_up": "Dinesh Trivedi",
+                "runner_party": "AITC",
+                "runner_votes": 458137,
+                "runner_pct": 41.48,
+                "margin_votes": 14857,
+                "margin_pct": 1.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.91
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Dinesh Trivedi",
+                "winner_party": "AITC",
+                "winner_votes": 479206,
+                "winner_pct": 45.59,
+                "runner_up": "Subhashini Ali",
+                "runner_party": "CPI(M)",
+                "runner_votes": 272433,
+                "runner_pct": 25.92,
+                "margin_votes": 206773,
+                "margin_pct": 19.67,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.86
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Dinesh Trivedi",
+                "winner_party": "AITC",
+                "winner_votes": 428699,
+                "winner_pct": 49.28,
+                "runner_up": "Tarit Baran Topdar",
+                "runner_party": "CPI(M)",
+                "runner_votes": 372675,
+                "runner_pct": 42.84,
+                "margin_votes": 56024,
+                "margin_pct": 6.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.46
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Tarit Baran Topdar",
+                "winner_party": "CPI(M)",
+                "winner_votes": 443048,
+                "winner_pct": 55.77,
+                "runner_up": "Arjun Singh",
+                "runner_party": "AITC",
+                "runner_votes": 277977,
+                "runner_pct": 34.99,
+                "margin_votes": 165071,
+                "margin_pct": 20.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.98
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Tarit Baran Topdar",
+                "winner_party": "CPI(M)",
+                "winner_votes": 399269,
+                "winner_pct": null,
+                "runner_up": "Jayanta Bhattacharya",
+                "runner_party": "AITC",
+                "runner_votes": 358494,
+                "runner_pct": 34.99,
+                "margin_votes": 40775,
+                "margin_pct": 4.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.98
+            }
+        }
+    }
+}

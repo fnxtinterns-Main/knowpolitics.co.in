@@ -120,7 +120,7 @@ document.addEventListener('DOMContentLoaded', () => {
                                         </div>
                                     </div>
                                     <span class="px-2 py-0.5 rounded-lg bg-brandNavy text-white text-[11px] font-black flex-shrink-0">
-                                        ${escapeHtml(item.score)}/100 (${escapeHtml(item.grade)})
+                                        ${item.score !== null && item.score !== undefined ? `${escapeHtml(item.score)}/100 (${escapeHtml(item.grade)})` : 'Pending'}
                                     </span>
                                 </a>
                             `).join('');
@@ -197,12 +197,13 @@ document.addEventListener('DOMContentLoaded', () => {
                                 <div class="text-sm font-extrabold text-slateNavy">${escapeHtml(data.mp.name)}</div>
                                 <div class="text-[11px] text-slate-600">${escapeHtml(data.mp.party)}</div>
                             </div>
-                            <span class="px-2.5 py-1 rounded-lg bg-brandNavy text-white text-xs font-black flex-shrink-0">${escapeHtml(data.mp.score)}/100</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-brandNavy text-white text-xs font-black flex-shrink-0">${data.mp.score !== null && data.mp.score !== undefined ? `${escapeHtml(data.mp.score)}/100` : 'Verified'}</span>
                         </a>`;
                     }
 
                     if (data.mlas && data.mlas.length > 0) {
-                        html += `<div class="text-[10px] font-black uppercase text-slate-500 pt-1">Nearby Vidhan Sabha MLAs</div><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">`;
+                        const lsLabel = data.constituency ? `${escapeHtml(data.constituency)} Lok Sabha` : 'this Lok Sabha';
+                        html += `<div class="text-[10px] font-black uppercase text-slate-500 pt-1">All Vidhan Sabha MLAs in ${lsLabel} (${data.mlas.length})</div><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">`;
                         data.mlas.forEach(m => {
                             html += `
                             <a href="${escapeHtml(m.url)}" class="flex items-center justify-between gap-2 p-2 rounded-xl bg-slate-50 hover:bg-orange-50 border border-slate-200 transition-all">
@@ -210,7 +211,7 @@ document.addEventListener('DOMContentLoaded', () => {
                                     <div class="text-xs font-extrabold text-slateNavy truncate">${escapeHtml(m.name)}</div>
                                     <div class="text-[11px] text-brandTeal font-semibold truncate">📍 ${escapeHtml(m.constituency)}</div>
                                 </div>
-                                <span class="text-[11px] font-black text-brandNavy flex-shrink-0">${escapeHtml(m.score)}/100</span>
+                                <span class="text-[11px] font-black text-brandNavy flex-shrink-0">${m.score !== null && m.score !== undefined ? `${escapeHtml(m.score)}/100` : 'Pending'}</span>
                             </a>`;
                         });
                         html += `</div>`;
@@ -235,5 +236,40 @@ document.addEventListener('DOMContentLoaded', () => {
                 lookupPin(btn.dataset.pin);
             });
         });
+
+        const gpsBtn = document.getElementById('gps-finder-btn');
+        if (gpsBtn) {
+            if (!navigator.geolocation) {
+                gpsBtn.style.display = 'none';
+            } else {
+                gpsBtn.addEventListener('click', () => {
+                    pinResult.classList.remove('hidden');
+                    pinResult.innerHTML = `<div class="text-xs font-bold text-slate-500 py-2">Detecting your location via GPS...</div>`;
+                    navigator.geolocation.getCurrentPosition(
+                        (pos) => {
+                            const { latitude, longitude } = pos.coords;
+                            fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${encodeURIComponent(latitude)}&lon=${encodeURIComponent(longitude)}`)
+                                .then(r => r.json())
+                                .then(geo => {
+                                    const postcode = (geo.address && geo.address.postcode) ? String(geo.address.postcode).replace(/\D/g, '').slice(0, 6) : '';
+                                    if (postcode.length === 6) {
+                                        pinInput.value = postcode;
+                                        lookupPin(postcode);
+                                    } else {
+                                        pinResult.innerHTML = `<div class="p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs font-semibold text-amber-900">GPS detected location, but PIN code was unavailable. Please enter your 6-digit PIN manually.</div>`;
+                                    }
+                                })
+                                .catch(() => {
+                                    pinResult.innerHTML = `<div class="p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs font-semibold text-amber-900">Could not resolve GPS address. Please enter your 6-digit PIN manually.</div>`;
+                                });
+                        },
+                        () => {
+                            pinResult.innerHTML = `<div class="p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs font-semibold text-amber-900">Location permission denied. Please enter your 6-digit PIN code manually.</div>`;
+                        },
+                        { timeout: 8000 }
+                    );
+                });
+            }
+        }
     }
 });

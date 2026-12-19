@@ -1,0 +1,639 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 17,
+        "starred_count": 0,
+        "unstarred_count": 17,
+        "recent_questions": [
+            {
+                "date": "05.08.2026",
+                "title": "National Ginger Hub",
+                "type": "Unstarred",
+                "ministry": "Planning",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2954_y9MYHa.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "SASCI Funds to Mizoram",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1238_SMkXC1.pdf?source=lsapps"
+            },
+            {
+                "date": "19.03.2026",
+                "title": "Works under Schemes of Ministry of Tribal Affairs",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4413_D39boq.pdf?source=pqals"
+            },
+            {
+                "date": "17.03.2026",
+                "title": "Old Age Pension under NSAP",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3981_upD9p6.pdf?source=pqals"
+            },
+            {
+                "date": "12.03.2026",
+                "title": "Status of Tuivai Bridge�Parva Road on NH-102B",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3314_Nd91TP.pdf?source=pqals"
+            },
+            {
+                "date": "12.02.2026",
+                "title": "Power Projects in Mizoram",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2198_cIDkAu.pdf?source=pqals"
+            },
+            {
+                "date": "11.02.2026",
+                "title": "PDS and Oil Depot Infrastructure in Mizoram",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1922_CnJtPn.pdf?source=pqals"
+            },
+            {
+                "date": "10.02.2026",
+                "title": "Rural Development Programmes in Mizoram",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1792_HDBNqs.pdf?source=pqals"
+            },
+            {
+                "date": "09.02.2026",
+                "title": "Financial Assistance to Mizoram",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1566_dqbaPC.pdf?source=pqals"
+            },
+            {
+                "date": "17.12.2025",
+                "title": "Digital Connectivity in Tribal and Hilly Areas",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2766_jfER3y.pdf?source=pqals"
+            },
+            {
+                "date": "15.12.2025",
+                "title": "Unspent CSR funds by the Companies",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2398_V257BR.pdf?source=pqals"
+            },
+            {
+                "date": "11.12.2025",
+                "title": "Thenzawl Peace City Projects",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2050_4GRIQi.pdf?source=pqals"
+            },
+            {
+                "date": "09.12.2025",
+                "title": "PMGSY in Mizoram",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU1568_TZDjkT.pdf?source=pqals"
+            },
+            {
+                "date": "03.12.2025",
+                "title": "Extension of Railway Line in Mizoram",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU510_yyS3sc.pdf?source=pqals"
+            },
+            {
+                "date": "31.07.2025",
+                "title": "Establishment of Oil Depot in Mizoram",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AU2013_ySKIdq.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "13,297,0,2,7",
+        "allocated_cr": 14.71,
+        "expenditure_cr": 11.36,
+        "works_recommended": 291,
+        "works_sanctioned": 251,
+        "works_completed": 134,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143742-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Widening and land levelling of Tialpui Link Road at Kawnpui - III",
+                "agency": "KOLASIB(Deputy Commissioner Kolasib)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143330-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Theileiki to Tuirial Link Road, 1.5 KMs",
+                "agency": "KOLASIB(Deputy Commissioner Kolasib)",
+                "amount_lakh": 7.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/148792-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Flooring at  Mualvum Govt. Middle School Road. Mualvum Kawnpui",
+                "agency": "KOLASIB(Deputy Commissioner Kolasib)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/148791-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Const of PCC Flooring Kawnpui PS to Vengthar Futsal Ground",
+                "agency": "KOLASIB(Deputy Commissioner Kolasib)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143315-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Flooring on Govt. Middle School Road",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143314-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PCC Flooring at national Highway to Near LH Muanchhana's House",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143313-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Flooring at Don Bosco School Road",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143312-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Flooring at Ramhlun veng",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143311-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Flooring",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143319-1.8 Construction of public libraries and reading rooms",
+                "description": "Construction of Information Centre cum Library",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 12.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143318-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Retaining Wall near Volleyball Court",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143317-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Flooring on Tuivai road",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143316-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Retaining wall Near SS Hall",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143324-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Flooring at Tinghmun",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143323-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Retaining wall near Sub Centre, Upper Sakawrdai",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143322-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Flooring at Govt. Primary School Road",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143321-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Road Extension on Field Peng road",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143328-11.8 Construction of road under bridge",
+                "description": "Approach road to Tuivai River under Tuivai Bridge",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143327-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road at Barika",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18138\/2024-2025\/143326-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of Waiting Shed at Palsang",
+                "agency": "AIZAWL(DEPUTY COMMISSIONER AIZAWL_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18138\/2024-2025\/3"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Mizoram_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1977",
+                "member": "R. Rothuama",
+                "party": "IND"
+            },
+            {
+                "year": "1980",
+                "member": "R. Rothuama",
+                "party": "IND"
+            },
+            {
+                "year": "1989",
+                "member": "C. Silvera",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "C. Silvera",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "C. Silvera",
+                "party": "INC"
+            },
+            {
+                "year": "1998",
+                "member": "H. Lallungmuana",
+                "party": "IND"
+            },
+            {
+                "year": "1999",
+                "member": "Vanlalzawma",
+                "party": "IND"
+            },
+            {
+                "year": "2004",
+                "member": "Vanlalzawma",
+                "party": "MNF"
+            },
+            {
+                "year": "2009",
+                "member": "C. L. Ruala",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "C. L. Ruala",
+                "party": "INC"
+            },
+            {
+                "year": "2019",
+                "member": "C. Lalrosanga",
+                "party": "MNF"
+            },
+            {
+                "year": "2024",
+                "member": "Richard Vanlalhmangaiha",
+                "party": "ZPM"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Richard Vanlalhmangaiha",
+                "winner_party": "OTH",
+                "winner_votes": 208552,
+                "winner_pct": 42.61,
+                "runner_up": "K Vanlalvena",
+                "runner_party": "MNF",
+                "runner_votes": 140264,
+                "runner_pct": 28.66,
+                "margin_votes": 68288,
+                "margin_pct": 13.95,
+                "nota_votes": 1893,
+                "nota_pct": 0.39,
+                "turnout_pct": 57.1
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "C. Lalrosanga",
+                "winner_party": "MNF",
+                "winner_votes": 224286,
+                "winner_pct": 44.89,
+                "runner_up": "Lalnghinglova Hmar",
+                "runner_party": "IND",
+                "runner_votes": 216146,
+                "runner_pct": 43.26,
+                "margin_votes": 8140,
+                "margin_pct": 1.63,
+                "nota_votes": 2509,
+                "nota_pct": 0.5,
+                "turnout_pct": 63.14
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "C. L. Ruala",
+                "winner_party": "INC",
+                "winner_votes": 210485,
+                "winner_pct": 48.59,
+                "runner_up": "Robert Romawia Royte",
+                "runner_party": "IND",
+                "runner_votes": 204331,
+                "runner_pct": 47.17,
+                "margin_votes": 6154,
+                "margin_pct": 1.42,
+                "nota_votes": 6495,
+                "nota_pct": 1.5,
+                "turnout_pct": 61.95
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "C. L. Ruala",
+                "winner_party": "INC",
+                "winner_votes": 213779,
+                "winner_pct": 65.58,
+                "runner_up": "Dr. H. Lallungmuana",
+                "runner_party": "IND",
+                "runner_votes": 104824,
+                "runner_pct": 32.16,
+                "margin_votes": 108955,
+                "margin_pct": 33.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.8
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Vanlalzawma",
+                "winner_party": "MNF",
+                "winner_votes": 182864,
+                "winner_pct": 52.46,
+                "runner_up": "Dr. Laltluangliana Khiangte",
+                "runner_party": "IND",
+                "runner_votes": 159170,
+                "runner_pct": 45.67,
+                "margin_votes": 23694,
+                "margin_pct": 6.79,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 348
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Vanlalzawma",
+                "winner_party": "IND",
+                "winner_votes": 171557,
+                "winner_pct": 58.8,
+                "runner_up": "Rokamlova",
+                "runner_party": "IND",
+                "runner_votes": 102898,
+                "runner_pct": 35.26,
+                "margin_votes": 68659,
+                "margin_pct": 23.54,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.31
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "H. Lallungmuana",
+                "winner_party": "IND",
+                "winner_votes": 106552,
+                "winner_pct": 34.87,
+                "runner_up": "J. Lalsangzuala",
+                "runner_party": "INC",
+                "runner_votes": 106511,
+                "runner_pct": 34.86,
+                "margin_votes": 41,
+                "margin_pct": 0.01,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.56
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "C. Silvera",
+                "winner_party": "INC",
+                "winner_votes": 126191,
+                "winner_pct": 42.5,
+                "runner_up": "F. Lalremsiama",
+                "runner_party": "MNF",
+                "runner_votes": 111710,
+                "runner_pct": 37.63,
+                "margin_votes": 14481,
+                "margin_pct": 4.87,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.41
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "C. Silvera",
+                "winner_party": "INC",
+                "winner_votes": 91612,
+                "winner_pct": 38.08,
+                "runner_up": "Lalduhawma",
+                "runner_party": "MNF",
+                "runner_votes": 82019,
+                "runner_pct": 34.09,
+                "margin_votes": 9593,
+                "margin_pct": 3.99,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.64
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "C. Silvera",
+                "winner_party": "INC",
+                "winner_votes": 109571,
+                "winner_pct": 48.45,
+                "runner_up": "Zoramthanga",
+                "runner_party": "MNF",
+                "runner_votes": 70749,
+                "runner_pct": 31.28,
+                "margin_votes": 38822,
+                "margin_pct": 17.17,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.26
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "R. Rothuama",
+                "winner_party": "IND",
+                "winner_votes": 74430,
+                "winner_pct": 58,
+                "runner_up": "C. Venkunga",
+                "runner_party": "PPC",
+                "runner_votes": 53891,
+                "runner_pct": 42,
+                "margin_votes": 20539,
+                "margin_pct": 16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.12
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "R. Rothuama",
+                "winner_party": "IND",
+                "winner_votes": 53350,
+                "winner_pct": 52.97,
+                "runner_up": "C. L. Ruala",
+                "runner_party": "INC",
+                "runner_votes": 37342,
+                "runner_pct": 37.07,
+                "margin_votes": 16008,
+                "margin_pct": 15.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.92
+            }
+        }
+    }
+}

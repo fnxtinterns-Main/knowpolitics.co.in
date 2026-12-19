@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 171,
+        "starred_count": 14,
+        "unstarred_count": 157,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Pm-Sgmby In Odisha",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3912_wO8OOx.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Financial and Assistive Devices to Divyangjan",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3805_awYbKm.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Preservation and Promotion of Sambalpuri Cultural Heritage",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3506_bjHQLq.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "NHM Schemes and Financial Assistance in Odisha",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3384_AHpqs5.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Status of CAD&WM Programme in Odisha",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3090_bVhrKO.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Backlog of Unlifted Custom Milled Rice",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2924_Jk5woR.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Support to Handloom and Handloom Clusters",
+                "type": "Starred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS234_bC7sdK.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Financial Assistance to Odisha for Health and Medical Education",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS198_bITL57.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Reduction in Dependence on Imports of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2088_6H6hN3.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Private Investment in National Highway Projects",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1852_jhVzjq.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Installation of FGD System in TPPs",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1886_cU8znr.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Status of PM-JANMAN",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2031_df2Cbj.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Deployment of Emerging Observation Technologies",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1693_kBIAjx.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Record Coal Production in Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1816_YGs2rm.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "25,315,0,2,7",
+        "allocated_cr": 14.72,
+        "expenditure_cr": 4.83,
+        "works_recommended": 336,
+        "works_sanctioned": 304,
+        "works_completed": 61,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18139\/2025-2026\/202197-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road From Birendra Sahu House to UP School Shakti Nagar Road, Kata Pada",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/202654-2.2 Construction of cycle tracks, cycle stand and segregated non-motorized vehicle (NMV) lanes",
+                "description": "Construction of Cycle Stand in Tora Higher Secondary School",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/82"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/202653-1.3 Construction of buildings for community cultural activities",
+                "description": "Constrution of Mandap",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/202663-6.4 Development of playground",
+                "description": "Construction of Cement Concrete Road from Stage to School, in front of stage in Satlama Higher Secondary School",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/89"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/205848-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Additional Construction of Kalyan Mandap at Khaira",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/99"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/202459-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of Stage Near Kathaumal Bazar managed by Maa Pathakhunda Yatra Committee",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/202658-10.6 Street lights",
+                "description": "Installation of 1 (One) High Mast Light at Shri Gopal Goshala",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 6.21,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/86"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/202666-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Additional Construction of Classroom, Common Room and Cycle Stand at Jagabandhu Das Degree Women Collge",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/92"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/202463-6.11 Purchase of sports equipment, except consumable items",
+                "description": "Purchase of Computer, Sewing Machine and Sports Items for Gopubandhi Seva Sadan at Gopalpali",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/236549-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Additional Construction of Classroom at Sri Auribindo Integral Education Centre at Haldipali",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/101"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/202583-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Additonal Construction of Boundry Wall of Swami Vivekanad Higher Secondary School",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/69"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/202669-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Renovation of Purnanand Ashram at Sunaripada",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/95"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/202659-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Metal Murum Road from UG ME School till River (Nadi Khadi)",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/87"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18139\/2025-2026\/202058-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of Kalyan Mandap Mandap at Harijanpada",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18139\/2025-2026\/202059-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of Drain at Lergaon",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/202414-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of Crematorium",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/202398-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of Market Stall Just Like Stage-type at Dava",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/202394-1.5 Construction of community centers and community halls",
+                "description": "Construction of Agharia Dharamshala at Jagdalpur Circle",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18139\/2025-2026\/241600-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of Cultural Mandap (Asbestes Steel) Nera Yatra Dungri at Bhundubahal, GP Chantipali",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/104"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18139\/2025-2026\/202033-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Completion of Kalyan Mandap at Anchal Kumbhar (Pural Samaj)",
+                "agency": "Baragada(DISTRICT COLLECTOR BARAGARH_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18139\/2025-2026\/2"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bargarh_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "2024",
+                "member": "Pradip Purohit",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Suresh Pujari",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Prabhas Kumar Singh",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2009",
+                "member": "Sanjay Bhoi",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Pradip Purohit",
+                "winner_party": "BJP",
+                "winner_votes": 716359,
+                "winner_pct": 54.69,
+                "runner_up": "Parinita Mishra",
+                "runner_party": "BJD",
+                "runner_votes": 464692,
+                "runner_pct": 34.58,
+                "margin_votes": 251667,
+                "margin_pct": 20.11,
+                "nota_votes": 12541,
+                "nota_pct": 0.91,
+                "turnout_pct": 79.78
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Suresh Pujari",
+                "winner_party": "BJP",
+                "winner_votes": 581245,
+                "winner_pct": 46.58,
+                "runner_up": "Prasanna Acharya",
+                "runner_party": "BJD",
+                "runner_votes": 517306,
+                "runner_pct": 41.45,
+                "margin_votes": 63939,
+                "margin_pct": 5.13,
+                "nota_votes": 14167,
+                "nota_pct": 1.14,
+                "turnout_pct": 78.37
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Prabhas Kumar Singh",
+                "winner_party": "BJD",
+                "winner_votes": 383230,
+                "winner_pct": 34.11,
+                "runner_up": "Subash Chouhan",
+                "runner_party": "BJP",
+                "runner_votes": 372052,
+                "runner_pct": 33.12,
+                "margin_votes": 11178,
+                "margin_pct": 0.99,
+                "nota_votes": 14500,
+                "nota_pct": 1.29,
+                "turnout_pct": 78.71
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Sanjay Bhoi",
+                "winner_party": "INC",
+                "winner_votes": 397375,
+                "winner_pct": 43.2,
+                "runner_up": "Dr. Hamid Hussain",
+                "runner_party": "BJD",
+                "runner_votes": 298931,
+                "runner_pct": 32.49,
+                "margin_votes": 98444,
+                "margin_pct": 10.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.65
+            }
+        }
+    }
+}

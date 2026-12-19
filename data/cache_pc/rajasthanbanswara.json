@@ -1,0 +1,547 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 145,
+        "starred_count": 13,
+        "unstarred_count": 132,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Sewage Treatment Plants in Rajasthan",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Delay In Redevelopment Of Udaipur Railway Station",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3920_VyN12X.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Gram Panchayats",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3686_OOeXME.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Irregularities in Cooperative Sector",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3731_qQjYMa.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Fiscal Management and Rising Public Debt",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3499_Gy2INH.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Financial Literacy in School Curriculum",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3621_Re5KFa.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Life-saving Medicines",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3274_KS19hx.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Measures for Bail without Sureties",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3319_j0Gq8i.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Upgradation of Roads",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3051_OgXWvd.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Coach Composition in Asarva-Jaipur Superfast Express Train",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2804_wM6Ofn.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Formulation of PESA Act",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2606_O02e3J.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expenditure on the Construction of Statues and Memorials",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2354_Mm1dvc.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Prevalence of Anaemia and Malnutrition in Women",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2226_9sEnpD.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Benefits for STs in Union Territories",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2027_ZFKVdj.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Udaipur and Dungarpur Railway Station Redevelopment Projects",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1754_OwrtRd.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "28,352,0,2,7",
+        "allocated_cr": 14.76,
+        "expenditure_cr": 7.31,
+        "works_recommended": 222,
+        "works_sanctioned": 105,
+        "works_completed": 26,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/147458-1.5 Construction of community centers and community halls",
+                "description": "pitradev bavsi khorapada mein biradari nirman kary",
+                "agency": "BANSWARA(DISTRICT COLLECTOR BANSWARA_IDA)",
+                "amount_lakh": 9.81,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/147437-1.5 Construction of community centers and community halls",
+                "description": "barwala bheruji sira bavsi par biradari nirman kary",
+                "agency": "BANSWARA(DISTRICT COLLECTOR BANSWARA_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/153082-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "rajkiya varisth upaddhyay sanskrit school Surajgaon mein Dom Nirman Kary",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 12,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/153083-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Main Road Se Harish Ke Ghar Tak Greval Sadak Nirman Kary",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 7.98,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/140373-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "GSSS Kasariya mein Tin Shed nirman kary",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/140383-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "baleri ghati main road se shankar lal ke ghar tak CC sadak nirman kary",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 9.37,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/147413-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "GSSS Surata mein Tin Shed Nirman Kary",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 9.94,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/147431-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Motilal Mavji se Rahul Roat ke Ghar ke pass tak CC Road with puliya nirman kary",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 9.71,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/145993-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "GSSS Gariyata mein tin shed nirman kary",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 9.91,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/159649-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Purchasing of Smart Board for GSSS Gada Watershwar",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 4.47,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/147439-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Mahatma Gandhi Rajkiya Vidyalay Roto ka Fala mein Tin Shed Nirman kary",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/146002-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "GSSS Ootiya mein dom nirman kary",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 9.79,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/164220-6.2 Construction of rooms and halls in school and colleges",
+                "description": "GSSS Nagriya Panchela Mein Gate Nirman Kary",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 3.29,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/174729-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "RAMAN BHEMJI KE GHAR SE DHULA KE KETHO TAK GREVAL SADAK NIRMAN",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 8.99,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/174727-6.4 Development of playground",
+                "description": "GSSS SWAMI VIVEKANAND ME KHEL MEDAN AND RING WALL",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 8.95,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/47"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/164219-1.8 Construction of public libraries and reading rooms",
+                "description": "Gokulpura Ward No. 31 mein Sthit  Vikas Parishad Dungarpur ke Parisar Mein Coaching Center Nirman Kary",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 29.17,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2025-2026\/182184-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Tamtiya Bachdiya mein samshan ghat ke pass ringwall",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 9.97,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/182185-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Biliya mein mukhy sadak se jagdish sanbhu ke ghar tak CC road",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 9.84,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2024-2025\/166479-1.8 Construction of public libraries and reading rooms",
+                "description": "GSSS Palisoda mein Kaksha-Kaksha Nirman Kary",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 17.9,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18313\/2025-2026\/193425-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "GSSS Ratriya mein DOM (Teen Shed) Nirman Kary",
+                "agency": "DUNGARPUR(DISTRICT COLLECTOR DUNGARPUR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18313\/2025-2026\/57"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Banswara_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Ratan Lal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Heerji Bhai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Hira Lal Doda",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Heera Bhai",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Bheekha Bhai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Prabhu Lal Rawat",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Heera Bhai",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Prabhu Lal Rawat",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Tarachand Bhagora",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Mahendrajeet Singh Malviya",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Tarachand Bhagora",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Dhan Singh Rawat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Tarachand Bhagora",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Manshankar Ninama",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Kanak Mal Katara",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Rajkumar Roat",
+                "party": "Bharat Adivasi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Rajkumar Roat",
+                "winner_party": "BAP",
+                "winner_votes": 820831,
+                "winner_pct": 50.15,
+                "runner_up": "Mahendrajeet Malviya",
+                "runner_party": "BJP",
+                "runner_votes": 573777,
+                "runner_pct": 35.05,
+                "margin_votes": 247054,
+                "margin_pct": 15.1,
+                "nota_votes": 20970,
+                "nota_pct": 1.28,
+                "turnout_pct": 73.88
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Kanak Mal Katara",
+                "winner_party": "BJP",
+                "winner_votes": 711709,
+                "winner_pct": 49.44,
+                "runner_up": "Tarachand Bhagora",
+                "runner_party": "INC",
+                "runner_votes": 406245,
+                "runner_pct": 28.22,
+                "margin_votes": 305464,
+                "margin_pct": 21.22,
+                "nota_votes": 29962,
+                "nota_pct": 2.08,
+                "turnout_pct": 72.9
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Manshankar Ninama",
+                "winner_party": "BJP",
+                "winner_votes": 577433,
+                "winner_pct": 49.3,
+                "runner_up": "Resham Malviya",
+                "runner_party": "INC",
+                "runner_votes": 485517,
+                "runner_pct": 41.46,
+                "margin_votes": 91916,
+                "margin_pct": 7.85,
+                "nota_votes": 34404,
+                "nota_pct": 2.94,
+                "turnout_pct": 68.98
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Tarachand Bhagora",
+                "winner_party": "INC",
+                "winner_votes": 413169,
+                "winner_pct": 53.67,
+                "runner_up": "Hakaru Maida",
+                "runner_party": "BJP",
+                "runner_votes": 213751,
+                "runner_pct": 27.76,
+                "margin_votes": 199418,
+                "margin_pct": 25.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.79
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Dhan Singh Rawat",
+                "winner_party": "BJP",
+                "winner_votes": 269239,
+                "winner_pct": 40.42,
+                "runner_up": "Prabhu Lal Rawat",
+                "runner_party": "INC",
+                "runner_votes": 247556,
+                "runner_pct": 37.17,
+                "margin_votes": 21683,
+                "margin_pct": 3.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.51
+            }
+        }
+    }
+}

@@ -1,0 +1,627 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 84
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 116,
+        "starred_count": 5,
+        "unstarred_count": 111,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Implementation of PM-RAHAT Scheme",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Rural Drainage and Greywater Management under SBM-G",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Teacher Capacity And Human Resource Support In Atal Tinkering Labs",
+                "type": "Unstarred",
+                "ministry": "Planning",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3994_C159dU.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Coastal Vulnerability Assessment And Monitoring",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4074_9haj1D.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Revenue Collected by Gram Panchayats",
+                "type": "Starred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS334_4LowQn.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Welfare of FCV Tobacco Farmers",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3773_eGzKxw.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Vacancies in the Judiciary",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3251_2NVPwp.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Central Assistance for the Godavari Water Grid Project",
+                "type": "Starred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS267_Qptyzi.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SARAS Melas",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2535_QoCSeC.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Implementation of Pradhan Mantri Vidyalaxmi Scheme in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2384_sn6le8.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Implementation of Pradhan Mantri Swasthya Suraksha Yojana",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2176_8RPIkj.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Development of Areas under Integrated Tribal Development Agency",
+                "type": "Starred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS168_7yOt1J.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Atal Incubation Centres (AICs) and Atal Community Innovation Centres (ACICs) under AIM",
+                "type": "Unstarred",
+                "ministry": "Planning",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1696_bi062k.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Support to Farmers under MIDH",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1418_3ElXMI.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "SVEP Clusters in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1555_6purrE.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "2,27,0,2,7",
+        "allocated_cr": 19.94,
+        "expenditure_cr": 2.33,
+        "works_recommended": 22,
+        "works_sanctioned": 22,
+        "works_completed": 6,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2024-2025\/182174-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of Retaining wall on Yeleru canal right bank near Sivalayam Temple",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 59.59,
+                "date": "",
+                "letter_no": "LN\/MP18010\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/230000-10.2 Lighting of public spaces",
+                "description": "Construction of a new 11 kV power line from the residence of Sri Angara Krupanandam to the residence of Sri Vemagiri Baburao at V.K.Rayapuram",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 7.73,
+                "date": "",
+                "letter_no": "LN\/MP18010\/2025-2026\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/234908-2.6 Patrolling vehicles to Government institution for public conveniences, safety and security",
+                "description": "Providing four (04) Patrolling Vehicles to District Police Office, Kakinada for Public Conveniences, Safety and Security",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 36.57,
+                "date": "",
+                "letter_no": "LN\/MP18010\/2025-2026\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/182165-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at 14th ward",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 8.2,
+                "date": "",
+                "letter_no": "LN\/MP18010\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/201981-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of Internal CC Drains from Plot no 260 to 909 Plot no 894 to 919 to 938 Plot no 289 to 918 Plot no 328 to 959 and Plot no 310 to 919",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 11.23,
+                "date": "",
+                "letter_no": "LN\/MP18010\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/201982-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of Internal CC Drains from Plot no 1511 to 2172H and Plot no 1929 to 1888 in 22nd Ward",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 14.2,
+                "date": "",
+                "letter_no": "LN\/MP18010\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/182164-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at 28th Ward",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 20,
+                "date": "28-Apr-2025",
+                "letter_no": "LN\/MP18010\/2024-2025\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/182166-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Balusulapeta, 13th Ward",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 10,
+                "date": "15-Apr-2025",
+                "letter_no": "LN\/MP18010\/2024-2025\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/182173-1.5 Construction of community centers and community halls",
+                "description": "Construction of Multipurpose Hall at 1st ward, yellayyapeta hamlet of Kona forest",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 40,
+                "date": "16-Apr-2025",
+                "letter_no": "LN\/MP18010\/2024-2025\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2026-2027\/279579-1.7 Construction of night shelters for homeless",
+                "description": "Construction of Old Age Home",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 50,
+                "date": "17-Jun-2026",
+                "letter_no": "LN\/MP18010\/2026-2027\/6"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/182167-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of Market shed at 6th ward",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 5,
+                "date": "15-Apr-2025",
+                "letter_no": "LN\/MP18010\/2024-2025\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/182168-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of Market shed at 7th ward",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 5,
+                "date": "15-Apr-2025",
+                "letter_no": "LN\/MP18010\/2024-2025\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2026-2027\/299400-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of Community hall (1st Floor)",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 75,
+                "date": "10-Aug-2026",
+                "letter_no": "LN\/MP18010\/2026-2027\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/182170-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Compound wall to SC Community Hall at 4th Ward",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 5,
+                "date": "15-Apr-2025",
+                "letter_no": "LN\/MP18010\/2024-2025\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/182158-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Compound wall to Burial Ground at South and West side",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 5,
+                "date": "11-Apr-2025",
+                "letter_no": "LN\/MP18010\/2024-2025\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/182159-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Compound wall to Burial Ground at North and East side",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 5,
+                "date": "11-Apr-2025",
+                "letter_no": "LN\/MP18010\/2024-2025\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/201980-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of Internal CC Drains from Plot no 322 to 300 Plot no 1237 to 1222 Plot no 348 to1717 Plot no 1718 to 1812 Plot no 1180 to 1263 and Plot no 397 to 1370",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 17,
+                "date": "27-May-2025",
+                "letter_no": "LN\/MP18010\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18010\/2026-2027\/299752-9.6 Providing drains and gutters for public drainage",
+                "description": "Improvements to Drainage System at Panchayat Office in Jalluru",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 2.7,
+                "date": "11-Aug-2026",
+                "letter_no": "LN\/MP18010\/2026-2027\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2025-2026\/182163-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Vegisetti Subbarao house to Bavisetti Vishnu House at Ravivaripodu, Hamlet of  Ponnada village",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 4,
+                "date": "11-Apr-2025",
+                "letter_no": "LN\/MP18010\/2024-2025\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18010\/2026-2027\/299750-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Providing Steps and Ramp to LF Cheruvu in Jalluru",
+                "agency": "Kakinada(DISTRICT COLLECTOR KAKINADA_IDA)",
+                "amount_lakh": 5,
+                "date": "10-Aug-2026",
+                "letter_no": "LN\/MP18010\/2026-2027\/8"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kakinada_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Mosaliganti Thirumala Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Mosaliganti Thirumala Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "M. S. Sanjeevi Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "M. S. Sanjeevi Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "M. S. Sanjeevi Rao",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Thota Gopala Krishna",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "M. M. Pallam Raju",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Thota Subbarao",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1996",
+                "member": "Thota Gopala Krishna",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1998",
+                "member": "Krishnam Raju",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Mudragada Padmanabham",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2004",
+                "member": "M. M. Pallam Raju",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "M. M. Pallam Raju",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Thota Narasimham",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2019",
+                "member": "Vanga Geetha",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "Tangella Uday Srinivas",
+                "party": "Janasena Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Tangella Uday Srinivas",
+                "winner_party": "JSP",
+                "winner_votes": 729699,
+                "winner_pct": 54.87,
+                "runner_up": "Chalamalasetti Sunil",
+                "runner_party": "YCP",
+                "runner_votes": 500208,
+                "runner_pct": 37.62,
+                "margin_votes": 229491,
+                "margin_pct": 17.25,
+                "nota_votes": 17220,
+                "nota_pct": 1.29,
+                "turnout_pct": 81.43
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Vanga Geetha Viswanadh",
+                "winner_party": "YSRCP",
+                "winner_votes": 537630,
+                "winner_pct": 43.47,
+                "runner_up": "Chalamalasetti Sunil",
+                "runner_party": "TDP",
+                "runner_votes": 511892,
+                "runner_pct": 41.38,
+                "margin_votes": 25738,
+                "margin_pct": 2.09,
+                "nota_votes": 17153,
+                "nota_pct": 1.39,
+                "turnout_pct": 79.08
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Thota Narasimham",
+                "winner_party": "TDP",
+                "winner_votes": 514402,
+                "winner_pct": 46.76,
+                "runner_up": "Chalamalasetti Sunil",
+                "runner_party": "YSRCP",
+                "runner_votes": 510971,
+                "runner_pct": 46.45,
+                "margin_votes": 3431,
+                "margin_pct": 0.31,
+                "nota_votes": 4358,
+                "nota_pct": 0.4,
+                "turnout_pct": 77.68
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Mallipudi Mangapathi Pallam Raju",
+                "winner_party": "INC",
+                "winner_votes": 323607,
+                "winner_pct": 33.51,
+                "runner_up": "Chalamalasetty Sunil",
+                "runner_party": "PRP",
+                "runner_votes": 289563,
+                "runner_pct": 29.99,
+                "margin_votes": 34044,
+                "margin_pct": 3.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.32
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Mallipudi Mangapathi Pallam Raju",
+                "winner_party": "INC",
+                "winner_votes": 410982,
+                "winner_pct": 49.38,
+                "runner_up": "Mudragada Padmanabham",
+                "runner_party": "TDP",
+                "runner_votes": 353730,
+                "runner_pct": 42.5,
+                "margin_votes": 57252,
+                "margin_pct": 6.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.44
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Mudragada Padmanabham",
+                "winner_party": "TDP",
+                "winner_votes": 435811,
+                "winner_pct": 53.64,
+                "runner_up": "Thota Subbarao",
+                "runner_party": "INC",
+                "runner_votes": 314376,
+                "runner_pct": 38.69,
+                "margin_votes": 121435,
+                "margin_pct": 14.95,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.33
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Krishnam Raju",
+                "winner_party": "BJP",
+                "winner_votes": 330381,
+                "winner_pct": 41.06,
+                "runner_up": "Thota Gopala Krishna",
+                "runner_party": "TDP",
+                "runner_votes": 262582,
+                "runner_pct": 32.63,
+                "margin_votes": 67799,
+                "margin_pct": 8.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.39
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Thota Gopala Krishna",
+                "winner_party": "TDP",
+                "winner_votes": 308480,
+                "winner_pct": 42.37,
+                "runner_up": "Thota Subbarao",
+                "runner_party": "INC",
+                "runner_votes": 269981,
+                "runner_pct": 37.09,
+                "margin_votes": 38499,
+                "margin_pct": 5.28,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.5
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Thota Subbarao",
+                "winner_party": "TDP",
+                "winner_votes": 287357,
+                "winner_pct": 48.85,
+                "runner_up": "Mallipudi Mangapathi Pallam Raju",
+                "runner_party": "INC",
+                "runner_votes": 252040,
+                "runner_pct": 42.85,
+                "margin_votes": 35317,
+                "margin_pct": 6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.92
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Mallipudi Mangapathi Pallam Raju",
+                "winner_party": "INC",
+                "winner_votes": 383681,
+                "winner_pct": 54.45,
+                "runner_up": "Thota Gopala Krishna",
+                "runner_party": "TDP",
+                "runner_votes": 300698,
+                "runner_pct": 42.67,
+                "margin_votes": 82983,
+                "margin_pct": 11.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.96
+            }
+        }
+    }
+}

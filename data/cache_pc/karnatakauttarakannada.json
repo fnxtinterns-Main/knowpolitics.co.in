@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 94
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 245,
+        "starred_count": 1,
+        "unstarred_count": 244,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Air Connectivity under RCS-UDAN",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Garbage Free Cities and Solid Waste Management",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "FHTCs under Jal Jeevan Mission",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Operationalisation Of Auctioned Mineral Blocks",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3923_XJtAvc.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Millet Procurement And Distribution Under The Public Distribution System",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3926_z9wZw4.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Advanced Marine Station For Ocean Biology",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3993_s2wBfD.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Role of PFMS in Strengthening Direct Benefit Transfer",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3465_soKxfm.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Ek Ped Maa Ke Naam Campaign",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3511_6JEFtj.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Tourism at Lighthouses",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3233_R4EsOl.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Multimodal Logistics Parks under Bharatmala Pariyojana",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3005_Jocowh.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Parvatmala Pariyojana and Ropeway Projects",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3133_R3YvRP.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "National Household Income Survey",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2782_6gLZ9k.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayat Empowerment & Accountability Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2564_mGei5q.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Fisheries Cooperatives",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2598_wx05z4.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo Bharat Niti and Grassroots Sports Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2336_tQOJ0B.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "18,193,0,2,7",
+        "allocated_cr": 15.04,
+        "expenditure_cr": 4.56,
+        "works_recommended": 209,
+        "works_sanctioned": 70,
+        "works_completed": 30,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/164664-1.5 Construction of community centers and community halls",
+                "description": "Roofing to Shedi kuli SC Colony Samudaya bavana in Babruvada Panchayata",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/164508-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Improvements to road from Domgera Kannada medium School to Manjunath Bolli house",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/160446-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "improvements to Kogila Bana Hindhu  Rudra Bhoomi Cremination Yard road at Kogila Bana in Shirda pachanyata",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 7.75,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/164662-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road Umesh harijan house to Yasida bajantri house CC road in Ramnagara grama panchayata",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/159855-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Imrovements of Road at Huldevansara From Isloor Pura to Dodanalli Road",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/160369-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "improvements of road from Andagi grama Panchayata main road to patgar colony in Sirsi Taluka",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/160449-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C C Road and Drain from canara bank to Veternery Hospital road   at Nagara gram panchayath in Joyda taluka",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/159856-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Improvements to Road on Gonagatta Tank Bund C C road in Bankanal Panchayath",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/160484-1.5 Construction of community centers and community halls",
+                "description": "Providing roofing to Shri Nandikeshwara sabhabavana in Kallabbe gram panchayata Kumta Taluka",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/164665-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Imorovements of  Aproch road to Kotegudde SC Colony road  in Valgalli Panchayata",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 6.5,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/164493-1.5 Construction of community centers and community halls",
+                "description": "Construction of Samudaya Bavana near Mogata gram Panchayata in Ankola Taluka",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/160466-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "improvements to Gowdara keri road at Antaravalli in Divgi panchayata",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/160468-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "improvements to road near Krishna Patagara house at Machheri village in Divgi grampanchayata",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/160362-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Improvements of Cremination Ground (smashana) in Babravada Village in ankola taluka",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/160363-1.5 Construction of community centers and community halls",
+                "description": "Construction of Hindu Komar Panth Shree vidhyavardaka Sanga Sabhavan in ankolatown Ward No 17",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/160475-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "constuction of RCC drains from Nagesh kurdekar house to Brahmma kattee at ward no 18 in karwar town",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/160450-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "construction of compound wall to swami Vivekananda higher secondary school at Mavinkurva Panchayath",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/151543-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Improvements of Road from Khanapur-Talaguppa Road to Milk Producers Co-Operative Society.",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/151542-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Improvements of Kardolli (Goshala) Road in Madnur Panchayat. Formation, Metling, Ashpalting.",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18094\/2025-2026\/151757-1.5 Construction of community centers and community halls",
+                "description": "Construction of Rangamandira at Melinamannige at Honnavara Taluka Balkur Panchayata",
+                "agency": "UTTARA KANNADA(DEPUTY COMMISSIONER UTTARKANNADA KARWAR_IDA)",
+                "amount_lakh": 9,
+                "date": "",
+                "letter_no": "LN\/MP18094\/2024-2025\/1"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Uttara_Kannada_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Joachim Alva",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Dinakara Desai",
+                "party": "Independent"
+            },
+            {
+                "year": "1971",
+                "member": "B. V. Naik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Balsu Pursu Kadam",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "G. Devaraya Naik",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "G. Devaraya Naik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "G. Devaraya Naik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "G. Devaraya Naik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Anantkumar Hegde",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Anantkumar Hegde",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Margaret Alva",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Anantkumar Hegde",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Anantkumar Hegde",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Anantkumar Hegde",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Anantkumar Hegde",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Vishweshwar Hegde Kageri",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Vishweshwar Hegde Kageri",
+                "winner_party": "BJP",
+                "winner_votes": 782495,
+                "winner_pct": 61.97,
+                "runner_up": "Anjali Nimbalkar",
+                "runner_party": "INC",
+                "runner_votes": 445067,
+                "runner_pct": 35.25,
+                "margin_votes": 337428,
+                "margin_pct": 26.72,
+                "nota_votes": 10176,
+                "nota_pct": 0.81,
+                "turnout_pct": 76.8
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Anantkumar Hegde",
+                "winner_party": "BJP",
+                "winner_votes": 786042,
+                "winner_pct": 68.15,
+                "runner_up": "Anand Asnotikar",
+                "runner_party": "JD(S)",
+                "runner_votes": 306393,
+                "runner_pct": 26.56,
+                "margin_votes": 479649,
+                "margin_pct": 41.59,
+                "nota_votes": 16017,
+                "nota_pct": 1.39,
+                "turnout_pct": 74.16
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Anantkumar Hegde",
+                "winner_party": "BJP",
+                "winner_votes": 546939,
+                "winner_pct": 54.64,
+                "runner_up": "Prashant R. Deshpande",
+                "runner_party": "INC",
+                "runner_votes": 406239,
+                "runner_pct": 40.58,
+                "margin_votes": 140700,
+                "margin_pct": 14.06,
+                "nota_votes": 16277,
+                "nota_pct": 1.63,
+                "turnout_pct": 69.04
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Anantkumar Hegde",
+                "winner_party": "BJP",
+                "winner_votes": 339300,
+                "winner_pct": 44.63,
+                "runner_up": "Margaret Alva",
+                "runner_party": "INC",
+                "runner_votes": 316531,
+                "runner_pct": 41.63,
+                "margin_votes": 22769,
+                "margin_pct": 3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.09
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Anantkumar Hegde",
+                "winner_party": "BJP",
+                "winner_votes": 433174,
+                "winner_pct": 51.94,
+                "runner_up": "Margaret Alva",
+                "runner_party": "INC",
+                "runner_votes": 260948,
+                "runner_pct": 31.29,
+                "margin_votes": 172226,
+                "margin_pct": 20.65,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 833
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Margaret Alva",
+                "winner_party": "INC",
+                "winner_votes": 356246,
+                "winner_pct": 47.85,
+                "runner_up": "Anantkumar Hegde",
+                "runner_party": "BJP",
+                "runner_votes": 345655,
+                "runner_pct": 46.43,
+                "margin_votes": 10591,
+                "margin_pct": 1.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.25
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Anantkumar Hegde",
+                "winner_party": "BJP",
+                "winner_votes": 363051,
+                "winner_pct": 50.74,
+                "runner_up": "Margaret Alva",
+                "runner_party": "INC",
+                "runner_votes": 276004,
+                "runner_pct": 38.57,
+                "margin_votes": 87047,
+                "margin_pct": 12.17,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.27
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Anantkumar Hegde",
+                "winner_party": "BJP",
+                "winner_votes": 276311,
+                "winner_pct": 42.92,
+                "runner_up": "Pramod Hegde",
+                "runner_party": "JD",
+                "runner_votes": 220415,
+                "runner_pct": 34.24,
+                "margin_votes": 55896,
+                "margin_pct": 8.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "G. Devaraya Naik",
+                "winner_party": "INC",
+                "winner_votes": 171436,
+                "winner_pct": 35.53,
+                "runner_up": "Karki Manjunath",
+                "runner_party": "BJP",
+                "runner_votes": 141472,
+                "runner_pct": 29.32,
+                "margin_votes": 29964,
+                "margin_pct": 6.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.4
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "G. Devaraya Naik",
+                "winner_party": "INC",
+                "winner_votes": 240571,
+                "winner_pct": 38.02,
+                "runner_up": "Anant Nag",
+                "runner_party": "JD",
+                "runner_votes": 209003,
+                "runner_pct": 33.03,
+                "margin_votes": 31568,
+                "margin_pct": 4.99,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.9
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "G. Devaraya Naik",
+                "winner_party": "INC",
+                "winner_votes": 237064,
+                "winner_pct": 50.25,
+                "runner_up": "G. S. Hegde Ajjibal",
+                "runner_party": "JP",
+                "runner_votes": 187866,
+                "runner_pct": 39.82,
+                "margin_votes": 49198,
+                "margin_pct": 10.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.38
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "G. Devaraya Naik",
+                "winner_party": "INC(I)",
+                "winner_votes": 240431,
+                "winner_pct": 57.97,
+                "runner_up": "R. V. Deshpande",
+                "runner_party": "JP",
+                "runner_votes": 123731,
+                "runner_pct": 29.83,
+                "margin_votes": 116700,
+                "margin_pct": 28.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.75
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Kadam Balsu Pursu",
+                "winner_party": "INC",
+                "winner_votes": 195974,
+                "winner_pct": 51.71,
+                "runner_up": "Ramakrishna Hegde",
+                "runner_party": "JP",
+                "runner_votes": 161580,
+                "runner_pct": 42.64,
+                "margin_votes": 34394,
+                "margin_pct": 9.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.01
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "B. V. Naik",
+                "winner_party": "INC",
+                "winner_votes": 161296,
+                "winner_pct": 67.84,
+                "runner_up": "Dinkar Desai",
+                "runner_party": "IND",
+                "runner_votes": 64517,
+                "runner_pct": 27.13,
+                "margin_votes": 96779,
+                "margin_pct": 40.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.15
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Dinakara Desai",
+                "winner_party": "IND",
+                "winner_votes": 143287,
+                "winner_pct": 51.17,
+                "runner_up": "N. G. Vaman",
+                "runner_party": "INC",
+                "runner_votes": 115490,
+                "runner_pct": 41.24,
+                "margin_votes": 27797,
+                "margin_pct": 9.93,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.24
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Joachim Alva",
+                "winner_party": "INC",
+                "winner_votes": 132958,
+                "winner_pct": 46.72,
+                "runner_up": "Manohar Dattatray Malgaonkar",
+                "runner_party": "IND",
+                "runner_votes": 113089,
+                "runner_pct": 39.74,
+                "margin_votes": 19869,
+                "margin_pct": 6.98,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.18
+            }
+        }
+    }
+}

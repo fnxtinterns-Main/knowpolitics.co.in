@@ -1,0 +1,622 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 73
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 219,
+        "starred_count": 15,
+        "unstarred_count": 204,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Schemes under JJM",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Space Startups",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4049_DMdO16.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Fish Promotion",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3756_1z9Q5g.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Holistic Development of Tourist Destinations",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3515_Ymm7Sa.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Performance Grading Index for States and Districts",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3641_GJSOsI.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Saksham Anganwadi Centres in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3379_j9Tygi.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Multimodal Logistics Parks under Bharatmala Pariyojana",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3005_Jocowh.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Beneficiaries under PMEGP and PM Vishwakarma Scheme",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3082_9h3QBT.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Onboarding of Legislatures onto the NeVA",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2769_2b0M6y.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Implementation of e-Jagriti Platform",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2781_hQOpR7.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Review Mechanism for Procurement of Computing Devices",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2878_rN86Hc.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Agricultural Roadmaps based on Agro-Climatic Conditions",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2578_rnZpEB.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "CSR Expenditure in Andhra Pradesh",
+                "type": "Starred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS209_CTR1VY.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Foreign Currency Non-Resident Bank (FCNR-B) Deposits",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2489_AKstbn.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "PM PRANAM Scheme",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2224_JbBYqJ.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "2,19,0,2,7",
+        "allocated_cr": 17.56,
+        "expenditure_cr": 0.32,
+        "works_recommended": 44,
+        "works_sanctioned": 43,
+        "works_completed": 2,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/243484-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road with Side Drains in Pedakondayapalem Village, Ipuru Mandal",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 16,
+                "date": "",
+                "letter_no": "LN\/MP528\/2025-2026\/124"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/256688-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated shed for Installation of R.O Water Plant in Thimmapuram Village, Nuzendla Mandal",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP528\/2025-2026\/165"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2024-2025\/143985-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Fixing of New Connection & additional load in ESI Hospital Nadimpalem village of Prathipadu Mandal of Guntur District.",
+                "agency": "GUNTUR(DISTRICT COLLECTOR GUNTUR_IDA)",
+                "amount_lakh": 4.17,
+                "date": "16-Dec-2024",
+                "letter_no": "LN\/MP528\/2024-2025\/119"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/243087-9.2 Construction of water tanks",
+                "description": "Construction of Overhead Water Storage Reservoir in Enikepadu Village, Amaravathi Mandal with matching grant from ZP 15TH Finance Tied Grant.",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 15,
+                "date": "16-Dec-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/123"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244024-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre fabricated shed for Installation of RO Water Plant in Pedagarlapadu Village, Dachepalli Mandal",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 2.24,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/125"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244025-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated shed for Installation of RO Water Plant",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 1.98,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/126"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244026-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated shed for Installation of RO Water Plant in Sankarapuram Village H.o Gamalapadu in Dachepalli Mandal",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 1.98,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/127"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244027-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre - fabricated Shed for Installation of RO Water Plant in Chinakondayapalem Village, Ipuru Mandal",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 1.98,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/128"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244028-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated Shed for Installation of RO Water Plant in Gangireddypalem Villge, Machavaram Mandal",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 1.98,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/129"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244029-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated Shed for Installation of RO Water Plant in Pillutla Village, Machavaram Mandal",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 1.98,
+                "date": "02-Dec-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/130"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244030-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated Shed for Installation of RO Water Plant in China Agraharam Village, Piduguralla Mandal",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 1.98,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/131"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244031-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated Shed for Installation of RO Water Plant in Anjanapuram H.O Thummalacheruvu Village, Piduguralla Mandal",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 1.98,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/132"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244032-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated Shed for Installation of RO Water Plant in Veerapuram Village, Piduguralla Mandal.",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 1.98,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/133"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244033-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated Shed for Installation of RO Water Plant in Jagjjivanarao Colony, Janapadu Village, Piduguralla Mandal",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 1.98,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/134"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244034-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated Shed for Installation of RO Water Plant in Panditivaripalem Village, Piduguralla Mandal",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 1.98,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/135"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244035-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated Shed for Installation of RO Water Plant in Veerapuram Village, Piduguralla Mandal",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 1.98,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/136"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244036-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated Shed for Installation of RO Water Plant in Mangapuram Camp Village, China Agraharam, Piduguralla Mandal.",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 1.98,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/137"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244037-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated Shed in Kotha Vellampalli H.O. Karalapadu Village, Piduguralla Mandal.",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 1.98,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/138"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244038-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated Shed for Installation of RO Water Plant in Cherlagudipadu Village, Gurazala Mandal.",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 2.37,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/139"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP528\/2025-2026\/244039-9.3 Installing community drinking water plants",
+                "description": "Construction of Pre-fabricated Shed for Installation of RO Water Plant in Pulipadu Village, Gurazala Mandal.",
+                "agency": "Palnadu(District Collector Palnadu_IDA)",
+                "amount_lakh": 2.37,
+                "date": "25-Nov-2025",
+                "letter_no": "LN\/MP528\/2025-2026\/140"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Narasaraopet_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1967",
+                "member": "Maddi Sudarsanam",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Maddi Sudarsanam",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Kasu Brahmananda Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Kasu Brahmananda Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Katuri Narayana Swamy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "Kasu Venkata Krishna Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Kasu Venkata Krishna Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Kota Saidaiah",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1998",
+                "member": "Konijeti Rosaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Nedurumalli Janardhana Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Mekapati Rajamohan Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Modugula Venugopala Reddy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2014",
+                "member": "Rayapati Sambasiva Rao",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2019",
+                "member": "Lavu Sri Krishna Devarayalu",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "Lavu Sri Krishna Devarayalu",
+                "party": "Telugu Desam Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Lavu Sri Krishna Devarayalu",
+                "winner_party": "TDP",
+                "winner_votes": 807996,
+                "winner_pct": 53.88,
+                "runner_up": "Poluboina Anilkumar Yadav",
+                "runner_party": "YCP",
+                "runner_votes": 648267,
+                "runner_pct": 43.23,
+                "margin_votes": 159729,
+                "margin_pct": 10.65,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 86.68
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Lavu Sri Krishna Devarayalu",
+                "winner_party": "YSRCP",
+                "winner_votes": 745089,
+                "winner_pct": 51.75,
+                "runner_up": "Rayapati Sambasiva Rao",
+                "runner_party": "TDP",
+                "runner_votes": 591111,
+                "runner_pct": 41.06,
+                "margin_votes": 153978,
+                "margin_pct": 10.4,
+                "nota_votes": 13702,
+                "nota_pct": 0.87,
+                "turnout_pct": 86.25
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Rayapati Sambasiva Rao",
+                "winner_party": "TDP",
+                "winner_votes": 632464,
+                "winner_pct": 49.33,
+                "runner_up": "Alla Ayodhya Rami Reddy",
+                "runner_party": "YSRCP",
+                "runner_votes": 597184,
+                "runner_pct": 46.58,
+                "margin_votes": 35280,
+                "margin_pct": 2.75,
+                "nota_votes": 5985,
+                "nota_pct": 0.47,
+                "turnout_pct": 84.63
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Modugula Venugopala Reddy",
+                "winner_party": "TDP",
+                "winner_votes": 463358,
+                "winner_pct": 42.83,
+                "runner_up": "Balashowry Vallabhaneni",
+                "runner_party": "INC",
+                "runner_votes": 461751,
+                "runner_pct": 42.69,
+                "margin_votes": 1607,
+                "margin_pct": 0.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 79.52
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Mekapati Rajamohan Reddy",
+                "winner_party": "INC",
+                "winner_votes": 481310,
+                "winner_pct": 53.49,
+                "runner_up": "Maddi Lakshmaiah",
+                "runner_party": "TDP",
+                "runner_votes": 395055,
+                "runner_pct": 43.91,
+                "margin_votes": 86255,
+                "margin_pct": 9.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.7
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Nedurumalli Janardhana Reddy",
+                "winner_party": "INC",
+                "winner_votes": 432266,
+                "winner_pct": 50.27,
+                "runner_up": "S.M. Laljan Basha",
+                "runner_party": "TDP",
+                "runner_votes": 418384,
+                "runner_pct": 48.66,
+                "margin_votes": 13882,
+                "margin_pct": 1.61,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.1
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Konijeti Rosaiah",
+                "winner_party": "INC",
+                "winner_votes": 375815,
+                "winner_pct": 50.22,
+                "runner_up": "Saidaiah Kota",
+                "runner_party": "TDP",
+                "runner_votes": 327966,
+                "runner_pct": 43.83,
+                "margin_votes": 47849,
+                "margin_pct": 6.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.58
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Saidaiah Kota",
+                "winner_party": "TDP",
+                "winner_votes": 316360,
+                "winner_pct": 44.28,
+                "runner_up": "Kasu Venkata Krishna Reddy",
+                "runner_party": "INC",
+                "runner_votes": 297402,
+                "runner_pct": 41.63,
+                "margin_votes": 18958,
+                "margin_pct": 2.65,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.06
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Kasu Venkata Krishna Reddy",
+                "winner_party": "INC",
+                "winner_votes": 349041,
+                "winner_pct": 52.14,
+                "runner_up": "Anisetty Padmavathi",
+                "runner_party": "TDP",
+                "runner_votes": 286425,
+                "runner_pct": 42.79,
+                "margin_votes": 62616,
+                "margin_pct": 9.35,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.58
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Kasu Venkata Krishna Reddy",
+                "winner_party": "INC",
+                "winner_votes": 402289,
+                "winner_pct": 53.26,
+                "runner_up": "Pidatala Ranga Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 336583,
+                "runner_pct": 44.56,
+                "margin_votes": 65706,
+                "margin_pct": 8.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.33
+            }
+        }
+    }
+}

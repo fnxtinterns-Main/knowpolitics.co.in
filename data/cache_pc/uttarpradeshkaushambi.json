@@ -1,0 +1,476 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 140,
+        "starred_count": 4,
+        "unstarred_count": 136,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "MSMEs shut down in Uttar Pradesh",
+                "type": "Starred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "High-Speed Trains",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3947_PbXaoA.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Impact of Fruits and Vegetables Import",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3782_IM3CHw.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Shortage of Libraries in Schools in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3474_xSvlUf.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Operationalisation of Pending Trauma Centres in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3373_NZ3wvt.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Irrigation Projects under PMKSY-AIBP",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3016_faHoYo.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Reforms to Strengthen Editorial Independence",
+                "type": "Unstarred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2809_IdahGj.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Prices of Essential Commodities",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2821_kbvvHV.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Progress of National Mission on Natural Farming",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2616_TNchHv.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Employability of Graduates from UP",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2314_Zjq6u5.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Urban Cooperative Banks under RBI Regulatory Action",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2506_eUAc84.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Out-of-Pocket Expenditure on Cancer and Cardiac Treatment",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2152_RGdKu2.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Availability and Pricing of Essential Medicines",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2198_V4dEtr.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Storm Water Drainage Master Plan",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1973_wjUwN2.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Monitoring Illegal Sand Mining in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1718_v6kXiX.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,466,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 6.3,
+        "works_recommended": 2630,
+        "works_sanctioned": 715,
+        "works_completed": 683,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143664-9.4 Installing hand pumps",
+                "description": "Mata Prasad S\/o Banshi Lal Yadav, Hakimpur ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143662-9.4 Installing hand pumps",
+                "description": "Lakdu Pasi S\/o Shyam Lal Address Gaurahar Dhamawan ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143661-9.4 Installing hand pumps",
+                "description": "Puttan S\/o Ram Lakhan ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143663-9.4 Installing hand pumps",
+                "description": "Ram Singh S\/o Ghure lal Pasi Address- Surji ka pura Dhamawa Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143671-9.4 Installing hand pumps",
+                "description": "Jaswant Singh S\/o Kedar Singh Yadav ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143666-9.4 Installing hand pumps",
+                "description": "Manish Yadav S\/o Gyander Singh, Lotipar ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143668-9.4 Installing hand pumps",
+                "description": "Dayashankar Yadav S\/o Ram Prasad Yadav ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143670-9.4 Installing hand pumps",
+                "description": "Gulab Yadav S\/o Yashwant Yadav ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143667-9.4 Installing hand pumps",
+                "description": "Santosh Kumar Yadav S\/o Ram Sumer, Godampar Rala ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143665-9.4 Installing hand pumps",
+                "description": "Papu Yadav S\/o Bachha Yadav ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143669-9.4 Installing hand pumps",
+                "description": "Mohit Yadav S\/o Yashwant Yadav ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143676-9.4 Installing hand pumps",
+                "description": "Virendra Pasi S\/o Hari Pasi ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143675-9.4 Installing hand pumps",
+                "description": "J P S\/o Sardha Pasi ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143677-9.4 Installing hand pumps",
+                "description": "Majid Ali S\/o Sabair Ali ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143673-9.4 Installing hand pumps",
+                "description": "Dr Karan Singh Yadav S\/o Babu Singh ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143674-9.4 Installing hand pumps",
+                "description": "Ram Nath S\/o Shri Pal ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143678-9.4 Installing hand pumps",
+                "description": "Kamta Prasad S\/o Babu Lal ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143672-9.4 Installing hand pumps",
+                "description": "Karan Singh Yadav S\/o Brij lal ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/143679-9.4 Installing hand pumps",
+                "description": "Vijai Pasi S\/o Durjan Pasi ke Ghar ke samne Handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18225\/2024-2025\/144029-9.4 Installing hand pumps",
+                "description": "Allipur Masjid ke samne handpump",
+                "agency": "KAUSHAMBI(DISTRICT MAGISTRAE KAUSHAMBI_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18225\/2024-2025\/3"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kaushambi_Lok_Sabha_constituency",
+        "swing_count": 3,
+        "dominant_party": "Samajwadi Party",
+        "timeline": [
+            {
+                "year": "2008",
+                "member": "Till 2008 : Constituency did not exist",
+                "party": "Till 2008 : Constituency did not exist"
+            },
+            {
+                "year": "2009",
+                "member": "Shailendra Kumar",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2014",
+                "member": "Vinod Kumar Sonkar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Vinod Kumar Sonkar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Pushpendra Saroj",
+                "party": "Samajwadi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Pushpendra Saroj",
+                "winner_party": "SP",
+                "winner_votes": 509787,
+                "winner_pct": 50.51,
+                "runner_up": "Vinod Sonkar",
+                "runner_party": "BJP",
+                "runner_votes": 405843,
+                "runner_pct": 40.21,
+                "margin_votes": 103944,
+                "margin_pct": 10.3,
+                "nota_votes": 12967,
+                "nota_pct": 1.28,
+                "turnout_pct": 52.8
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Vinod Sonkar",
+                "winner_party": "BJP",
+                "winner_votes": 383009,
+                "winner_pct": 39.31,
+                "runner_up": "Indrajit Saroj",
+                "runner_party": "SP",
+                "runner_votes": 344287,
+                "runner_pct": 35.33,
+                "margin_votes": 38722,
+                "margin_pct": 3.98,
+                "nota_votes": 14769,
+                "nota_pct": 1.52,
+                "turnout_pct": 54.56
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Vinod Kumar Sonkar",
+                "winner_party": "BJP",
+                "winner_votes": 331724,
+                "winner_pct": 36.43,
+                "runner_up": "Shailendra Kumar",
+                "runner_party": "SP",
+                "runner_votes": 288824,
+                "runner_pct": 31.72,
+                "margin_votes": 42900,
+                "margin_pct": 4.71,
+                "nota_votes": 15169,
+                "nota_pct": 1.67,
+                "turnout_pct": 52.37
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Shailendra Kumar",
+                "winner_party": "SP",
+                "winner_votes": 246501,
+                "winner_pct": 44.71,
+                "runner_up": "Girish Chandra Pasi",
+                "runner_party": "BSP",
+                "runner_votes": 190712,
+                "runner_pct": 34.59,
+                "margin_votes": 55789,
+                "margin_pct": 10.12,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 39.63
+            }
+        }
+    }
+}

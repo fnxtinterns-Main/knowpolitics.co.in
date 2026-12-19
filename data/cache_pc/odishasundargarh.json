@@ -1,0 +1,392 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "25,311,0,2,7",
+        "allocated_cr": 17.31,
+        "expenditure_cr": 7.5,
+        "works_recommended": 251,
+        "works_sanctioned": 198,
+        "works_completed": 91,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/145446-1.5 Construction of community centers and community halls",
+                "description": "Completion of CC Building at Bailama",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/145535-9.1 Construction of public toilets and bathrooms",
+                "description": "Const. of Bathing ghat at Bilaigad Bhangapulia",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140207-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. U.P. School, Gailo, GP-Jaisar, Block-Subdega",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140209-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. U.P. School, Jamuna, GP-Jamuna, Block-Subdega",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140210-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. U.P. School, Baurimunda, GP- Rajpur, Block-Subdega",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140211-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. U.P. School, Tedgamuha, GP-Rajpur, Block-Subdega",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140208-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. U.P. School, Luhurenberni, GP-Hamirpur, Block-Subdega",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/145194-1.5 Construction of community centers and community halls",
+                "description": "Open Pendal of Oram Shanskrutika Samaj, Sundargarh (Executing Agency ITDA Sundargarh)",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/166463-1.5 Construction of community centers and community halls",
+                "description": "Completion Of Kalyan Mandap near Shiva Madir Tudalaga, GP Tudalaga",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/66"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140203-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. U.P. School, Bandega, GP-Bandega, Block Balisankara",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140205-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. U.P. School, Tilia, GP-Sagbahal, Block-Balisankara",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/145449-1.5 Construction of community centers and community halls",
+                "description": "Completion of CC building at Gultha",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140200-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. U.P. School, Jadakudar, GP-Beheradihi, Block-Balisankara",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140198-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at Govt. Primary School, Block Colony, GP-Balisankara, Block-Balisankara",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140197-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. U.P. School, Kusumura, GP-Kusumura, Block Balisankara",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140206-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. U.P. School, Sikajore, GP-Tileikani",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140202-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. U.P. School, Kupatangar, GP-Kinjirkela, Block-Balisankara",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140204-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. Primary School, Girjapara, GP-Dhubendand, Block-Balisankara",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140199-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. U.P. School, Kendudihi, GP-Tildega, Block-Balisankara",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP370\/2024-2025\/140201-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Computer Education project at  Govt. U.P. School, Khampur, GP-Rampur, Block-Balisankara",
+                "agency": "Sundaragada(DISTRICT COLLECTOR SUNDARGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP370\/2024-2025\/56"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Sundargarh_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "2024",
+                "member": "Jual Oram",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Jual Oram",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Jual Oram",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Hemananda Biswal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Jual Oram",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Jual Oram",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Jual Oram",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Frida Topno",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Frida Topno",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Debananda Amat",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1984",
+                "member": "Maurice Kujur",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Christopher Ekka",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1977",
+                "member": "Debananda Amat",
+                "party": "Bharatiya Lok Dal"
+            },
+            {
+                "year": "1971",
+                "member": "Gajadhar Majhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Debananda Amat",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1962",
+                "member": "Yagnyanarayan Singh",
+                "party": "Ganatantra Parishad"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Jual Oram",
+                "winner_party": "BJP",
+                "winner_votes": 494282,
+                "winner_pct": 42.77,
+                "runner_up": "Dilip Kumar Tirkey",
+                "runner_party": "BJD",
+                "runner_votes": 355474,
+                "runner_pct": 30.76,
+                "margin_votes": 138808,
+                "margin_pct": 12.01,
+                "nota_votes": 17801,
+                "nota_pct": 1.51,
+                "turnout_pct": 73.02
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Jual Oram",
+                "winner_party": "BJP",
+                "winner_votes": 500056,
+                "winner_pct": 45.45,
+                "runner_up": "Sunita Biswal",
+                "runner_party": "BJD",
+                "runner_votes": 276991,
+                "runner_pct": 25.18,
+                "margin_votes": 223065,
+                "margin_pct": 20.27,
+                "nota_votes": 13675,
+                "nota_pct": 1.24,
+                "turnout_pct": 71.89
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Jual Oram",
+                "winner_party": "BJP",
+                "winner_votes": 340508,
+                "winner_pct": 33.69,
+                "runner_up": "Dilip Tirkey",
+                "runner_party": "BJD",
+                "runner_votes": 321679,
+                "runner_pct": 31.83,
+                "margin_votes": 18829,
+                "margin_pct": 1.86,
+                "nota_votes": 15835,
+                "nota_pct": 1.57,
+                "turnout_pct": 71.66
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Hemananda Biswal",
+                "winner_party": "INC",
+                "winner_votes": 280054,
+                "winner_pct": 36.47,
+                "runner_up": "Jual Oram",
+                "runner_party": "BJP",
+                "runner_votes": 268430,
+                "runner_pct": 34.96,
+                "margin_votes": 11624,
+                "margin_pct": 1.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.43
+            }
+        }
+    }
+}

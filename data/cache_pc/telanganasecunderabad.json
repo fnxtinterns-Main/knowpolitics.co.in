@@ -1,0 +1,561 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "129,401,0,2,7",
+        "allocated_cr": 16.5,
+        "expenditure_cr": 1.53,
+        "works_recommended": 38,
+        "works_sanctioned": 17,
+        "works_completed": 0,
+        "works": [
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232919-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall (ground floor) at Maruthinagar colony, Shaikpet Division",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 30,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232920-1.5 Construction of community centers and community halls",
+                "description": "Extension of Community Hall (First Floor), New Acharya Nagar, Ramnagar",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 26.8,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232921-1.5 Construction of community centers and community halls",
+                "description": "New Construction of Community Hall at MCH Quarters Kavadiguda",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 25.2,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232922-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Sanjeevi Nagar Basti Community Hall, Gandhinagar Division",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 14,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232924-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall 1st Floor at Narendranagar, Amberpet.",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 17.7,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232925-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Venkateshwara Nagar, Nallakunta",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 22.25,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232935-1.5 Construction of community centers and community halls",
+                "description": "Construction of New Community Hall at Narasimha Basti first floor community hall",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 22.35,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232940-1.5 Construction of community centers and community halls",
+                "description": "construction of community hall at Chintal Basthi Grandhayalam Ground.",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 30,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232941-1.5 Construction of community centers and community halls",
+                "description": "Community hall G plus1 at Swamy Vivekananda parishad",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 22,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232946-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Request for 1st floor, Chacha Nehru Nagar Community Hall",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 21.6,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232937-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "First floor building construction at Dr.Ambedkar Community Hall, Ahmed Nagar division.",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 19,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232923-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Additional Rooms at Police Lines high School for rooms in 2nd floor",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 30,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232979-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of Cochlear Saphyre BTE Processor to P Shashidhar son of P Chandraiah who is a Hearing Impaired.",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 2,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/19"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232980-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of Cochlear Saphyre BTE Processor to Dinesh Son of Haribabu 85558862921 who is a Hearing Impaired.",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 2,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/19"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232943-9.1 Construction of public toilets and bathrooms",
+                "description": "construction of Graveyard with washroom and other facilities,  Tukaram Gate,Vaddera Basti",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 30,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP765\/2025-2026\/232938-9.1 Construction of public toilets and bathrooms",
+                "description": "New Construction of room, shed over platform, cc flooring alround grave yard, repairs to toilets and construction of compound wall at Vaddera Smashan Vatika in New lndiranagar, Seetarambagh, Asifnagar Division, Nampally ",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 25,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP765\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP765\/2026-2027\/293110-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Shifting of 33KV lines on Erragadda - Yusufguda Feeder opposite to Siddi vinayaka temple Karmika nagar, Borabanda, Hyderabad.",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 8.96,
+                "date": "02-Nov-2026",
+                "letter_no": "LN\/MP765\/2026-2027\/25"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Secunderabad_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Narala Saikiran Mudiraj",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Narala Saikiran Mudiraj",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "M. M. Hashim",
+                "party": "Telangana Praja Samithi"
+            },
+            {
+                "year": "1977",
+                "member": "M. M. Hashim",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1979",
+                "member": "P. Shiv Shankar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "P. Shiv Shankar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Tanguturi Anjaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1987",
+                "member": "T. Manemma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "T. Manemma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Bandaru Dattatreya",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "P. V. Rajeshwar Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Bandaru Dattatreya",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Bandaru Dattatreya",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "M. Anjan Kumar Yadav",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "M. Anjan Kumar Yadav",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Bandaru Dattatreya",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "G. Kishan Reddy",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "G. Kishan Reddy",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "G. Kishan Reddy",
+                "winner_party": "BJP",
+                "winner_votes": 473012,
+                "winner_pct": 45.15,
+                "runner_up": "Danam Nagender",
+                "runner_party": "INC",
+                "runner_votes": 423068,
+                "runner_pct": 40.38,
+                "margin_votes": 49944,
+                "margin_pct": 4.77,
+                "nota_votes": 5166,
+                "nota_pct": 0.49,
+                "turnout_pct": 49.04
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 915263,
+                "winner_pct": null,
+                "runner_up": "G. Kishan Reddy",
+                "runner_party": "BJP",
+                "runner_votes": 384780,
+                "runner_pct": 42.05,
+                "margin_votes": 62114,
+                "margin_pct": 6.79,
+                "nota_votes": 9038,
+                "nota_pct": 0.99,
+                "turnout_pct": 46.5
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 1003769,
+                "winner_pct": null,
+                "runner_up": "Bandaru Dattatreya",
+                "runner_party": "BJP",
+                "runner_votes": 438271,
+                "runner_pct": 43.66,
+                "margin_votes": 254735,
+                "margin_pct": 25.35,
+                "nota_votes": 6572,
+                "nota_pct": 0.65,
+                "turnout_pct": 53.01
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 865038,
+                "winner_pct": null,
+                "runner_up": "M. Anjan Kumar Yadav",
+                "runner_party": "INC",
+                "runner_votes": 340549,
+                "runner_pct": 39.37,
+                "margin_votes": 170167,
+                "margin_pct": 19.67,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.93
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 973288,
+                "winner_pct": null,
+                "runner_up": "M. Anjan Kumar Yadav",
+                "runner_party": "INC",
+                "runner_votes": 485710,
+                "runner_pct": 49.9,
+                "margin_votes": 68758,
+                "margin_pct": 7.06,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.29
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 954342,
+                "winner_pct": null,
+                "runner_up": "Bandaru Dattatreya",
+                "runner_party": "BJP",
+                "runner_votes": 498110,
+                "runner_pct": 52.19,
+                "margin_votes": 96935,
+                "margin_pct": 10.06,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.85
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 906975,
+                "winner_pct": null,
+                "runner_up": "Bandaru Dattatreya",
+                "runner_party": "BJP",
+                "runner_votes": 441741,
+                "runner_pct": 48.7,
+                "margin_votes": 58583,
+                "margin_pct": 6.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.46
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 764375,
+                "winner_pct": null,
+                "runner_up": "P. V. Rajeshwar Rao",
+                "runner_party": "INC",
+                "runner_votes": 233391,
+                "runner_pct": 30.53,
+                "margin_votes": 6384,
+                "margin_pct": 0.83,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.08
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 637508,
+                "winner_pct": null,
+                "runner_up": "Bandaru Dattatreya",
+                "runner_party": "BJP",
+                "runner_votes": 321114,
+                "runner_pct": 50.37,
+                "margin_votes": 123971,
+                "margin_pct": 19.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 40.32
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 754611,
+                "winner_pct": null,
+                "runner_up": "T. Manemma",
+                "runner_party": "INC",
+                "runner_votes": 369838,
+                "runner_pct": 49.01,
+                "margin_votes": 185284,
+                "margin_pct": 24.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.83
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 458150,
+                "winner_pct": null,
+                "runner_up": "Tanguturi Anjaiah",
+                "runner_party": "INC",
+                "runner_votes": 261604,
+                "runner_pct": 57.1,
+                "margin_votes": 113013,
+                "margin_pct": 24.67,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.71
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 374082,
+                "winner_pct": null,
+                "runner_up": "P. Shiv Shankar",
+                "runner_party": "INC(I)",
+                "runner_votes": 205257,
+                "runner_pct": 54.87,
+                "margin_votes": 92559,
+                "margin_pct": 24.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.9
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 352223,
+                "winner_pct": null,
+                "runner_up": "M. M. Hashim",
+                "runner_party": "INC",
+                "runner_votes": 188862,
+                "runner_pct": 53.62,
+                "margin_votes": 33754,
+                "margin_pct": 9.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.44
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 172248,
+                "winner_pct": null,
+                "runner_up": "M. M. Hashim",
+                "runner_party": "TPS",
+                "runner_votes": 117043,
+                "runner_pct": 67.95,
+                "margin_votes": 71927,
+                "margin_pct": 41.76,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 40.9
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 218502,
+                "winner_pct": null,
+                "runner_up": "Bakar Ali Mirza",
+                "runner_party": "INC",
+                "runner_votes": 102342,
+                "runner_pct": 46.84,
+                "margin_votes": 58403,
+                "margin_pct": 26.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.34
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Total valid votes",
+                "winner_party": "Total valid votes",
+                "winner_votes": 184982,
+                "winner_pct": null,
+                "runner_up": "Ahmed Mohiuddin",
+                "runner_party": "INC",
+                "runner_votes": 99286,
+                "runner_pct": 53.67,
+                "margin_votes": 47007,
+                "margin_pct": 25.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50
+            }
+        }
+    }
+}

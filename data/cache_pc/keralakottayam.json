@@ -1,0 +1,597 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 65
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 40
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 58,
+        "starred_count": 4,
+        "unstarred_count": 54,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Southern Kerala Economic Corridor",
+                "type": "Starred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Proposal For Vizhinjam Port Tunnel Rail Connectivity",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4051_MX0HAN.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Multi Sector Development Scheme",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3681_gVh7xB.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Performance Linked Additional Borrowing Facility to States",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3497_hZ2mni.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Pendency of Central Outlays under NHM",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3341_ezwLJ1.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Rural Households with FHTCs in Kerala",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2996_eFZBBI.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Management of Encroached Railway Land",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2905_oSUyAY.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Cases of Wrongful Tax Relief Claims",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2494_tahX1k.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Impact of West Asia Crisis on Aviation Sector",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1936_aYbics.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Financial Lapses, Project Delays and Governance Failures",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1785_rtHH9e.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Implementation of Statutory Revival Framework for MSMEs",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6266_offXvQ.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Growing Informality in Services Sector",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5811_28DQb3.pdf?source=pqals"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "CGHS Beneficiaries in Kerala",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5651_XJ4ytR.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "Public and Private Participation in ISM",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5347_7KQ0xI.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Elimination of Untouchability Practices",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5171_cas4bF.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "36,202,0,2,7",
+        "allocated_cr": 19.6,
+        "expenditure_cr": 4.99,
+        "works_recommended": 392,
+        "works_sanctioned": 212,
+        "works_completed": 94,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2024-2025\/157100-6.13 Purchase of vans and buses for educational institutions",
+                "description": "KFG\/MPLADS\/02\/24\nProviding Vehicle (Bolero G6.2) Jawahar Navodaya Vidyalaya, Vadavathoor",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2024-2025\/160539-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/34\/24\nConstrution of Mathunkal angadi Road, \nChembu",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 3.96,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2025-2026\/160577-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "KFG\/MPLADS\/62\/24\nProviding Priner for St. Joseph L.P. School, Kudakkachira, Karoor",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 0.14,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2024-2025\/160479-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "KFG\/MPLADS\/08\/24\nProviding Digital Interactive board in Baselius College Kottayam",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2024-2025\/160584-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/69\/24 \nConcreating Vellilakuzhy Elavunkalpady Road\nElikkulam",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 3.5,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/69"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2025-2026\/207027-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Providing  04 smart interactive Panel for St. Aloysius HSS Athirambuzha",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2025-2026\/147"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2025-2026\/160576-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/61\/24\nConstruction of Side Protection Wall Anathanam Padathara Road, Thiruvarppu",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 4.73,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2024-2025\/157097-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/01\/24\nConcreating of Kolladu Boat Jetty Malamelkavu Road",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 9.02,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2024-2025\/160594-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/79\/24\nConstruction of Kattilampara Kanjirathamkunnel Road, Ramapuram",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/79"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2025-2026\/206201-8.5 Purchase of hospital equipment",
+                "description": "Providing fully automated Capillary Electrophoresis Apparatus Department of Bio-Chemistry Govt Medical College Kottayam",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 25,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2024-2025\/160592-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/77\/24\nConstruction of Keethappally Rose Nagar Road, Ramapuram,ward no-13",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.44,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/77"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2024-2025\/160591-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/76\/24\nConstruction of Marangadu Alanonikkal Bagam Pizhaku Road, Ramapuram",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.42,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/76"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2024-2025\/160593-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/78\/24\nConstruction of Edakkoli Panchamoorthikavu Road, Ramapuram",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 2.44,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/78"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2025-2026\/160481-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/09\/24\nConcreating Mahatma Road, Puthuppally",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 6.35,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2024-2025\/160555-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/44\/24\nConcreating Mudancherry Panikkassery Road\nThiruvarppu",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 6.05,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2024-2025\/160575-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/60\/24\nConcreating of Asupathripady- Thannichuvadu Road, Neendoor",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 4.44,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/60"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2025-2026\/160565-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/51\/24\nConcreating Koduvathra Palam Mangattu Kuzhi Bund Road, Aymanam",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 5.42,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2025-2026\/160596-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/81\/24\nConcreating Vallieyathu  Manathoor Road",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 3.04,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2025-2026\/160578-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/63\/24\nConcreating Azhakattu, Ottapplackal Road\nKadanadu",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 3.04,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18264\/2024-2025\/160579-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KFG\/MPLADS\/64\/24\nConcreating of Kizhaprayaril Kunnel Nirappel Temple Road, Meenachil",
+                "agency": "KOTTAYAM(DISTRICT COLLECTOR KOTTAYAM_IDA)",
+                "amount_lakh": 3.19,
+                "date": "",
+                "letter_no": "LN\/MP18264\/2024-2025\/64"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kottayam_Lok_Sabha_constituency",
+        "swing_count": 3,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1989",
+                "member": "Ramesh Chennithala",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "Ramesh Chennithala",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "Ramesh Chennithala",
+                "party": "INC"
+            },
+            {
+                "year": "1998",
+                "member": "K. Suresh Kurup",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "1999",
+                "member": "K. Suresh Kurup",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "2004",
+                "member": "K. Suresh Kurup",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "2009",
+                "member": "Jose K. Mani",
+                "party": "KC(M)"
+            },
+            {
+                "year": "2014",
+                "member": "Jose K. Mani",
+                "party": "KC(M)"
+            },
+            {
+                "year": "2019",
+                "member": "Thomas Chazhikadan",
+                "party": "KC(M)"
+            },
+            {
+                "year": "2024",
+                "member": "K. Francis George",
+                "party": "KEC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Francis George",
+                "winner_party": "OTH",
+                "winner_votes": 364631,
+                "winner_pct": 43.6,
+                "runner_up": "Thomas Chazhikadan",
+                "runner_party": "KC(M)",
+                "runner_votes": 277365,
+                "runner_pct": 33.17,
+                "margin_votes": 87266,
+                "margin_pct": 10.43,
+                "nota_votes": 11933,
+                "nota_pct": 1.43,
+                "turnout_pct": 66.7
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Thomas Chazhikadan",
+                "winner_party": "KC(M)",
+                "winner_votes": 421046,
+                "winner_pct": 46.25,
+                "runner_up": "V. N. Vasavan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 314787,
+                "runner_pct": 34.58,
+                "margin_votes": 106259,
+                "margin_pct": 11.66,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.47
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Jose K. Mani",
+                "winner_party": "KC(M)",
+                "winner_votes": 424194,
+                "winner_pct": 50.96,
+                "runner_up": "Mathew T. Thomas",
+                "runner_party": "JD(S)",
+                "runner_votes": 303595,
+                "runner_pct": 36.47,
+                "margin_votes": 120599,
+                "margin_pct": 14.5,
+                "nota_votes": 14024,
+                "nota_pct": 1.69,
+                "turnout_pct": 71.7
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Jose K. Mani",
+                "winner_party": "KC(M)",
+                "winner_votes": 404962,
+                "winner_pct": 50.13,
+                "runner_up": "K. Suresh Kurup",
+                "runner_party": "CPI(M)",
+                "runner_votes": 333392,
+                "runner_pct": 41.27,
+                "margin_votes": 71570,
+                "margin_pct": 8.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.75
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "K. Suresh Kurup",
+                "winner_party": "CPI(M)",
+                "winner_votes": 341213,
+                "winner_pct": 48.34,
+                "runner_up": "Anto Antony",
+                "runner_party": "INC",
+                "runner_votes": 298299,
+                "runner_pct": 42.27,
+                "margin_votes": 42914,
+                "margin_pct": 6.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 7
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "K. Suresh Kurup",
+                "winner_party": "CPI(M)",
+                "winner_votes": 344296,
+                "winner_pct": 47.27,
+                "runner_up": "P. C. Chacko",
+                "runner_party": "INC",
+                "runner_votes": 333697,
+                "runner_pct": 45.82,
+                "margin_votes": 10599,
+                "margin_pct": 1.45,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.05
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "K. Suresh Kurup",
+                "winner_party": "CPI(M)",
+                "winner_votes": 335893,
+                "winner_pct": 46.98,
+                "runner_up": "Ramesh Chennithala",
+                "runner_party": "INC",
+                "runner_votes": 330447,
+                "runner_pct": 46.22,
+                "margin_votes": 5446,
+                "margin_pct": 0.76,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.26
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Ramesh Chennithala",
+                "winner_party": "INC",
+                "winner_votes": 344587,
+                "winner_pct": 50.26,
+                "runner_up": "Jayalakshmi",
+                "runner_party": "JD",
+                "runner_votes": 277539,
+                "runner_pct": 40.48,
+                "margin_votes": 67048,
+                "margin_pct": 9.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.07
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Ramesh Chennithala",
+                "winner_party": "INC",
+                "winner_votes": 366759,
+                "winner_pct": 51.98,
+                "runner_up": "Thampan Thomas",
+                "runner_party": "JD",
+                "runner_votes": 304137,
+                "runner_pct": 43.1,
+                "margin_votes": 62622,
+                "margin_pct": 8.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.46
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Ramesh Chennithala",
+                "winner_party": "INC",
+                "winner_votes": 384809,
+                "winner_pct": 51.35,
+                "runner_up": "K. Suresh Kurup",
+                "runner_party": "CPI(M)",
+                "runner_votes": 331276,
+                "runner_pct": 44.21,
+                "margin_votes": 53533,
+                "margin_pct": 7.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 84.57
+            }
+        }
+    }
+}

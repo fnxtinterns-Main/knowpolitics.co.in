@@ -1,0 +1,492 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 55
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 94,
+        "starred_count": 10,
+        "unstarred_count": 84,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Strengthening MSME Clusters and Common Facility Centres",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Mining-Reform Incentives Under Sasci",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4112_IEAq14.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Quantity Of Wheat And Rice",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3988_x1OMMd.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Environmental Degradation due to Illegal Sand Mining",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3651_8iaCoL.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Doping Violations in India",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3531_e3gyCG.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Illegal Collection from Vehicles on NHs",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3212_BZ0Ww6.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "National Urban Digital Mission",
+                "type": "Starred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS167_zPGSjT.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Incentive Scheme for Promotion of Critical Mineral Recycling",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1738_UTaf8o.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Pending Road Projects under PMGSY",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1597_6BujQL.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Bhandara-Deori Section under NH-53",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU863_wm96Wt.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Coal Allocation under SHAKTI Policy",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU652_4SafqU.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Drone-based Land Surveys and Digitisation of Property Records",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU395_J8Ox9u.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Incredible India 2 0 Initiative",
+                "type": "Starred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS10_48mhgp.pdf?source=lsapps"
+            },
+            {
+                "date": "03.02.2026",
+                "title": "Combat Terrorism through Capacity Building Programme",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU621_xgCR3Q.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,282,0,2,7",
+        "allocated_cr": 16.65,
+        "expenditure_cr": 2.06,
+        "works_recommended": 153,
+        "works_sanctioned": 59,
+        "works_completed": 8,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2025-2026\/188849-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cement road and cement drainage",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18115\/2025-2026\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2025-2026\/186476-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Compound wall",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 6.97,
+                "date": "",
+                "letter_no": "LN\/MP18115\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2025-2026\/186471-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Cement Concrete Road",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 6.98,
+                "date": "",
+                "letter_no": "LN\/MP18115\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2025-2026\/186458-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cement road",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 6.97,
+                "date": "",
+                "letter_no": "LN\/MP18115\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2025-2026\/186494-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of compound wall and beautification",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP18115\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2025-2026\/186488-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Cement Road",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 6.87,
+                "date": "",
+                "letter_no": "LN\/MP18115\/2024-2025\/25"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186414-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cement road",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 6.95,
+                "date": "",
+                "letter_no": "LN\/MP18115\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186493-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Installation of Paver Block (Interlocking)",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18115\/2024-2025\/27"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186428-1.5 Construction of community centers and community halls",
+                "description": "Construction of Hall",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 7,
+                "date": "15-Jul-2026",
+                "letter_no": "LN\/MP18115\/2024-2025\/4"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186433-1.5 Construction of community centers and community halls",
+                "description": "Construction of Hall",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 7,
+                "date": "23-Jun-2026",
+                "letter_no": "LN\/MP18115\/2024-2025\/5"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186439-1.5 Construction of community centers and community halls",
+                "description": "Construction of Hall",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 7,
+                "date": "02-Jul-2026",
+                "letter_no": "LN\/MP18115\/2024-2025\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186442-1.5 Construction of community centers and community halls",
+                "description": "Construction of Hall",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 7,
+                "date": "15-Jul-2026",
+                "letter_no": "LN\/MP18115\/2024-2025\/9"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186454-1.5 Construction of community centers and community halls",
+                "description": "Construction of Social Hall",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 7,
+                "date": "23-Jun-2026",
+                "letter_no": "LN\/MP18115\/2024-2025\/13"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186459-1.5 Construction of community centers and community halls",
+                "description": "Construction of Hall",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 10,
+                "date": "01-Sep-2026",
+                "letter_no": "LN\/MP18115\/2024-2025\/16"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186467-1.5 Construction of community centers and community halls",
+                "description": "Construction of Hall",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 7,
+                "date": "14-Dec-2026",
+                "letter_no": "LN\/MP18115\/2024-2025\/19"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186475-1.5 Construction of community centers and community halls",
+                "description": "Construction of Hall",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 7,
+                "date": "23-Jun-2026",
+                "letter_no": "LN\/MP18115\/2024-2025\/21"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186478-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of Drainage",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 7,
+                "date": "08-Dec-2026",
+                "letter_no": "LN\/MP18115\/2024-2025\/24"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186492-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Lane by interlocking Paver Block",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 7,
+                "date": "15-Jul-2026",
+                "letter_no": "LN\/MP18115\/2024-2025\/26"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186422-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cement concrete road",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 7,
+                "date": "01-Sep-2026",
+                "letter_no": "LN\/MP18115\/2024-2025\/3"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18115\/2026-2027\/186434-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cement road",
+                "agency": "BHANDARA(DISTRICT COLLECTOR BHANDARA_IDA)",
+                "amount_lakh": 7,
+                "date": "23-Jun-2026",
+                "letter_no": "LN\/MP18115\/2024-2025\/6"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bhandara%E2%80%93Gondiya_Lok_Sabha_constituency",
+        "swing_count": 4,
+        "dominant_party": "NCP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Praful Manoharbhai Patel",
+                "party": "NCP"
+            },
+            {
+                "year": "2014",
+                "member": "Nana Patole",
+                "party": "BJP"
+            },
+            {
+                "year": "2018",
+                "member": "Madhukarrao Yashwantrao Kukde",
+                "party": "NCP"
+            },
+            {
+                "year": "2019",
+                "member": "Sunil Baburao Mendhe",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Dr. Prashant Yadaorao Padole",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Prashant Padole",
+                "winner_party": "INC",
+                "winner_votes": 587413,
+                "winner_pct": 47.46,
+                "runner_up": "Sunil Mendhe",
+                "runner_party": "BJP",
+                "runner_votes": 550033,
+                "runner_pct": 44.44,
+                "margin_votes": 37380,
+                "margin_pct": 3.02,
+                "nota_votes": 10268,
+                "nota_pct": 0.83,
+                "turnout_pct": 67.48
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sunil Baburao Mendhe",
+                "winner_party": "BJP",
+                "winner_votes": 650243,
+                "winner_pct": 52.23,
+                "runner_up": "Nana Panchbudhe",
+                "runner_party": "NCP",
+                "runner_votes": 452849,
+                "runner_pct": 36.28,
+                "margin_votes": 197394,
+                "margin_pct": 15.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.81
+            },
+            "2018": {
+                "year": 2018,
+                "winner": "Madhukarrao Yashwantrao Kukde",
+                "winner_party": "NCP",
+                "winner_votes": 442213,
+                "winner_pct": 46.61,
+                "runner_up": "Hemant Shrawan Patle (Tanubhau)",
+                "runner_party": "BJP",
+                "runner_votes": 394116,
+                "runner_pct": 41.54,
+                "margin_votes": 48097,
+                "margin_pct": 5.07,
+                "nota_votes": 6602,
+                "nota_pct": 0.7,
+                "turnout_pct": 53.92
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Nana Patole",
+                "winner_party": "BJP",
+                "winner_votes": 606129,
+                "winner_pct": 50.62,
+                "runner_up": "Praful Patel",
+                "runner_party": "NCP",
+                "runner_votes": 456875,
+                "runner_pct": 38.16,
+                "margin_votes": 149254,
+                "margin_pct": 12.46,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.31
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Praful Manoharbhai Patel",
+                "winner_party": "NCP",
+                "winner_votes": 489814,
+                "winner_pct": 47.52,
+                "runner_up": "Nanabhau Falgunrao Patole",
+                "runner_party": "IND",
+                "runner_votes": 237899,
+                "runner_pct": 23.08,
+                "margin_votes": 251915,
+                "margin_pct": 24.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.06
+            }
+        }
+    }
+}

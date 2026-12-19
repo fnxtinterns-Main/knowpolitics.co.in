@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            },
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            }
+        ],
+        "total_questions": 56,
+        "starred_count": 5,
+        "unstarred_count": 51,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Mobile and Internet Connectivity in Tribal Areas",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Exploration For Ree In Rohtas And Kaimur",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4077_DnhL0P.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Constitution of Task Force under the SC\/ST Act, 1989",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3747_ULswaK.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Implementation of DoPT Reservation Rules for SC\/ST\/OBC",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3558_FBpl57.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Railway Projects in Sasaram Lok Sabha Constituency",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2908_WNnpUJ.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Freeship Card under the PMS-SC",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2687_lBE6OL.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Impact of Ongoing Global Conflicts on India's Foreign Exchange Reserves",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2424_vHOfJJ.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Excavation and Conservation of Dona's Stupa in Siwan",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2369_IRr7JN.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Emergency Admissions at BHU Trauma Centre",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2256_pqJxbH.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Toll Plazas in Sasaram",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1926_VIt896.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Reservation Policy for SC\/ST in Railways",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1732_Re4ro5.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Strengthening Anganwadi Services in Sasaram",
+                "type": "Starred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS85_PqQfW4.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Establishment of Hostels for Tribal Students",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU713_oAS2vl.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Crops Damaged due to Electrical Short Circuits",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU394_yDrlsd.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Digital Divide and Quality of Education in Government Schools",
+                "type": "Starred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS19_joFaF4.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "6,58,0,2,7",
+        "allocated_cr": 14.84,
+        "expenditure_cr": 11.14,
+        "works_recommended": 196,
+        "works_sanctioned": 163,
+        "works_completed": 89,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140453-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Lurpurwa Vidyalaya se Shri Pritam Yadav ke ghar tak pcc nirman kary length 600 feet",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 8.91,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140587-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Ravidsa Mandir se lekar railway line tak pcc nriman kary length 600 feet",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 7.9,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140407-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Samudayik Bhawan ke school hote hue main road tak pcc nirman kary length 600 feet",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 8.83,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140418-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Nainakon gav me purv Phokhrara se Shiv mandir tak pcc nirman kary length 500 feet",
+                "agency": "ROHTAS(District Planning Officer Rohtas_IDA)",
+                "amount_lakh": 8.68,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140460-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Tarawan ke men road se nahar tak pcc nirman kary length 1000 feet",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 14.63,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140503-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Mahadalit tola me shanbhu ram ke ghar se suraj ram ke ghar hote hue kaudi gadn tak pcc nirman kary length 600 feet",
+                "agency": "ROHTAS(District Planning Officer Rohtas_IDA)",
+                "amount_lakh": 10.42,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140403-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Shri Nathni Bind ke ghar se Shri Ramsurat Bind ke ghar tak pcc nirman kary length 500 feet",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 7.92,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140502-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Shri Gara Choubey nahar se Gauri Sah aur vinod shrivastav ke ghar tak pcc nirman kary length 600 feet",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 5.92,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140454-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Adv. Virendra Yadav ke ghar se Shri Ramadhar Bind ke ghar tak pcc nirman kary length 700 feet",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 9.93,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140586-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Maidani me G.T road se shri ramnath ke ghar tak pcc nirman kary length 500 feet",
+                "agency": "ROHTAS(District Planning Officer Rohtas_IDA)",
+                "amount_lakh": 14.53,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140588-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Shri Dhannu Bind ke ghar se shri Ravidas bind ke ghar tak pcc nirman kary length 600 feet",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 7.93,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140399-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Shri Bijali Bind ke ghar se mukhy nahar tak pcc nirman kary length 700 fee and width 10 feet",
+                "agency": "ROHTAS(District Planning Officer Rohtas_IDA)",
+                "amount_lakh": 14.92,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140528-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Shri Mahendra Paswan ke ghar se kapil cheron, ramvir bind ke ghar hote hue jayram sah ke mil tak pcc nirman kary length 600 feet",
+                "agency": "ROHTAS(District Planning Officer Rohtas_IDA)",
+                "amount_lakh": 11.74,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140389-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Panchayat Sado Khar me ravidas Mandir Chowck ka PCC nirman karyn Length 225 feet and width 20 feet",
+                "agency": "ROHTAS(District Planning Officer Rohtas_IDA)",
+                "amount_lakh": 5.74,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140658-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Rajpur Pihra mukhya road se marchi dalit basti tak pcc nirman krya length 800 feet",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 8.89,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140563-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Chenari path se vaypar mandal hote hue shri shyam vihari yadav ke ghar tak pcc nirman kary length 500 feet",
+                "agency": "ROHTAS(District Planning Officer Rohtas_IDA)",
+                "amount_lakh": 12.76,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140530-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Guddiya Devi ke ghar se Dharmendra ji ke ghar hote hue vijay ram ji ke ghar se men road tak pcc nirman kary length 300 feet",
+                "agency": "ROHTAS(District Planning Officer Rohtas_IDA)",
+                "amount_lakh": 2.53,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140510-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Utkramit Madhya vidyalay kuchhila ka chardivari ka nirman karna hai Hight 6 feet aur length 180 feet",
+                "agency": "ROHTAS(District Planning Officer Rohtas_IDA)",
+                "amount_lakh": 9.89,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2025-2026\/198361-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Agrer transfarmer se lekar Shri Sarju Chaudhry ke ghar tak pcc nirman kary, length 500 feet",
+                "agency": "ROHTAS(District Planning Officer Rohtas_IDA)",
+                "amount_lakh": 8.99,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2025-2026\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18043\/2024-2025\/140499-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Mahadalit tola me mohan rai ke ghar se karamaini purahra path tak pcc nirman length 150 feet and width 4 feet",
+                "agency": "ROHTAS(District Planning Officer Rohtas_IDA)",
+                "amount_lakh": 10.13,
+                "date": "",
+                "letter_no": "LN\/MP18043\/2024-2025\/8"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Sasaram_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Jagjivan Ram",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "Jagjivan Ram",
+                "party": "INC"
+            },
+            {
+                "year": "1971",
+                "member": "Jagjivan Ram",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Jagjivan Ram",
+                "party": "JP"
+            },
+            {
+                "year": "1980",
+                "member": "Jagjivan Ram",
+                "party": "JP"
+            },
+            {
+                "year": "1984",
+                "member": "Jagjivan Ram",
+                "party": "INC(J)"
+            },
+            {
+                "year": "1989",
+                "member": "Chhedi Paswan",
+                "party": "JD"
+            },
+            {
+                "year": "1991",
+                "member": "Chhedi Paswan",
+                "party": "JD"
+            },
+            {
+                "year": "1996",
+                "member": "Muni Lal",
+                "party": "BJP"
+            },
+            {
+                "year": "1998",
+                "member": "Muni Lall",
+                "party": "BJP"
+            },
+            {
+                "year": "1999",
+                "member": "Muni Lall",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "Meira Kumar",
+                "party": "INC"
+            },
+            {
+                "year": "2009",
+                "member": "Meira Kumar",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Chhedi Paswan",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Chhedi Paswan",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Manoj Kumar",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री मनोज कुमार (Manoj Kumar)",
+                "winner_party": "INC",
+                "winner_votes": 513004,
+                "winner_pct": 46.76,
+                "runner_up": "Shivesh Kumar",
+                "runner_party": "BJP",
+                "runner_votes": 493847,
+                "runner_pct": 45.01,
+                "margin_votes": 19157,
+                "margin_pct": 1.75,
+                "nota_votes": 17219,
+                "nota_pct": 1.57,
+                "turnout_pct": 57.16
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Chhedi Paswan",
+                "winner_party": "BJP",
+                "winner_votes": 494800,
+                "winner_pct": 50.76,
+                "runner_up": "Meira Kumar",
+                "runner_party": "INC",
+                "runner_votes": 329055,
+                "runner_pct": 33.76,
+                "margin_votes": 165745,
+                "margin_pct": 17,
+                "nota_votes": 18988,
+                "nota_pct": 1.95,
+                "turnout_pct": 54.57
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Chhedi Paswan",
+                "winner_party": "BJP",
+                "winner_votes": 366087,
+                "winner_pct": 43.19,
+                "runner_up": "Meira Kumar",
+                "runner_party": "INC",
+                "runner_votes": 302760,
+                "runner_pct": 35.72,
+                "margin_votes": 63327,
+                "margin_pct": 7.47,
+                "nota_votes": 13379,
+                "nota_pct": 1.58,
+                "turnout_pct": 52.72
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Meira Kumar",
+                "winner_party": "INC",
+                "winner_votes": 192213,
+                "winner_pct": 32.09,
+                "runner_up": "Muni Lal",
+                "runner_party": "BJP",
+                "runner_votes": 149259,
+                "runner_pct": 24.92,
+                "margin_votes": 42954,
+                "margin_pct": 7.17,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Meira Kumar",
+                "winner_party": "INC",
+                "winner_votes": 416673,
+                "winner_pct": 59.76,
+                "runner_up": "Muni Lall",
+                "runner_party": "BJP",
+                "runner_votes": 158411,
+                "runner_pct": 22.72,
+                "margin_votes": 258262,
+                "margin_pct": 37.04,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Muni Lall",
+                "winner_party": "BJP",
+                "winner_votes": 257223,
+                "winner_pct": 39.37,
+                "runner_up": "Ram Keshi Bharati",
+                "runner_party": "RJD",
+                "runner_votes": 238547,
+                "runner_pct": 36.51,
+                "margin_votes": 18676,
+                "margin_pct": 2.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.87
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Muni Lall",
+                "winner_party": "BJP",
+                "winner_votes": 282865,
+                "winner_pct": 42.1,
+                "runner_up": "Ram Keshi Prasad",
+                "runner_party": "RJD",
+                "runner_votes": 194137,
+                "runner_pct": 28.89,
+                "margin_votes": 88728,
+                "margin_pct": 13.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.69
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Muni Lal",
+                "winner_party": "BJP",
+                "winner_votes": 282075,
+                "winner_pct": 48.17,
+                "runner_up": "Chhedi Paswan",
+                "runner_party": "JD",
+                "runner_votes": 228442,
+                "runner_pct": 39.01,
+                "margin_votes": 53633,
+                "margin_pct": 9.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Chhedi Paswan",
+                "winner_party": "JD",
+                "winner_votes": 210823,
+                "winner_pct": 44.49,
+                "runner_up": "Meira Kumar",
+                "runner_party": "INC",
+                "runner_votes": 188261,
+                "runner_pct": 39.73,
+                "margin_votes": 22562,
+                "margin_pct": 4.76,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Chhedi Paswan",
+                "winner_party": "JD",
+                "winner_votes": 306615,
+                "winner_pct": 57.7,
+                "runner_up": "Meira Kumar",
+                "runner_party": "INC",
+                "runner_votes": 192959,
+                "runner_pct": 36.31,
+                "margin_votes": 113656,
+                "margin_pct": 21.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.71
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Jagjivan Ram",
+                "winner_party": "INC(J)",
+                "winner_votes": 207275,
+                "winner_pct": 48.25,
+                "runner_up": "Mahabir Paswan",
+                "runner_party": "INC",
+                "runner_votes": 205903,
+                "runner_pct": 47.93,
+                "margin_votes": 1372,
+                "margin_pct": 0.32,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.73
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Jagjivan Ram",
+                "winner_party": "JP",
+                "winner_votes": 169207,
+                "winner_pct": 43.98,
+                "runner_up": "Mahabir Paswan",
+                "runner_party": "INC(I)",
+                "runner_votes": 118037,
+                "runner_pct": 30.68,
+                "margin_votes": 51170,
+                "margin_pct": 13.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.08
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Jagjivan Ram",
+                "winner_party": "JP",
+                "winner_votes": 327995,
+                "winner_pct": 78.49,
+                "runner_up": "Mungeri Lall",
+                "runner_party": "INC",
+                "runner_votes": 84185,
+                "runner_pct": 20.15,
+                "margin_votes": 243810,
+                "margin_pct": 58.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.98
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Jagjivan Ram",
+                "winner_party": "INC",
+                "winner_votes": 210353,
+                "winner_pct": 66.93,
+                "runner_up": "Mahabir Pasawan",
+                "runner_party": "INC(O)",
+                "runner_votes": 88153,
+                "runner_pct": 28.05,
+                "margin_votes": 122200,
+                "margin_pct": 38.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.62
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Jagjivan Ram",
+                "winner_party": "INC",
+                "winner_votes": 149355,
+                "winner_pct": 53.9,
+                "runner_up": "S. Ram",
+                "runner_party": "PSP",
+                "runner_votes": 38689,
+                "runner_pct": 13.96,
+                "margin_votes": 110666,
+                "margin_pct": 39.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.33
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Jagjivan Ram",
+                "winner_party": "INC",
+                "winner_votes": 137060,
+                "winner_pct": 54.27,
+                "runner_up": "Rameshwar Agnibhoj",
+                "runner_party": "SWA",
+                "runner_votes": 83065,
+                "runner_pct": 32.89,
+                "margin_votes": 53995,
+                "margin_pct": 21.38,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.83
+            }
+        }
+    }
+}

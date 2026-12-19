@@ -1,0 +1,660 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 109,
+        "starred_count": 6,
+        "unstarred_count": 103,
+        "recent_questions": [
+            {
+                "date": "07.08.2026",
+                "title": "Anganwadi-cum-Creches in Bihar",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3299_gxzkoi.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Setting up of Data Centres",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2837_r0l95I.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "World Trade Organisation",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2721_J6krct.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Assessment of Inter-State Migration of Workers",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2344_X3t5X0.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Prescription for Medicinal Syrups",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2292_qMZOMu.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Silt Deposition & Encroachment of Riverbeds",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1895_bzPILr.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Varanasi-Siliguri High-Speed Rail Corridor",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1739_XXtcjl.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Scheduled Caste Welfare Schemes",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1442_OAl95Z.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Khelo India Youth Games, 2025",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1333_v5HW0D.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Ethanol Blending",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU892_vXfvC6.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Budget Allocation for Bihar",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU641_hSzfUD.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Allocation of NCAP Funds to Bihar",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU199_me2aeM.pdf?source=lsapps"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Old-age Pension Schemes",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5002_8iKfzn.pdf?source=pqals"
+            },
+            {
+                "date": "19.03.2026",
+                "title": "Frauds under MSME Schemes",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4408_Ez9o3P.pdf?source=pqals"
+            },
+            {
+                "date": "18.03.2026",
+                "title": "Drug Trafficking on Railway Premises",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4179_U2qTX5.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "6,52,0,2,7",
+        "allocated_cr": 16.43,
+        "expenditure_cr": 6.53,
+        "works_recommended": 231,
+        "works_sanctioned": 128,
+        "works_completed": 66,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/208110-13.7 Installation of fixed garden gym equipment",
+                "description": "Construction of a gym at school campus plus 2 Higher Secondary School Agiaon Bazaar",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/92"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/199497-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "In Ward No 11 near the fire brigade platform chabutra construction near the Peepal tree",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/25"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/202240-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "janpuria construction of a PCC road from the main road to the village Approx 1500 feet",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 14.97,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/90"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/233937-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Ara Municipal Corporation Ward No 31 Bhalui Pur Drain and PCC construction from Lal Babu Sonars house up to Dilip Sonars house",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/109"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/208112-13.7 Installation of fixed garden gym equipment",
+                "description": "Construction of a open gym at school campus Plus Two SN Lal Higher Secondary School Akhgaon",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/93"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/208111-13.7 Installation of fixed garden gym equipment",
+                "description": "Construction of a open gym at Suhasat Sahdev Plus Two School Sandesh",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/93"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/199410-13.7 Installation of fixed garden gym equipment",
+                "description": "open gym",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/208113-13.7 Installation of fixed garden gym equipment",
+                "description": "Construction of a open gym at school campus Mano Baijnath Plus Two School Kulhadiya",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/94"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/230694-13.7 Installation of fixed garden gym equipment",
+                "description": "Construction of an open gym at 2 High School Sahar",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/102"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/237035-13.7 Installation of fixed garden gym equipment",
+                "description": "Construction of a gym at Middle School Babhanouli",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/116"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/208115-13.7 Installation of fixed garden gym equipment",
+                "description": "Construction of a open gym in front of the library building on Block Road Garhani Ward Four",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/95"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/177098-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community building in Dom Toli near Nawada police station, Ward-41.",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 9.6,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/237921-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "In Ward No 45 of Ara Municipal Corporation construction of drain with cover and PCC from Dr Jugal Kishores house to Ramraj Singhs house",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 8.09,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/117"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/177094-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PCC construction from Ara Canal to Charu Gram Primary School.",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 7.49,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18030\/2025-2026\/199498-1.3 Construction of buildings for community cultural activities",
+                "description": "Repair of Loknayak Jayprakash Memorial and Open Air Stage",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 4.58,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/177089-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "The PCC work on the road from Budhi Jethwara Nonar, Karath, Bihta Path to the school cemetery.",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 5.98,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/233938-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "New Housing Colony Chandwa PCC construction work from Bhola Rams house LIG 66 via Harinath Rams house LIG 5 up to LIG 15",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 11.09,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/109"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/199649-10.6 Street lights",
+                "description": "Near Saraiya Khandol Mode",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/199648-10.6 Street lights",
+                "description": "Akhgaon Bazaar",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18030\/2025-2026\/199647-10.6 Street lights",
+                "description": "Ramasadh Chowk Kori",
+                "agency": "BHOJPUR(DISTRICT PLANNING OFFICER BHOJPUR ARRAH_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18030\/2025-2026\/44"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Arrah_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "JD",
+        "timeline": [
+            {
+                "year": "1977",
+                "member": "Chandradeo Prasad Verma",
+                "party": "JP"
+            },
+            {
+                "year": "1980",
+                "member": "Chandradeo Prasad Verma",
+                "party": "JP(S)"
+            },
+            {
+                "year": "1984",
+                "member": "Baliram Bhagat",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Rameshwar Prasad",
+                "party": "IPF"
+            },
+            {
+                "year": "1991",
+                "member": "Ram Lakhan Singh Yadav",
+                "party": "JD"
+            },
+            {
+                "year": "1996",
+                "member": "Chandra Deo Prasad Verma",
+                "party": "JD"
+            },
+            {
+                "year": "1998",
+                "member": "H. P. Singh",
+                "party": "SAP"
+            },
+            {
+                "year": "1999",
+                "member": "Ram Prasad Singh",
+                "party": "RJD"
+            },
+            {
+                "year": "2004",
+                "member": "Kanti Singh",
+                "party": "RJD"
+            },
+            {
+                "year": "2009",
+                "member": "Meena Singh",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2014",
+                "member": "Raj Kumar Singh",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "R. K. Singh",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Sudama Prasad",
+                "party": "CPI(ML)L"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री सुदामा प्रसाद (Sudama Prasad)",
+                "winner_party": "CPI",
+                "winner_votes": 529382,
+                "winner_pct": 48.28,
+                "runner_up": "Raj Kumar Singh",
+                "runner_party": "BJP",
+                "runner_votes": 469574,
+                "runner_pct": 42.82,
+                "margin_votes": 59808,
+                "margin_pct": 5.46,
+                "nota_votes": 16963,
+                "nota_pct": 1.55,
+                "turnout_pct": 50.27
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "R. K. Singh",
+                "winner_party": "BJP",
+                "winner_votes": 566480,
+                "winner_pct": 52.42,
+                "runner_up": "Raju Yadav",
+                "runner_party": "CPI(ML)L",
+                "runner_votes": 419195,
+                "runner_pct": 38.79,
+                "margin_votes": 147285,
+                "margin_pct": 13.63,
+                "nota_votes": 21825,
+                "nota_pct": 2.02,
+                "turnout_pct": 51.81
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Raj Kumar Singh",
+                "winner_party": "BJP",
+                "winner_votes": 391074,
+                "winner_pct": 43.78,
+                "runner_up": "Sribhagwan Singh Kushwaha",
+                "runner_party": "RJD",
+                "runner_votes": 255204,
+                "runner_pct": 28.57,
+                "margin_votes": 135870,
+                "margin_pct": 15.21,
+                "nota_votes": 14703,
+                "nota_pct": 1.65,
+                "turnout_pct": 48.96
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Meena Singh",
+                "winner_party": "JD(U)",
+                "winner_votes": 212726,
+                "winner_pct": 38.24,
+                "runner_up": "Rama Kishore Singh",
+                "runner_party": "LJP",
+                "runner_votes": 138006,
+                "runner_pct": 24.81,
+                "margin_votes": 74720,
+                "margin_pct": 13.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Kanti Singh",
+                "winner_party": "RJD",
+                "winner_votes": 299422,
+                "winner_pct": 38.03,
+                "runner_up": "Ram Naresh Ram",
+                "runner_party": "CPI(ML)L",
+                "runner_votes": 149679,
+                "runner_pct": 19.01,
+                "margin_votes": 149743,
+                "margin_pct": 19.02,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Ram Prasad Singh",
+                "winner_party": "RJD",
+                "winner_votes": 264140,
+                "winner_pct": 38.74,
+                "runner_up": "H. P. Singh",
+                "runner_party": "JD(U)",
+                "runner_votes": 171858,
+                "runner_pct": 25.21,
+                "margin_votes": 92282,
+                "margin_pct": 13.53,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.46
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "H. P. Singh",
+                "winner_party": "SAP",
+                "winner_votes": 286286,
+                "winner_pct": 39.41,
+                "runner_up": "Chandra Deo Prasad Verma",
+                "runner_party": "RJD",
+                "runner_votes": 228122,
+                "runner_pct": 31.41,
+                "margin_votes": 58164,
+                "margin_pct": 8,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.88
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Chandra Deo Prasad Verma",
+                "winner_party": "JD",
+                "winner_votes": 192046,
+                "winner_pct": 30.13,
+                "runner_up": "Ram Prasad Singh",
+                "runner_party": "SAP",
+                "runner_votes": 151005,
+                "runner_pct": 23.69,
+                "margin_votes": 41041,
+                "margin_pct": 6.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.49
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Ram Lakhan Singh Yadav",
+                "winner_party": "JD",
+                "winner_votes": 275320,
+                "winner_pct": 40.92,
+                "runner_up": "Surajdeo Singh",
+                "runner_party": "JP",
+                "runner_votes": 219972,
+                "runner_pct": 32.69,
+                "margin_votes": 55348,
+                "margin_pct": 8.23,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.4
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Rameshwar Prasad",
+                "winner_party": "IPF",
+                "winner_votes": 178211,
+                "winner_pct": 32.65,
+                "runner_up": "Tulsi Singh",
+                "runner_party": "JD",
+                "runner_votes": 161771,
+                "runner_pct": 29.64,
+                "margin_votes": 16440,
+                "margin_pct": 3.01,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.56
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Baliram Bhagat",
+                "winner_party": "INC",
+                "winner_votes": 227206,
+                "winner_pct": 53.19,
+                "runner_up": "Noor Ahmad",
+                "runner_party": "LKD",
+                "runner_votes": 72284,
+                "runner_pct": 16.92,
+                "margin_votes": 154922,
+                "margin_pct": 36.27,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.58
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Chandradeo Prasad Verma",
+                "winner_party": "JP(S)",
+                "winner_votes": 158533,
+                "winner_pct": 38.43,
+                "runner_up": "Imamul Hai Khan",
+                "runner_party": "JP",
+                "runner_votes": 149584,
+                "runner_pct": 36.26,
+                "margin_votes": 8949,
+                "margin_pct": 2.17,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.29
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Chandradeo Prasad Verma",
+                "winner_party": "JP",
+                "winner_votes": 323913,
+                "winner_pct": 70.67,
+                "runner_up": "Baliram Bhagat",
+                "runner_party": "INC",
+                "runner_votes": 113036,
+                "runner_pct": 24.66,
+                "margin_votes": 210877,
+                "margin_pct": 46.01,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65
+            }
+        }
+    }
+}

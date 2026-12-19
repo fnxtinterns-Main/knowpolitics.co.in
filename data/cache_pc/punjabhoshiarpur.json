@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Budget Session 2026",
+                "pct": 55
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 53
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 65
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 5
+            },
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 27
+            }
+        ],
+        "total_questions": 51,
+        "starred_count": 2,
+        "unstarred_count": 49,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Food Processing Industries in Punjab",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Recruitment In Railways From Punjab",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3965_W9LoQS.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Rise in Merchandise Trade Deficit",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3862_FaNefr.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Impact of Rising Inflation on Household Consumption",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3564_bF5d80.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Zero-dose under Universal Immunisation Programme",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3367_98c7LQ.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Urban Housing Projects under PMAY-U in Punjab",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3126_xQxOk0.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Extension of Jal Jeevan Mission",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3018_bkuplC.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Review of Foodgrain Storage Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2936_iMhvND.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Deaths due to Manual Scavenging",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2562_Cosstz.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Unorganised Workers on e-Shram Portal from Punjab",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2441_SNttcx.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Shortage of Doctors",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2141_H2lWeF.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Retail Fuel Prices of Petrol, Diesel and Domestic LPG",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1881_ZCSE7I.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Suspension of Fortified Rice Distribution",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1736_v2QJ6j.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "e-Zero FIRs",
+                "type": "Starred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS135_VkkPML.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Exorbitant Fee Hikes by Private Schools",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1303_hXbJ20.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "1,324,0,2,7",
+        "allocated_cr": 15.46,
+        "expenditure_cr": 9.66,
+        "works_recommended": 398,
+        "works_sanctioned": 355,
+        "works_completed": 136,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/141570-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Streets & Drains",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/158162-9.5 Installing tube-wells and borewells",
+                "description": "Repair of Irrigation Tubewell",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/159298-9.5 Installing tube-wells and borewells",
+                "description": "Installation \/ Repair of Irrigation Tubewell",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/158572-9.5 Installing tube-wells and borewells",
+                "description": "Repair of Irrigation Tubewell",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 2.45,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/141713-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Phirni",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/141702-13.6 Development of public parks",
+                "description": "Construction of Park",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/141709-9.6 Providing drains and gutters for public drainage",
+                "description": "Disposal of Sullage water",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/141711-12.2 Creation of new ponds",
+                "description": "Construction of Pond",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/141705-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of SC Shamshan Ghat",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/141708-1.5 Construction of community centers and community halls",
+                "description": "Construction of SC Dharmshala",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/161799-1.5 Construction of community centers and community halls",
+                "description": "Consturction of Community Centre",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/141568-1.5 Construction of community centers and community halls",
+                "description": "Repair of Janj Garh",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/141710-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Streets",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/161880-11.3 Construction of footpaths and pedestrian ways",
+                "description": "For Street Interlock Tiles in Village Gera",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/141719-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "Construction of Dispencary",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/141718-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Streets & Drains",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/176203-10.2 Lighting of public spaces",
+                "description": "Installation of Solar Street Lights",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/141780-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Street",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/163661-9.6 Providing drains and gutters for public drainage",
+                "description": "Disposal of Sullage Water             ( Sewerage )",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18155\/2024-2025\/165824-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of New Link Road From Village Kukanet Upto Himachal Boundary Via Ghungrian Wala Mandir",
+                "agency": "HOSHIARPUR(DEPUTY COMMISSIONER HOSHIARPUR_IDA)",
+                "amount_lakh": 45.84,
+                "date": "",
+                "letter_no": "LN\/MP18155\/2024-2025\/18"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Hoshiarpur_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Amar Nath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Major General Jai Singh (retd.)",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1971",
+                "member": "Darbara Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Balbir Singh",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Giani Zail Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Kamal Chaudhry",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Kamal Chaudhry",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Kamal Chaudhry",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Kanshi Ram",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "1998",
+                "member": "Kamal Chaudhry",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Charanjit Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Avinash Rai Khanna",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Santosh Chowdhary",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Vijay Sampla",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Som Parkash",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Raj Kumar Chabbewal",
+                "party": "Aam Aadmi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Raj Kumar Chabbewal",
+                "winner_party": "AAP",
+                "winner_votes": 303859,
+                "winner_pct": 32.01,
+                "runner_up": "Yamini Gomar",
+                "runner_party": "INC",
+                "runner_votes": 259748,
+                "runner_pct": 27.37,
+                "margin_votes": 44111,
+                "margin_pct": 4.64,
+                "nota_votes": 5552,
+                "nota_pct": 0.59,
+                "turnout_pct": 58.65
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Som Parkash",
+                "winner_party": "BJP",
+                "winner_votes": 421320,
+                "winner_pct": 42.52,
+                "runner_up": "Raj Kumar Chabbewal",
+                "runner_party": "INC",
+                "runner_votes": 372790,
+                "runner_pct": 37.63,
+                "margin_votes": 48530,
+                "margin_pct": 4.89,
+                "nota_votes": 12868,
+                "nota_pct": 1.3,
+                "turnout_pct": 62.08
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Vijay Sampla",
+                "winner_party": "BJP",
+                "winner_votes": 346643,
+                "winner_pct": 36.05,
+                "runner_up": "Mohinder Singh Kaypee",
+                "runner_party": "INC",
+                "runner_votes": 333061,
+                "runner_pct": 34.64,
+                "margin_votes": 13582,
+                "margin_pct": 1.41,
+                "nota_votes": 5976,
+                "nota_pct": 0.62,
+                "turnout_pct": 64.74
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Santosh Chowdhary",
+                "winner_party": "INC",
+                "winner_votes": 358812,
+                "winner_pct": 42.55,
+                "runner_up": "Som Parkash",
+                "runner_party": "BJP",
+                "runner_votes": 358446,
+                "runner_pct": 42.51,
+                "margin_votes": 366,
+                "margin_pct": 0.04,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.9
+            }
+        }
+    }
+}

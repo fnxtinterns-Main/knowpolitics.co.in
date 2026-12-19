@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 94
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 71,
+        "starred_count": 6,
+        "unstarred_count": 65,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Strengthening of Passenger Services at Airports",
+                "type": "Starred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Assessment Of Progress Of Pm-Sgmby And Pm-Kusum",
+                "type": "Starred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS348_QuTCWE.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "PLI Scheme for Automobile and Auto Components",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3706_lr41bb.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Conservation of National Cultural Heritage",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3500_JoB2Dg.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Progress of AYUSH Hospitals",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3372_9yqWZV.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Review of Performance of MSME Schemes",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3180_NA3mSH.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Expansion of Community Radio Services",
+                "type": "Unstarred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2958_CcBjY3.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Assessment of Rural Schemes",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2589_bQRygR.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Development of Sports Infrastructure in Bihar",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2306_LEfAUl.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Assistance to Indian Nationals in Distress Abroad",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2083_HKsG5V.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Nuclear Power Projects",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1788_Bz7bOx.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Economic Data of Scheduled Castes",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1488_zaqkCv.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "PMKVY, JSS and NAPS in Bihar",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1175_7CfPjD.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Centrally Sponsored Schemes",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1137_ySuSgu.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Progress of NHs Projects in Seemanchal Region",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU718_QqFkoA.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "6,45,0,2,7",
+        "allocated_cr": 14.84,
+        "expenditure_cr": 8.07,
+        "works_recommended": 121,
+        "works_sanctioned": 84,
+        "works_completed": 60,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/160217-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (200W*8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.7,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/160219-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (200W*8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.7,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/160220-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (200W*8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.7,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/160210-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (200W*8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.7,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/160184-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (200W*8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.7,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/160182-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (200W*8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.7,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/160202-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (200W*8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.7,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/160200-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (200W*8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.7,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/219001-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16 meter high electric powered high mast LED lights",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.65,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2025-2026\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/152930-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (250W 8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/163627-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16 meter high electric powered high mast LED lights (250W  8)",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/152932-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (250W 8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/152950-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (250W 8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/152953-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (250W 8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/152954-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (200W*8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/152938-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (250W 8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/152940-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (250W 8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/152942-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (250W 8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/152947-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16-meter high electric-powered high mast LED (250W 8) lights.",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18038\/2025-2026\/163628-10.2 Lighting of public spaces",
+                "description": "Purchase and installation of 16meter high electric powered high mast LED lights (250W 8)",
+                "agency": "KATIHAR(DISTRICT PLANNING OFFICER KATIHAR_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18038\/2024-2025\/42"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Katihar_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Priya Gupta",
+                "party": "PSP"
+            },
+            {
+                "year": "1967",
+                "member": "S. Keshari",
+                "party": "INC"
+            },
+            {
+                "year": "1971",
+                "member": "Gyaneshwar Prasad Yadav",
+                "party": "ABJS"
+            },
+            {
+                "year": "1977",
+                "member": "Yuvraj",
+                "party": "JP"
+            },
+            {
+                "year": "1980",
+                "member": "Tariq Anwar",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "Tariq Anwar",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Yuvaraj",
+                "party": "JD"
+            },
+            {
+                "year": "1991",
+                "member": "Md. Yunus Salim",
+                "party": "JD"
+            },
+            {
+                "year": "1996",
+                "member": "Tariq Anwar",
+                "party": "INC"
+            },
+            {
+                "year": "1998",
+                "member": "Tariq Anwar",
+                "party": "INC"
+            },
+            {
+                "year": "1999",
+                "member": "Nikhil Kumar Choudhary",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "Nikhil Kumar Choudhary",
+                "party": "BJP"
+            },
+            {
+                "year": "2009",
+                "member": "Nikhil Kumar Choudhary",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Tariq Anwar",
+                "party": "NCP"
+            },
+            {
+                "year": "2019",
+                "member": "Dulal Chandra Goswami",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2024",
+                "member": "Tariq Anwar",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री तारिक अनवर (Tariq Anwar)",
+                "winner_party": "INC",
+                "winner_votes": 567092,
+                "winner_pct": 48.41,
+                "runner_up": "Dulal Chandra Goswami",
+                "runner_party": "JD(U)",
+                "runner_votes": 517229,
+                "runner_pct": 44.15,
+                "margin_votes": 49863,
+                "margin_pct": 4.26,
+                "nota_votes": 22939,
+                "nota_pct": 1.96,
+                "turnout_pct": 63.76
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Dulal Chandra Goswami",
+                "winner_party": "JD(U)",
+                "winner_votes": 559423,
+                "winner_pct": 50.05,
+                "runner_up": "Tariq Anwar",
+                "runner_party": "INC",
+                "runner_votes": 502220,
+                "runner_pct": 44.93,
+                "margin_votes": 57203,
+                "margin_pct": 5.12,
+                "nota_votes": 20584,
+                "nota_pct": 1.84,
+                "turnout_pct": null
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Tariq Anwar",
+                "winner_party": "NCP",
+                "winner_votes": 431292,
+                "winner_pct": 44.11,
+                "runner_up": "Nikhil Kumar Choudhary",
+                "runner_party": "BJP",
+                "runner_votes": 316552,
+                "runner_pct": 32.37,
+                "margin_votes": 114740,
+                "margin_pct": 11.74,
+                "nota_votes": 3287,
+                "nota_pct": 0.34,
+                "turnout_pct": null
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Nikhil Kumar Choudhary",
+                "winner_party": "BJP",
+                "winner_votes": 269834,
+                "winner_pct": 37.23,
+                "runner_up": "Tariq Anwar",
+                "runner_party": "NCP",
+                "runner_votes": 255819,
+                "runner_pct": 35.3,
+                "margin_votes": 14015,
+                "margin_pct": 1.93,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Nikhil Kumar Choudhary",
+                "winner_party": "BJP",
+                "winner_votes": 288922,
+                "winner_pct": 41.01,
+                "runner_up": "Tariq Anwar",
+                "runner_party": "NCP",
+                "runner_votes": 286357,
+                "runner_pct": 40.65,
+                "margin_votes": 2565,
+                "margin_pct": 0.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Nikhil Kumar Choudhary",
+                "winner_party": "BJP",
+                "winner_votes": 280911,
+                "winner_pct": 43.92,
+                "runner_up": "Tariq Anwar",
+                "runner_party": "NCP",
+                "runner_votes": 144059,
+                "runner_pct": 22.52,
+                "margin_votes": 136852,
+                "margin_pct": 21.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.26
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Tariq Anwar",
+                "winner_party": "INC",
+                "winner_votes": 337360,
+                "winner_pct": 47.87,
+                "runner_up": "Nikhil Kumar Choudhary",
+                "runner_party": "BJP",
+                "runner_votes": 316923,
+                "runner_pct": 44.97,
+                "margin_votes": 20437,
+                "margin_pct": 2.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Tariq Anwar",
+                "winner_party": "INC",
+                "winner_votes": 267927,
+                "winner_pct": 42.11,
+                "runner_up": "Nikhil Kumar Choudhary",
+                "runner_party": "BJP",
+                "runner_votes": 179641,
+                "runner_pct": 28.23,
+                "margin_votes": 88286,
+                "margin_pct": 13.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.96
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Md. Yunus Salim",
+                "winner_party": "JD",
+                "winner_votes": 174430,
+                "winner_pct": 35.05,
+                "runner_up": "Tariq Anwar",
+                "runner_party": "INC",
+                "runner_votes": 150808,
+                "runner_pct": 30.3,
+                "margin_votes": 23622,
+                "margin_pct": 4.75,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.22
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Yuvaraj",
+                "winner_party": "JD",
+                "winner_votes": 338782,
+                "winner_pct": 54.71,
+                "runner_up": "Tariq Anwar",
+                "runner_party": "INC",
+                "runner_votes": 235604,
+                "runner_pct": 38.05,
+                "margin_votes": 103178,
+                "margin_pct": 16.66,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.77
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Tariq Anwar",
+                "winner_party": "INC",
+                "winner_votes": 229883,
+                "winner_pct": 50.06,
+                "runner_up": "Juvraj",
+                "runner_party": "JP",
+                "runner_votes": 183940,
+                "runner_pct": 40.06,
+                "margin_votes": 45943,
+                "margin_pct": 10,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.99
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Tariq Anwar",
+                "winner_party": "INC(I)",
+                "winner_votes": 138099,
+                "winner_pct": 44.21,
+                "runner_up": "Yuvraj",
+                "runner_party": "JP",
+                "runner_votes": 99943,
+                "runner_pct": 31.99,
+                "margin_votes": 38156,
+                "margin_pct": 12.22,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.09
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Yuvraj",
+                "winner_party": "JP",
+                "winner_votes": 215074,
+                "winner_pct": 69.41,
+                "runner_up": "Tariq Anwar",
+                "runner_party": "INC",
+                "runner_votes": 85285,
+                "runner_pct": 27.52,
+                "margin_votes": 129789,
+                "margin_pct": 41.89,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.17
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Gyaneshwar Prasad Yadav",
+                "winner_party": "ABJS",
+                "winner_votes": 96422,
+                "winner_pct": 35.05,
+                "runner_up": "Sita Ram Keshri",
+                "runner_party": "INC",
+                "runner_votes": 83533,
+                "runner_pct": 30.37,
+                "margin_votes": 12889,
+                "margin_pct": 4.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.8
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "S. Keshari",
+                "winner_party": "INC",
+                "winner_votes": 58776,
+                "winner_pct": 22.54,
+                "runner_up": "P. Gupta",
+                "runner_party": "PSP",
+                "runner_votes": 57803,
+                "runner_pct": 22.16,
+                "margin_votes": 973,
+                "margin_pct": 0.38,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.08
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Priya Gupta",
+                "winner_party": "PSP",
+                "winner_votes": 82531,
+                "winner_pct": 45.44,
+                "runner_up": "Bhola Nath Biswas",
+                "runner_party": "INC",
+                "runner_votes": 64994,
+                "runner_pct": 35.79,
+                "margin_votes": 17537,
+                "margin_pct": 9.65,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 42.32
+            }
+        }
+    }
+}

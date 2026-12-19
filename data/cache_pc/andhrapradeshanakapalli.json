@@ -1,0 +1,563 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 84
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 47
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 67
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 138,
+        "starred_count": 15,
+        "unstarred_count": 123,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Status of NH-516C",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "NPAs in Gold Loans",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3648_gvFHPo.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Release of Subsidy to Fertilizer Companies under DBT System",
+                "type": "Starred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS285_6MLkZM.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Establishment of Industry-Linked Skill Development Centre in Anakapalli",
+                "type": "Starred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS206_AQ2o13.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Ayushman Arogya Mandirs in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2274_PmR4yf.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Supply of Drinking Water under JJM",
+                "type": "Starred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS166_mInSrU.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "National Drug Control Vision",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1440_864t7l.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Gram Panchayat Development Plans",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1491_5Dv0Nr.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Watershed Development Component of PMKSY-2 0",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU878_TgZGGW.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Mobile Towers in PVTG Villages in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU668_J4ouH5.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "One District One Product",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU311_z00ik8.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "National Cooperative Policy 2025",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU411_fK1iFi.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Navodaya Vidyalayas in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU211_b281Et.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Carbon Footprint of Leather Industry",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6378_mEFuk7.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Digitalisation and Technological Upgradation of Statistical Systems",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6168_godBgP.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "2,2,0,2,7",
+        "allocated_cr": 20.51,
+        "expenditure_cr": 5.56,
+        "works_recommended": 157,
+        "works_sanctioned": 153,
+        "works_completed": 34,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18002\/2025-2026\/197316-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Urgent repairs to Kamalapuram - Potladurthi road from KM 18-110 - 18-200 near Potladurthi Village of Yerraguntla Mandal in YSR Kadapa District",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 24.81,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/219744-1.5 Construction of community centers and community halls",
+                "description": "Construction of community hall at Gandhinagaram habitation of Anakapalli Mandal",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 24,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/212960-9.6 Providing drains and gutters for public drainage",
+                "description": "Providing of RCC Drain near apartment (RTPP Main road), in Potladurthy village of Yerraguntla Mandal.",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/219710-2.7 Providing CCTV camera system for security of public areas",
+                "description": "Providing CCTV Cameras (60) system for security of public areas in Anakapalli town area of Anakapalli Mandal",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 24.98,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/243785-2.6 Patrolling vehicles to Government institution for public conveniences, safety and security",
+                "description": "Providing New Scorpio-N to the SP Office, Anakapalli district for the purpose of Petrolling Vehicle to the Public convenience, safety and security.",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 26.25,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/232408-9.3 Installing community drinking water plants",
+                "description": "Providing 1000 LPH RO Water plant with shed at Somavaram Village of Kasimkota Mandal",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/232412-9.3 Installing community drinking water plants",
+                "description": "Providing 1000 LPH RO Water plant with shed at Ugginapalem Village of Parawada palem G.P of Kasimkota Mandal",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/219766-9.3 Installing community drinking water plants",
+                "description": "Construction of 1000 Ltrs. LPH RO water plant at BRT colony of Pisinikada Village of Anakapalli Mandal",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/240802-9.3 Installing community drinking water plants",
+                "description": "Providing 1000 LPH RO water plant with shed at Koruvada Jagannadhapuram village of K.Kotapadu Mandal",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 5.99,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/240794-9.3 Installing community drinking water plants",
+                "description": "Providing 1000 LPH RO Water plant with shed at Dr. B.R.Ambedkar Gurukulam (Boys) at Tenugupudi Village of Devarapalli Mandal",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/240800-9.3 Installing community drinking water plants",
+                "description": "Providing 1000 LPH RO Water plant with shed at Bowluwada Village of Anakapalli Mandal",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 5.99,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/220737-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of class rooms (Science Group) to Govt. Degree College of V.Madugula Village and Mandal of Anakapalli District",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 39.99,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/220734-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of class rooms (Arts Group) to Govt. Degree College of V.Madugula village and mandal  of Anakapalli District",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 40,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/256736-6.16 Setting up of laboratories",
+                "description": "Providing lab requirements, Iron Almarahs, Lab tables and Chairs to  Govt. Jr.college at Woodpeta of Anakapalli North in Ward No.83 of GVMC of Anakapalli",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/248544-10.2 Lighting of public spaces",
+                "description": "Providing Decorative lighting to BN Road from KM 109(735) to 110(00) that is from RDO office to ABID Center for 265 Mtrs One side and from KM 109 (735) to 109 (790) for 55 Mtrs other side and to NCS Road from KM 00 (00) ",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 19.1,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/256734-9.3 Installing community drinking water plants",
+                "description": "Providing 1000 LPHS RO Water Plant with shed at Govt. Junior College Premises at WOODPETA of Anakapalli North in Ward No.83 of GVMC of Anakapalli mandal",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2025-2026\/256732-9.3 Installing community drinking water plants",
+                "description": "Providing 1000 LPHS RO Water Plant with shed at Jamadulla Palem Village of Kasimkota mandal",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 5.98,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2026-2027\/274759-10.2 Lighting of public spaces",
+                "description": "Providing High - Mast lights at Shankaram Village of Anakapalli Mandal and District",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2026-2027\/274760-10.2 Lighting of public spaces",
+                "description": "Providing High-Mast lights at Gopalapuram Village of Anakapalli Mandal and District",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18002\/2026-2027\/274772-10.2 Lighting of public spaces",
+                "description": "Providing High-Mast lights at K.Thalarivanipalem hamlet of Golagam Village of Anakapalli Mandal and District",
+                "agency": "Anakapalli(DISTRICT COLLECTOR ANAKAPALLI_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18002\/2025-2026\/43"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Anakapalli_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Missula Suryanarayana Murti",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Missula Suryanarayana Murti",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "S. R. A. S. Appala Naidu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "S. R. A. S. Appala Naidu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "S. R. A. S. Appala Naidu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "P. Appalanarasimham",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "Konathala Ramakrishna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Konathala Ramakrishna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Chintakayala Ayyanna Patrudu",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1998",
+                "member": "Gudivada Gurunadha Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Ganta Srinivasa Rao",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2004",
+                "member": "Pappala Chalapathirao",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2009",
+                "member": "Sabbam Hari",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Muttamsetti Srinivasa Rao",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2019",
+                "member": "Beesetti Venkata Satyavathi",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "C. M. Ramesh",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "C. M. Ramesh",
+                "winner_party": "BJP",
+                "winner_votes": 762069,
+                "winner_pct": 57.5,
+                "runner_up": "Budi Mutyala Naidu",
+                "runner_party": "YSRCP",
+                "runner_votes": 465539,
+                "runner_pct": 35.13,
+                "margin_votes": 296530,
+                "margin_pct": 22.37,
+                "nota_votes": 26235,
+                "nota_pct": 1.98,
+                "turnout_pct": 82.97
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Beesetti Venkata Satyavathi",
+                "winner_party": "YSRCP",
+                "winner_votes": 586226,
+                "winner_pct": 47.33,
+                "runner_up": "Adari Anand Kumar",
+                "runner_party": "TDP",
+                "runner_votes": 497034,
+                "runner_pct": 40.13,
+                "margin_votes": 89192,
+                "margin_pct": 7.2,
+                "nota_votes": 34897,
+                "nota_pct": 2.82,
+                "turnout_pct": 81.54
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Muttamsetti Srinivasa Rao",
+                "winner_party": "TDP",
+                "winner_votes": 568463,
+                "winner_pct": 49.51,
+                "runner_up": "Gudivada Amarnath",
+                "runner_party": "YSRCP",
+                "runner_votes": 520531,
+                "runner_pct": 45.34,
+                "margin_votes": 47932,
+                "margin_pct": 4.17,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.92
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Sabbam Hari",
+                "winner_party": "INC",
+                "winner_votes": 369968,
+                "winner_pct": 35.3,
+                "runner_up": "Nookarapu Surya Prakasa Rao",
+                "runner_party": "TDP",
+                "runner_votes": 317056,
+                "runner_pct": 30.25,
+                "margin_votes": 52912,
+                "margin_pct": 5.05,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 78.7
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Pappala Chalapathirao",
+                "winner_party": "TDP",
+                "winner_votes": 385406,
+                "winner_pct": 49.28,
+                "runner_up": "Nanda Gopal Gandham",
+                "runner_party": "INC",
+                "runner_votes": 369992,
+                "runner_pct": 47.31,
+                "margin_votes": 15414,
+                "margin_pct": 1.97,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.44
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Gudivada Gurunadha Rao",
+                "winner_party": "INC",
+                "winner_votes": 321840,
+                "winner_pct": 43.96,
+                "runner_up": "Chintakayala Ayyanna Patrudu",
+                "runner_party": "TDP",
+                "runner_votes": 295915,
+                "runner_pct": 40.42,
+                "margin_votes": 25925,
+                "margin_pct": 3.54,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.56
+            }
+        }
+    }
+}

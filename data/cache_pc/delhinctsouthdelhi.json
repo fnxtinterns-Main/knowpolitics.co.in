@@ -1,0 +1,627 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 169,
+        "starred_count": 11,
+        "unstarred_count": 158,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Road Projects to de-congest Delhi",
+                "type": "Starred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "G Service In Delhi And Mumbai",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4062_voUuBB.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Curbing Cyber Financial Frauds",
+                "type": "Starred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS337_x3tuGy.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "EPS-1995",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3455_gf7EWa.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Beneficiaries under PMMVY",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3264_1SXWpO.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Study in All India Institute of Ayurveda",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3288_Vl8rin.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Encroachment on DDA Land",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3156_BQE2F5.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Modernisation Work of Post Office",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2801_kszsk5.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Remunerative Price for Milk",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2558_mYemSR.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Foreign Nationals Involved in Drug Trafficking",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2663_ZoImMM.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Tourism Competitiveness and Global Promotion of India",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2315_M4e16B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Vacancies in Teaching and Non-Teaching Posts in University of Delhi",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2447_7ntthZ.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beneficiaries under Beti Bachao Beti Padhao",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2072_Vrmd9J.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "NHAI Projects in Delhi",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2053_DcYH3b.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "11,104,0,2,7",
+        "allocated_cr": 15.35,
+        "expenditure_cr": 4.67,
+        "works_recommended": 151,
+        "works_sanctioned": 130,
+        "works_completed": 58,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/176855-13.6 Development of public parks",
+                "description": "Construction of Artistic Gazebo in the park opposite N-33, N34, Kalkaji, Central Zone, New Delhi",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 7.61,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/187243-13.6 Development of public parks",
+                "description": "Construction of Artistic Gazebo at Park Near N24 AND N-25 SAKET",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 7.61,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/223748-10.2 Lighting of public spaces",
+                "description": "Providing of lighting arrangement on Ram Mandir Road from entry near D-3 and 4 Vasant Kunj to Paramhans Advait, Anand Dham Ward No. 156",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 7.97,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/176858-13.7 Installation of fixed garden gym equipment",
+                "description": "Supply and installation of open gym equipment at Sector B Pocket 8 Vasant Kunj, Zouth Zone",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 5.04,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/176856-13.7 Installation of fixed garden gym equipment",
+                "description": "Supply and installation of open Gym equipment at Sector-A Pocket-B Vasant Kunj South Zone",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 5.04,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/228928-10.2 Lighting of public spaces",
+                "description": "Providing and fixing 195 nos of LED lights fittings with accessories at various locations in ward no. 181 molarband under central zone",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 6.93,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/227559-10.6 Street lights",
+                "description": "Installation of 4 semi high mast poles with LED fittings in ward no. 175, Kalkaji under Central Zone",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 7.42,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/235099-13.6 Development of public parks",
+                "description": "Construction of Artistic Gazebo Hexagonal at park near L-52, L-Block, Kalkaji ward 175, CNZ",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 6.37,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/235101-13.6 Development of public parks",
+                "description": "Construction of Artistic Gazebo Hexagonal at park near K-18-32, K-Bloci, Kalkaji ward 175, CNZ",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 6.36,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/235103-13.6 Development of public parks",
+                "description": "Construction of Artistic Gazebo Hexagonal at park near 209, Subhash Khand Park, Giri Nagar, Kalkaji ward 175, CNZ",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 6.36,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/235102-13.6 Development of public parks",
+                "description": "Construction of Artistic Gazebo Hexagonal at park near 100, Amirchand Khand, Park, Giri Nagar, Kalkaji ward 175, CNZ",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 6.37,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/235096-13.6 Development of public parks",
+                "description": "Construction of Artistic Gazebo Hexagonal at park near 3 oblige 17, Nehru Extn., Park, Kalkaji ward 175, CNZ",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 6.36,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/47"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/235093-13.6 Development of public parks",
+                "description": "Construction of Artistic Gazebo Hexagonal at park near G-115, G Block, Kalkaji ward 175, CNZ",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 6.37,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/235095-13.6 Development of public parks",
+                "description": "Construction of Artistic Gazebo Hexagonal at park near 40 oblige 211, Kalkaji ward 175, CNZ",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 6.37,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/235097-13.6 Development of public parks",
+                "description": "Construction of Artistic Gazebo Hexagonal at park near C-22A, Kalkaji ward 175, CNZ",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 6.37,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/235094-13.6 Development of public parks",
+                "description": "Construction of Artistic Gazebo Hexagonal at park near C-100, Kalkaji ward 175, CNZ",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 6.37,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/236531-10.2 Lighting of public spaces",
+                "description": "Provision of lighting arrangement with 12mtrs semi high mast poles with LED at various locations in ward no. 177, Harkesh Nagar, CNZ",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 7.5,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/215513-10.2 Lighting of public spaces",
+                "description": "Provision of lighting arrangement the semi high mast pole (with LED fittings) at various location under South Delhi Parliyamentary Constituency, CNZ, MCD",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 6.97,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/215512-10.2 Lighting of public spaces",
+                "description": "Provision of lighting arrangement with Octagonal poles (alongwith fittings) at various location under South Delhi Parliayment Constituency, CNZ MCD",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 7.04,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18399\/2025-2026\/228930-10.2 Lighting of public spaces",
+                "description": "Provision of lighting poles octagonal and SHML with LED fittings at various locations in ward no. 181 Molarband under central zone",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 7.17,
+                "date": "",
+                "letter_no": "LN\/MP18399\/2025-2026\/24"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/South_Delhi_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1967",
+                "member": "Balraj Madhok",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1971",
+                "member": "Shashi Bhushan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Vijay Kumar Malhotra",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Charanjit Singh",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Lalit Maken",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1985",
+                "member": "Arjun Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Madan Lal Khurana",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Madan Lal Khurana",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Sushma Swaraj",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Sushma Swaraj",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Vijay Kumar Malhotra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Vijay Kumar Malhotra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Ramesh Kumar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Ramesh Bidhuri",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Ramesh Bidhuri",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Ramvir Singh Bidhuri",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Ramvir Singh Bidhuri",
+                "winner_party": "BJP",
+                "winner_votes": 692832,
+                "winner_pct": 53.46,
+                "runner_up": "Sahiram Pehalwan",
+                "runner_party": "AAP",
+                "runner_votes": 568499,
+                "runner_pct": 43.87,
+                "margin_votes": 124333,
+                "margin_pct": 9.59,
+                "nota_votes": 5961,
+                "nota_pct": 0.46,
+                "turnout_pct": 56.52
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ramesh Bidhuri",
+                "winner_party": "BJP",
+                "winner_votes": 687014,
+                "winner_pct": 56.58,
+                "runner_up": "Raghav Chadha",
+                "runner_party": "AAP",
+                "runner_votes": 319971,
+                "runner_pct": 26.35,
+                "margin_votes": 367043,
+                "margin_pct": 30.23,
+                "nota_votes": 5264,
+                "nota_pct": 0.43,
+                "turnout_pct": 58.75
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ramesh Bidhuri",
+                "winner_party": "BJP",
+                "winner_votes": 497980,
+                "winner_pct": 45.17,
+                "runner_up": "Col. Devinder Sehrawat",
+                "runner_party": "AAP",
+                "runner_votes": 390980,
+                "runner_pct": 35.47,
+                "margin_votes": 107000,
+                "margin_pct": 9.7,
+                "nota_votes": 4010,
+                "nota_pct": 0.36,
+                "turnout_pct": 62.9
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Ramesh Kumar",
+                "winner_party": "INC",
+                "winner_votes": 360278,
+                "winner_pct": 49.27,
+                "runner_up": "Ramesh Bidhuri",
+                "runner_party": "BJP",
+                "runner_votes": 267059,
+                "runner_pct": 36.52,
+                "margin_votes": 93219,
+                "margin_pct": 12.75,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47.41
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Prof. Vijay Kumar Malhotra",
+                "winner_party": "BJP",
+                "winner_votes": 240654,
+                "winner_pct": 50.25,
+                "runner_up": "R. K. Anand",
+                "runner_party": "INC",
+                "runner_votes": 224649,
+                "runner_pct": 46.91,
+                "margin_votes": 16005,
+                "margin_pct": 3.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 39.87
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Prof. Vijay Kumar Malhotra",
+                "winner_party": "BJP",
+                "winner_votes": 261230,
+                "winner_pct": 52.25,
+                "runner_up": "Dr. Manmohan Singh",
+                "runner_party": "INC",
+                "runner_votes": 231231,
+                "runner_pct": 46.25,
+                "margin_votes": 29999,
+                "margin_pct": 6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.87
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Sushma Swaraj",
+                "winner_party": "BJP",
+                "winner_votes": 331756,
+                "winner_pct": 58.24,
+                "runner_up": "Ajay Maken",
+                "runner_party": "INC",
+                "runner_votes": 215043,
+                "runner_pct": 37.75,
+                "margin_votes": 116713,
+                "margin_pct": 20.49,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 5
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Sushma Swaraj",
+                "winner_party": "BJP",
+                "winner_votes": 294570,
+                "winner_pct": 54.69,
+                "runner_up": "Kapil Sibal",
+                "runner_party": "INC",
+                "runner_votes": 180564,
+                "runner_pct": 33.52,
+                "margin_votes": 114006,
+                "margin_pct": 21.17,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 5
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Madan Lal Khurana",
+                "winner_party": "BJP",
+                "winner_votes": 208728,
+                "winner_pct": 39.49,
+                "runner_up": "Romesh Bhandari",
+                "runner_party": "INC",
+                "runner_votes": 158005,
+                "runner_pct": 29.89,
+                "margin_votes": 48723,
+                "margin_pct": 9.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 5
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Madan Lal Khurana",
+                "winner_party": "BJP",
+                "winner_votes": 382904,
+                "winner_pct": 60.66,
+                "runner_up": "Subhash Chopra",
+                "runner_party": "INC",
+                "runner_votes": 77910,
+                "runner_pct": 22.14,
+                "margin_votes": 204994,
+                "margin_pct": 38.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 4
+            }
+        }
+    }
+}

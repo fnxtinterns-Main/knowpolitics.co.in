@@ -1,0 +1,111 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "6,66,0,2,7",
+        "allocated_cr": 15.99,
+        "expenditure_cr": 0,
+        "works_recommended": 1,
+        "works_sanctioned": 0,
+        "works_completed": 0,
+        "works": []
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Munger_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "JD(U)",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Lalan Singh",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2014",
+                "member": "Veena Devi",
+                "party": "LJP"
+            },
+            {
+                "year": "2019",
+                "member": "Rajiv Ranjan Singh",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2024",
+                "member": "Lalan Singh",
+                "party": "JD(U)"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री राजीव रंजन सिंह (ललन सिंह)",
+                "winner_party": "JD(U)",
+                "winner_votes": 550146,
+                "winner_pct": 48.3,
+                "runner_up": "Kumari Anita",
+                "runner_party": "RJD",
+                "runner_votes": 469276,
+                "runner_pct": 41.2,
+                "margin_votes": 80870,
+                "margin_pct": 7.1,
+                "nota_votes": 21951,
+                "nota_pct": 1.93,
+                "turnout_pct": 55.55
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Rajiv Ranjan Singh",
+                "winner_party": "JD(U)",
+                "winner_votes": 528762,
+                "winner_pct": 51.03,
+                "runner_up": "Neelam Devi",
+                "runner_party": "INC",
+                "runner_votes": 360825,
+                "runner_pct": 34.82,
+                "margin_votes": 167937,
+                "margin_pct": 16.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.9
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Veena Devi",
+                "winner_party": "LJP",
+                "winner_votes": 352911,
+                "winner_pct": 36.8,
+                "runner_up": "Lalan Singh",
+                "runner_party": "JD(U)",
+                "runner_votes": 243827,
+                "runner_pct": 26.67,
+                "margin_votes": 109084,
+                "margin_pct": 11.93,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.17
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Lalan Singh",
+                "winner_party": "JD(U)",
+                "winner_votes": 374317,
+                "winner_pct": 57.45,
+                "runner_up": "Ram Badan Rai",
+                "runner_party": "RJD",
+                "runner_votes": 184956,
+                "runner_pct": 28.38,
+                "margin_votes": 189361,
+                "margin_pct": 29.09,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.65
+            }
+        }
+    }
+}

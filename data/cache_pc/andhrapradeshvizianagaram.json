@@ -1,0 +1,476 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 180,
+        "starred_count": 19,
+        "unstarred_count": 161,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Implementation of Integrated Cold Chain & Value Addition Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Ai, Technology And Employment Initiatives For Vizianagaram",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4029_rfvI4F.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Medical Certification of Cause of Deaths",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3690_o4QUo9.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Sanctioning of New Jan Shiksha Sansthans",
+                "type": "Starred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS311_suCEua.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Shipbuilding and Ship Repair Clusters in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3292_KzPldl.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Projects and Schemes Financed by HUDCO",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3020_HeCcsN.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Status of NUDM",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3166_ttkwZ6.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Restoration of Trains in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2848_hI4fYl.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Status of Special Economic Zones",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2550_FGbACi.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Establishment of Foreign Universities Campuses in India",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2452_reN7QS.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Fortified Rice Programme",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2163_bhevlE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Development of Areas under Integrated Tribal Development Agency",
+                "type": "Starred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS168_7yOt1J.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Green Energy Corridor Phase-III Project in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1614_btbFv6.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Enterprises Promoted under SVEP",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1408_r4Pgym.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Central Assistance under Samagra Shiksha Scheme",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1155_FMZk7t.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "2,24,0,2,7",
+        "allocated_cr": 18.6,
+        "expenditure_cr": 2.98,
+        "works_recommended": 149,
+        "works_sanctioned": 144,
+        "works_completed": 39,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/176276-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Rama Mandiram to Krishna Mandiram at Paradhi Village Bobbili Mandal",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/180261-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Requirement of Additional Poles in F.O of Sarpanch Godiyada in Godiyada Village of Gantyada Mandal in Gajapathinagaram Constituency",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 8.74,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/180262-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Shifting of 11 KV Line from Korlam Cheruku Kata to Ginjeru Village in F.O Sarpanch GP at Ginjeru in Gantyada Mandal of Gajapathinagaram Constituency",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 6.97,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/169591-9.2 Construction of water tanks",
+                "description": "Repairs to OHSR Stair Case in Pinavemali Village of Vizianagaram Mandal",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 3.86,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/169593-9.2 Construction of water tanks",
+                "description": "Repairs to OHSR Stair Case in Gollalapeta Village covered in Sarika Revenue Area",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 1.99,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/169588-9.2 Construction of water tanks",
+                "description": "Repairs to OHSR Stair Case in Korukonda Village of Vizianagaram Mandal.",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 2.45,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/169584-9.2 Construction of water tanks",
+                "description": "Repairs to OHSR Stair Case in Chelluru Village of Vizianagaram Mandal.",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 2.95,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2025-2026\/192557-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Extension of CC Road from R and B Road to Asiramma Veedhi at Therlam Village in Therlam Mandal.",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 3.81,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2025-2026\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/174835-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from InugantiAdhilaxmi House to Palisetti Venkatamma House at Ambedkar Colony in ward No.10 of Bobbili Municipality",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 2.77,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/174836-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Damma Pushapalatha House to Vajji Madhu House at Ambedkar Colony in ward No.10 of Bobbili Municipality",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 2.7,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/25"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/174830-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Karri kumar vacant land to Bonthu Uma Maheswari house House at Ambedkar Colony in ward No.10 of Bobbili Municipality",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 2.9,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/174809-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Karri Pydiraju house to karrikumar House at Ambedkar Colony in ward No.10 of Bobbili Municipality",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 2.86,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/174824-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Karri Satyam House to Karri Trinadha House at Ambedkar Colony in ward No.10 of Bobbili Municipality",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 2.73,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/174833-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Contruction of CC Road from Mamidi Ganesh House to Pyla Ramu House at Ambedkar Colony in ward No.10 of Bobbili Municipality",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 3.42,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/174779-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from MusidipalliAppalaswamy House to Chinthala Chinnarao House at Ambedkar Colony in ward No.10 of Bobbili Municipality",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 5.87,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2024-2025\/174808-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Gollapalli Swamy House to KonuruMugathamma House at Ambedkar Colony in ward No.10 of Bobbili Municipality",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 4.54,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2025-2026\/192556-9.9 Providing supply pipelines for drinking water",
+                "description": "Providing Drinking Water Facilities to Yadava Colony at Pydayyavalasa Village of Laveru Mandal in Etcherla Constituency.",
+                "agency": "SRIKAKULAM(District Collector Srikakulam_IDA)",
+                "amount_lakh": 2.64,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2025-2026\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2025-2026\/192526-9.9 Providing supply pipelines for drinking water",
+                "description": "Providing Drinking Water Facilities to SC Colony in Pydayyavalasa of Laveru Mandal in Etcherla Constituency.",
+                "agency": "SRIKAKULAM(District Collector Srikakulam_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2025-2026\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2025-2026\/192547-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus Shelter at Kottakki Junction of Rambhadrapuram mandal.",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2025-2026\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18018\/2025-2026\/192561-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Improvement of SWPC and Burial Ground at Kotipalli Village of Badangi Mandal",
+                "agency": "VIZIANAGARAM(DISTRICT COLLECTOR VIZIANAGARAM_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18018\/2025-2026\/44"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Vizianagaram_Lok_Sabha_constituency",
+        "swing_count": 4,
+        "dominant_party": "Telugu Desam Party",
+        "timeline": [
+            {
+                "year": "1967",
+                "member": "1967–2009: Bobbili",
+                "party": "1967–2009: Bobbili"
+            },
+            {
+                "year": "2009",
+                "member": "Botsa Jhansi Lakshmi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Pusapati Ashok Gajapathi Raju",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2019",
+                "member": "Bellana Chandra Sekhar",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "Appalanaidu Kalisetti",
+                "party": "Telugu Desam Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Appalanaidu Kalisetti",
+                "winner_party": "TDP",
+                "winner_votes": 743113,
+                "winner_pct": 57.2,
+                "runner_up": "Bellana Chandra Sekhar",
+                "runner_party": "YCP",
+                "runner_votes": 493762,
+                "runner_pct": 38,
+                "margin_votes": 249351,
+                "margin_pct": 19.2,
+                "nota_votes": 23250,
+                "nota_pct": 1.79,
+                "turnout_pct": 82.19
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Bellana Chandra Sekhar",
+                "winner_party": "YSRCP",
+                "winner_votes": 578418,
+                "winner_pct": 47.49,
+                "runner_up": "Ashok Gajapathi Raju Pusapati",
+                "runner_party": "TDP",
+                "runner_votes": 530382,
+                "runner_pct": 43.55,
+                "margin_votes": 48036,
+                "margin_pct": 3.92,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.28
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ashok Gajapathi Raju Pusapati",
+                "winner_party": "TDP",
+                "winner_votes": 536549,
+                "winner_pct": 47.89,
+                "runner_up": "Ravu Venkata Swetha Chalapathi Kumara Krishna Rangarao",
+                "runner_party": "YSRCP",
+                "runner_votes": 429638,
+                "runner_pct": 38.35,
+                "margin_votes": 106911,
+                "margin_pct": 9.54,
+                "nota_votes": 6528,
+                "nota_pct": 0.58,
+                "turnout_pct": 79.79
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Botcha Jhansi Lakshmi",
+                "winner_party": "INC",
+                "winner_votes": 411584,
+                "winner_pct": 40.36,
+                "runner_up": "Kondapalli Appala Naidu",
+                "runner_party": "TDP",
+                "runner_votes": 351013,
+                "runner_pct": 34.42,
+                "margin_votes": 60571,
+                "margin_pct": 5.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.07
+            }
+        }
+    }
+}

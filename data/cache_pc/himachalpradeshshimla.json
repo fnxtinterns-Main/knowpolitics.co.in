@@ -1,0 +1,492 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 70
+            }
+        ],
+        "total_questions": 176,
+        "starred_count": 12,
+        "unstarred_count": 164,
+        "recent_questions": [
+            {
+                "date": "07.08.2026",
+                "title": "One Nation One Fertilizer Initiative",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3259_lEmcMq.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Medical Colleges in Himachal Pradesh",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3439_6m78bK.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Financial Assistance for Natural Disasters",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2757_TVcMZD.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Tourism Competitiveness and Global Promotion of India",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2315_M4e16B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo Bharat Niti and Grassroots Sports Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2336_tQOJ0B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Digital Transformation of Museums and Cultural Institutions",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2351_nr3jZW.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "CSR expenditure in Himachal Pradesh",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2515_Ag3oWb.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Review of Implementation of AB-PMJAY in Himachal Pradesh",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2294_GivaSX.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Implementation of PM-SGMBY",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1612_Zzc0xr.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Post-Matric and Pre-Matric Scholarship Schemes",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1398_LwMUnr.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Revamped Rashtriya Gram Swaraj Abhiyan",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1430_RpApEf.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cyber Crime Mitigation Centre",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1431_aEhUf7.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Expansion of Digital Learning, Research and Creative Technology Initiatives",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1191_2VdL33.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Expansion of Healthcare Facilities by ESIC",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1330_L77lxX.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Irrigation Projects under Pradhan Mantri Krishi Sinchayee Yojana",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU805_qMTXUW.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "15,145,0,2,7",
+        "allocated_cr": 16.23,
+        "expenditure_cr": 10.26,
+        "works_recommended": 723,
+        "works_sanctioned": 634,
+        "works_completed": 141,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/146971-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C\/o PCC L\/R along with R\/Wall  NH-907A to Near H\/o Sh. Devender Singh GP Sarahan Executive Agency BDO Pachhad",
+                "agency": "SIRMAUR(DEPUTY COMMISSIONER SIRMOUR_IDA)",
+                "amount_lakh": 3.1,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/204"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/145398-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C\/o PCC Ambulance Road Village Chandyon GP Jaiher Executive Agency BDO Pachhad",
+                "agency": "SIRMAUR(DEPUTY COMMISSIONER SIRMOUR_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/196"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP598\/2024-2025\/147190-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Restoration of Rain Damages Path from army Barack to Kashyap Niwas Ward No. 04, Executive agency MC Shimla",
+                "agency": "SHIMLA(DEPUTY COMMISSIONER SHIMLA_IDA)",
+                "amount_lakh": 3.4,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/205"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/149648-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C\/o Ambulance Road Main Road Bambal to Uperla Kandolani GP Bambal Executive Agency BDO Shillai",
+                "agency": "SIRMAUR(DEPUTY COMMISSIONER SIRMOUR_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/206"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/160679-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "C\/o Boundary Wall Play Ground GSSS Jaiher GP Jaiher Executive Agency BDO Pachhad",
+                "agency": "SIRMAUR(DEPUTY COMMISSIONER SIRMOUR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/226"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/162658-11.3 Construction of footpaths and pedestrian ways",
+                "description": "C\/o Footpath form main road Khoundu to Dof (Badiyana) GP Devla  Executive Agency BDO Basantpur",
+                "agency": "SHIMLA(DEPUTY COMMISSIONER SHIMLA_IDA)",
+                "amount_lakh": 0.3,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/230"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/162661-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C\/o Road to Thaila GP Devla  Executive Agency BDO Basantpur",
+                "agency": "SHIMLA(DEPUTY COMMISSIONER SHIMLA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/230"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/162660-11.3 Construction of footpaths and pedestrian ways",
+                "description": "C\/o Pakka Footpath form lower Khoundu to Upper Khoundu GP Devla  Executive Agency BDO Basanpur",
+                "agency": "SHIMLA(DEPUTY COMMISSIONER SHIMLA_IDA)",
+                "amount_lakh": 0.7,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/230"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/145394-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C\/o Ambulance Road Village Palel to Village Chambal GP Dhagali Executive Agency BDO Theog",
+                "agency": "SHIMLA(DEPUTY COMMISSIONER SHIMLA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/195"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/145387-1.5 Construction of community centers and community halls",
+                "description": "C\/o Community Hall Village Khashdhar GP Kalind Executive Agency BDO Theog",
+                "agency": "SHIMLA(DEPUTY COMMISSIONER SHIMLA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/194"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/164825-13.5 Development of playfields and sports grounds",
+                "description": "Construction of Community Play Ground Revthal GP Poliya Executive Agency BDO Chopal",
+                "agency": "SHIMLA(DEPUTY COMMISSIONER SHIMLA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/238"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/151549-9.6 Providing drains and gutters for public drainage",
+                "description": "C\/o Drain Mall Road Ward No. 06 Solan Executive Agency DRDA Solan",
+                "agency": "SOLAN(DEPUTY COMMISSIONER SOLAN_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/209"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/146120-2.1 Construction of bus-sheds or bus-stops",
+                "description": "C\/o Drain Bus Stop Batal GP Batal Executive Agency BDO Kunihar",
+                "agency": "SOLAN(DEPUTY COMMISSIONER SOLAN_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/200"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/146121-13.4 Construction of stadiums",
+                "description": "C\/o Stage from Ground Batal GP Batal Executive Agency BDO Kunihar",
+                "agency": "SOLAN(DEPUTY COMMISSIONER SOLAN_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/200"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/162677-1.5 Construction of community centers and community halls",
+                "description": "C\/o Shed for Community Centre Village Konthro GP Devni Executive Agency BDO Nahan",
+                "agency": "SIRMAUR(DEPUTY COMMISSIONER SIRMOUR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/232"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/177703-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying Interlock Tiles Near Park Baircha GP Baircha Executive Agency BDO Nalagarh",
+                "agency": "SOLAN(DEPUTY COMMISSIONER SOLAN_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/251"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/157368-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Widening of Link Road Main road Habban to tikker-Kainchi Thari (Shaya) Harijan Basti GP neri Kotli Executive Agency BDO Rajgarh",
+                "agency": "SIRMAUR(DEPUTY COMMISSIONER SIRMOUR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/221"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2025-2026\/177704-13.8 Installation of multi-gym equipment",
+                "description": "Istallation of Multi-GYM Ward No. 6 GP Bairchha Executive Agency BDO Nalagarh",
+                "agency": "SOLAN(DEPUTY COMMISSIONER SOLAN_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/251"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2024-2025\/145393-13.5 Development of playfields and sports grounds",
+                "description": "C\/o  Thouda Ground Devthi dhar GP Damyana Executive Agency BDO Theog",
+                "agency": "SHIMLA(DEPUTY COMMISSIONER SHIMLA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/195"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP598\/2025-2026\/177705-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Link Road Near House of Beli Jakirto Bahali GP Lag Executive Agency BDO Nalagarh",
+                "agency": "SOLAN(DEPUTY COMMISSIONER SOLAN_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP598\/2024-2025\/251"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Shimla_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2004",
+                "member": "Dhani Ram Shandil",
+                "party": "INC"
+            },
+            {
+                "year": "2009",
+                "member": "Virender Kashyap",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Virender Kashyap",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Suresh Kumar Kashyap",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Suresh Kumar Kashyap",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Suresh Kumar Kashyap",
+                "winner_party": "BJP",
+                "winner_votes": 519748,
+                "winner_pct": 53.91,
+                "runner_up": "Vinod Sultanpuri",
+                "runner_party": "INC",
+                "runner_votes": 428297,
+                "runner_pct": 44.43,
+                "margin_votes": 91451,
+                "margin_pct": 9.48,
+                "nota_votes": 5930,
+                "nota_pct": 0.61,
+                "turnout_pct": 71.7
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Suresh Kumar Kashyap",
+                "winner_party": "BJP",
+                "winner_votes": 606183,
+                "winner_pct": 66.35,
+                "runner_up": "Dhani Ram Shandil",
+                "runner_party": "INC",
+                "runner_votes": 278668,
+                "runner_pct": 30.5,
+                "margin_votes": 327515,
+                "margin_pct": 35.85,
+                "nota_votes": 8357,
+                "nota_pct": 0.91,
+                "turnout_pct": 72.68
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Virender Kashyap",
+                "winner_party": "BJP",
+                "winner_votes": 385973,
+                "winner_pct": 52.3,
+                "runner_up": "Mohal Lal Brakta",
+                "runner_party": "INC",
+                "runner_votes": 301786,
+                "runner_pct": 40.89,
+                "margin_votes": 84187,
+                "margin_pct": 11.41,
+                "nota_votes": 7787,
+                "nota_pct": 1.06,
+                "turnout_pct": 63.97
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Virender Kashyap",
+                "winner_party": "BJP",
+                "winner_votes": 310946,
+                "winner_pct": 50.42,
+                "runner_up": "Dhani Ram Shandil",
+                "runner_party": "INC",
+                "runner_votes": 283619,
+                "runner_pct": 45.99,
+                "margin_votes": 27327,
+                "margin_pct": 4.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.73
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Dhani Ram Shandil",
+                "winner_party": "INC",
+                "winner_votes": 211182,
+                "winner_pct": 39.94,
+                "runner_up": "Hira Nand Kashyap",
+                "runner_party": "BJP",
+                "runner_votes": 203002,
+                "runner_pct": 38.4,
+                "margin_votes": 8180,
+                "margin_pct": 1.54,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.89
+            }
+        }
+    }
+}

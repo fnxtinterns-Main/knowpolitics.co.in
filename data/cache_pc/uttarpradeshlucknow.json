@@ -1,0 +1,584 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "33,462,0,2,7",
+        "allocated_cr": 15.48,
+        "expenditure_cr": 8.55,
+        "works_recommended": 102,
+        "works_sanctioned": 100,
+        "works_completed": 31,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154587-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "H.No. 17\/734 se Bhawan No. 17\/761 tak interlocking sadak avm Nali Nirman Karya. Length-65 Meter.",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 3.74,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154601-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Raja bihar colony me surendra ke makan se sunil chaurasiya ke makan tak enterlocking sadak evm nali nirman (Length 25 meter) evm ekta nagar (Yasinganj) me guddue ke makan se rinku ke makan tak CC sadak evm nali nirman ka",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 1.83,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154609-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Barawal Kala mein Shanni Aata Chakki ke picche Interlocking Sadak avm Nali Nirman Karya.  Length-100 Meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 9.62,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154863-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Eram College ke gate se lekar C-2077\/1 B.D. Joshi se C-2009\/1 Prabhakar Tiwari ke makan tak Sadak Nirman Karya. Length 100 Meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 6.7,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154595-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Adarsh Vihar Colony me Rajitram Dubey ke makan se link road tak interlocking evm nali nirman karya-Length 100 meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 10.96,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154591-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "badri shah len saasdatganj khas me mandir ke pas c.c. evam nali nirmal karya-length-105 meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 15.4,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154577-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "H.No. D-1021 se H.No. D-1069 tak side patri interlocking avm nali nirman karya. Length-215 Meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 9.6,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154578-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PAC Rahinagar mein Appu Park ke kinare Pathway ka tiles ka nirman karya.  Length-125 Meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 9.74,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154604-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Begariya Antargat Rajaram ke makan se deepak rajpoot ke makan hote hue dayaram ke makan tak interlocking sadak evm nali nirman-length 120 meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 10.48,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154586-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Vimal Nagar main Ramchander Pangu ke makan se surender Verma ke makan tak Interlocking Sadak avm Nali Nirman ka karya.\nLength-110 Meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 11.71,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154868-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Badshah Khera Gaon main Raju Lodhi ke makan se Gopal Lodhi ke makan tak interlocking sadak avm Nali Nirman karya. Length-70 Meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 4.78,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154866-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Mohalla Jalalpur main Anup Agnihotri ke makan se Amar Singh avm Rahul Prajapati ke makan hote hue Sashilata ke makan ke aage Budhpal Singh ke makan tak Interlocking Sadak avm Nali Nirman Karya. Length-100 Meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 7.87,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154588-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Shivani Vihar Colony mein Ram Govind Shukla B-48 ke bagal se Sanghya Public School hote hue Kushal Singh Bhist ji ke Makan tak Interlocking Road avm Nali Nirman Karya. Length-120 Meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 11.69,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154599-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Hardoi road neelkanth hospital se rastogi nagar mukhya marg tak CC dwara sadak evam nali nirman karya-Length-105 meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 12.48,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154585-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Hariharnagar mein Imityaz Ahmad ke Plot se Satyender Singh Chauhan ke Ghar tak Kulwanti Kanvent School ki CC Road avm Nali Nirman ka karya. Length 80 Meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2025-2026\/180739-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Kanhiya Madhopur-I ke Antargat Ekta Nagar (Yasinganj) mein Guddu ke Makan se Rinku ke makan tak CC Road and Nali Nirman Kary. Length 70 meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 2.7,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154610-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Virayati Choraha se Sagar Clinic tak side patri Interlocking Karya.  Length-70 Meter.",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 2.56,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154590-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "LDA Colony main RS-2 355 SE RS-2 388 tak nali avm side patri interlocking ka karya. Length-134 Meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 5.29,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154606-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Narayaneshawar mandir se shailendra rathor ke makan tak CC sadak evm nali nirma-Length-50 meter evam Neeru jaiswal ke makan se ramvilas ke makan tak CC sadak evam nali nirman-Length 120 meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 1.8,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP856\/2024-2025\/154605-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Mohalla Krishnapuri me deepak verma ke ghar se rambabu yadav ke ghar tak CC sadak evm nali nirman karya-Length 80 meter",
+                "agency": "LUCKNOW(DISTRICT MAGISTRAE LUCKNOW_IDA)",
+                "amount_lakh": 8.72,
+                "date": "",
+                "letter_no": "LN\/MP856\/2024-2025\/6"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Lucknow_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "B. K. Dhaon",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Anand Narain Mulla",
+                "party": "Independent"
+            },
+            {
+                "year": "1971",
+                "member": "Sheila Kaul",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Hemwati Nandan Bahuguna",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Sheila Kaul",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Sheila Kaul",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Mandhata Singh",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Atal Bihari Vajpayee",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Atal Bihari Vajpayee",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Atal Bihari Vajpayee",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Atal Bihari Vajpayee",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Atal Bihari Vajpayee",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Lalji Tandon",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Rajnath Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Rajnath Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Rajnath Singh",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Rajnath Singh",
+                "winner_party": "BJP",
+                "winner_votes": 612709,
+                "winner_pct": 53.59,
+                "runner_up": "Ravidas Mehrotra",
+                "runner_party": "SP",
+                "runner_votes": 477550,
+                "runner_pct": 42,
+                "margin_votes": 135159,
+                "margin_pct": 11.59,
+                "nota_votes": 7350,
+                "nota_pct": 0.65,
+                "turnout_pct": 52.28
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Rajnath Singh",
+                "winner_party": "BJP",
+                "winner_votes": 633026,
+                "winner_pct": 56.7,
+                "runner_up": "Poonam Sinha",
+                "runner_party": "SP",
+                "runner_votes": 285724,
+                "runner_pct": 25.59,
+                "margin_votes": 347302,
+                "margin_pct": 31.11,
+                "nota_votes": 7416,
+                "nota_pct": 0.66,
+                "turnout_pct": 54.72
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Rajnath Singh",
+                "winner_party": "BJP",
+                "winner_votes": 561106,
+                "winner_pct": 54.27,
+                "runner_up": "Rita Bahuguna Joshi",
+                "runner_party": "INC",
+                "runner_votes": 288357,
+                "runner_pct": 27.89,
+                "margin_votes": 272749,
+                "margin_pct": 26.38,
+                "nota_votes": 4696,
+                "nota_pct": 0.45,
+                "turnout_pct": 53.02
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Lal Ji Tandon",
+                "winner_party": "BJP",
+                "winner_votes": 204028,
+                "winner_pct": 34.93,
+                "runner_up": "Rita Bahuguna Joshi",
+                "runner_party": "INC",
+                "runner_votes": 163127,
+                "runner_pct": 27.93,
+                "margin_votes": 40901,
+                "margin_pct": 7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 37.49
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Atal Bihari Vajpayee",
+                "winner_party": "BJP",
+                "winner_votes": 324714,
+                "winner_pct": 56.12,
+                "runner_up": "Dr. Madhu Gupta",
+                "runner_party": "SP",
+                "runner_votes": 106339,
+                "runner_pct": 18.38,
+                "margin_votes": 218375,
+                "margin_pct": 37.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 35.28
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Atal Bihari Vajpayee",
+                "winner_party": "BJP",
+                "winner_votes": 362709,
+                "winner_pct": 48.11,
+                "runner_up": "Dr. Karan Singh",
+                "runner_party": "INC",
+                "runner_votes": 239085,
+                "runner_pct": 31.71,
+                "margin_votes": 123624,
+                "margin_pct": 16.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.57
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Atal Bihari Vajpayee",
+                "winner_party": "BJP",
+                "winner_votes": 431738,
+                "winner_pct": 57.82,
+                "runner_up": "Muzaffar Ali",
+                "runner_party": "SP",
+                "runner_votes": 215475,
+                "runner_pct": 28.86,
+                "margin_votes": 216263,
+                "margin_pct": 28.96,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.35
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Atal Bihari Vajpayee",
+                "winner_party": "BJP",
+                "winner_votes": 394865,
+                "winner_pct": 52.25,
+                "runner_up": "Raj Babbar",
+                "runner_party": "SP",
+                "runner_votes": 276194,
+                "runner_pct": 36.55,
+                "margin_votes": 118671,
+                "margin_pct": 15.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.78
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Atal Bihari Vajpayee",
+                "winner_party": "BJP",
+                "winner_votes": 194886,
+                "winner_pct": 50.9,
+                "runner_up": "Ranjeet Singh",
+                "runner_party": "INC",
+                "runner_votes": 77583,
+                "runner_pct": 20.26,
+                "margin_votes": 117303,
+                "margin_pct": 30.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 32.23
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Mandhata Singh",
+                "winner_party": "JD",
+                "winner_votes": 110433,
+                "winner_pct": 34.08,
+                "runner_up": "Dau Ji",
+                "runner_party": "INC",
+                "runner_votes": 95137,
+                "runner_pct": 29.36,
+                "margin_votes": 15614,
+                "margin_pct": 4.72,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 28.65
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Sheila Kaul",
+                "winner_party": "INC",
+                "winner_votes": 169260,
+                "winner_pct": 55.67,
+                "runner_up": "Mohammad Yunus Saleem",
+                "runner_party": "LKD",
+                "runner_votes": 47140,
+                "runner_pct": 15.5,
+                "margin_votes": 122120,
+                "margin_pct": 40.17,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 40.3
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Sheila Kaul",
+                "winner_party": "INC(I)",
+                "winner_votes": 123231,
+                "winner_pct": 47.65,
+                "runner_up": "Mahmood Butt",
+                "runner_party": "JP",
+                "runner_votes": 92849,
+                "runner_pct": 35.9,
+                "margin_votes": 30382,
+                "margin_pct": 11.75,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 37.63
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Hemwati Nandan Bahuguna",
+                "winner_party": "JP",
+                "winner_votes": 242362,
+                "winner_pct": 72.99,
+                "runner_up": "Sheila Kaul",
+                "runner_party": "INC",
+                "runner_votes": 77017,
+                "runner_pct": 23.19,
+                "margin_votes": 165345,
+                "margin_pct": 49.8,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.52
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Sheila Kaul",
+                "winner_party": "INC",
+                "winner_votes": 171019,
+                "winner_pct": 71.61,
+                "runner_up": "Purushottam Das Kapoor",
+                "runner_party": "ABJS",
+                "runner_votes": 51818,
+                "runner_pct": 21.7,
+                "margin_votes": 119201,
+                "margin_pct": 49.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.49
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Anand Narain Mulla",
+                "winner_party": "Independent",
+                "winner_votes": 92535,
+                "winner_pct": 36.55,
+                "runner_up": "V. R. Mohan",
+                "runner_party": "INC",
+                "runner_votes": 71563,
+                "runner_pct": 28.27,
+                "margin_votes": 20972,
+                "margin_pct": 8.28,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 27.63
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "B. K. Dhaon",
+                "winner_party": "INC",
+                "winner_votes": 116637,
+                "winner_pct": 50.45,
+                "runner_up": "Atal Bihari Vajpayee",
+                "runner_party": "ABJS",
+                "runner_votes": 86620,
+                "runner_pct": 37.47,
+                "margin_votes": 30017,
+                "margin_pct": 12.98,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.49
+            }
+        }
+    }
+}

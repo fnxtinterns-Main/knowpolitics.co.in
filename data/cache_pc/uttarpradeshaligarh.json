@@ -1,0 +1,515 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 91,
+        "starred_count": 11,
+        "unstarred_count": 80,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Operationalisation Of Coal Blocks In Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3961_udVvj9.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "National Quantum Mission",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3940_24zlhI.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Strengthening Narco Coordination Centre",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3881_irT9WD.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Ek Ped Maa Ke Naam Campaign",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3511_6JEFtj.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Indian Culture Portal Version 2 0",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3481_XwTTpM.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of IES",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3187_QulOQE.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of AMRUT 2 0",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3022_tT0QXq.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "National Household Income Survey",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2782_6gLZ9k.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Online Assurance Monitoring System (OAMS)",
+                "type": "Starred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS252_6J4Lqm.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Funds to States to Fill Critical Gap",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2749_Ps62Fx.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo Bharat Niti and Grassroots Sports Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2336_tQOJ0B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Gyan Bharatam Mission and Preservation of Manuscript Heritage",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2307_AmrxnK.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Green Credit Programme",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2328_aGqfFi.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Enterprise Development and Livelihood Promotion",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1868_jE5O9P.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,418,0,2,7",
+        "allocated_cr": 14.9,
+        "expenditure_cr": 9.2,
+        "works_recommended": 104,
+        "works_sanctioned": 104,
+        "works_completed": 21,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/168124-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Resari me Ashok ke Ghar se Mhumiya Baba Mandir Tak Interloking Nirman Karya Lambai 175 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 17.85,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/171294-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Shri Pyare Lal Inter College Hardoi ke Prangad me Interloking Nirman Karya Lambai 40 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 4.92,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/168122-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram bankner Majra Rustamgarh me Jayprakash ki Chaupal ka Jayveer Singh ke Ghar Tak Interloking Nirman Karya Lambai 35 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 3.45,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/168118-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Surendra Nagar Majra Umari me Jhabbu ke Ghar se Main road Kali Sadak Tak Interloking Nirman Karya Lambai 100 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 13.71,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/168119-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "kanya Pathshala Gomat se Bharat Singh baghel ke Ghar Tak Interloking nirman Karyan Lambai 100 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 10.55,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/168120-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gomat me Visayatgarhi Om Prakash ke Ghar se Ramcharan ke Ghar ki Taraf Interloking Nirman Karya Lambai 200 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 18.04,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/168116-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Raygarhi Majra malav me Hanuman Mandir se basti ke Mandir Tak Interloking Nirman Karya Lambai 180 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 24.7,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/168117-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Raygarhi Majra malav me Kanchhiddram ke Ghar se Tota mallah ke ghar Tak Interloking Nirman Karya Lambai 35 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 4.48,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/168123-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Bankner me Hanuman Mandir ka Main Rasta Interloking Nirman Karya Lambai 125 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 8.7,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/168126-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Aisi me K.K. Purv pradhan se Ghar se Pathwari Mandir Tak Interloking Nirman Karya Lambai 150 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 14.65,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/171293-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Khedia Bahadur Garhi me Karan Singh ke Makan se Surajpal Gandhi ke Makan Tak Interloking Nirman Karya Lambai 200 Mt",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 19.6,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/167977-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Ramnagar me Chandaus Daurau Marg se Ramcharan Mama ke Ghar Tak Interloking Nirman Karya Lambai 120 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 15.99,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/167971-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Govli me Ram Jajki Mandir se Gaav me Andar ki Taraf Interloking Nirman Karya Lambai 100 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 7.3,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/167973-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Narauna Akapur me Bhagwandas ke Ghar se Murarilal Lodhi ke Ghar Tak Interloking Nirman Karya Lambai 100 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 6.62,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/168113-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Bhojpur me Ramswrop ke Ghar se Dharamvir ke Ghar Tak Interloking Nirman Karya Lambai 200 Mt",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 22.11,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/171295-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Jarauthi me Binnami ke Ghar se Moti Lal Lodhi ke Ghar Tak Interloking Nirman Karya",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 8.77,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/168125-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Jalokhar Majra Utasani me Munish Sharma Ke Ghar se Jagdish ke Ghar Tak Interloking Nirman karya Lambai 80 Mt",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 6.12,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/167978-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Ramnagar me Harprasad ji ke Ghar se Panchyat ghar se Phatwari Mandir Tak Interloking Nirman Karya Lambai 80 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 8.7,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/167976-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Korah Raghupura me Balvir Chaudhary ke Makan se Charan Singh Chaudhary ke Makan Tak Interloking Nirman Karya Lambai  200 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 23.54,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP487\/2024-2025\/167975-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Nagla Hira Singh Majra Ata me Lekhraj Singh ke Ghar se Chhattrpal Singh ke Ghar Tak Interloking Nirman Karya Lambai 50 Mt.",
+                "agency": "ALIGARH(DISTRICT MAGISTRATE ALIGARH_IDA)",
+                "amount_lakh": 3.44,
+                "date": "",
+                "letter_no": "LN\/MP487\/2024-2025\/19"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Aligarh_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Buddha Priya Maurya",
+                "party": "Republican Party of India"
+            },
+            {
+                "year": "1967",
+                "member": "Shiv Kumar Shastri",
+                "party": "Bharatiya Kranti Dal"
+            },
+            {
+                "year": "1971",
+                "member": "Shiv Kumar Shastri",
+                "party": "Bharatiya Kranti Dal"
+            },
+            {
+                "year": "1977",
+                "member": "Nawab Singh Chauhan",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Indra Kumari",
+                "party": "Janata Party (Secular)"
+            },
+            {
+                "year": "1984",
+                "member": "Usha Rani Tomar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Satya Pal Malik",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Sheela Gautam",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Sheela Gautam",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Sheela Gautam",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Sheela Gautam",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Bijendra Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Raj Kumari Chauhan",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2014",
+                "member": "Satish Kumar Gautam",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Satish Kumar Gautam",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Satish Kumar Gautam",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Satish Kumar Gautam",
+                "winner_party": "BJP",
+                "winner_votes": 501834,
+                "winner_pct": 44.28,
+                "runner_up": "Bijendra Singh",
+                "runner_party": "SP",
+                "runner_votes": 486187,
+                "runner_pct": 42.9,
+                "margin_votes": 15647,
+                "margin_pct": 1.38,
+                "nota_votes": 4934,
+                "nota_pct": 0.44,
+                "turnout_pct": 56.93
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Satish Kumar Gautam",
+                "winner_party": "BJP",
+                "winner_votes": 656215,
+                "winner_pct": 56.42,
+                "runner_up": "Ajeet Baliyan",
+                "runner_party": "BSP",
+                "runner_votes": 426954,
+                "runner_pct": 36.71,
+                "margin_votes": 229261,
+                "margin_pct": 19.71,
+                "nota_votes": 6268,
+                "nota_pct": 0.54,
+                "turnout_pct": 61.68
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Satish Kumar Gautam",
+                "winner_party": "BJP",
+                "winner_votes": 514624,
+                "winner_pct": 48.34,
+                "runner_up": "Arvind Kumar Singh",
+                "runner_party": "BSP",
+                "runner_votes": 227886,
+                "runner_pct": 21.4,
+                "margin_votes": 286736,
+                "margin_pct": 26.94,
+                "nota_votes": 6183,
+                "nota_pct": 0.58,
+                "turnout_pct": 59.38
+            }
+        }
+    }
+}

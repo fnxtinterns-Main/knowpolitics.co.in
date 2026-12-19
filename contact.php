@@ -57,9 +57,10 @@ document.getElementById('correction-form').addEventListener('submit', (e) => {
     e.preventDefault();
     const fd = new FormData(e.target);
     const alertBox = document.getElementById('correction-alert');
+    const csrf = document.querySelector('meta[name="csrf-token"]')?.content || '';
     fetch('api/audit-vote', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', 'X-CSRF-TOKEN': csrf },
         body: JSON.stringify({
             action: 'correction',
             name: fd.get('name'),
@@ -68,7 +69,10 @@ document.getElementById('correction-form').addEventListener('submit', (e) => {
             details: fd.get('details')
         })
     })
-    .then(r => r.json())
+    .then(async (r) => {
+        const text = await r.text();
+        try { return JSON.parse(text); } catch { return { ok: false, error: 'Server error (' + r.status + '). Please try again.' }; }
+    })
     .then(res => {
         alertBox.classList.remove('hidden', 'bg-rose-50', 'text-rose-800', 'bg-emerald-50', 'text-emerald-800');
         if (res.ok) {
@@ -79,6 +83,11 @@ document.getElementById('correction-form').addEventListener('submit', (e) => {
             alertBox.classList.add('bg-rose-50', 'text-rose-800', 'border', 'border-rose-200');
             alertBox.textContent = res.error || 'Submission error.';
         }
+    })
+    .catch(() => {
+        alertBox.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-800');
+        alertBox.classList.add('bg-rose-50', 'text-rose-800', 'border', 'border-rose-200');
+        alertBox.textContent = 'Network error. Please check your connection and try again.';
     });
 });
 </script>

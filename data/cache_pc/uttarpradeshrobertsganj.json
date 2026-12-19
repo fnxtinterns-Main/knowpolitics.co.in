@@ -1,0 +1,536 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 52,
+        "starred_count": 4,
+        "unstarred_count": 48,
+        "recent_questions": [
+            {
+                "date": "10.08.2026",
+                "title": "Construction of Nilambar-Pitambar Singh Adivasi Degree College",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3620_ssKQG9.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Healthcare System in Robertsganj",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3437_NI0SSg.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Uninterrupted Power Supply in Robertsganj",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3033_PATffo.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Mobile Towers Installed in Robertsganj",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2787_Qptmtg.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Migration of Workers from Uttar Pradesh",
+                "type": "Starred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS213_rNSdqn.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Power Supply in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6223_3NG3sA.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Resumption of Triveni Express",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS525_EUcdRf.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Social Security Measures on e-Shram Portal",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5873_h6d4Ih.pdf?source=pqals"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Disorder in Healthcare System in Robertsganj",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5743_vbIRN2.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "Mobile towers in Chandauli",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5479_XvGIdE.pdf?source=pqals"
+            },
+            {
+                "date": "16.03.2026",
+                "title": "Development and Beautification of Rajdari-Devdari Waterfalls",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3786_sw95t7.pdf?source=pqals"
+            },
+            {
+                "date": "12.03.2026",
+                "title": "Irrigation Facilities in Robertsganj",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3337_3RPCoR.pdf?source=pqals"
+            },
+            {
+                "date": "11.03.2026",
+                "title": "Train Service between Deen Dayal Upadhyay Nagar-Chakia\/Naugarh",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3188_eOu7tK.pdf?source=pqals"
+            },
+            {
+                "date": "10.03.2026",
+                "title": "Increase in Wages and Days under MGNREGS",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2980_wCyTfa.pdf?source=pqals"
+            },
+            {
+                "date": "17.12.2025",
+                "title": "Lack of Train Connectivity in UP",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2901_pI9Y1S.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,431,0,2,7",
+        "allocated_cr": 14.94,
+        "expenditure_cr": 10.44,
+        "works_recommended": 455,
+        "works_sanctioned": 430,
+        "works_completed": 322,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139419-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light in the main colony at the intersection of village Deohar  Block Nagwa",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139420-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light in the main colony at the intersection of village Barhamori  Block Nagwa",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139431-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light near Sadhan Sahakari Samiti Shrirampuri alias Tarava Purana godown Block Robertsganj",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139421-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light at the intersection near the house of village Khaliyari Bazar Chandrika Block Nagwa",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139422-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light in the main colony near the marriage hall of village Banki  Block Nagwa",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139424-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light in the Basti of village Darev  Block Nagwa",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139425-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light near the house of Rajendra son Sukalu in the main Basti at the intersection of village Dhosra  Block Nagwa",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139426-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light in Purba Purva Kharwar Basti in village Suarsot Kala  Block Nagwa",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139427-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light on the playground of village Deori Block Robertsganj",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139429-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light near the intersection of village Devatan Centre of Basti   Block Kone",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139430-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light near Chatti of  Village Karaudia  Madarhawa Chatti  Block Chatra",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139432-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light near Durga Puja Sthal and Bhim Rao Ambedkar statue in village Badgaon  Block Robertsganj",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139433-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light at Amrit Sarovar pond in village Marachi Block Ghorawal",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139434-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light at the crossing in the middle of Kharwar Basti in village Lodhi, village  Block Robertsganj",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139435-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light in the vegetable market of village Khuatha, village.",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139436-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light between Jitender and Ramkesh's house, north and east of Ambedkar ji's gate in village Musahi village,  Block Robertsganj",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139437-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light 100 meters east under the over bridge at Naugarh intersection in village Madhupur, village   Block Karma",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139438-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light at Teentali turn intersection in village Teentali, village  Block Robertsganj",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139439-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light at the intersection near Tantu Maurya's house in village Ghuwas, village  Block Robertsganj",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18236\/2024-2025\/139428-10.2 Lighting of public spaces",
+                "description": "Installation of semi high mast light at the intersection in front of Vinod Chaurasia's hotel in village Kusumha  Block Chatra",
+                "agency": "SONBHADRA(DISTRICT MAGISTRATE SONBHADRA_IDA)",
+                "amount_lakh": 2.6,
+                "date": "",
+                "letter_no": "LN\/MP18236\/2024-2025\/6"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Robertsganj_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Ram Swarup",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Ram Swarup",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Ram Swarup",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Shiv Sampati Ram",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Ram Pyare Panika",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Ram Pyare Panika",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Subedar Prasad",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Ram Nihor Rai",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1996",
+                "member": "Ram Shakal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Ram Shakal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Ram Shakal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Lal Chandra Kol",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2007",
+                "member": "Bhai Lal",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "Pakaudi Lal Kol",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2014",
+                "member": "Chhotelal Kharwar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Pakaudi Lal Kol",
+                "party": "Apna Dal"
+            },
+            {
+                "year": "2024",
+                "member": "Chhotelal Kharwar",
+                "party": "Samajwadi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Chhotelal Kharwar",
+                "winner_party": "SP",
+                "winner_votes": 465848,
+                "winner_pct": 46.14,
+                "runner_up": "Rinki Kol",
+                "runner_party": "AD(S)",
+                "runner_votes": 336614,
+                "runner_pct": 33.34,
+                "margin_votes": 129234,
+                "margin_pct": 12.8,
+                "nota_votes": 19032,
+                "nota_pct": 1.89,
+                "turnout_pct": 56.78
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Pakaudi Lal Kol",
+                "winner_party": "AD(S)",
+                "winner_votes": 447914,
+                "winner_pct": 45.32,
+                "runner_up": "Bhai Lal",
+                "runner_party": "SP",
+                "runner_votes": 393578,
+                "runner_pct": 39.82,
+                "margin_votes": 54336,
+                "margin_pct": 5.5,
+                "nota_votes": 21118,
+                "nota_pct": 2.14,
+                "turnout_pct": 57.37
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Chhotelal",
+                "winner_party": "BJP",
+                "winner_votes": 378211,
+                "winner_pct": 42.69,
+                "runner_up": "Sharada Prasad",
+                "runner_party": "BSP",
+                "runner_votes": 187725,
+                "runner_pct": 21.19,
+                "margin_votes": 190486,
+                "margin_pct": 21.5,
+                "nota_votes": 18489,
+                "nota_pct": 2.09,
+                "turnout_pct": 54.05
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Pakaudi Lal Kol",
+                "winner_party": "SP",
+                "winner_votes": 216478,
+                "winner_pct": 36.36,
+                "runner_up": "Ram Chandra Tyagi",
+                "runner_party": "BSP",
+                "runner_votes": 166219,
+                "runner_pct": 27.92,
+                "margin_votes": 50259,
+                "margin_pct": 8.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.3
+            }
+        }
+    }
+}

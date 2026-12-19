@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 102,
+        "starred_count": 5,
+        "unstarred_count": 97,
+        "recent_questions": [
+            {
+                "date": "07.08.2026",
+                "title": "Working Women Hostels in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3277_rsLKuT.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Malnutrition in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3297_1PRgMf.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Outstanding Debt on NHAI 32",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3067_hoXHCJ.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Coastal Erosion at Sriharikota",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2926_WMJo8P.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Revamped Rashtriya Gram Swaraj Abhiyan Projects in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2595_6ElVCq.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Corporate Registrations in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2353_WJAEK5.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "AYUSH Insurance Networks",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2259_GwLUFO.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Development of Amaravati",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1988_RfH2fa.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Transmission Infrastructure for Evacuation of Renewable Energy",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1780_lHw4XE.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Blue Economy Projects in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1543_4UlFl4.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Teacher Recruitment Examination in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1156_X72c8a.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "NAPS in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1261_MvI1EZ.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Preventive Healthcare and Management of Non-Communicable Diseases",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1095_fbuqgr.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Infrastructure Project for Amaravati",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU911_Htsi59.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Prioritising States for Solar and Wind Energy Development",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU468_o0L19d.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "2,9,0,2,7",
+        "allocated_cr": 15.15,
+        "expenditure_cr": 8.73,
+        "works_recommended": 136,
+        "works_sanctioned": 129,
+        "works_completed": 31,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2024-2025\/157507-10.6 Street lights",
+                "description": "purchase of street lights",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 13.94,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2024-2025\/157508-10.6 Street lights",
+                "description": "purchase of street lights",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 13.94,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2024-2025\/152145-10.6 Street lights",
+                "description": "purchase of street lights",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 13.94,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2024-2025\/152096-10.6 Street lights",
+                "description": "purchase of street lights",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 13.94,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2024-2025\/152141-10.6 Street lights",
+                "description": "purchase of street lights",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 13.94,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2024-2025\/161327-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "provinding boundary wall to temple",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2024-2025\/161329-9.6 Providing drains and gutters for public drainage",
+                "description": "providing drains and gutters for public drainage",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 32.45,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2024-2025\/161319-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "providing cc roads",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 16.46,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2025-2026\/221028-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC road from 10-172 to 8-4 at Gudivada Gaddi Colony at Paderu mandal, ASR dt",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2025-2026\/71"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2025-2026\/221036-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing of CC road retaining wall  calvert from 0 0KM to 0 250 KM from Gondivalasa Road to Morriguda of Dumbriguda Mandal, ASR dt",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 39.89,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2025-2026\/72"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2024-2025\/161321-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "providing cc roads and drain",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 23.94,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2025-2026\/185780-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of cc drains",
+                "agency": "EAST GODAVARI(DISTRICT COLLECTOR, EAST GODAVARI)",
+                "amount_lakh": 4.28,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2024-2025\/25"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2025-2026\/186328-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC drainage at M.Mallavaram village, Gokavaram Mandal",
+                "agency": "EAST GODAVARI(DISTRICT COLLECTOR, EAST GODAVARI)",
+                "amount_lakh": 4.03,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2025-2026\/242656-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC road at Kummariputtu village of Munchingputtu Mandal",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 14.99,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2025-2026\/101"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2025-2026\/242654-10.6 Street lights",
+                "description": "Providing LED Solar Street LightSystem to Addumanda Village , Hukumpeta Mandal",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 29.99,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2025-2026\/99"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18004\/2025-2026\/197611-13.8 Installation of multi-gym equipment",
+                "description": "Providing Paintings, Gym Equipment and Improvements to Indore Stadium at Talarisingi Village of Paderu Mandal, ASR dist",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 8.17,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2025-2026\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2025-2026\/194244-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "Construction of Community Shed at Primary Health Centre, Minumuluru, Paderu Mandal",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 4.83,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2024-2025\/161331-1.5 Construction of community centers and community halls",
+                "description": "Construction of community centers and community halls",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 39.89,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2025-2026\/242655-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providng CC Road rom Door No.1-7 Bakkalapaka to College Metta Road at Paderu",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 12.97,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2025-2026\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18004\/2025-2026\/242653-9.6 Providing drains and gutters for public drainage",
+                "description": "Providing of CC Drain from Addumanda Panchayat Office to Community Hall at Addudanda Village, Hukumpeta Mandal",
+                "agency": "Alluri Sitharama Raju(DISTRICT COLLECTOR ALLURI SITHARAMARAJU_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18004\/2025-2026\/98"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Araku_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "YSR Congress Party",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Kishore Chandra Deo",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Kothapalli Geetha",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2019",
+                "member": "Goddeti Madhavi",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "Gumma Thanuja Rani",
+                "party": "YSR Congress Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Gumma Thanuja Rani",
+                "winner_party": "YSRCP",
+                "winner_votes": 477005,
+                "winner_pct": 40.96,
+                "runner_up": "Kothapalli Geetha",
+                "runner_party": "BJP",
+                "runner_votes": 426425,
+                "runner_pct": 36.62,
+                "margin_votes": 50580,
+                "margin_pct": 4.34,
+                "nota_votes": 50470,
+                "nota_pct": 4.33,
+                "turnout_pct": 74.87
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Goddeti Madhavi",
+                "winner_party": "YSRCP",
+                "winner_votes": 562190,
+                "winner_pct": 52.14,
+                "runner_up": "Kishore Chandra Deo",
+                "runner_party": "TDP",
+                "runner_votes": 338101,
+                "runner_pct": 31.36,
+                "margin_votes": 224089,
+                "margin_pct": 20.78,
+                "nota_votes": 47977,
+                "nota_pct": 4.45,
+                "turnout_pct": 74.03
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Kothapalli Geetha",
+                "winner_party": "YSRCP",
+                "winner_votes": 413191,
+                "winner_pct": 45.42,
+                "runner_up": "Gummadi Sandhya Rani",
+                "runner_party": "TDP",
+                "runner_votes": 321793,
+                "runner_pct": 35.38,
+                "margin_votes": 91398,
+                "margin_pct": 10.04,
+                "nota_votes": 16532,
+                "nota_pct": 1.82,
+                "turnout_pct": 72.92
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Kishore Chandra Deo",
+                "winner_party": "INC",
+                "winner_votes": 360458,
+                "winner_pct": 45.49,
+                "runner_up": "Midiyam Baburao",
+                "runner_party": "CPI(M)",
+                "runner_votes": 168014,
+                "runner_pct": 21.2,
+                "margin_votes": 192444,
+                "margin_pct": 24.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.01
+            }
+        }
+    }
+}

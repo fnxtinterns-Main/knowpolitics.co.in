@@ -1,0 +1,547 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 86,
+        "starred_count": 11,
+        "unstarred_count": 75,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Power Infrastructure Support for Ramagundam�Peddapalli�Mancherial",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Railway Schools In Telangana",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS357_WeTQk0.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Rural Households Registered for Wage Employment",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3908_GpNdns.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Developing of River based Tourism",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3432_GDIZpS.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Sports Infrastructure Gaps in Telangana under Khelo India Programme",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2513_Wl9S99.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Early completion of sanctioned ROB works in Peddapalli Lok Sabha Constituency",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1829_xdDByx.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "EV-servicing Training Centres",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1583_a7YqlJ.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Establishment of Jawahar Navodaya Vidyalayas in Peddapalli and Mancherial",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1338_7JokwZ.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Promotion of Gas-based MSME Clusters",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6395_TDIRfx.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Mining Lease Renewals in Peddapalli",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6171_U04P9t.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Youth Hostels in Telangana under Youth Hostel Scheme",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5957_ysemPM.pdf?source=pqals"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Pharmaceutical Export Recovery Post-Sigachi Industrial Accident",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5692_dzHuHe.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "Train Originating\/Terminating in Telangana",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5511_RJamGO.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Support for Dryland Farmers",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5134_5b5UIy.pdf?source=pqals"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Skills Training Support for Youths in Peddapalli Constituency",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5043_l9SSQO.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "129,413,0,2,7",
+        "allocated_cr": 14.85,
+        "expenditure_cr": 1.93,
+        "works_recommended": 185,
+        "works_sanctioned": 75,
+        "works_completed": 9,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2025-2026\/192423-9.4 Installing hand pumps",
+                "description": "drilling and handpump at ambedkar community hall ambedkar colony",
+                "agency": "PEDDAPALLI(District Collector Peddapally_IDA)",
+                "amount_lakh": 1.96,
+                "date": "",
+                "letter_no": "LN\/MP18388\/2025-2026\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2025-2026\/196292-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road from R and B to Anganvadi center",
+                "agency": "Jagitial(DISTRICT COLLECTOR JAGTIAL_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18388\/2025-2026\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2025-2026\/195503-9.4 Installing hand pumps",
+                "description": "Drilling of borewells and handpump at BC colony dharmaram",
+                "agency": "PEDDAPALLI(District Collector Peddapally_IDA)",
+                "amount_lakh": 1.24,
+                "date": "",
+                "letter_no": "LN\/MP18388\/2025-2026\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2025-2026\/195504-9.4 Installing hand pumps",
+                "description": "Drilling of borewell and handpump at SC Colony Dharamaram",
+                "agency": "PEDDAPALLI(District Collector Peddapally_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18388\/2025-2026\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2025-2026\/184093-1.3 Construction of buildings for community cultural activities",
+                "description": "Extention of work(2nd Floor) for existing community hall for cultural activities at Chunnambatti wada in Mancherial Town",
+                "agency": "MANCHERIAL(District Collector Mancherial_IDA)",
+                "amount_lakh": 49.9,
+                "date": "",
+                "letter_no": "LN\/MP18388\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2025-2026\/188565-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road from Banampalli Lingaiah (H) to AIMS School",
+                "agency": "MANCHERIAL(District Collector Mancherial_IDA)",
+                "amount_lakh": 3.44,
+                "date": "",
+                "letter_no": "LN\/MP18388\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2025-2026\/188563-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road From Old AIMS School to NH363 Service road",
+                "agency": "MANCHERIAL(District Collector Mancherial_IDA)",
+                "amount_lakh": 2.97,
+                "date": "",
+                "letter_no": "LN\/MP18388\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2025-2026\/253345-9.5 Installing tube-wells and borewells",
+                "description": "DRILLING OF BOREWELL at Kanagarti(V) Peddapalli Mandal",
+                "agency": "PEDDAPALLI(District Collector Peddapally_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18388\/2025-2026\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2025-2026\/253346-9.5 Installing tube-wells and borewells",
+                "description": "DRILLING OF BOREWELL at Kapulapally (V) Peddapalli Mandal",
+                "agency": "PEDDAPALLI(District Collector Peddapally_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18388\/2025-2026\/11"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2026-2027\/272520-1.5 Construction of community centers and community halls",
+                "description": "Extention of work for existing community hall for cultural activities at activities at Chunnambatti wada in Mancherial Town",
+                "agency": "MANCHERIAL(District Collector Mancherial_IDA)",
+                "amount_lakh": 50,
+                "date": "17-Sep-2026",
+                "letter_no": "LN\/MP18388\/2025-2026\/13"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2026-2027\/280951-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall",
+                "agency": "MANCHERIAL(District Collector Mancherial_IDA)",
+                "amount_lakh": 25,
+                "date": "22-Jul-2026",
+                "letter_no": "LN\/MP18388\/2026-2027\/16"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2025-2026\/250877-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of 2nos buses for Medical College",
+                "agency": "MANCHERIAL(District Collector Mancherial_IDA)",
+                "amount_lakh": 80,
+                "date": "16-Dec-2025",
+                "letter_no": "LN\/MP18388\/2025-2026\/10"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2025-2026\/191101-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of borewell with pumpset at KGBV kannepally GP",
+                "agency": "MANCHERIAL(District Collector Mancherial_IDA)",
+                "amount_lakh": 2,
+                "date": "18-Jun-2025",
+                "letter_no": "LN\/MP18388\/2025-2026\/6"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2026-2027\/316345-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of side drain and slab culver",
+                "agency": "MANCHERIAL(District Collector Mancherial_IDA)",
+                "amount_lakh": 5,
+                "date": "26-Sep-2026",
+                "letter_no": "LN\/MP18388\/2026-2027\/21"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2026-2027\/316307-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of side drain and slab culvert",
+                "agency": "MANCHERIAL(District Collector Mancherial_IDA)",
+                "amount_lakh": 5,
+                "date": "26-Sep-2026",
+                "letter_no": "LN\/MP18388\/2026-2027\/21"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2026-2027\/316320-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of side drain",
+                "agency": "MANCHERIAL(District Collector Mancherial_IDA)",
+                "amount_lakh": 5,
+                "date": "26-Sep-2026",
+                "letter_no": "LN\/MP18388\/2026-2027\/21"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2026-2027\/316332-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road",
+                "agency": "MANCHERIAL(District Collector Mancherial_IDA)",
+                "amount_lakh": 2,
+                "date": "26-Sep-2026",
+                "letter_no": "LN\/MP18388\/2026-2027\/21"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2026-2027\/316344-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "construction of Gram Panchayat Building (balance work)",
+                "agency": "MANCHERIAL(District Collector Mancherial_IDA)",
+                "amount_lakh": 3,
+                "date": "26-Sep-2026",
+                "letter_no": "LN\/MP18388\/2026-2027\/21"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2026-2027\/314704-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of additional Class room",
+                "agency": "Jagitial(DISTRICT COLLECTOR JAGTIAL_IDA)",
+                "amount_lakh": 18,
+                "date": "12-Oct-2026",
+                "letter_no": "LN\/MP18388\/2026-2027\/19"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18388\/2025-2026\/196271-9.4 Installing hand pumps",
+                "description": "Dirilling of borewell and provinding  hand pump set at Sc colony",
+                "agency": "Jagitial(DISTRICT COLLECTOR JAGTIAL_IDA)",
+                "amount_lakh": 1.5,
+                "date": "13-Feb-2026",
+                "letter_no": "LN\/MP18388\/2025-2026\/9"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Peddapalli_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "M. R. Krishna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "M. R. Krishna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "V. Tulasiram",
+                "party": "Telangana Praja Samithi"
+            },
+            {
+                "year": "1977",
+                "member": "V. Tulasiram",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "K. Rajamallu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "G. Bhoopathy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "G. Venkat Swamy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "G. Venkat Swamy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "G. Venkat Swamy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Chellamalla Suguna Kumari",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1999",
+                "member": "Chellamalla Suguna Kumari",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2004",
+                "member": "G. Venkat Swamy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Gaddam Vivekanand",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Balka Suman",
+                "party": "Bharat Rashtra Samithi"
+            },
+            {
+                "year": "2019",
+                "member": "Venkatesh Netha Borlakunta",
+                "party": "Bharat Rashtra Samithi"
+            },
+            {
+                "year": "2024",
+                "member": "Vamsi Krishna Gaddam",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Vamsi Krishna Gaddam",
+                "winner_party": "INC",
+                "winner_votes": 475587,
+                "winner_pct": 43.65,
+                "runner_up": "Srinivas Gomase",
+                "runner_party": "BJP",
+                "runner_votes": 344223,
+                "runner_pct": 31.59,
+                "margin_votes": 131364,
+                "margin_pct": 12.06,
+                "nota_votes": 5711,
+                "nota_pct": 0.52,
+                "turnout_pct": 67.87
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Venkatesh Netha Borlakunta",
+                "winner_party": "BRS",
+                "winner_votes": 441321,
+                "winner_pct": 45.49,
+                "runner_up": "Agam Chandrasekhar",
+                "runner_party": "INC",
+                "runner_votes": 346141,
+                "runner_pct": 35.68,
+                "margin_votes": 95180,
+                "margin_pct": 9.81,
+                "nota_votes": 8971,
+                "nota_pct": 0.92,
+                "turnout_pct": 65.59
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Balka Suman",
+                "winner_party": "TRS",
+                "winner_votes": 565496,
+                "winner_pct": 56.82,
+                "runner_up": "Gaddam Vivekanand",
+                "runner_party": "INC",
+                "runner_votes": 274338,
+                "runner_pct": 27.57,
+                "margin_votes": 291158,
+                "margin_pct": 28.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.93
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Gaddam Vivekanand",
+                "winner_party": "INC",
+                "winner_votes": 313748,
+                "winner_pct": 34.7,
+                "runner_up": "Gomasa Srinivas",
+                "runner_party": "TRS",
+                "runner_votes": 264731,
+                "runner_pct": 29.28,
+                "margin_votes": 49017,
+                "margin_pct": 5.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.72
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "G. Venkat Swamy",
+                "winner_party": "INC",
+                "winner_votes": 572207,
+                "winner_pct": 60.91,
+                "runner_up": "Suguna Kumari",
+                "runner_party": "TDP",
+                "runner_votes": 309072,
+                "runner_pct": 32.9,
+                "margin_votes": 263135,
+                "margin_pct": 28.01,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.78
+            }
+        }
+    }
+}

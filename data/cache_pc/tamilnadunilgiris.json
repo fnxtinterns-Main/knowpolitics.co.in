@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 16
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 142,
+        "starred_count": 12,
+        "unstarred_count": 130,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Status of Metro Rail Projects in Tamil Nadu",
+                "type": "Starred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Scholarships for SC Students",
+                "type": "Starred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS332_joeOsu.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "New-Age Skills under PMKVY",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3489_kxdvlb.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Arrest of Fishermen by Sri Lankan Navy",
+                "type": "Starred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS281_BhvRXY.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "National Highway Projects in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3063_icbuNv.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Rural Development Works in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2673_lK5bEB.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo Bharat Niti and Grassroots Sports Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2336_tQOJ0B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Prevention from Industrial Accidents",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2378_Qu3JeM.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Agreements between India and Japan",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2079_9TCUSO.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Reduction in Fuel Prices",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1989_6UdU8h.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Development of AI Eco System",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1717_Yzq3qz.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Atrocities against SC Communities",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1522_NEkkWb.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Atal Pension Yojana",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1314_lBE8Bh.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Bilateral Meeting with US President",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU975_jP4e2Q.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Release of Cauvery Water",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU804_7zA2X5.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,396,0,2,7",
+        "allocated_cr": 15.07,
+        "expenditure_cr": 7.74,
+        "works_recommended": 167,
+        "works_sanctioned": 95,
+        "works_completed": 84,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/140335-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Passenger Shelter at Alagiri Colony Bus Stop H\/O Ariyappam Palayam Town Panchayat",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP740\/2024-2025\/116"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/140342-1.5 Construction of community centers and community halls",
+                "description": "Construction of PD Shop Building in Kempanaickenpalayam Town Panchayat(Ward No. 3)",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 13,
+                "date": "",
+                "letter_no": "LN\/MP740\/2024-2025\/116"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/160922-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Renewal of CC Road at Uppukinathu Pettai & United theatre sandhu in ward no 5 H\/O Mettupalayam Town",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP740\/2024-2025\/118"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/181319-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Platform in front of Multipurpose Building at Kavilorai Village at Nedugala Panchayat",
+                "agency": "THE NILGIRIS(DISTRICT COLLECTOR NILGIRIS_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP740\/2024-2025\/123"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/140336-1.5 Construction of community centers and community halls",
+                "description": "Construction of Milk Producers co-operative society building at Jothipuram H\/O Marudhur Panchayat",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 12.99,
+                "date": "",
+                "letter_no": "LN\/MP740\/2024-2025\/116"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/160945-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter at Mullanvayal",
+                "agency": "THE NILGIRIS(DISTRICT COLLECTOR NILGIRIS_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP740\/2024-2025\/120"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/160526-1.5 Construction of community centers and community halls",
+                "description": "Construction of Part Time PD Shop Building at Ward No 7 Coolies line H\/O Bhavani Sagar Town Panchayat",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 12.3,
+                "date": "",
+                "letter_no": "LN\/MP740\/2024-2025\/117"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/160960-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Providing Shed over community hall at Kenthorai village at Thumanahatty Panchayat",
+                "agency": "THE NILGIRIS(DISTRICT COLLECTOR NILGIRIS_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP740\/2024-2025\/120"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/219285-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC Road from Nirmala House to Emalda House Ward No 17 at Gudalur Municipality",
+                "agency": "THE NILGIRIS(DISTRICT COLLECTOR NILGIRIS_IDA)",
+                "amount_lakh": 9.7,
+                "date": "",
+                "letter_no": "LN\/MP740\/2025-2026\/129"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/160942-1.5 Construction of community centers and community halls",
+                "description": "Construction of Ration shop at Pazhathottam at Hubbathalai Panchayat",
+                "agency": "THE NILGIRIS(DISTRICT COLLECTOR NILGIRIS_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP740\/2024-2025\/120"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/204002-10.6 Street lights",
+                "description": "Supply and Fixing of Automatic ON OFF 100 Watts 6 Nos LED Street Lights(6.00 mtr height) Near the Bynapuram PHC at  Panchayat at Thalavadi Block",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 1.82,
+                "date": "",
+                "letter_no": "LN\/MP740\/2025-2026\/126"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/204003-10.6 Street lights",
+                "description": "Supply and Fixing of Automatic ON OFF 100 Watts 6 Nos LED Street Lights(6.00 mtr height) Near the Soosaipiram PHC at Mallankuli  Panchayat at Thalavadi Block",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 1.82,
+                "date": "",
+                "letter_no": "LN\/MP740\/2025-2026\/126"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/160940-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Providing Revitment from Nagaraj's house to Durai house Sunshine Nagar at Nedugula Panchayat",
+                "agency": "THE NILGIRIS(DISTRICT COLLECTOR NILGIRIS_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP740\/2024-2025\/120"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/160941-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Providing Revitment from Chandran's house to Velliammal house amman nagar at Nedugula Panchayat",
+                "agency": "THE NILGIRIS(DISTRICT COLLECTOR NILGIRIS_IDA)",
+                "amount_lakh": 2.29,
+                "date": "",
+                "letter_no": "LN\/MP740\/2024-2025\/120"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/204001-10.6 Street lights",
+                "description": "Supply and Fixing of Automatic ON OFF 100 Watts 6 Nos LED Street Lights(6.00 mtr height) Near the Ongalvadi PHC at Hasanur Panchayat at Thalavadi Block",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 1.82,
+                "date": "",
+                "letter_no": "LN\/MP740\/2025-2026\/126"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/204006-10.6 Street lights",
+                "description": "Supply and Fixing of Automatic ON OFF 100 Watts 6 Nos LED Street Lights (6.00 mtr height) Near the Gumtapuram PHC at Thalavadi Panchayat",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 1.82,
+                "date": "",
+                "letter_no": "LN\/MP740\/2025-2026\/126"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/204007-10.6 Street lights",
+                "description": "Supply and Fixing of Automatic ON OFF 100 Watts 6 Nos LED Street Lights (6.00 mtr height) Near the Thalavadi Government Hospital at Thalavadi  Panchayat",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 1.82,
+                "date": "",
+                "letter_no": "LN\/MP740\/2025-2026\/126"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/160534-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Passenger Shelter at Osatti H\/O Assanur Panchayat",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP740\/2024-2025\/117"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/219239-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Revitment at Ration Shop at Pazhathottam t Hubbathalai Panchayat",
+                "agency": "THE NILGIRIS(DISTRICT COLLECTOR NILGIRIS_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP740\/2025-2026\/128"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP740\/2025-2026\/219244-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Providing Shelter (Roof) at Graveyard at Baralahatty Thummanatty Panchayat at Udhagai Block",
+                "agency": "THE NILGIRIS(DISTRICT COLLECTOR NILGIRIS_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP740\/2025-2026\/128"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Nilgiris_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Akkamma Devi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "M.K. Nanja Gowder",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1971",
+                "member": "J. Matha Gowder",
+                "party": "Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "1977",
+                "member": "P. S Ramalingam",
+                "party": "All India Anna Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "1980",
+                "member": "R. Prabhu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "R. Prabhu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "R. Prabhu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "R. Prabhu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "S. R. Balasubramaniam",
+                "party": "Tamil Maanila Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Master Mathan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Master Mathan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "R. Prabhu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "A. Raja",
+                "party": "Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "2014",
+                "member": "C. Gopalakrishnan",
+                "party": "All India Anna Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "2019",
+                "member": "A. Raja",
+                "party": "Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "2024",
+                "member": "A. Raja",
+                "party": "Dravida Munnetra Kazhagam"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "A. Raja",
+                "winner_party": "DMK",
+                "winner_votes": 473212,
+                "winner_pct": 46.44,
+                "runner_up": "L. Murugan",
+                "runner_party": "BJP",
+                "runner_votes": 232627,
+                "runner_pct": 22.83,
+                "margin_votes": 240585,
+                "margin_pct": 23.61,
+                "nota_votes": 13000,
+                "nota_pct": 1.28,
+                "turnout_pct": 70.95
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "A. Raja",
+                "winner_party": "DMK",
+                "winner_votes": 547832,
+                "winner_pct": 54.36,
+                "runner_up": "M. Thiyagarajan",
+                "runner_party": "AIADMK",
+                "runner_votes": 342009,
+                "runner_pct": 33.94,
+                "margin_votes": 205823,
+                "margin_pct": 20.42,
+                "nota_votes": 18149,
+                "nota_pct": 1.8,
+                "turnout_pct": 74.01
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "C. Gopalakrishnan",
+                "winner_party": "AIADMK",
+                "winner_votes": 463700,
+                "winner_pct": 52.31,
+                "runner_up": "A. Raja",
+                "runner_party": "DMK",
+                "runner_votes": 358760,
+                "runner_pct": 40.47,
+                "margin_votes": 104940,
+                "margin_pct": 11.84,
+                "nota_votes": 46559,
+                "nota_pct": 5.25,
+                "turnout_pct": 73.55
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "A. Raja",
+                "winner_party": "DMK",
+                "winner_votes": 316802,
+                "winner_pct": 44.67,
+                "runner_up": "C. Krishnan",
+                "runner_party": "MDMK",
+                "runner_votes": 230781,
+                "runner_pct": 32.54,
+                "margin_votes": 86021,
+                "margin_pct": 12.13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.75
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "R. Prabhu",
+                "winner_party": "INC",
+                "winner_votes": 494121,
+                "winner_pct": 63.28,
+                "runner_up": "Master Mathan",
+                "runner_party": "BJP",
+                "runner_votes": 257619,
+                "runner_pct": 32.99,
+                "margin_votes": 236502,
+                "margin_pct": 30.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.29
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Master Mathan",
+                "winner_party": "BJP",
+                "winner_votes": 369828,
+                "winner_pct": 50.73,
+                "runner_up": "R. Prabhu",
+                "runner_party": "INC",
+                "runner_votes": 345869,
+                "runner_pct": 47.44,
+                "margin_votes": 23959,
+                "margin_pct": 3.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.08
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Master Mathan",
+                "winner_party": "BJP",
+                "winner_votes": 322818,
+                "winner_pct": 46.49,
+                "runner_up": "S. R. Balasubramaniam",
+                "runner_party": "TMC(M)",
+                "runner_votes": 262433,
+                "runner_pct": 37.8,
+                "margin_votes": 60385,
+                "margin_pct": 8.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.5
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "S. R. Balasubramaniam",
+                "winner_party": "TMC(M)",
+                "winner_votes": 475515,
+                "winner_pct": 62.91,
+                "runner_up": "R. Prabhu",
+                "runner_party": "INC",
+                "runner_votes": 194139,
+                "runner_pct": 25.68,
+                "margin_votes": 281376,
+                "margin_pct": 37.22,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.42
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "R. Prabhu",
+                "winner_party": "INC",
+                "winner_votes": 387707,
+                "winner_pct": 58.75,
+                "runner_up": "S. Duraisamy",
+                "runner_party": "DMK",
+                "runner_votes": 206905,
+                "runner_pct": 31.35,
+                "margin_votes": 180802,
+                "margin_pct": 27.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.24
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "R. Prabhu",
+                "winner_party": "INC",
+                "winner_votes": 455411,
+                "winner_pct": 61.49,
+                "runner_up": "S. A. Mahalingam",
+                "runner_party": "DMK",
+                "runner_votes": 281640,
+                "runner_pct": 38.03,
+                "margin_votes": 173771,
+                "margin_pct": 23.46,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.98
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "R. Prabhu",
+                "winner_party": "INC",
+                "winner_votes": 341824,
+                "winner_pct": 60.31,
+                "runner_up": "C. T. Dhandapani",
+                "runner_party": "DMK",
+                "runner_votes": 209885,
+                "runner_pct": 37.03,
+                "margin_votes": 131939,
+                "margin_pct": 23.28,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.82
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "R. Prabhu",
+                "winner_party": "INC",
+                "winner_votes": 273614,
+                "winner_pct": 57.18,
+                "runner_up": "T. T. S. Thippiah",
+                "runner_party": "JP",
+                "runner_votes": 187871,
+                "runner_pct": 39.26,
+                "margin_votes": 85743,
+                "margin_pct": 17.92,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.43
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "P. S. Ramalingam",
+                "winner_party": "AIADMK",
+                "winner_votes": 241777,
+                "winner_pct": 55.85,
+                "runner_up": "M. K. Nanja Gowder",
+                "runner_party": "INC(O)",
+                "runner_votes": 182431,
+                "runner_pct": 42.14,
+                "margin_votes": 59346,
+                "margin_pct": 13.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.91
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "J. Matha Gowder",
+                "winner_party": "DMK",
+                "winner_votes": 215654,
+                "winner_pct": 58.25,
+                "runner_up": "Akkamma Devi",
+                "runner_party": "INC(O)",
+                "runner_votes": 154560,
+                "runner_pct": 41.75,
+                "margin_votes": 61094,
+                "margin_pct": 16.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.62
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "M. K. N. Gowder",
+                "winner_party": "SWA",
+                "winner_votes": 167712,
+                "winner_pct": 48.06,
+                "runner_up": "A. Devi",
+                "runner_party": "INC",
+                "runner_votes": 148010,
+                "runner_pct": 42.41,
+                "margin_votes": 19702,
+                "margin_pct": 5.65,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.31
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Akkamma Devi",
+                "winner_party": "INC",
+                "winner_votes": 163420,
+                "winner_pct": 52.54,
+                "runner_up": "M. E. Madhanan",
+                "runner_party": "CPI",
+                "runner_votes": 75299,
+                "runner_pct": 24.21,
+                "margin_votes": 88121,
+                "margin_pct": 28.33,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.53
+            }
+        }
+    }
+}

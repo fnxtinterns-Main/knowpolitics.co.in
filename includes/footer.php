@@ -83,11 +83,11 @@
                         <?php echo ($current_lang === 'hi') ? 'त्वरित लिंक' : 'Quick Links'; ?>
                     </h4>
                     <ul class="space-y-2 text-sm text-slate-400">
-                        <li><a href="mla" class="hover:text-white transition-colors"><?php echo __t('nav_mla'); ?> Directory</a></li>
-                        <li><a href="mp" class="hover:text-white transition-colors"><?php echo __t('nav_mp'); ?> Directory (18th LS)</a></li>
-                        <li><a href="compare" class="hover:text-white transition-colors">⚔️ <?php echo __t('nav_compare'); ?> Representatives</a></li>
-                        <li><a href="analytics" class="hover:text-white transition-colors">🏆 <?php echo __t('nav_analytics'); ?> & Rankings</a></li>
-                        <li><a href="states" class="hover:text-white transition-colors">🗺️ Interactive India Map</a></li>
+                        <li><a href="constituency" class="hover:text-white transition-colors">🏛️ 2024 Seats &amp; Margins</a></li>
+                        <li><a href="surveys" class="hover:text-white transition-colors">📊 Voter Survey Explorer</a></li>
+                        <li><a href="learn" class="hover:text-white transition-colors">📘 Learn Indian Democracy</a></li>
+                        <li><a href="compare" class="hover:text-white transition-colors">⚔️ Compare 2–3 Representatives</a></li>
+                        <li><a href="analytics" class="hover:text-white transition-colors">🏆 Insights & Leaderboards</a></li>
                     </ul>
                 </div>
 
@@ -130,6 +130,13 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/main.js?v=5"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js').catch(() => {});
+            });
+        }
+    </script>
 </body>
 </html>

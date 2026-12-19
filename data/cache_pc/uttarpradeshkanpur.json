@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 94
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 113,
+        "starred_count": 1,
+        "unstarred_count": 112,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Air Connectivity under RCS-UDAN",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Millet Procurement And Distribution Under The Public Distribution System",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3926_z9wZw4.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Implementation of the Rights of Persons with Disabilities Act, 2016",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3779_TNdaGt.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Role of PFMS in Strengthening Direct Benefit Transfer",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3465_soKxfm.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Ek Ped Maa Ke Naam Campaign",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3511_6JEFtj.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Employer and Employee facilitation Framework under ELI Scheme",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3553_LcTcg9.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Bhoomi Rashi Portal for Land Acquisition",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3006_jMQaRJ.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of AMRUT 2 0",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3022_tT0QXq.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Onboarding of Legislatures onto the NeVA",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2769_2b0M6y.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Star Rating Policy for Coal and Lignite Mines",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2789_uqRRgb.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "MPLADS Funds",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2887_YqZH4s.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Fisheries Cooperatives",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2598_wx05z4.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Status of Small Companies",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2422_jsnrPN.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Implementation of AYUSH Quality Mark",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2078_U0V4DS.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,452,0,2,7",
+        "allocated_cr": 14.93,
+        "expenditure_cr": 9.22,
+        "works_recommended": 173,
+        "works_sanctioned": 173,
+        "works_completed": 104,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2024-2025\/141400-10.2 Lighting of public spaces",
+                "description": "Installation of 26 semi high mast light at 9.5 meter poll (4x200watt) at different places in Kanpur Nagar according to \nletter attached.",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 38.32,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/198385-2.3 Fitting of sitting RCC Benches in public places",
+                "description": "kanpur nagar ke vibhinna sarvjanik sthano par 65 nag steel benches ka adhisthapan karya",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 26.14,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/198378-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "b block shyamnagar me pani ki tanki ke piche wali gali interlocking road ka nirman karya",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 14.97,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/198382-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ward-47 mangla vihar pratham me plot no. 8 santlal ke makan se h.n. 125 ramlakhan patel ke makan tak interlocking road ka nirman karya.",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 14.35,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/198379-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ward-47 mangala vihar pratham me mishra ji ke makan se shri shiv shankar lal uttam ke makan tak interlocking road ka nirman karya",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 9.37,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/198376-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ward- 06 chawni kumhar mandi me H.n. 503 rajesh gupta ke makan se ganga devi tak interlocking sadak ka nirman karya",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 3.63,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/198377-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ward- 86 kakadev me h.n. 117p 178 sanjai sengar ke makan se 117 94 a sumit shukla ke makan tak interlocking road ka nirman karya",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/198380-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ward-47 mangla vihar pratham me makan no. 144 prem chandra sahu ke makan se chauhan ke makan tak interlocking road ka nirman karya",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 6.87,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/198383-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ward- 93 govind nagar c block me chitragupta dharmashala me interlocking dwara footpath ka nirman karya.",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 7.09,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/198374-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "chanakyapuri me plot no 20 se 25 tak interlocking road ka nirman karya",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 5.73,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/198373-2.1 Construction of bus-sheds or bus-stops",
+                "description": "ward-51 swargashram me barra 2 me teen shed ka nirman karya",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 24.72,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/198384-2.3 Fitting of sitting RCC Benches in public places",
+                "description": "kanpur nagar ke vibhinna sarvjanik sthano par 100 nag steel benches ka adhisthapan karya",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 40.21,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/220221-9.12 Purchase of mobile water tankers",
+                "description": "lok sabha kanpur nagar me 04 nag steel  tanker ki apurti ka karya",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 29.96,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/232898-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ward- 53 saraimeeta gaon me JKD School ke pas pandey ke ghar ke shiv mandir tak interlocking road ka nirman karya.",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 13.19,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/232901-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ward 47 jawaharpuram me virendra kumar ke makan se 26b gaya prasad chaudhri ke makan tak interlocking road ka nirman karya.",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 10.7,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/232902-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ward- 47 mangla vihar pratham me makan no. 1 govind sweet house se makan no. 334 vimla singh chauhan ke makan tak interlocking road ka nirman karya.",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 16.79,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/232895-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ward no. 47 bhawani nagar me shri samar bhadauria ke makan se nigam ji ke makan tak interlocking road ka nirman karya.",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 9.48,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/232899-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ward no 29 pokharpur me a 319 juber khan ke makan se m.no. 334 vimla singh chauhan tak interlocking road ka nirman karya",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 11.34,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/232900-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ward no. 46 new azad nagar me makan no. 3 vipin patel ke makan se makan no. 1 rohitash thakur ke makan tak interlocking road ka nirman karya.",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 19.31,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18224\/2025-2026\/249481-10.2 Lighting of public spaces",
+                "description": "janpad kanpur nagar ke vidhan sabha cant me 9 nag semi highmast light ka adhisthapan.",
+                "agency": "KANPUR NAGAR(DISTRICT MAGISTRAE KANPUR NAGAR_IDA)",
+                "amount_lakh": 18.91,
+                "date": "",
+                "letter_no": "LN\/MP18224\/2025-2026\/7"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kanpur_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "S. M. Banerjee",
+                "party": "Independent"
+            },
+            {
+                "year": "1967",
+                "member": "S. M. Banerjee",
+                "party": "Independent"
+            },
+            {
+                "year": "1971",
+                "member": "S. M. Banerjee",
+                "party": "Independent"
+            },
+            {
+                "year": "1977",
+                "member": "Manohar Lal",
+                "party": "JP"
+            },
+            {
+                "year": "1980",
+                "member": "Arif Mohammad Khan",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "Naresh Chandra Chaturvedi",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Subhashini Ali",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "1991",
+                "member": "Jagat Vir Singh Drona",
+                "party": "BJP"
+            },
+            {
+                "year": "1996",
+                "member": "Jagat Vir Singh Drona",
+                "party": "BJP"
+            },
+            {
+                "year": "1998",
+                "member": "Jagat Vir Singh Drona",
+                "party": "BJP"
+            },
+            {
+                "year": "1999",
+                "member": "Shriprakash Jaiswal",
+                "party": "INC"
+            },
+            {
+                "year": "2004",
+                "member": "Shriprakash Jaiswal",
+                "party": "INC"
+            },
+            {
+                "year": "2009",
+                "member": "Sriprakash Jaiswal",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Dr. Murli Manohar Joshi",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Satyadev Pachauri",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Ramesh Awasthi",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Ramesh Awasthi",
+                "winner_party": "BJP",
+                "winner_votes": 443055,
+                "winner_pct": 49.93,
+                "runner_up": "Alok Misra",
+                "runner_party": "INC",
+                "runner_votes": 422087,
+                "runner_pct": 47.56,
+                "margin_votes": 20968,
+                "margin_pct": 2.37,
+                "nota_votes": 4117,
+                "nota_pct": 0.46,
+                "turnout_pct": 53.05
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Satyadev Pachauri",
+                "winner_party": "BJP",
+                "winner_votes": 468937,
+                "winner_pct": 55.63,
+                "runner_up": "Sriprakash Jaiswal",
+                "runner_party": "INC",
+                "runner_votes": 313003,
+                "runner_pct": 37.13,
+                "margin_votes": 155934,
+                "margin_pct": 18.5,
+                "nota_votes": 4057,
+                "nota_pct": 0.48,
+                "turnout_pct": 51.62
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Dr. Murli Manohar Joshi",
+                "winner_party": "BJP",
+                "winner_votes": 474712,
+                "winner_pct": 56.85,
+                "runner_up": "Sriprakash Jaiswal",
+                "runner_party": "INC",
+                "runner_votes": 251766,
+                "runner_pct": 30.15,
+                "margin_votes": 222946,
+                "margin_pct": 26.7,
+                "nota_votes": 2278,
+                "nota_pct": 0.27,
+                "turnout_pct": 51.83
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Sriprakash Jaiswal",
+                "winner_party": "INC",
+                "winner_votes": 214988,
+                "winner_pct": 41.92,
+                "runner_up": "Satish Mahana",
+                "runner_party": "BJP",
+                "runner_votes": 196082,
+                "runner_pct": 38.23,
+                "margin_votes": 18906,
+                "margin_pct": 3.69,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 36.9
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Shriprakash Jaiswal",
+                "winner_party": "INC",
+                "winner_votes": 211109,
+                "winner_pct": 34.12,
+                "runner_up": "Satya Dev Pachauri",
+                "runner_party": "BJP",
+                "runner_votes": 205471,
+                "runner_pct": 33.21,
+                "margin_votes": 5638,
+                "margin_pct": 0.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 43.35
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Shriprakash Jaiswal",
+                "winner_party": "INC",
+                "winner_votes": 293610,
+                "winner_pct": 46.19,
+                "runner_up": "Jagat Vir Singh Drona",
+                "runner_party": "BJP",
+                "runner_votes": 259151,
+                "runner_pct": 40.77,
+                "margin_votes": 34459,
+                "margin_pct": 5.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 44.83
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Jagat Vir Singh Drona",
+                "winner_party": "BJP",
+                "winner_votes": 335996,
+                "winner_pct": 49.39,
+                "runner_up": "Surendra Mohan Agarwal",
+                "runner_party": "SP",
+                "runner_votes": 199987,
+                "runner_pct": 29.4,
+                "margin_votes": 136009,
+                "margin_pct": 19.99,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.52
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Jagat Vir Singh Drona",
+                "winner_party": "BJP",
+                "winner_votes": 297550,
+                "winner_pct": 52.19,
+                "runner_up": "Subhashini Ali",
+                "runner_party": "CPI(M)",
+                "runner_votes": 146460,
+                "runner_pct": 25.69,
+                "margin_votes": 151090,
+                "margin_pct": 26.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.53
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Jagat Vir Singh Drona",
+                "winner_party": "BJP",
+                "winner_votes": 193275,
+                "winner_pct": 47.97,
+                "runner_up": "Ram Narayan Pathak",
+                "runner_party": "INC",
+                "runner_votes": 79654,
+                "runner_pct": 19.77,
+                "margin_votes": 113621,
+                "margin_pct": 28.2,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 37.71
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Subhashini Ali",
+                "winner_party": "CPI(M)",
+                "winner_votes": 174438,
+                "winner_pct": 41.06,
+                "runner_up": "Jagat Vir Singh Drona",
+                "runner_party": "BJP",
+                "runner_votes": 117851,
+                "runner_pct": 27.74,
+                "margin_votes": 56587,
+                "margin_pct": 13.32,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 40.57
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Naresh Chandra Chaturvedi",
+                "winner_party": "INC",
+                "winner_votes": 214160,
+                "winner_pct": 56.92,
+                "runner_up": "Syed Shahabuddin",
+                "runner_party": "JP",
+                "runner_votes": 76791,
+                "runner_pct": 20.41,
+                "margin_votes": 137369,
+                "margin_pct": 36.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.94
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Arif Mohammad Khan",
+                "winner_party": "INC(I)",
+                "winner_votes": 163230,
+                "winner_pct": 45.49,
+                "runner_up": "Maqbool Husain Kureshi",
+                "runner_party": "JP",
+                "runner_votes": 88049,
+                "runner_pct": 24.54,
+                "margin_votes": 75181,
+                "margin_pct": 20.95,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.74
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Manohar Lal",
+                "winner_party": "JP",
+                "winner_votes": 269629,
+                "winner_pct": 70.96,
+                "runner_up": "Naresh Chandra Chaturvedi",
+                "runner_party": "INC",
+                "runner_votes": 95340,
+                "runner_pct": 25.09,
+                "margin_votes": 174289,
+                "margin_pct": 45.87,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.37
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "S. M. Banerjee",
+                "winner_party": "Independent",
+                "winner_votes": 148845,
+                "winner_pct": 60.93,
+                "runner_up": "Babu Ram Shukla",
+                "runner_party": "ABJS",
+                "runner_votes": 59646,
+                "runner_pct": 24.42,
+                "margin_votes": 89199,
+                "margin_pct": 36.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.27
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "S. M. Banerjee",
+                "winner_party": "Independent",
+                "winner_votes": 77882,
+                "winner_pct": 32.34,
+                "runner_up": "G. Dutt",
+                "runner_party": "INC",
+                "runner_votes": 71365,
+                "runner_pct": 29.63,
+                "margin_votes": 6517,
+                "margin_pct": 2.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.83
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "S. M. Banerjee",
+                "winner_party": "Independent",
+                "winner_votes": 139039,
+                "winner_pct": 53.21,
+                "runner_up": "Bejoy Kumar Sinha",
+                "runner_party": "INC",
+                "runner_votes": 80934,
+                "runner_pct": 30.97,
+                "margin_votes": 58105,
+                "margin_pct": 22.24,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.05
+            }
+        }
+    }
+}

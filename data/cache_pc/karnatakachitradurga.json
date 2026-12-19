@@ -1,0 +1,515 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 61
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 52
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 70
+            }
+        ],
+        "total_questions": 87,
+        "starred_count": 9,
+        "unstarred_count": 78,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Implementation of PMFME Scheme",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Financial Assistance to the Families of Deceased Farmers",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3804_OBbSTT.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Support for Artists",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3527_6ZqDis.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Funds for Judicial Infrastructure in Karnataka",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3231_3qtZlZ.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Socio-Economic Upliftment of Rural Women",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2734_bsaqX0.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Requirement of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2071_FtG8Xt.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Implementation of AMRUT in Karnataka",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2060_F7NSaO.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Implementation of Cell Broadcast System",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1838_Wd4AG2.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Promotion of AYUSH Systems in Karnataka",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1062_X884ky.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Pradhan Mantri Awas Yojana�Urban 2 0 in Karnataka",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU729_THFOOL.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Fund Allocation for Railway Project in Karnataka",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU630_vmqMj6.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Houses Sanctioned under PMAY-G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU341_tOKC6r.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Out-of-School Children Enrolled in NIOS",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU103_A1RmR2.pdf?source=lsapps"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Impact on Health due to Air Pollution",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5746_4Y6bSN.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Rashtriya Gram Swaraj Abhiyan",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5290_WFEau2.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "18,192,0,2,7",
+        "allocated_cr": 18.08,
+        "expenditure_cr": 5.63,
+        "works_recommended": 287,
+        "works_sanctioned": 154,
+        "works_completed": 24,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP18082\/2025-2026\/193900-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of School room for Prashanti Vidyalaya School under Tapovana Seva Trust in IUDP layout, Chitradurga town",
+                "agency": "CHITRADURGA(DEPUTY COMMISSIONER CHITRADURGA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/189763-6.4 Development of playground",
+                "description": "Construction of Compound wall to Government Lower Primary School at Kakkayyanahatti village of Vanivilaspura Grama Panchayath",
+                "agency": "CHITRADURGA(DEPUTY COMMISSIONER CHITRADURGA_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/189752-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of Rangamandira in the Premises of Government Higher Primary School in Sooragondanahalli village",
+                "agency": "CHITRADURGA(DEPUTY COMMISSIONER CHITRADURGA_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18082\/2025-2026\/211806-1.5 Construction of community centers and community halls",
+                "description": "Repair work of existing Public Community building at Thogaragunte village of Melukunte Grama Panchayath",
+                "agency": "TUMAKURU(DEPUTY COMMISSIONER TUMKUR_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP18082\/2025-2026\/176821-1.5 Construction of community centers and community halls",
+                "description": "Continuation work of Community hall of Shree Maratha Vidyavardhaka Sangha(R) Shree Maratha Gosai matha near Kelagote, Chitradurga",
+                "agency": "CHITRADURGA(DEPUTY COMMISSIONER CHITRADURGA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/187488-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of Rangamandira in the Premises of Government Higher Primary School at Maddakkanahalli village",
+                "agency": "TUMAKURU(DEPUTY COMMISSIONER TUMKUR_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/208169-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Continuation work of Construction of Community hall at Bangarakkanahalli village of Turuvanuru Panchayath of Chitradurga taluk",
+                "agency": "CHITRADURGA(DEPUTY COMMISSIONER CHITRADURGA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/208165-6.4 Development of playground",
+                "description": "Construction of Compound wall to Government Higher Primary School of P.Gowripura Village of Siddeshwaranadurga Grama Panchayath",
+                "agency": "CHITRADURGA(DEPUTY COMMISSIONER CHITRADURGA_IDA)",
+                "amount_lakh": 3.99,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/208157-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Continuation work of Construction of Community hall at Dodderi village",
+                "agency": "CHITRADURGA(DEPUTY COMMISSIONER CHITRADURGA_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/187489-4.5 Construction of veterinary hospitals and dispensaries",
+                "description": "Construction of Compound wall to Veterinary Hospital of Hunasehalli village",
+                "agency": "TUMAKURU(DEPUTY COMMISSIONER TUMKUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/187490-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of Compound wall to Government lower Primary School at Narayanapura Palya village",
+                "agency": "TUMAKURU(DEPUTY COMMISSIONER TUMKUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/191396-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Compound wall to Anganawadi centre at Chikkumthi village of Tumkoorlahalli grama Panchayath",
+                "agency": "CHITRADURGA(DEPUTY COMMISSIONER CHITRADURGA_IDA)",
+                "amount_lakh": 3.97,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/178898-1.5 Construction of community centers and community halls",
+                "description": "Continuation work of Community Centre at Kadamalakunte Village",
+                "agency": "TUMAKURU(DEPUTY COMMISSIONER TUMKUR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/178899-1.5 Construction of community centers and community halls",
+                "description": "Continuation work of Community Centre at Bellibatlu village",
+                "agency": "TUMAKURU(DEPUTY COMMISSIONER TUMKUR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/218550-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of Rangamandira at the Premises of Government Higher Primary School of Talavarahatti village of V.V.Pura Grama Panchayath",
+                "agency": "CHITRADURGA(DEPUTY COMMISSIONER CHITRADURGA_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/67"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/230739-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of Continuation work of Community Centre at Hiremadhure village of Somaguddu Grama Panchayath",
+                "agency": "CHITRADURGA(DEPUTY COMMISSIONER CHITRADURGA_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/80"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/227784-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus Shelter at Kallahatti gate in Aimangala Grama Panchayath",
+                "agency": "CHITRADURGA(DEPUTY COMMISSIONER CHITRADURGA_IDA)",
+                "amount_lakh": 4.91,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/79"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/211830-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Compound wall to Anganawadi  B centre at Dogganahal Village of Dummi Grama Panchayath",
+                "agency": "CHITRADURGA(DEPUTY COMMISSIONER CHITRADURGA_IDA)",
+                "amount_lakh": 3.9,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/219727-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of Continuation work of Community centre at Chikkanahalli village of Chikkanahalli Grama Panchayath",
+                "agency": "TUMAKURU(DEPUTY COMMISSIONER TUMKUR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/71"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18082\/2025-2026\/211807-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of Continuation work of Community hall at Halenahalli village at Site No.421",
+                "agency": "TUMAKURU(DEPUTY COMMISSIONER TUMKUR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18082\/2025-2026\/53"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Chitradurga_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "J. Veerabasappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "J. Mohammed Imam",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1971",
+                "member": "K. Mallanna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "K. Mallanna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "K. Mallanna",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "K. H. Ranganath",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "C. P. Mudalagiriyappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "C. P. Mudalagiriyappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "P. Kondandaramaiah",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1998",
+                "member": "C. P. Mudalagiriyappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Shashi Kumar",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "2004",
+                "member": "N. Y. Hanumanthappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Janardhana Swamy",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "B. N. Chandrappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2019",
+                "member": "A. Narayanaswamy",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Govind Karjol",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Govind Karjol",
+                "winner_party": "BJP",
+                "winner_votes": 684890,
+                "winner_pct": 50.11,
+                "runner_up": "B. N. Chandrappa",
+                "runner_party": "INC",
+                "runner_votes": 636769,
+                "runner_pct": 46.58,
+                "margin_votes": 48121,
+                "margin_pct": 3.53,
+                "nota_votes": 3190,
+                "nota_pct": 0.23,
+                "turnout_pct": 73.65
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "A. Narayanswamy",
+                "winner_party": "BJP",
+                "winner_votes": 626195,
+                "winner_pct": 50.26,
+                "runner_up": "B. N. Chandrappa",
+                "runner_party": "INC",
+                "runner_votes": 546017,
+                "runner_pct": 43.82,
+                "margin_votes": 80178,
+                "margin_pct": 6.48,
+                "nota_votes": 4368,
+                "nota_pct": 0.35,
+                "turnout_pct": 70.8
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "B. N. Chandrappa",
+                "winner_party": "INC",
+                "winner_votes": 467372,
+                "winner_pct": 42.64,
+                "runner_up": "Janardhana Swamy",
+                "runner_party": "BJP",
+                "runner_votes": 366220,
+                "runner_pct": 33.4,
+                "margin_votes": 101291,
+                "margin_pct": 9.24,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.07
+            }
+        }
+    }
+}

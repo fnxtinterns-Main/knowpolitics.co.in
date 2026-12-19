@@ -1,0 +1,492 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 132,
+        "starred_count": 13,
+        "unstarred_count": 119,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Agricultural Electricity Connections in Bihar",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Operationalisation Of Auctioned Coal Blocks",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4097_DslIwz.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Cultivable Land",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3871_qytJb1.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Pollution caused by Sugar Mills",
+                "type": "Starred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS304_usPaNz.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Status of Steel Scrap Recycling Policy",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2571_OJ0Gk2.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "National Livestock Mission and Dairy Development",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2579_owNrz4.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Fisheries Cooperatives",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2598_wx05z4.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Corporate Social Responsibility Spending in States",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2312_KlGFeG.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Carbon Capture Outlay & Climate-Resilient Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1842_1Kfan0.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Tender for Transportation by IOL for Kolkata-Haldia Port",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2023_qn0z8z.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "World�s Largest Grain Storage Plan in the Cooperative Sector",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1458_0rQYN7.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Shortage of Urea",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1593_9naL7z.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Expansion of Healthcare Facilities by ESIC",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1330_L77lxX.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "One Nation One Fertilizer Scheme",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU944_vor0Tn.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "New AWCs in Bihar",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1102_pkEZr8.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "6,78,0,2,7",
+        "allocated_cr": 14.73,
+        "expenditure_cr": 6.91,
+        "works_recommended": 255,
+        "works_sanctioned": 148,
+        "works_completed": 85,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2024-2025\/155554-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "nagar parishad narkatiyaganj ward 1 gopala brahm sthan ke pichhe mode se nadi ke pass tak nala k nirman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 12.92,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/102"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2025-2026\/155625-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "parkhand bagaha 2panchayat barwal  gram turki ward number 15 men prathmik vidalay ke bagal men sidhi ghat ka nirman karya",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/122"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2024-2025\/155580-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "block loriya panchayt belwa lakhnpur gram lakhanpur men narad sah ke ghar se l leker dharmendr sah ke dukan tak pcc nirman",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 9.89,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/110"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2024-2025\/155581-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "prakhand lauriya panchayat mathiya gram dhangad toli ward 12 me jauri maai sthan par tails wala chabutra ka nirman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 3.98,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/111"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2024-2025\/155590-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "prakhand bagaha1 panchayat lagunaha chautarwa antargat kot maai sthan ke bagal me samudayik bhawan ka nirman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 7.98,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/117"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2024-2025\/155793-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "prakhand ramnagar panchayat sonkhar gram badgo ke balushahiya pokhra par sidhi ghat ka nirman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 5.98,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/134"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2024-2025\/163618-1.5 Construction of community centers and community halls",
+                "description": "block   piprasi  mudadih panchayt ke vill  ghodhawa me 2 kmra vala samudayik broom with tolet",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 13.72,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/144"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2024-2025\/155814-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "prakhand ramanagar panchayat sabea gram manguraha me uday kushwaha ke ghar se le kar kishor mahto ke ghar tak pcc sadak ka nirman kary l",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 3.99,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/136"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2025-2026\/155803-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "prakhand ramnagar panchayat dhokraha gram naugawa pokhra  par sidhi ghat ka nirman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 6.97,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/135"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2025-2026\/155649-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "prakhand thakraha panchayat srinagar ward 15 me baliram prasad ke ghar ke pass samudayik bhavan ka nirman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 8.95,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/131"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2025-2026\/155647-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "prakhand bhitaha panchayat hathiyawa wad 9 me tails wala chabutra ka nirman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 3.97,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/129"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2025-2026\/155648-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "prakhand bhitaha panchayt dihi pakadi gram mishrauli me taails wala chabutra ka niman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 3.96,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/130"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2024-2025\/155618-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "prakhand bagah1 panchayat chandarpur ratwal  gram ratwal bhataiya  men jahri main sthan ke pass tails vala chbutra ka nirman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 3.98,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/119"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2024-2025\/155571-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "prakhand narkatiyaganj panchayat purainiya harsari ward 10 me srikant kushwaha ke khalihan se chhath ghat tak jane wale raste me pcc sadak ka nirman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 10.91,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/106"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2025-2026\/155582-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "prakhand lauriya panchayat dhobani dharmpur gram dhobni se chand barwa jane wale raste me pcc sadak ka nirman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 7.9,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2024-2025\/155572-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "prakhand narkatiyaganj panchayat  maldahiya pokhariya gram chengauna me pokhra par  sidhi ghat ka nirman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 6.85,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/107"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2025-2026\/200621-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "block bagaha 02 antrgat nagar prishad bahaga ke ward 05 men 65 vi bataliyan prisar me mukhy sadak se sahid smarak hokar awasiy prisar tak pcc sadak ka nirman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 7.99,
+                "date": "",
+                "letter_no": "LN\/MP555\/2025-2026\/187"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2025-2026\/201890-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "block yogapatti panchayt dadhdawa ward 13 me khili yadav ke ghar ke pass sidhi ghat ka  nirman",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 7.3,
+                "date": "",
+                "letter_no": "LN\/MP555\/2025-2026\/202"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2025-2026\/155576-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "prakhand narkatiyaganj panchayat kukura ke triveni nahar par bane bahi aur pcc sadak ka nirman kary",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 6.98,
+                "date": "",
+                "letter_no": "LN\/MP555\/2024-2025\/108"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP555\/2025-2026\/201927-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "block gaunaha panchayt bajda antrgat pipra pwd road se baidnath mahta ke ghar hote huye chhtmi jane wali patj me pcc sadak niramn kary 500 fit",
+                "agency": "PASHCHIM CHAMPARAN(DISTRICT PLANNING OFFICER WEST CHAMPARANBETTIAH_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP555\/2025-2026\/204"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Valmiki_Nagar_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "JD(U)",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Baidyanath Prasad Mahto",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2014",
+                "member": "Satish Chandra Dubey",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Baidyanath Prasad Mahto",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2020",
+                "member": "Sunil Kumar Kushwaha",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2024",
+                "member": "Sunil Kumar Kushwaha",
+                "party": "JD(U)"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री सुनील कुमार (Sunil Kushwaha)",
+                "winner_party": "JD(U)",
+                "winner_votes": 523422,
+                "winner_pct": 47.5,
+                "runner_up": "Deepak Vadav",
+                "runner_party": "RJD",
+                "runner_votes": 424747,
+                "runner_pct": 38.55,
+                "margin_votes": 98675,
+                "margin_pct": 8.95,
+                "nota_votes": 30709,
+                "nota_pct": 2.79,
+                "turnout_pct": 60.33
+            },
+            "2020": {
+                "year": 2020,
+                "winner": "Sunil Kumar Kushwaha",
+                "winner_party": "JD(U)",
+                "winner_votes": 403360,
+                "winner_pct": 38.08,
+                "runner_up": "Pravesh Kumar Mishra",
+                "runner_party": "INC",
+                "runner_votes": 380821,
+                "runner_pct": 35.95,
+                "margin_votes": 22539,
+                "margin_pct": 2.13,
+                "nota_votes": 41041,
+                "nota_pct": 3.87,
+                "turnout_pct": 61.36
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Baidyanath Prasad Mahto",
+                "winner_party": "JD(U)",
+                "winner_votes": 602660,
+                "winner_pct": 58.39,
+                "runner_up": "Shashwat Kedar",
+                "runner_party": "INC",
+                "runner_votes": 248044,
+                "runner_pct": 24.03,
+                "margin_votes": 354616,
+                "margin_pct": 34.36,
+                "nota_votes": 34338,
+                "nota_pct": 3.33,
+                "turnout_pct": 61.97
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Satish Chandra Dubey",
+                "winner_party": "BJP",
+                "winner_votes": 364013,
+                "winner_pct": 40.44,
+                "runner_up": "Purnmasi Ram",
+                "runner_party": "INC",
+                "runner_votes": 246218,
+                "runner_pct": 27.35,
+                "margin_votes": 117795,
+                "margin_pct": 13.09,
+                "nota_votes": 15515,
+                "nota_pct": 1.72,
+                "turnout_pct": 61.8
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Baidyanath Prasad Mahto",
+                "winner_party": "JD(U)",
+                "winner_votes": 277696,
+                "winner_pct": 46.4,
+                "runner_up": "Fakhruddin",
+                "runner_party": "Independent",
+                "runner_votes": 94021,
+                "runner_pct": 15.71,
+                "margin_votes": 183675,
+                "margin_pct": 30.69,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.91
+            }
+        }
+    }
+}

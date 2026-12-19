@@ -1,0 +1,728 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 155,
+        "starred_count": 14,
+        "unstarred_count": 141,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "GPRA and CGGPOA Projects",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Utilization Of Railway Land",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3925_NQaZY8.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Support to Mango Farmers",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3767_ckFKCV.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Establishment of Jawahar Navodaya Vidyalaya in Tirupati",
+                "type": "Starred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS314_xh4129.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "NABARD Funded Hospital Project",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3357_rYUSdG.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "CCUS Projects",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2993_wx7zSb.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "FDI in Research and Development, Innovation Ecosystem and National R&D Institutions in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2799_n1sDoi.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Sugarcane Cultivation",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2653_uenrHv.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Climate Resilience and Social Security for Vulnerable Workers",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2379_uo2ZH0.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Health Insurance Coverage for Newborn",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2246_2yA6HL.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "PMAY-U 2 0 in Andhra Pradesh",
+                "type": "Starred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS163_wReNF0.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Upgradation of Railway Subdivisional Hospital in Tirupati",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1677_ToStvM.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Awaas Survey under PMAY-G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1500_5fNfNj.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Mist Spraying Systems for Dust Control",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1221_p1VjfM.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Impact of NEET-based Admissions on Medical Seats",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU950_v5xIoy.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "2,11,0,2,7",
+        "allocated_cr": 19.41,
+        "expenditure_cr": 7.26,
+        "works_recommended": 391,
+        "works_sanctioned": 293,
+        "works_completed": 122,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/147861-8.8 Purchase of vehicle for mobile dispensaries (Four, three and two wheelers)",
+                "description": "Supplying of One Honda Activa bike Three-wheeler to Shri Nagam Babu Rao PWD, Tirupati Urban.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 1.37,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/136495-9.9 Providing supply pipelines for drinking water",
+                "description": "Providing RO Plant Machinery at Dr. B.R.Ambedkar Grukulam at Naidupeta in Naidupeta Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/136494-9.9 Providing supply pipelines for drinking water",
+                "description": "Providing RO Plant to BC Welfare Hostel at Renigunta in Renigunta Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 2.24,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP529\/2024-2025\/157361-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Repairs to dormitory block at Dr. B.R. Ambedkar Residential school for boys at Kota in Kota Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP529\/2024-2025\/157360-6.3 Construction of toilet blocks",
+                "description": "Repairs to Toilet Blocks, Dr. B.R. Ambedkar Gurukulam for boys at Kota in Kota Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 12.11,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/157363-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of drains to Dr. B.R. Ambedkar Gurukulams for Girls at Sullurupeta.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 3.15,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP529\/2024-2025\/157362-9.6 Providing drains and gutters for public drainage",
+                "description": "Renovation of existing drains to Dr. B.R. Ambedkar Gurukulam for Girls at Sullurupeta (V&M) in Tirupati District.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 9.45,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/148905-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road in Kondamitta G.W. of Gudali in Kota Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/169816-8.6 Purchase of other aids \/ devices required for P \/M \/V \/H impaired for differently abled persons",
+                "description": "Left above Knee Hi-Tech Modular Prosthesis for V Subbarayulu, resident of Inagalur Village of Srikalahasthi Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 5.7,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/161679-10.6 Street lights",
+                "description": "Providing street lights and fixtures in Kovanur in KVB Puram Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 1.33,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/161682-10.6 Street lights",
+                "description": "Providing street lights and fixtures in Bairarajula Khandriga in KVB Puram Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 0.88,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/161684-9.3 Installing community drinking water plants",
+                "description": "Augmentation of PWS Scheme at Kovanur ST Colony in KVB Puram Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 3.94,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/161685-9.9 Providing supply pipelines for drinking water",
+                "description": "Providing New Pumpset at Adaram SC Colony (Near Valeti House) H\/o Adaram GP in KVB Puram Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 1.48,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/161706-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Providing of Electricity distribution infrastructure to Ramapuram Jagananna Colony Ramapuram Village, Pichatur Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 0.96,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/161705-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Providing of Electricity distribution infrastructure to Ramapuram AAW (SC), Pichatur Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 1.65,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/161704-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Providing of Electricity distribution infrastructure to Chenchuraaju Kandriga Village, Ramapuram Village, Pichatur Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 4.24,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/161711-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Providing of Electricity distribution infrastructure to TK Puram AAW Mudiyur Gram Panchayat, Pichatur Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 1.38,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/161710-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Providing of Electricity distribution infrastructure to TK Puram HW Mudiyur Gram Panchayat, Pichatur Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 1.22,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/161709-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Providing of Electricity distribution infrastructure to Puligunta Village Mudiyur Gram Panchayat, Pichatur Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 2.34,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP529\/2024-2025\/161708-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Providing of Electricity distribution infrastructure to Kothagallu kandriga Village Mudiyur Gram Panchayat, Pichatur Mandal.",
+                "agency": "Tirupati(DISTRICT COLLECTOR TIRUPATI_IDA)",
+                "amount_lakh": 2.56,
+                "date": "",
+                "letter_no": "LN\/MP529\/2024-2025\/46"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Tirupati_Lok_Sabha_constituency",
+        "swing_count": 5,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "C. Dass",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "C. Dass",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Thamburu Balakrishnaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Thamburu Balakrishnaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Thamburu Balakrishnaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Chinta Mohan",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "Chinta Mohan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Chinta Mohan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Nelavala Subrahmanyam",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Chinta Mohan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Nandipaku Venkataswamy",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Chinta Mohan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Chinta Mohan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Velagapalli Varaprasad Rao",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2019",
+                "member": "Balli Durga Prasad Rao",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2021",
+                "member": "Maddila Gurumoorthy",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "Maddila Gurumoorthy",
+                "party": "YSR Congress Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Maddila Gurumoorthy",
+                "winner_party": "YSRCP",
+                "winner_votes": 632228,
+                "winner_pct": 45.73,
+                "runner_up": "Velagapalli Varaprasad Rao",
+                "runner_party": "BJP",
+                "runner_votes": 617659,
+                "runner_pct": 44.67,
+                "margin_votes": 14569,
+                "margin_pct": 1.06,
+                "nota_votes": 16118,
+                "nota_pct": 1.17,
+                "turnout_pct": 80.19
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Balli Durga Prasad Rao",
+                "winner_party": "YSRCP",
+                "winner_votes": 722877,
+                "winner_pct": 55.03,
+                "runner_up": "Panabaka Lakshmi",
+                "runner_party": "TDP",
+                "runner_votes": 494501,
+                "runner_pct": 37.65,
+                "margin_votes": 228376,
+                "margin_pct": 17.38,
+                "nota_votes": 25781,
+                "nota_pct": 1.96,
+                "turnout_pct": 79.59
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Velagapalli Varaprasad Rao",
+                "winner_party": "YSRCP",
+                "winner_votes": 580376,
+                "winner_pct": 47.84,
+                "runner_up": "Karumanchi Jayaram",
+                "runner_party": "BJP",
+                "runner_votes": 542951,
+                "runner_pct": 44.76,
+                "margin_votes": 37425,
+                "margin_pct": 3.08,
+                "nota_votes": 8690,
+                "nota_pct": 0.72,
+                "turnout_pct": 77.04
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Chinta Mohan",
+                "winner_party": "INC",
+                "winner_votes": 428403,
+                "winner_pct": 40.36,
+                "runner_up": "Varla Ramaiah",
+                "runner_party": "TDP",
+                "runner_votes": 409127,
+                "runner_pct": 38.54,
+                "margin_votes": 19276,
+                "margin_pct": 1.82,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.52
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Chinta Mohan",
+                "winner_party": "INC",
+                "winner_votes": 510961,
+                "winner_pct": 60.06,
+                "runner_up": "Dr. N. Venkata Swamy",
+                "runner_party": "BJP",
+                "runner_votes": 311633,
+                "runner_pct": 36.63,
+                "margin_votes": 199328,
+                "margin_pct": 23.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 850
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Dr. N. Venkataswamy",
+                "winner_party": "BJP",
+                "winner_votes": 386478,
+                "winner_pct": 48.89,
+                "runner_up": "Chinta Mohan",
+                "runner_party": "INC",
+                "runner_votes": 373981,
+                "runner_pct": 47.31,
+                "margin_votes": 12497,
+                "margin_pct": 1.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.74
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Chinta Mohan",
+                "winner_party": "INC",
+                "winner_votes": 288904,
+                "winner_pct": 38.52,
+                "runner_up": "Dr. N. Sivaprasad",
+                "runner_party": "TDP",
+                "runner_votes": 279558,
+                "runner_pct": 37.27,
+                "margin_votes": 9346,
+                "margin_pct": 1.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.97
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Nelavala Subrahmanyam",
+                "winner_party": "INC",
+                "winner_votes": 344738,
+                "winner_pct": 46.38,
+                "runner_up": "Gali Rajasree",
+                "runner_party": "TDP",
+                "runner_votes": 292406,
+                "runner_pct": 39.34,
+                "margin_votes": 52332,
+                "margin_pct": 7.04,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.78
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Chinta Mohan",
+                "winner_party": "INC",
+                "winner_votes": 391534,
+                "winner_pct": 61.98,
+                "runner_up": "P. Subbaiah",
+                "runner_party": "TDP",
+                "runner_votes": 205345,
+                "runner_pct": 32.51,
+                "margin_votes": 186189,
+                "margin_pct": 29.47,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.91
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Chinta Mohan",
+                "winner_party": "INC",
+                "winner_votes": 406057,
+                "winner_pct": 54.36,
+                "runner_up": "M. Muragaiah",
+                "runner_party": "TDP",
+                "runner_votes": 333557,
+                "runner_pct": 44.66,
+                "margin_votes": 72500,
+                "margin_pct": 9.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.51
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Chinta Mohan",
+                "winner_party": "TDP",
+                "winner_votes": 318467,
+                "winner_pct": 52.89,
+                "runner_up": "Penchalaiah Pasala",
+                "runner_party": "INC",
+                "runner_votes": 283686,
+                "runner_pct": 47.11,
+                "margin_votes": 34781,
+                "margin_pct": 5.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.3
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Pasala Penchalaiah",
+                "winner_party": "INC(I)",
+                "winner_votes": 241965,
+                "winner_pct": 68.66,
+                "runner_up": "Balakrishnaiah Tambura",
+                "runner_party": "JP",
+                "runner_votes": 86659,
+                "runner_pct": 24.59,
+                "margin_votes": 155306,
+                "margin_pct": 44.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47.17
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Balakrishnaiah Tambura",
+                "winner_party": "INC",
+                "winner_votes": 240394,
+                "winner_pct": 54.56,
+                "runner_up": "Allam Krishnaiah",
+                "runner_party": "JP",
+                "runner_votes": 200214,
+                "runner_pct": 45.44,
+                "margin_votes": 40180,
+                "margin_pct": 9.12,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.27
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Balakrishnaiah Thamburu",
+                "winner_party": "INC",
+                "winner_votes": 231262,
+                "winner_pct": 75.08,
+                "runner_up": "C. V. Siddaiah Murthy",
+                "runner_party": "SWA",
+                "runner_votes": 76753,
+                "runner_pct": 24.92,
+                "margin_votes": 154509,
+                "margin_pct": 50.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.88
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "C. Dass",
+                "winner_party": "INC",
+                "winner_votes": 146238,
+                "winner_pct": 38.56,
+                "runner_up": "C. V. S. Moorthy",
+                "runner_party": "SWA",
+                "runner_votes": 139469,
+                "runner_pct": 36.77,
+                "margin_votes": 6769,
+                "margin_pct": 1.79,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.48
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "C. Dass",
+                "winner_party": "INC",
+                "winner_votes": 119539,
+                "winner_pct": 53.84,
+                "runner_up": "C. V. Siddaiah Murthy",
+                "runner_party": "SWA",
+                "runner_votes": 102491,
+                "runner_pct": 46.16,
+                "margin_votes": 17048,
+                "margin_pct": 7.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.79
+            }
+        }
+    }
+}

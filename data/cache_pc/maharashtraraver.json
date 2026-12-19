@@ -1,0 +1,189 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "21,245,0,2,7",
+        "allocated_cr": 15.31,
+        "expenditure_cr": 0.79,
+        "works_recommended": 13,
+        "works_sanctioned": 7,
+        "works_completed": 3,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP691\/2024-2025\/140096-2.3 Fitting of sitting RCC Benches in public places",
+                "description": "Mauje Bodwad Bodwad District  Seating Arrangment at various places for inner city citizens in Jalgaon.",
+                "agency": "JALGAON(DISTRICT COLLECTOR JALGAON_IDA)",
+                "amount_lakh": 29.75,
+                "date": "",
+                "letter_no": "LN\/MP691\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP691\/2025-2026\/175514-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Providing equipment (furniture) at Jawahar Navodaya Vidyalaya, Bhusawal",
+                "agency": "JALGAON(DISTRICT COLLECTOR JALGAON_IDA)",
+                "amount_lakh": 9.15,
+                "date": "",
+                "letter_no": "LN\/MP691\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP691\/2025-2026\/237152-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of paver blocks within the village at Mouje Chinchol, Taluka Muktainagar.",
+                "agency": "JALGAON(DISTRICT COLLECTOR JALGAON_IDA)",
+                "amount_lakh": 19.83,
+                "date": "",
+                "letter_no": "LN\/MP691\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP691\/2025-2026\/237151-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community hall at Mouje Salbardi, Taluka Muktainagar",
+                "agency": "JALGAON(DISTRICT COLLECTOR JALGAON_IDA)",
+                "amount_lakh": 10,
+                "date": "05-Mar-2026",
+                "letter_no": "LN\/MP691\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Trust and Society",
+                "activity": "WS\/MP691\/2025-2026\/227843-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of two classroom buildings at Gurudev Seva Mandal sanchalit Gurudev Secondary School at Mouje Kolambe, Taluka Chopda (ST)",
+                "agency": "JALGAON(DISTRICT COLLECTOR JALGAON_IDA)",
+                "amount_lakh": 20,
+                "date": "16-Dec-2025",
+                "letter_no": "LN\/MP691\/2025-2026\/5"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP691\/2025-2026\/237153-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Graveling and strengthening of the road from Mouje Ruikheda, Taluka Muktainagar to Bhalegaon (Rangaon), Taluka Malkapur at Taluka Muktainagar",
+                "agency": "JALGAON(DISTRICT COLLECTOR JALGAON_IDA)",
+                "amount_lakh": 30,
+                "date": "05-Mar-2026",
+                "letter_no": "LN\/MP691\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP691\/2025-2026\/227844-10.2 Lighting of public spaces",
+                "description": "Installation of LED at Mouje Jadgaon, Taluka Bhusawal",
+                "agency": "JALGAON(DISTRICT COLLECTOR JALGAON_IDA)",
+                "amount_lakh": 1.3,
+                "date": "10-Mar-2026",
+                "letter_no": "LN\/MP691\/2025-2026\/6"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Raver_Lok_Sabha_constituency",
+        "swing_count": 0,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Haribhau Jawale",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Raksha Khadse",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Raksha Khadse",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Raksha Khadse",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Raksha Khadse",
+                "winner_party": "BJP",
+                "winner_votes": 630879,
+                "winner_pct": 53.75,
+                "runner_up": "Shriram Patil",
+                "runner_party": "NCP-SP",
+                "runner_votes": 358696,
+                "runner_pct": 30.56,
+                "margin_votes": 272183,
+                "margin_pct": 23.19,
+                "nota_votes": 4100,
+                "nota_pct": 0.35,
+                "turnout_pct": 64.24
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Raksha Khadse",
+                "winner_party": "BJP",
+                "winner_votes": 655386,
+                "winner_pct": 60.47,
+                "runner_up": "Dr. Ulhas Patil",
+                "runner_party": "INC",
+                "runner_votes": 319504,
+                "runner_pct": 29.48,
+                "margin_votes": 335882,
+                "margin_pct": 30.99,
+                "nota_votes": 9216,
+                "nota_pct": 0.8,
+                "turnout_pct": 61.77
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Raksha Khadse",
+                "winner_party": "BJP",
+                "winner_votes": 605452,
+                "winner_pct": 60,
+                "runner_up": "Manish Jain",
+                "runner_party": "NCP",
+                "runner_votes": 287384,
+                "runner_pct": 28.48,
+                "margin_votes": 318068,
+                "margin_pct": 31.52,
+                "nota_votes": 4212,
+                "nota_pct": 0.41,
+                "turnout_pct": 63.48
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Haribhau Jawale",
+                "winner_party": "BJP",
+                "winner_votes": 328843,
+                "winner_pct": 45.67,
+                "runner_up": "Bhaiyyasaheb Ravindra Patil",
+                "runner_party": "NCP",
+                "runner_votes": 300625,
+                "runner_pct": 41.75,
+                "margin_votes": 28218,
+                "margin_pct": 3.92,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.75
+            }
+        }
+    }
+}

@@ -1,0 +1,675 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 68
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 53
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 153,
+        "starred_count": 7,
+        "unstarred_count": 146,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Rising Cost in Aviation Sector",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Hostels For Minorities",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4063_YnQQCV.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Impact of West Asia Conflict on Steel Production",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3774_M4E7Qg.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Alignment of NCERT Syllabus with National Education Policy 2020",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3610_bXcARV.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Structural Failures on NH-66 in Kerala",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3134_NLwwV7.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Developments Works under ABSS for Kerala",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2836_HyaLEi.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Sugamya Bharat Abhiyan",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2601_SXdT5v.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "MSP for all Crops",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2602_nHDLqJ.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Insolvency Cases under IBC",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2446_c3V931.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Nipah Virus Outbreaks in Kerala",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2167_zVAXAn.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Increase in Petrol and Diesel Prices",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1923_9Xo6W6.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Funds Raising by IREDA",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1659_4BrzgG.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Deletion of Job Cards under MGNREGS",
+                "type": "Starred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS133_WNHf9D.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Indian Men's Football Team 4",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1158_rOYxbB.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Hike in Passport Fees",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU938_YyJNPG.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "36,207,0,2,7",
+        "allocated_cr": 16.31,
+        "expenditure_cr": 6.01,
+        "works_recommended": 99,
+        "works_sanctioned": 81,
+        "works_completed": 46,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/206182-10.2 Lighting of public spaces",
+                "description": "Installation of a High Mast Light in the 17th ward of Punnapra North GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 4.29,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/206181-10.2 Lighting of public spaces",
+                "description": "Installation of a High Mast Light in the 3rd ward of Ambalappuzha North GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 4.29,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/208347-10.2 Lighting of public spaces",
+                "description": "Installation of a High Mast Light in the 16th ward (Thekke Mankuzhy) of Bharanikkavu GP (near St. George Orthodox church Kurissadi)",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 4.37,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/208345-10.2 Lighting of public spaces",
+                "description": "Installation of a High Mast Light near Koottumvathukkal Kadavu in Kandalloor GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 4.37,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/208346-10.2 Lighting of public spaces",
+                "description": "Installation of a Mini Mast Light at Sangamam Junction in the Eluvakulangara Vayanasala road in the 6th ward of Chingoli GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 2.14,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/208349-10.2 Lighting of public spaces",
+                "description": "Installation of a High Mast Light near HILPS and Hyathul Mosque in the 6th ward of Ambalappuzha North GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 4.35,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/208348-10.2 Lighting of public spaces",
+                "description": "Installation of a High Mast Light near the Kalappurakkal Temple in the 16th ward of Ambalappuzha North GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 4.33,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/139280-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of a bus for OLFLPS, Vellappally",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 22.23,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/246563-10.2 Lighting of public spaces",
+                "description": "Installation of a High Mast Light in front of Manappuram Sree Visweswara Mahavishnu Temple in the 8th ward of Thycattussery GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 4.29,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/141963-6.16 Setting up of laboratories",
+                "description": "Maths – Computer Lab Furnishing for Govt. Girls HSS, Cherthala\n    1) MDF Table for Teacher with one draw and one cupboard 120cmx60cmx75cm – 1 No.\n    2) Lap Top Table for student with side partition (8 seating) 880cmx50",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/246593-10.2 Lighting of public spaces",
+                "description": "Installation of a Mini High Mast Light at Petrol Pump Junction in the Thrikkunnappuzha Thottappally road in the 11th ward of Thrikkunnappuzha GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 3.18,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/147276-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of School Bus for VRVM GHSS, Vayalar",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 17.92,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/246585-10.2 Lighting of public spaces",
+                "description": "Installation of a High Mast Light in front of Sree Shanmukhapuram Temple in Perumbalam GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 4.44,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/148832-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Formation of Manakkattu Menatheri Road in the 29th ward of Kayamkulam Municipality (SCP)",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 19.95,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/267643-10.2 Lighting of public spaces",
+                "description": "Installation of a Mini High Mast Light in front of Vadakkan Aryad Muslim Jama-Ath in the 9th ward of Mannanchery GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 3.25,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/264719-10.2 Lighting of public spaces",
+                "description": "Installation of a High Mast light at Gurudevagiri in the ward 5 of Aryad GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 4.44,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/246602-10.2 Lighting of public spaces",
+                "description": "Installation of a High Mast Light in Kallappuram Junction in the 15th ward of Muhamma GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 4.44,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/246638-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of a bus for St.Michaels HS, Kavil",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 16.87,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/246605-10.2 Lighting of public spaces",
+                "description": "Installation of a High Mast Light at Vattappayithra Junction in the 8th ward of Ambalappuzha North GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 4.42,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18095\/2025-2026\/246583-10.2 Lighting of public spaces",
+                "description": "Installation of a High Mast Light in the eastern Nada of Punnapra Aravukadu Temple, on the side of Pazhaya Nadakkavu road in the 4th ward of Punnapra South GP",
+                "agency": "ALAPPUZHA(DISTRICT COLLECTOR ALAPPUZHA_IDA)",
+                "amount_lakh": 4.42,
+                "date": "",
+                "letter_no": "LN\/MP18095\/2025-2026\/29"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Alappuzha_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "P. K. Vasudevan Nair",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1967",
+                "member": "Susheela Gopalan",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1971",
+                "member": "K. Balakrishnan",
+                "party": "Revolutionary Socialist Party"
+            },
+            {
+                "year": "1977",
+                "member": "V. M. Sudheeran",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Susheela Gopalan",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1984",
+                "member": "Vakkom Purushothaman",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Vakkom Purushothaman",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "T. J. Anjalose",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1996",
+                "member": "V. M. Sudheeran",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "V. M. Sudheeran",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "V. M. Sudheeran",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "K. S. Manoj",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2009",
+                "member": "K. C. Venugopal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "K. C. Venugopal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2019",
+                "member": "A. M. Ariff",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2024",
+                "member": "K. C. Venugopal",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "K. C. Venugopal",
+                "winner_party": "INC",
+                "winner_votes": 404560,
+                "winner_pct": 38.21,
+                "runner_up": "A. M. Ariff",
+                "runner_party": "CPI(M)",
+                "runner_votes": 341047,
+                "runner_pct": 32.21,
+                "margin_votes": 63513,
+                "margin_pct": 6,
+                "nota_votes": 7365,
+                "nota_pct": 0.7,
+                "turnout_pct": 75.99
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "A. M. Ariff",
+                "winner_party": "CPI(M)",
+                "winner_votes": 445981,
+                "winner_pct": 40.96,
+                "runner_up": "Shanimol Usman",
+                "runner_party": "INC",
+                "runner_votes": 435496,
+                "runner_pct": 40,
+                "margin_votes": 10474,
+                "margin_pct": 0.96,
+                "nota_votes": 6065,
+                "nota_pct": 0.56,
+                "turnout_pct": 80.35
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "K. C. Venugopal",
+                "winner_party": "INC",
+                "winner_votes": 462525,
+                "winner_pct": 46.31,
+                "runner_up": "C. B. Chandrababu",
+                "runner_party": "CPI(M)",
+                "runner_votes": 443118,
+                "runner_pct": 44.37,
+                "margin_votes": 19407,
+                "margin_pct": 1.95,
+                "nota_votes": 11338,
+                "nota_pct": 1.14,
+                "turnout_pct": 78.85
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "K.C. Venugopal",
+                "winner_party": "INC",
+                "winner_votes": 468679,
+                "winner_pct": 51.44,
+                "runner_up": "Dr. K. S. Manoj",
+                "runner_party": "CPI(M)",
+                "runner_votes": 411044,
+                "runner_pct": 45.11,
+                "margin_votes": 57635,
+                "margin_pct": 6.33,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 79.42
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Dr. K. S. Manoj",
+                "winner_party": "CPI(M)",
+                "winner_votes": 335494,
+                "winner_pct": 46.07,
+                "runner_up": "V. M. Sudheeran",
+                "runner_party": "INC",
+                "runner_votes": 334485,
+                "runner_pct": 45.94,
+                "margin_votes": 1009,
+                "margin_pct": 0.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "V. M. Sudheeran",
+                "winner_party": "INC",
+                "winner_votes": 392700,
+                "winner_pct": 49.79,
+                "runner_up": "Muraleedharan Pillai",
+                "runner_party": "CPI(M)",
+                "runner_votes": 357606,
+                "runner_pct": 45.34,
+                "margin_votes": 35094,
+                "margin_pct": 4.45,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.31
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "V. M. Sudheeran",
+                "winner_party": "INC",
+                "winner_votes": 386180,
+                "winner_pct": 50.81,
+                "runner_up": "Sujatha Baby",
+                "runner_party": "CPI(M)",
+                "runner_votes": 345543,
+                "runner_pct": 45.46,
+                "margin_votes": 40637,
+                "margin_pct": 5.35,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.82
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "V. M. Sudheeran",
+                "winner_party": "INC",
+                "winner_votes": 369539,
+                "winner_pct": 49.71,
+                "runner_up": "T. J. Anjalose",
+                "runner_party": "CPI(M)",
+                "runner_votes": 343590,
+                "runner_pct": 46.22,
+                "margin_votes": 25949,
+                "margin_pct": 3.49,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.38
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "T. J. Anjalose",
+                "winner_party": "CPI(M)",
+                "winner_votes": 364794,
+                "winner_pct": 49.6,
+                "runner_up": "Vakkom Purushothaman",
+                "runner_party": "INC",
+                "runner_votes": 350719,
+                "runner_pct": 47.68,
+                "margin_votes": 14075,
+                "margin_pct": 1.92,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.88
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Vakkom Purushothaman",
+                "winner_party": "INC",
+                "winner_votes": 375763,
+                "winner_pct": 50.31,
+                "runner_up": "K. V. Devadas",
+                "runner_party": "CPI(M)",
+                "runner_votes": 350640,
+                "runner_pct": 46.95,
+                "margin_votes": 25123,
+                "margin_pct": 3.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 83.89
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Vakkom Purushothaman",
+                "winner_party": "INC",
+                "winner_votes": 303702,
+                "winner_pct": 51.95,
+                "runner_up": "Susheela Gopalan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 265968,
+                "runner_pct": 45.49,
+                "margin_votes": 37764,
+                "margin_pct": 6.46,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 83.6
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Susheela Gopalan",
+                "winner_party": "CPI(M)",
+                "winner_votes": 260754,
+                "winner_pct": 62.29,
+                "runner_up": "Omana Pillai",
+                "runner_party": "JP",
+                "runner_votes": 145990,
+                "runner_pct": 34.88,
+                "margin_votes": 114764,
+                "margin_pct": 27.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.76
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "V. M. Sudheeran",
+                "winner_party": "INC",
+                "winner_votes": 270451,
+                "winner_pct": 56.71,
+                "runner_up": "E. Balanandam",
+                "runner_party": "CPI(M)",
+                "runner_votes": 206435,
+                "runner_pct": 43.29,
+                "margin_votes": 64016,
+                "margin_pct": 13.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 82.22
+            }
+        }
+    }
+}

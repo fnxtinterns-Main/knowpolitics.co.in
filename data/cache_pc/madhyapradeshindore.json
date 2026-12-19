@@ -1,0 +1,618 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 175,
+        "starred_count": 11,
+        "unstarred_count": 164,
+        "recent_questions": [
+            {
+                "date": "04.08.2026",
+                "title": "Atal Bihari Vajpayee National Institute for Sports Training of Divyangjans",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2563_JSrk1j.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayat Empowerment & Accountability Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2564_mGei5q.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Status of Steel Scrap Recycling Policy",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2571_OJ0Gk2.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Expenditure on Evacuation Operations",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2081_RTvirB.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Implementation and Impact of Atal Bhujal Yojana",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1855_hPMjoC.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Uninterrupted and Adequate availability of Petroleum Fuels",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1863_MSyn5e.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Implementation of PM-SGMBY",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1612_Zzc0xr.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cyber Crime Mitigation Centre",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1431_aEhUf7.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "World�s Largest Grain Storage Plan in the Cooperative Sector",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1458_0rQYN7.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Assistance Metrics under the ADIP",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1526_bT6rUe.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Expansion of Digital Learning, Research and Creative Technology Initiatives",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1191_2VdL33.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "One Nation One Fertilizer Scheme",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU944_vor0Tn.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Petroleum and Natural Gas Supply Security",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU777_gGkwz8.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "20,225,0,2,7",
+        "allocated_cr": 14.91,
+        "expenditure_cr": 9.38,
+        "works_recommended": 342,
+        "works_sanctioned": 326,
+        "works_completed": 145,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/153959-9.5 Installing tube-wells and borewells",
+                "description": "Motor pump installation work with tube well mining for public use, including recharge pit, in  Nehru Nagar Back side of Sheetgrag, near Prajapati Matke Rau  Nagar Parishad Rau Ward 5 VS RAU District indore",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.27,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/99"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/153955-9.5 Installing tube-wells and borewells",
+                "description": "Motor pump installation work with tube well mining for public use, including recharge pit, in New Palasia Back Side of Chhapan Dukan Ward 43 VS Indore-5",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.25,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/98"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/153956-9.5 Installing tube-wells and borewells",
+                "description": "Motor pump installation work with tube well mining for public use, including recharge pit, in Rakhi nagar ward-16 Vidhansabha indore-1",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.38,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/98"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/163151-9.5 Installing tube-wells and borewells",
+                "description": "Motor pump installation work with tube well mining for public use, including recharge pit, in Bijasan Colony ward-6 Vidhansabha indore-1",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.2,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/104"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/163174-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for public use, in ward-41  Keshav nagar Vidhansabha-Indore-05",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.07,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/106"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/163165-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for public use,  in Sankhla Colony ward-6 Vidhansabha indore-1",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.25,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/105"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/163166-9.5 Installing tube-wells and borewells",
+                "description": "ube well mining with Motor pump installation including recharge pit for public use, in Kamla Negru Nagar near Atal dwar ward-9 Vidhansabha indore-1",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.2,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/105"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/163175-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for Public use  kalinda vindhyanchal Midtown Devguradiya Indore VS- RAU",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.16,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/106"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/158937-10.2 Lighting of public spaces",
+                "description": "Lighting  Work Near Indore Press Club  at Public Place in Vidhansabha  Indore-3 Ward No. 57   Indore",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 9.54,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/101"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/169382-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for public use  Near LIG Gurudwara  in  Ward 44  Vidhansabha indore-5",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.29,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/122"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/179190-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for public use in Udyog Nagar Basti on Main Road  Palda  Ward 75 Vidhansabha Rau District Indore",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.22,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/142"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/179174-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for public use Near Kumhar Bhatti Ward 75  vidhansabha Rau District Indore",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.46,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/138"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/179175-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for public use on Shamshan Road (Cemetery) Ward 75 vidhansabha Rau District Indore",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.37,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/138"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/179191-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for public use in Nayta Mundla Ward 75 Vidhansabha Rau District Indore",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.22,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/142"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/179193-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for public use Near Ahir Khedi kankad  Ward 79 Vidhansabha Rau District Indore",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.29,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/143"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/179194-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for public use Near Ahir Khedi Temple Ward 79 Vidhansabha Rau District Indore",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.34,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/143"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/179162-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for public use in Ward 59 in  harsiddhi bablu rathore street  Vidhansabha Indore-03 District Indore",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.22,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/133"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/179163-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for public use in Moti Tabela kamlesh chouhan street  Vidhansabha Indore-03 District Indore",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.25,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/133"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/179179-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for public use in gaytri Nagar Infront of Sunny House Ward 75 Vidhansabha Rau District Indore",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.15,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/140"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP650\/2024-2025\/179180-9.5 Installing tube-wells and borewells",
+                "description": "Tube well mining with Motor pump installation including recharge pit for public use in Shiv Parwati nagar Ward 75   Vidhansabha Rau District Indore",
+                "agency": "INDORE(DISTRICT COLLECTOR INDORE_IDA)",
+                "amount_lakh": 4.23,
+                "date": "",
+                "letter_no": "LN\/MP650\/2024-2025\/140"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Indore_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "1984",
+                "member": "Prakash Chandra Sethi",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Sumitra Mahajan",
+                "party": "BJP"
+            },
+            {
+                "year": "1991",
+                "member": "Sumitra Mahajan",
+                "party": "BJP"
+            },
+            {
+                "year": "1996",
+                "member": "Sumitra Mahajan",
+                "party": "BJP"
+            },
+            {
+                "year": "1998",
+                "member": "Sumitra Mahajan",
+                "party": "BJP"
+            },
+            {
+                "year": "1999",
+                "member": "Sumitra Mahajan",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "Sumitra Mahajan",
+                "party": "BJP"
+            },
+            {
+                "year": "2009",
+                "member": "Sumitra Mahajan",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Sumitra Mahajan",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Shankar Lalwani",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Shankar Lalwani",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Shankar Lalwani",
+                "winner_party": "BJP",
+                "winner_votes": 1226751,
+                "winner_pct": 78.54,
+                "runner_up": "None",
+                "runner_party": "NOTA",
+                "runner_votes": 218674,
+                "runner_pct": 14,
+                "margin_votes": 1008077,
+                "margin_pct": 64.54,
+                "nota_votes": 218674,
+                "nota_pct": 14,
+                "turnout_pct": 61.67
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Shankar Lalwani",
+                "winner_party": "BJP",
+                "winner_votes": 1068569,
+                "winner_pct": 65.59,
+                "runner_up": "Pankaj Sanghvi",
+                "runner_party": "INC",
+                "runner_votes": 520815,
+                "runner_pct": 31.97,
+                "margin_votes": 547754,
+                "margin_pct": 33.62,
+                "nota_votes": 5045,
+                "nota_pct": 0.31,
+                "turnout_pct": 69.33
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Sumitra Mahajan",
+                "winner_party": "BJP",
+                "winner_votes": 854972,
+                "winner_pct": 64.93,
+                "runner_up": "Satyanarayan Patel",
+                "runner_party": "INC",
+                "runner_votes": 388071,
+                "runner_pct": 29.47,
+                "margin_votes": 466901,
+                "margin_pct": 35.46,
+                "nota_votes": 5944,
+                "nota_pct": 0.45,
+                "turnout_pct": 62.25
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Sumitra Mahajan",
+                "winner_party": "BJP",
+                "winner_votes": 388662,
+                "winner_pct": 48.77,
+                "runner_up": "Satyanarayan Patel",
+                "runner_party": "INC",
+                "runner_votes": 377182,
+                "runner_pct": 47.33,
+                "margin_votes": 11480,
+                "margin_pct": 1.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.76
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Sumitra Mahajan",
+                "winner_party": "BJP",
+                "winner_votes": 508107,
+                "winner_pct": 59.46,
+                "runner_up": "Rameshwar Patel",
+                "runner_party": "INC",
+                "runner_votes": 314171,
+                "runner_pct": 36.77,
+                "margin_votes": 193936,
+                "margin_pct": 22.69,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.46
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Sumitra Mahajan",
+                "winner_party": "BJP",
+                "winner_votes": 474167,
+                "winner_pct": 57.42,
+                "runner_up": "Mahesh Joshi",
+                "runner_party": "INC",
+                "runner_votes": 342852,
+                "runner_pct": 41.52,
+                "margin_votes": 131315,
+                "margin_pct": 15.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.46
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Sumitra Mahajan",
+                "winner_party": "BJP",
+                "winner_votes": 440047,
+                "winner_pct": 52,
+                "runner_up": "Pankaj Sanghvi",
+                "runner_party": "INC",
+                "runner_votes": 390195,
+                "runner_pct": 46.11,
+                "margin_votes": 49852,
+                "margin_pct": 5.89,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.45
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Sumitra Mahajan",
+                "winner_party": "BJP",
+                "winner_votes": 338327,
+                "winner_pct": 50.94,
+                "runner_up": "Madhukar Verma",
+                "runner_party": "INC",
+                "runner_votes": 233894,
+                "runner_pct": 35.22,
+                "margin_votes": 104433,
+                "margin_pct": 15.72,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.58
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Sumitra Mahajan",
+                "winner_party": "BJP",
+                "winner_votes": 303269,
+                "winner_pct": 54.88,
+                "runner_up": "Lalit Jain",
+                "runner_party": "INC",
+                "runner_votes": 222675,
+                "runner_pct": 40.3,
+                "margin_votes": 80594,
+                "margin_pct": 14.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.03
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Sumitra Mahajan",
+                "winner_party": "BJP",
+                "winner_votes": 319123,
+                "winner_pct": 50,
+                "runner_up": "Prakash Chandra Sethi",
+                "runner_party": "INC",
+                "runner_votes": 207509,
+                "runner_pct": 32.51,
+                "margin_votes": 111614,
+                "margin_pct": 17.49,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.9
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Prakash Chandra Sethi",
+                "winner_party": "INC",
+                "winner_votes": 272122,
+                "winner_pct": 56.83,
+                "runner_up": "Rajendra Nilkanth Dharkar",
+                "runner_party": "BJP",
+                "runner_votes": 181296,
+                "runner_pct": 37.86,
+                "margin_votes": 90826,
+                "margin_pct": 18.97,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.58
+            }
+        }
+    }
+}

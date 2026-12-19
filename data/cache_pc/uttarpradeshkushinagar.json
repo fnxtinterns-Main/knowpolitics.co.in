@@ -1,0 +1,476 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 82
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 163,
+        "starred_count": 12,
+        "unstarred_count": 151,
+        "recent_questions": [
+            {
+                "date": "11.08.2026",
+                "title": "Heavy Industries and Manufacturing Sectors",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3712_xwyuDE.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Promotion of Steel usage in Rural Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3718_UPq4pz.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Central Adoption Resource Authority",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3279_zhtmCq.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Shipbuilding Projects",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2137_m8Njyp.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Private Investment in National Highway Projects",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1852_jhVzjq.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Uninterrupted and Adequate availability of Petroleum Fuels",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1863_MSyn5e.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Installation of FGD System in TPPs",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1886_cU8znr.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Railway Electrification and Green Transportation",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1624_vCJKPK.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Strengthening of Digital Public Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1675_21GY5G.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Consumer Protection and E-Commerce Regulation",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1680_rengiL.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Multi Purpose Dairy Cooperative Societies",
+                "type": "Starred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS125_3qylmo.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Specialised Course on Technical Textiles",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1401_5pjF3I.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "GREAT Scheme",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1504_vavW0H.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Implementation of Mission Shakti",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU926_qncZYH.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,459,0,2,7",
+        "allocated_cr": 14.9,
+        "expenditure_cr": 9.12,
+        "works_recommended": 273,
+        "works_sanctioned": 193,
+        "works_completed": 135,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/147493-10.2 Lighting of public spaces",
+                "description": "SUMHA KHOR BLOCK KAPTANGANJ ME SARVAJANIK STHAN PAR HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/25"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135405-10.2 Lighting of public spaces",
+                "description": "GP SAHPUR KASAYA AIRPORT KE BAGAL ME SHIV MANDIR KE PAS HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135859-10.2 Lighting of public spaces",
+                "description": "WARD NO 10 ME DACHHIN TOLA JAIRAM SINGH KE GHAR KE KUWE KE PAS HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135861-10.2 Lighting of public spaces",
+                "description": "WARD NO 10 MUNDERA RATANPATTI SHIV MANDIR KE PAS HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/156554-10.2 Lighting of public spaces",
+                "description": "GP GAMBHIRIYA BUZURG ME RAM GHAT ME MANREGA PARK KE PAS HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/156555-10.2 Lighting of public spaces",
+                "description": "GP GAMBHIRIYA BUZURG ME GRAM PANCHAYAT KE MUKHYA GATE KHIRKIYA BASHI MARG KE PAS HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/156553-10.2 Lighting of public spaces",
+                "description": "GP SINGHA PATTI KE BASHI CHAURAHE PAR HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/147533-10.2 Lighting of public spaces",
+                "description": "GP SAHAJAWALIYA BLOCK PADRAUNA ME BABU BRIJ BIHARI SINGH MAHAVIDYALAY ME HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/147494-10.2 Lighting of public spaces",
+                "description": "SATPOKHARIA ME SARVAJANIK STHAN PAR HIGH MAST KIS THAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/25"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135406-10.2 Lighting of public spaces",
+                "description": "GP PURAINI DUBEY CHAUK VIJAYAPUR BAZAR KE PAS HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135407-10.2 Lighting of public spaces",
+                "description": "GP VIJAYPUR ME PARAS KUSHWAHA KE GHAR KE PAS HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135408-10.2 Lighting of public spaces",
+                "description": "GP VIJAYPUR ME DHARMENDRA KUSHAWAHA KE GHAR KE PAS HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135409-10.2 Lighting of public spaces",
+                "description": "SHASHIPRAKAS SINGH GRAM SIKATIYA (MALIKAR CHAURAHA) RASULPUR HIGH MAST KI STHAPAN",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135410-10.2 Lighting of public spaces",
+                "description": "GP BHALUHI DURGA MANDIR KE PAS HIGH MAST KI STHAPANA KARRY",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135412-10.2 Lighting of public spaces",
+                "description": "GP MADHAWALIYA KALI MANDIR KE PAS HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135413-10.2 Lighting of public spaces",
+                "description": "GP KHAIRATAWA KOIRI TOLA ME HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135416-10.2 Lighting of public spaces",
+                "description": "GP PIPRA BAZAR ME SARVAJANIK STHAL PAR HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135417-10.2 Lighting of public spaces",
+                "description": "MAGHI KOTHILAHAWA DHURUP SINGH KE TOLA PAR HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135418-10.2 Lighting of public spaces",
+                "description": "MAGHI KOTILHAWA BALUA TOLA VIVAH BHAWAN KE PAS HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP812\/2024-2025\/135419-10.2 Lighting of public spaces",
+                "description": "MAGHI KOTHILAHAWA DHUM NAGAR CHAURAHE PAR HIGH MAST KI STHAPANA",
+                "agency": "Kushinagar(DISTRICT MAGISTRATE KUSHINAGAR PADRAUNA_IDA)",
+                "amount_lakh": 2.36,
+                "date": "",
+                "letter_no": "LN\/MP812\/2024-2025\/24"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kushi_Nagar_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Till 2009 : Constituency did not exist",
+                "party": "Till 2009 : Constituency did not exist"
+            },
+            {
+                "year": "2009",
+                "member": "Ratanjit Pratap Narain Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Rajesh Pandey",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Vijay Dubey",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Vijay Dubey",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Vijay Kumar Dubey",
+                "winner_party": "BJP",
+                "winner_votes": 516345,
+                "winner_pct": 48.22,
+                "runner_up": "Pintu Saithwar",
+                "runner_party": "SP",
+                "runner_votes": 434555,
+                "runner_pct": 40.59,
+                "margin_votes": 81790,
+                "margin_pct": 7.63,
+                "nota_votes": 9782,
+                "nota_pct": 0.91,
+                "turnout_pct": 57.62
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Vijay Kumar Dubey",
+                "winner_party": "BJP",
+                "winner_votes": 597039,
+                "winner_pct": 56.69,
+                "runner_up": "N.P. Kushwaha",
+                "runner_party": "SP",
+                "runner_votes": 259479,
+                "runner_pct": 24.64,
+                "margin_votes": 337560,
+                "margin_pct": 32.05,
+                "nota_votes": 8297,
+                "nota_pct": 0.79,
+                "turnout_pct": 59.79
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Rajesh Pandey",
+                "winner_party": "BJP",
+                "winner_votes": 370051,
+                "winner_pct": 38.93,
+                "runner_up": "Ratanjit Pratap Narain Singh",
+                "runner_party": "INC",
+                "runner_votes": 284511,
+                "runner_pct": 29.93,
+                "margin_votes": 85540,
+                "margin_pct": 9,
+                "nota_votes": 10102,
+                "nota_pct": 1.06,
+                "turnout_pct": 56.56
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Ratanjit Pratap Narain Singh",
+                "winner_party": "INC",
+                "winner_votes": 223954,
+                "winner_pct": 30.63,
+                "runner_up": "Swami Prasad Maurya",
+                "runner_party": "BSP",
+                "runner_votes": 202860,
+                "runner_pct": 27.75,
+                "margin_votes": 21094,
+                "margin_pct": 2.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.84
+            }
+        }
+    }
+}

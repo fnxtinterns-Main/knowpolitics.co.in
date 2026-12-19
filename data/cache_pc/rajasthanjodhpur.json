@@ -1,0 +1,488 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "28,347,0,2,7",
+        "allocated_cr": 16.27,
+        "expenditure_cr": 0.28,
+        "works_recommended": 44,
+        "works_sanctioned": 21,
+        "works_completed": 0,
+        "works": [
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/292738-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of two classrooms at Government Senior Secondary School, Arni Nadi, Village Mangal Nagar, Gram Panchayat Balaji Nagar, Panchayat Samiti Luni, District Jodhpur.",
+                "agency": "JODHPUR(DISTRICT COLLECTOR JODHPUR IDA)",
+                "amount_lakh": 15,
+                "date": "14-Sep-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/265"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/313544-6.4 Development of playground",
+                "description": "Construction of a tin shed at Mahatma Gandhi Government School, Dhadhaniya Bhayla, under Gram Panchayat Dhadhaniya Bhayla, Panchayat Samiti Balesar, District Jodhpur.",
+                "agency": "JODHPUR(DISTRICT COLLECTOR JODHPUR IDA)",
+                "amount_lakh": 7,
+                "date": "17-Dec-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/293"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/292391-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Work regarding electricity connections in Government Primary Upper Primary schools operating under the Elementary Education Department within the Jodhpur Lok Sabha constituency. AC SHERGARH 122 school, AC LUNI 26 school,",
+                "agency": "JODHPUR(DISTRICT COLLECTOR JODHPUR IDA)",
+                "amount_lakh": 16,
+                "date": "05-Nov-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/262"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2025-2026\/230765-13.6 Development of public parks",
+                "description": "Development work in Mahadev Park, Ajit Colony in Ward No 67 Municipal Corporation South Jodhpur. Working Agency Municipal Corporation South Jodhpur",
+                "agency": "JODHPUR(DISTRICT COLLECTOR JODHPUR IDA)",
+                "amount_lakh": 15.35,
+                "date": "26-Sep-2025",
+                "letter_no": "LN\/MP723\/2025-2026\/258"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2025-2026\/230767-13.6 Development of public parks",
+                "description": "Development work in Gaurav Sainani Park in Ratanada, in front of Col. Dhokal Singh Building, Bala Sati Mata Government Hospital, Ward No. 65, Municipal Corporation South, Jodhpur. Working agency Municipal Corporation Sou",
+                "agency": "JODHPUR(DISTRICT COLLECTOR JODHPUR IDA)",
+                "amount_lakh": 25.3,
+                "date": "26-Sep-2025",
+                "letter_no": "LN\/MP723\/2025-2026\/259"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2025-2026\/230768-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Development work in cremation ground in village Jhipasni (Jodhpur Development Authority, Jodhpur periphery). Working Agency Jodhpur development Authority jodhpur",
+                "agency": "JODHPUR(DISTRICT COLLECTOR JODHPUR IDA)",
+                "amount_lakh": 23.75,
+                "date": "10-Oct-2025",
+                "letter_no": "LN\/MP723\/2025-2026\/260"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/313542-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of a classroom at Government Primary School, Bande ki Dhaniyan, Palli Pratham, under Gram Panchayat Palli Pratham, Panchayat Samiti Lohawat, District Phalodi.",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 6,
+                "date": "18-Dec-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/291"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/302480-1.5 Construction of community centers and community halls",
+                "description": "Construction of a reading room and a public toilet on public land near the Maa Nagnecha Charitable Organization temple in Peelwa (Gram Panchayat Peelwa, Panchayat Samiti Dechu, District Phalodi).",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 10,
+                "date": "18-Dec-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/276"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/302438-1.5 Construction of community centers and community halls",
+                "description": "Construction of a public rest house on public land near the Bhairuji Ka Sthan in Gram Panchayat Chadi, Panchayat Samiti Au, District Phalodi.",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 6,
+                "date": "14-Sep-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/272"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/311964-1.5 Construction of community centers and community halls",
+                "description": "Construction of a reading room on public land at Khasra No. 153\/2, Bhilon ka Bas, Badi Sidd, under Gram Panchayat Badi Sidd, Panchayat Samiti Baap, District Phalodi.",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 5,
+                "date": "18-Dec-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/290"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/303294-1.8 Construction of public libraries and reading rooms",
+                "description": "Construction of a reading room on public land near Prithviraj Singh s Kothri in Kesargarh, under Gram Panchayat Setrawa, Panchayat Samiti Dechu, District Phalodi.",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 7,
+                "date": "18-Dec-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/288"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/302475-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of a tin shed and a rest shelter on public cremation ground land in Gram Panchayat Bhojakor, Panchayat Samiti Dechu, District Phalodi.",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 6,
+                "date": "14-Sep-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/275"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/302430-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of a classroom at the Government Upper Primary School, Chaudhariyon ki Dhani, Village Ridmalsar (under Gram Panchayat Ridmalsar, Panchayat Samiti Au, District Phalodi).",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 6,
+                "date": "24-Sep-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/268"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/302433-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of a classroom at Government Upper Primary School, Baghsingh ki Dhaniyan, Kadwa, under Gram Panchayat Karwa, Panchayat Samiti Bapini, District Phalodi.",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 6,
+                "date": "24-Sep-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/270"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/302435-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of a classroom at the Government Senior Secondary School, Matoda, under Gram Panchayat Matoda, Panchayat Samiti Bapini, District Phalodi.",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 6,
+                "date": "30-Sep-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/271"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/302445-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of a classroom at the Government Senior Secondary School, Rupelav Bera, Vishwakarma Nagar, under Gram Panchayat Vishwakarma Nagar, Panchayat Samiti Bapini, District Phalodi.",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 6,
+                "date": "18-Dec-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/273"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/302496-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of a classroom at Mahatma Gandhi Government Senior Secondary School (English Medium), Pabadon ki Dhani, located in Pabadon ki Dhani village, Lohawat Jatavas Gram Panchayat, Lohawat Panchayat Samiti, Phalodi ",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 6,
+                "date": "14-Sep-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/280"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/302502-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of a classroom at the Government Upper Primary School, Rajputon ki Dhani (Sohro ka Mandala), in Village Sohro ka Mandala, Gram Panchayat Kheda Bagodiya, Panchayat Samiti Dechu, District Phalodi.",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 6,
+                "date": "30-Sep-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/282"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/302503-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of a classroom at Government Senior Secondary School, Ratri Nadi, in Village Kolu Pabuji (Gram Panchayat Kolu Pabuji, Panchayat Samiti Dechu, District Phalodi).",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 6,
+                "date": "24-Sep-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/283"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP723\/2026-2027\/302510-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of a classroom at the Government Upper Primary School, Ratri Nadi, in Gram Panchayat Padasla, Panchayat Samiti Bapini, District Phalodi.",
+                "agency": "Phalodi(DISTRICT COLLECTOR PHALODI_IDA)",
+                "amount_lakh": 6,
+                "date": "30-Sep-2026",
+                "letter_no": "LN\/MP723\/2026-2027\/284"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Jodhpur_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Laxmi Mall Singhvi",
+                "party": "Independent"
+            },
+            {
+                "year": "1967",
+                "member": "Narendra Kumar Sanghi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Krishna Kumari",
+                "party": "Independent"
+            },
+            {
+                "year": "1977",
+                "member": "Ranchhordas Gattani",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Ashok Gehlot",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Ashok Gehlot",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Jaswant Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Ashok Gehlot",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Ashok Gehlot",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Ashok Gehlot",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Jaswant Bishnoi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Jaswant Bishnoi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Chandresh Kumari Katoch",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Gajendra Singh Shekhawat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Gajendra Singh Shekhawat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Gajendra Singh Shekhawat",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Gajendra Singh Shekhawat",
+                "winner_party": "BJP",
+                "winner_votes": 730056,
+                "winner_pct": 52.76,
+                "runner_up": "Karan Singh Uchiyara",
+                "runner_party": "INC",
+                "runner_votes": 614379,
+                "runner_pct": 44.41,
+                "margin_votes": 115677,
+                "margin_pct": 8.35,
+                "nota_votes": 10591,
+                "nota_pct": 0.77,
+                "turnout_pct": 64.27
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Gajendra Singh Shekhawat",
+                "winner_party": "BJP",
+                "winner_votes": 788888,
+                "winner_pct": 58.6,
+                "runner_up": "Vaibhav Gehlot",
+                "runner_party": "INC",
+                "runner_votes": 514448,
+                "runner_pct": 38.21,
+                "margin_votes": 274440,
+                "margin_pct": 20.39,
+                "nota_votes": 11688,
+                "nota_pct": 0.87,
+                "turnout_pct": 68.89
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Gajendra Singh Shekhawat",
+                "winner_party": "BJP",
+                "winner_votes": 713515,
+                "winner_pct": 66.08,
+                "runner_up": "Chandresh Kumari Katoch",
+                "runner_party": "INC",
+                "runner_votes": 303464,
+                "runner_pct": 28.1,
+                "margin_votes": 410051,
+                "margin_pct": 37.98,
+                "nota_votes": 15085,
+                "nota_pct": 1.4,
+                "turnout_pct": 62.43
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Chandresh Kumari Katoch",
+                "winner_party": "INC",
+                "winner_votes": 361577,
+                "winner_pct": 53.02,
+                "runner_up": "Jaswant Singh Bishnoi",
+                "runner_party": "BJP",
+                "runner_votes": 263248,
+                "runner_pct": 38.6,
+                "margin_votes": 98329,
+                "margin_pct": 14.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 45.23
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Jaswant Singh Bishnoi",
+                "winner_party": "BJP",
+                "winner_votes": 434352,
+                "winner_pct": 50.22,
+                "runner_up": "Badri Ram Jakhar",
+                "runner_party": "INC",
+                "runner_votes": 391857,
+                "runner_pct": 45.31,
+                "margin_votes": 42495,
+                "margin_pct": 4.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.04
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Ashok Gehlot",
+                "winner_party": "INC",
+                "winner_votes": 369780,
+                "winner_pct": 48.64,
+                "runner_up": "Jaswant Singh Bishnoi",
+                "runner_party": "BJP",
+                "runner_votes": 364336,
+                "runner_pct": 47.93,
+                "margin_votes": 5444,
+                "margin_pct": 0.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.86
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Ashok Gehlot",
+                "winner_party": "INC",
+                "winner_votes": 296543,
+                "winner_pct": 50,
+                "runner_up": "Jaswant Singh Bishnoi",
+                "runner_party": "BJP",
+                "runner_votes": 242176,
+                "runner_pct": 40.84,
+                "margin_votes": 54367,
+                "margin_pct": 9.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 43.34
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Ashok Gehlot",
+                "winner_party": "INC",
+                "winner_votes": 275900,
+                "winner_pct": 50.92,
+                "runner_up": "Ram Narayan Bishnoi",
+                "runner_party": "BJP",
+                "runner_votes": 226332,
+                "runner_pct": 41.77,
+                "margin_votes": 49568,
+                "margin_pct": 9.15,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47.39
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Ashok Gehlot",
+                "winner_party": "INC",
+                "winner_votes": 282066,
+                "winner_pct": 61.16,
+                "runner_up": "Balbir Singh Kachhwah",
+                "runner_party": "BJP",
+                "runner_votes": 128718,
+                "runner_pct": 27.91,
+                "margin_votes": 153348,
+                "margin_pct": 33.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.02
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Ashok Gehlot",
+                "winner_party": "INC(I)",
+                "winner_votes": 171574,
+                "winner_pct": 43.79,
+                "runner_up": "Balbir Singh Kachhwah",
+                "runner_party": "JP",
+                "runner_votes": 119055,
+                "runner_pct": 30.38,
+                "margin_votes": 52519,
+                "margin_pct": 13.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.98
+            }
+        }
+    }
+}

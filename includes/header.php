@@ -21,6 +21,7 @@ $canonical_url = kp_full_url(ltrim(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="csrf-token" content="<?php echo htmlspecialchars(kp_csrf_token()); ?>">
     <base href="/">
     <title><?php echo htmlspecialchars($final_title); ?></title>
     <meta name="description" content="<?php echo htmlspecialchars($final_desc); ?>">
@@ -69,7 +70,10 @@ $canonical_url = kp_full_url(ltrim(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP
                         <?php echo __t('nav_home'); ?>
                     </a>
                     <a href="states" class="<?php echo $nav_cls('states'); ?> flex items-center gap-1">
-                        <span>🗺️ <?php echo ($current_lang === 'hi') ? 'भारत मानचित्र' : 'India Map'; ?></span>
+                        <span>🗺️ <?php echo ($current_lang === 'hi') ? 'मानचित्र' : 'Map'; ?></span>
+                    </a>
+                    <a href="constituency" class="<?php echo $nav_cls('constituency'); ?>">
+                        <?php echo ($current_lang === 'hi') ? 'लोकसभा सीटें' : '2024 Seats'; ?>
                     </a>
                     <a href="mla" class="<?php echo $nav_cls('mla'); ?>">
                         <?php echo __t('nav_mla'); ?>
@@ -77,14 +81,17 @@ $canonical_url = kp_full_url(ltrim(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP
                     <a href="mp" class="<?php echo $nav_cls('mp'); ?>">
                         <?php echo __t('nav_mp'); ?>
                     </a>
-                    <a href="compare" class="<?php echo $nav_cls('compare'); ?> flex items-center gap-1">
-                        <span>⚔️ <?php echo __t('nav_compare'); ?></span>
+                    <a href="compare" class="<?php echo $nav_cls('compare'); ?>">
+                        ⚔️ <?php echo __t('nav_compare'); ?>
                     </a>
-                    <a href="analytics" class="<?php echo $nav_cls('analytics'); ?> flex items-center gap-1">
-                        <span>🏆 <?php echo __t('nav_analytics'); ?></span>
+                    <a href="analytics" class="<?php echo $nav_cls('analytics'); ?>">
+                        🏆 <?php echo ($current_lang === 'hi') ? 'इनसाइट्स' : 'Insights'; ?>
                     </a>
-                    <a href="report-card" class="<?php echo $nav_cls('report-card'); ?>">
-                        <?php echo __t('nav_report'); ?>
+                    <a href="surveys" class="<?php echo $nav_cls('surveys'); ?>">
+                        📊 <?php echo ($current_lang === 'hi') ? 'सर्वे' : 'Surveys'; ?>
+                    </a>
+                    <a href="learn" class="<?php echo $nav_cls('learn'); ?>">
+                        📘 <?php echo ($current_lang === 'hi') ? 'सीखें' : 'Learn'; ?>
                     </a>
                 </nav>
 
@@ -117,11 +124,14 @@ $canonical_url = kp_full_url(ltrim(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP
         <!-- Mobile Nav Menu (Collapsible) -->
         <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 pt-2 pb-4 space-y-1">
             <a href="./" class="block px-3 py-2 text-base <?php echo $active_page === 'home' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>"><?php echo __t('nav_home'); ?></a>
-            <a href="states" class="block px-3 py-2 text-base <?php echo $active_page === 'states' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">🗺️ <?php echo ($current_lang === 'hi') ? 'भारत मानचित्र' : 'India Map & States'; ?></a>
+            <a href="states" class="block px-3 py-2 text-base <?php echo $active_page === 'states' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">🗺️ <?php echo ($current_lang === 'hi') ? 'भारत मानचित्र' : 'India Map & Heatmaps'; ?></a>
+            <a href="constituency" class="block px-3 py-2 text-base <?php echo $active_page === 'constituency' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">🏛️ <?php echo ($current_lang === 'hi') ? 'लोकसभा सीटें' : '2024 Seats'; ?></a>
             <a href="mla" class="block px-3 py-2 text-base <?php echo $active_page === 'mla' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>"><?php echo __t('nav_mla'); ?></a>
             <a href="mp" class="block px-3 py-2 text-base <?php echo $active_page === 'mp' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>"><?php echo __t('nav_mp'); ?></a>
             <a href="compare" class="block px-3 py-2 text-base <?php echo $active_page === 'compare' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">⚔️ <?php echo __t('nav_compare'); ?></a>
-            <a href="analytics" class="block px-3 py-2 text-base <?php echo $active_page === 'analytics' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">🏆 <?php echo __t('nav_analytics'); ?></a>
+            <a href="analytics" class="block px-3 py-2 text-base <?php echo $active_page === 'analytics' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">🏆 <?php echo ($current_lang === 'hi') ? 'इनसाइट्स व लीडरबोर्ड' : 'Insights & Leaderboards'; ?></a>
+            <a href="surveys" class="block px-3 py-2 text-base <?php echo $active_page === 'surveys' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">📊 <?php echo ($current_lang === 'hi') ? 'मतदाता सर्वेक्षण' : 'Survey Explorer'; ?></a>
+            <a href="learn" class="block px-3 py-2 text-base <?php echo $active_page === 'learn' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">📘 <?php echo ($current_lang === 'hi') ? 'लोकतंत्र सीखें (Learn)' : 'Learn Indian Democracy'; ?></a>
             <a href="report-card" class="block px-3 py-2 text-base <?php echo $active_page === 'report-card' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>"><?php echo __t('nav_report'); ?></a>
             <div class="pt-2 border-t border-slate-100 flex justify-between items-center">
                 <a href="./#pin-finder-widget" class="text-xs font-bold text-brandNavy">📍 <?php echo ($current_lang === 'hi') ? 'मेरा नेता खोजें' : 'Find My Neta'; ?></a>

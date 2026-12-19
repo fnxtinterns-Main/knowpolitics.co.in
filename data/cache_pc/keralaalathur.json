@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 65
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 60
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 62
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 143,
+        "starred_count": 12,
+        "unstarred_count": 131,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Improvement Of Safety And Prevention Of Train Accidents",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3968_xhyvYx.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Posts Reserved for Divyangjans",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3846_DJxWOK.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Dropout Rate of Students at various Level of Schools",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3603_nXvy9y.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Vacancies in Government Hospitals and Medical Colleges",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3246_pyXI6h.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Child Care Institutions",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3323_Nn6LRW.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Electrification of Tribal Households",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3113_FMWNuV.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Vacancies in Railways",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2925_KXwRAa.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Farmers Organisations Demand",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2729_a5JbAa.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Impact of Rising Prices on Purchasing Power",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2437_utikPB.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Subsidy to LPG Beneficiaries",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1901_SwKooe.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Additional Train Stoppages, New Trains and Passenger Amenities in Kerala",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1791_11SeQx.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Support for Farmers in Agricultural Distress",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1533_Iipe71.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Apportionment and Settlement of IGST Revenue",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1178_jJ9R2I.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "National Highway Projects",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU843_Phz3XH.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Impact of Ethanol-Blended Petrol on Vehicles",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU869_cuYsZT.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "36,211,0,2,7",
+        "allocated_cr": 15.94,
+        "expenditure_cr": 3.99,
+        "works_recommended": 192,
+        "works_sanctioned": 164,
+        "works_completed": 44,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2024-2025\/158410-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "PURCHASE OF COMPUTERS TO NAVODAYA SCHOOL MAYANNUR",
+                "agency": "THRISSUR(DISTRICT COLLECTOR THRISSUR_IDA)",
+                "amount_lakh": 12.07,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/156943-6.16 Setting up of laboratories",
+                "description": "SETTING UP OF MICROBIOLOGY LAB, GOVT ARTS AND SCIENCE COLLEGE KOZHINJAMPARA",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2024-2025\/142178-8.8 Purchase of vehicle for mobile dispensaries (Four, three and two wheelers)",
+                "description": "Purchase of bus to govt.nursing college ,Thrissur with a seating capacity of 44.",
+                "agency": "THRISSUR(DISTRICT COLLECTOR THRISSUR_IDA)",
+                "amount_lakh": 28.72,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/156931-6.13 Purchase of vans and buses for educational institutions",
+                "description": "PURCHASE OF BUS TO  ALATHUR ASMMHS SCHOOL",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 19.98,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2024-2025\/156940-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KALLANKADAU FARM ROAD CONSTRUCTION",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 11.73,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/156932-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "PURCHASE OF FURNITURE TO GOVT HIGH SCHOOL KUZHALMANANM",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2024-2025\/156909-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "PURCHASE OF COMPUTERS TO GOVT.COLLEGE CHITTUR",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 19.17,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/211419-8.8 Purchase of vehicle for mobile dispensaries (Four, three and two wheelers)",
+                "description": "PURCHASE OF VEHICLE FOR MOBILE DISPENSARY AT COMMUNITY HEALTH CENTER NENMARA",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 8.62,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2025-2026\/126"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/210849-8.8 Purchase of vehicle for mobile dispensaries (Four, three and two wheelers)",
+                "description": "PURCHASE OF VEHICLE FOR MOBILE DISPENSARY AT FAMILY HEALTH CENTER MUTHALAMADA",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 8.62,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2025-2026\/98"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/210855-8.8 Purchase of vehicle for mobile dispensaries (Four, three and two wheelers)",
+                "description": "PURCHASE OF VEHICLE FOR MOBILE DISPENSARY AT COMMUNITY HEALTH CENTER KODUVAYOOR",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 8.62,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2025-2026\/99"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18337\/2025-2026\/234210-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KIZHAKKUMURI ROAD RENOVATION AT CHELAKKARA GP WARD 19",
+                "agency": "THRISSUR(DISTRICT COLLECTOR THRISSUR_IDA)",
+                "amount_lakh": 9.69,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2025-2026\/146"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/156919-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "OTTAPILAVU MICHABHOOMI ROAD CONSTRUCTION (SC)",
+                "agency": "THRISSUR(DISTRICT COLLECTOR THRISSUR_IDA)",
+                "amount_lakh": 9.9,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/216106-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "MUNTHIRITHIKAADU SC UNNATHI ROAD CONSTRUCTION",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 3.8,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2025-2026\/128"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/216108-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KOLANGARA VELLATTU SC UNNATHI ROAD CONSTRUCTION",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 4.25,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2025-2026\/129"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18337\/2025-2026\/210713-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PARAPPURAM ROAD RENOVATION",
+                "agency": "THRISSUR(DISTRICT COLLECTOR THRISSUR_IDA)",
+                "amount_lakh": 35.69,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2025-2026\/94"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/156910-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PULLUR PADAM ROAD CONSTRUCTION (SC)",
+                "agency": "THRISSUR(DISTRICT COLLECTOR THRISSUR_IDA)",
+                "amount_lakh": 20.11,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/156944-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF THOTTUMEDU  SC SANKETHAM ROAD (SC)",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 23.54,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/210858-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "VELLARANKALMEDU MENONKULAM ROAD CONSTRUCTION",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 19.29,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2025-2026\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/157338-10.6 Street lights",
+                "description": "SETTING UP OF 8 mtr MINIMAST LIGHT (150 W 5 Nos) at Kunnamani SC Nagar (SC)",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 2.18,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18337\/2025-2026\/157374-10.6 Street lights",
+                "description": "SETTING UP OF 8 mtr MINIMAST LIGHT (150 W*5 Nos) at Kallanchira",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 2.18,
+                "date": "",
+                "letter_no": "LN\/MP18337\/2024-2025\/18"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Alathur_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "CPI(M)",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "P K Biju",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "2014",
+                "member": "P.K. Biju",
+                "party": "CPI(M)"
+            },
+            {
+                "year": "2019",
+                "member": "Ramya Haridas",
+                "party": "INC"
+            },
+            {
+                "year": "2024",
+                "member": "K. Radhakrishnan",
+                "party": "CPI(M)"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "K. Radhakrishnan",
+                "winner_party": "CPI(M)",
+                "winner_votes": 403447,
+                "winner_pct": 40.66,
+                "runner_up": "Ramya Haridas",
+                "runner_party": "INC",
+                "runner_votes": 383336,
+                "runner_pct": 38.63,
+                "margin_votes": 20111,
+                "margin_pct": 2.03,
+                "nota_votes": 12033,
+                "nota_pct": 1.21,
+                "turnout_pct": 74.15
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ramya Haridas",
+                "winner_party": "INC",
+                "winner_votes": 533815,
+                "winner_pct": 52.4,
+                "runner_up": "P K Biju",
+                "runner_party": "CPI(M)",
+                "runner_votes": 374847,
+                "runner_pct": 36.8,
+                "margin_votes": 158968,
+                "margin_pct": 15.59,
+                "nota_votes": 7722,
+                "nota_pct": 0.76,
+                "turnout_pct": 80.47
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "P.K. Biju",
+                "winner_party": "CPI(M)",
+                "winner_votes": 411808,
+                "winner_pct": 44.34,
+                "runner_up": "Sheeba",
+                "runner_party": "INC",
+                "runner_votes": 374496,
+                "runner_pct": 40.33,
+                "margin_votes": 37312,
+                "margin_pct": 4.02,
+                "nota_votes": 21417,
+                "nota_pct": 2.31,
+                "turnout_pct": 76.42
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "P K Biju",
+                "winner_party": "CPI(M)",
+                "winner_votes": 387352,
+                "winner_pct": 46.84,
+                "runner_up": "N K Sudheer",
+                "runner_party": "INC",
+                "runner_votes": 366392,
+                "runner_pct": 44.31,
+                "margin_votes": 20960,
+                "margin_pct": 2.53,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.98
+            }
+        }
+    }
+}

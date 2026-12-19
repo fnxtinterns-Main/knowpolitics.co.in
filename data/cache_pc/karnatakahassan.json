@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 77
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 60
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 70
+            }
+        ],
+        "total_questions": 31,
+        "starred_count": 5,
+        "unstarred_count": 26,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Road Accidents on NHs passing through Hassan",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Inclusion of Coconut under PMFBY",
+                "type": "Starred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS321_hjr1Gs.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Financial Assistance for Improving Facilities at the Hasanamba Temple",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3649_4630tq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Development of STs in Karnataka",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3218_QRWorw.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "GI Tag for Rajamudi Rice",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2755_lCa62D.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Schemes implemented by NABARD in Hassan district of Karnataka",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2514_zWmt7t.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Functioning of Nutrition Rehabilitation Centres",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS181_RsYHeq.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Delay in Disbursement of Financial Assistance under PMEGP",
+                "type": "Starred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS177_nfvZTN.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Revision of MPLADS",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1744_l2YMUj.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Inclusion of Ginger under PMFBY",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1588_KMf1FW.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Impact of SARFAESI Proceedings",
+                "type": "Starred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS106_bo7Ri5.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "AWCs in Hassan",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1135_2whaY1.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Upgradation of NH-373",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU864_YltMqJ.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "New Railway Line for Arakalagudu in Hassan District",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU651_q3TUsH.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Narcotics Enforcement for Drug Trafficking",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU421_za39o6.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "18,179,0,2,7",
+        "allocated_cr": 15.95,
+        "expenditure_cr": 7.11,
+        "works_recommended": 274,
+        "works_sanctioned": 172,
+        "works_completed": 66,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/191318-9.3 Installing community drinking water plants",
+                "description": "RO PLANT INSTALLATION WORK AT CHANNARAYAPATTANA TALUK SHRAVANABELAGULA HOBALI DINKA VILLAGE 2024-25",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/193956-6.2 Construction of rooms and halls in school and colleges",
+                "description": "SCHOOL BUILDING REPAIR WORK AT HASSAN TALUK SALAGAME HOBALI HARUVANAHALLI VILLAGE 2024-25",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 1.98,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18086\/2025-2026\/171266-1.5 Construction of community centers and community halls",
+                "description": "SAARVAJANIKA SAMUDAYA BHAVANA DEVELOPMENT WORK AT KADUR TALUK Y MALLAPURA GRAMA PANCHAYATH KUNTIHOLE (MALLIDEVIHALLI) VILLAGE -2024-25",
+                "agency": "CHIKKAMAGALURU(DEPUTY COMMISSIONER CHIKMAGALUR)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/211915-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development of road work from bommenhally village purushotham house road bommenhally dudda hobli hassan taluk holenarasipura contituency 2024-25",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 1.98,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/74"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/212752-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development of road work to go Arsikere road to baraguru village road in baraguru village dandiganahalli hobli Channarayapatna taluk Holenarsipura constituency 2025-26",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/113"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/212013-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development of road work in kachenahally village limit dandiganahalli hobli Channarayapatna taluk Holenarsipura constituency 2025-26",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 4.96,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/212073-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development of road work at to go mudanahalli Somu house to achar santhosh house in Bargur village dandiganahalli hobli Channarayapatna taluk Holenarsipura constituency 2025-26",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 2.98,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/86"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/211800-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of cement road work in near ambedhkar calony rajayya house byakaravalli byakaravally GM sakaleshpura taluk SCP 2024-25",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 3.96,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/211802-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of CC road in ibbadi village ganapathi temple to praksh house ibbadi byakaravalli GM sakaleshpura taluk 2024-25",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 2.97,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/212256-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "development of road work in kunduru matt road to go mudalabhare road in aladahalli village shanthigrama hobli hassan taluk holenarasipura constituency 2025-26",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/105"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/212229-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "development of road work in madenuru village to sarapura school shanthigrama hobli hassan taluk holenarasipura constituency 2025-26",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 4.96,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/99"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/212254-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "development of road work in naganahalli village subbegowda near setuve to via udasalamma darmanna home shanthigrama hobli hassan taluk holenarasipura constituency-2025-26",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/103"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/198666-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-stand at channarayapattana taluk hirisave hobali Hirisave village 2024-25",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/211876-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of CC road from chigatihalli mallikarjuna house to main road chigatihally dudda hobli hassan taluk holenarasipura constituency",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/70"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/193958-1.5 Construction of community centers and community halls",
+                "description": "SAMUDAYA BHAVANA DEVELOPMENT WORK AT HASSAN TALUK HARALAHALLI GRAMA PANCHAYATH HARALAHALLI VILLAGE 2024-25",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 1.98,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/210051-1.8 Construction of public libraries and reading rooms",
+                "description": "Public library continuation work at Alur taluk Kanturu GP, Kanatur Village -2024-25",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 4.96,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/211893-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of CC road work from thimmalapura village colony to thimmalapura village kiran house thimmalapura dudda hobli hassan taluk holenarasipura constituency SCP 2024-25",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 4.93,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/72"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/211866-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "development of roads from near arasikere road buttikatti to mahadevarahally manjesh house road work in dudda hobli hassan taluk 2024-25",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 4.89,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/66"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/211801-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "development work for stone steps in heruru gavibetta changadihally GM sakaleshpura taluk 2024-25",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 4.94,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/60"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18086\/2025-2026\/212753-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of drainage work in AG koppalu village from samudaya bhavan to doddakere Shanthigrama hobli hassan taluk Holenarsipura constituency 2025-26",
+                "agency": "HASSAN(DEPUTY COMMISSIONER HASSAN_IDA)",
+                "amount_lakh": 2.97,
+                "date": "",
+                "letter_no": "LN\/MP18086\/2025-2026\/114"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Hassan_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "H. Siddananjappa",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "N. Shivappa",
+                "party": "SWA"
+            },
+            {
+                "year": "1971",
+                "member": "N. Shivappa",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "S. Nanjesha Gowda",
+                "party": "JP"
+            },
+            {
+                "year": "1980",
+                "member": "H. N. Nanje Gowda",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "H. N. Nanje Gowda",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "H. C. Srikantaiah",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "H. D. Deve Gowda",
+                "party": "JP"
+            },
+            {
+                "year": "1996",
+                "member": "Rudresh Gowda",
+                "party": "JD"
+            },
+            {
+                "year": "1998",
+                "member": "H. D. Deve Gowda",
+                "party": "JD"
+            },
+            {
+                "year": "1999",
+                "member": "G. Puttaswamy Gowda",
+                "party": "INC"
+            },
+            {
+                "year": "2004",
+                "member": "H. D. Deve Gowda",
+                "party": "JD(S)"
+            },
+            {
+                "year": "2009",
+                "member": "H. D. Deve Gowda",
+                "party": "JD(S)"
+            },
+            {
+                "year": "2014",
+                "member": "H. D. Deve Gowda",
+                "party": "JD(S)"
+            },
+            {
+                "year": "2019",
+                "member": "Prajwal Revanna",
+                "party": "JD(S)"
+            },
+            {
+                "year": "2024",
+                "member": "Shreyas M. Patel",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Shreyas M. Patel",
+                "winner_party": "INC",
+                "winner_votes": 672988,
+                "winner_pct": 49.67,
+                "runner_up": "Prajwal Revanna",
+                "runner_party": "JD(S)",
+                "runner_votes": 630339,
+                "runner_pct": 46.52,
+                "margin_votes": 42649,
+                "margin_pct": 3.15,
+                "nota_votes": 8541,
+                "nota_pct": 0.63,
+                "turnout_pct": 78.06
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Prajwal Revanna",
+                "winner_party": "JD(S)",
+                "winner_votes": 676606,
+                "winner_pct": 52.96,
+                "runner_up": "A. Manju",
+                "runner_party": "BJP",
+                "runner_votes": 535282,
+                "runner_pct": 41.9,
+                "margin_votes": 141324,
+                "margin_pct": 11.06,
+                "nota_votes": 11662,
+                "nota_pct": 0.91,
+                "turnout_pct": null
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "H. D. Deve Gowda",
+                "winner_party": "JD(S)",
+                "winner_votes": 509841,
+                "winner_pct": 44.44,
+                "runner_up": "A. Manju",
+                "runner_party": "INC",
+                "runner_votes": 409379,
+                "runner_pct": 35.69,
+                "margin_votes": 100462,
+                "margin_pct": 8.75,
+                "nota_votes": 7334,
+                "nota_pct": 0.64,
+                "turnout_pct": null
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "H. D. Deve Gowda",
+                "winner_party": "JD(S)",
+                "winner_votes": 496429,
+                "winner_pct": 50.64,
+                "runner_up": "K. H. Hanume Gowda",
+                "runner_party": "BJP",
+                "runner_votes": 205316,
+                "runner_pct": 20.94,
+                "margin_votes": 291113,
+                "margin_pct": 29.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "H. D. Deve Gowda",
+                "winner_party": "JD(S)",
+                "winner_votes": 462625,
+                "winner_pct": 50.72,
+                "runner_up": "H. C. Srikantaiah",
+                "runner_party": "INC",
+                "runner_votes": 272320,
+                "runner_pct": 29.85,
+                "margin_votes": 190305,
+                "margin_pct": 20.87,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 912
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "G. Puttaswamy Gowda",
+                "winner_party": "INC",
+                "winner_votes": 398344,
+                "winner_pct": 46.39,
+                "runner_up": "H. D. Deve Gowda",
+                "runner_party": "JD(S)",
+                "runner_votes": 256587,
+                "runner_pct": 29.88,
+                "margin_votes": 141757,
+                "margin_pct": 16.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.36
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "H. D. Deve Gowda",
+                "winner_party": "JD",
+                "winner_votes": 336407,
+                "winner_pct": 39.41,
+                "runner_up": "H. C. Srikantaiah",
+                "runner_party": "INC",
+                "runner_votes": 304753,
+                "runner_pct": 35.7,
+                "margin_votes": 31654,
+                "margin_pct": 3.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.74
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Rudresh Gowda",
+                "winner_party": "JD",
+                "winner_votes": 313241,
+                "winner_pct": 41.35,
+                "runner_up": "S. M. Anand",
+                "runner_party": "INC",
+                "runner_votes": 232454,
+                "runner_pct": 30.69,
+                "margin_votes": 80787,
+                "margin_pct": 10.66,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.06
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "H. D. Deve Gowda",
+                "winner_party": "JP",
+                "winner_votes": 260761,
+                "winner_pct": 37.61,
+                "runner_up": "H. C. Srikantaiah",
+                "runner_party": "INC",
+                "runner_votes": 257570,
+                "runner_pct": 37.15,
+                "margin_votes": 3191,
+                "margin_pct": 0.46,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.02
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "H. C. Srikantaiah",
+                "winner_party": "INC",
+                "winner_votes": 403286,
+                "winner_pct": 54.15,
+                "runner_up": "H. N. Nanje Gowda",
+                "runner_party": "JP",
+                "runner_votes": 214131,
+                "runner_pct": 28.75,
+                "margin_votes": 189155,
+                "margin_pct": 25.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.78
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "H. N. Nanje Gowda",
+                "winner_party": "INC",
+                "winner_votes": 265488,
+                "winner_pct": 49.52,
+                "runner_up": "K. B. Mallappa",
+                "runner_party": "JP",
+                "runner_votes": 233519,
+                "runner_pct": 43.56,
+                "margin_votes": 31969,
+                "margin_pct": 5.96,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.58
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "H. N. Nanje Gowda",
+                "winner_party": "INC(I)",
+                "winner_votes": 219969,
+                "winner_pct": 49.2,
+                "runner_up": "B. B. Shivappa",
+                "runner_party": "JP",
+                "runner_votes": 125221,
+                "runner_pct": 28.01,
+                "margin_votes": 94748,
+                "margin_pct": 21.19,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.28
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "S. Nanjesha Gowda",
+                "winner_party": "JP",
+                "winner_votes": 207560,
+                "winner_pct": 49.7,
+                "runner_up": "G. L. Nalluregowda",
+                "runner_party": "INC",
+                "runner_votes": 206479,
+                "runner_pct": 49.44,
+                "margin_votes": 1081,
+                "margin_pct": 0.26,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.27
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "N. Shivappa",
+                "winner_party": "INC",
+                "winner_votes": 161072,
+                "winner_pct": 62.33,
+                "runner_up": "S. Shivappa",
+                "runner_party": "PSP",
+                "runner_votes": 85727,
+                "runner_pct": 33.17,
+                "margin_votes": 75345,
+                "margin_pct": 29.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.64
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "N. Shivappa",
+                "winner_party": "SWA",
+                "winner_votes": 168620,
+                "winner_pct": 57.2,
+                "runner_up": "H. Ramaswamy",
+                "runner_party": "INC",
+                "runner_votes": 126168,
+                "runner_pct": 42.8,
+                "margin_votes": 42452,
+                "margin_pct": 14.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.69
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "H. Siddananjappa",
+                "winner_party": "INC",
+                "winner_votes": 104898,
+                "winner_pct": 46.03,
+                "runner_up": "D. R. Karigowda",
+                "runner_party": "PSP",
+                "runner_votes": 99083,
+                "runner_pct": 43.48,
+                "margin_votes": 5815,
+                "margin_pct": 2.55,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.64
+            }
+        }
+    }
+}

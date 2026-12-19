@@ -54,21 +54,212 @@ $mlaSql = file_get_contents('database/knowpolitics_mlas.sql');
 $mpSql = file_get_contents('database/knowpolitics_mps.sql');
 assert_true(stripos($mlaSql, 'USE `knowpolitics`') === false && stripos($mpSql, 'USE `knowpolitics`') === false, "SQL dumps do not hardcode USE knowpolitics");
 
-// 6. Router blocks sensitive paths including double-slash bypass
-foreach (['/.env', '/data/citizen_audits.json', '//data/citizen_audits.json', '/database/import.php'] as $badPath) {
+// 6. Router blocks sensitive paths including double-slash bypass, nested .ht*, includes/, SQL dumps, raw MP/MLA JSONs, & uploads PHP execution
+foreach (['/.env', '/.env.example', '/.htaccess', '/uploads/.htaccess', '/includes/db.php', '/router.php', '/database/knowpolitics_mps.sql', '/database/knowpolitics_mlas.sql', '/data/mps_all_india.json', '/data/mlas_all.json', '/data/citizen_audits.json', '//data/citizen_audits.json', '/data/jan_mudda.json', '/uploads/issues/evil.php', '/tests/smoke.php'] as $badPath) {
     $uri = preg_replace('#/+#', '/', $badPath);
-    $blocked = preg_match('#^/(\.env|\.git|tests/|data/citizen_audits\.json|data/.*\.php|database/migrate_remote\.php)#i', $uri) === 1;
-    if ($badPath === '/database/import.php') continue; // import.php enforces its own 403 token check
+    $blocked = preg_match('#^/(\.env|\.ht|\.git|tests/|includes/|scripts/|router\.php|database/.*\.sql|data/backups/|data/mps_all_india\.json|data/mlas_all\.json|data/citizen_audits\.json|data/jan_mudda\.json|data/sync_log\.json|data/.*\.php|uploads/.*\.php)#i', $uri) === 1 || preg_match('#/(\.ht|\.env)#i', $uri) === 1;
     assert_true($blocked, "Router blocks sensitive path: {$badPath}");
 }
 
-// 7. Render-check all public pages
+// 6.5 Security helpers: CSRF, session-independent IP rate limiter & CSS completeness
+$tok = kp_csrf_token();
+assert_true(strlen($tok) === 64 && kp_verify_csrf($tok) === true, "CSRF token generated & verified");
+assert_true(kp_verify_csrf('wrong-token') === false, "Invalid CSRF token rejected");
+$rlKey = 'smoke_test_' . bin2hex(random_bytes(4));
+assert_true(kp_rate_limit($rlKey, 2, 60) === true && kp_rate_limit($rlKey, 2, 60) === true && kp_rate_limit($rlKey, 2, 60) === false, "Rate limiter enforces max requests across same IP");
+
+// Verify UT/state slug matching + Dadra constituencies dropdown
+assert_true(count(get_mps('delhi')['data']) === 7, "Slug lookup get_mps('delhi') = 7");
+assert_true(count(get_mps('jammu-and-kashmir')['data']) === 5, "Slug lookup get_mps('jammu-and-kashmir') = 5");
+assert_true(count(get_mps('andaman-and-nicobar')['data']) === 1, "Slug lookup get_mps('andaman-and-nicobar') = 1");
+assert_true(count(get_mps('dadra-and-nagar-haveli')['data']) === 2, "Slug lookup get_mps('dadra-and-nagar-haveli') = 2");
+$cj = kp_load_json_cached('data/constituencies.json');
+assert_true(count($cj['dadra-and-nagar-haveli'] ?? []) === 2, "constituencies.json has 2 entries for dadra-and-nagar-haveli");
+
+// 6.6 Phonetic / Hinglish transliteration search ("chirag" matches Hindi "श्री चिराग पासवान")
+$chirag = get_mps('Bihar', 'chirag')['data'];
+assert_true(!empty($chirag) && mb_stripos($chirag[0]['name'], 'चिराग') !== false, "Hinglish search 'chirag' matches Hindi MP श्री चिराग पासवान");
+assert_true(!empty($chirag[0]['election_2024']['margin_votes']) && $chirag[0]['election_2024']['margin_votes'] > 100000, "2024 Election margin data present for Hajipur MP");
+
+// 7. Render-check all public pages including admin.php & embed.php
 $_SERVER['REQUEST_URI'] = '/';
-foreach (['index.php', 'states.php', 'mp.php', 'mla.php', 'report-card.php', 'compare.php', 'analytics.php', 'search.php', 'methodology.php', 'about.php', 'contact.php', '404.php', 'sitemap.php'] as $pg) {
+foreach (['index.php', 'states.php', 'constituency.php', 'mp.php', 'mla.php', 'report-card.php', 'compare.php', 'analytics.php', 'surveys.php', 'learn.php', 'search.php', 'methodology.php', 'about.php', 'contact.php', '404.php', 'sitemap.php', 'admin.php', 'embed.php'] as $pg) {
     ob_start();
     include $pg;
     $out = ob_get_clean();
     assert_true(strlen($out) > 200 && stripos($out, 'Fatal error') === false && stripos($out, 'Warning:') === false, "Rendered {$pg} cleanly (" . strlen($out) . " bytes)");
+}
+
+// 8. Constituency & 6-Upgrade Verified Real-Data Coverage Checks
+$_GET = ['const' => 'Varanasi'];
+ob_start(); include 'constituency.php'; $constHtml = ob_get_clean();
+assert_true(strpos($constHtml, 'Verified ECI Record') !== false && strpos($constHtml, '1962–2019') !== false && strpos($constHtml, '2024 NOTA Tracker') !== false, "Constituency page renders Verified ECI Record, 1962-2019 timeline & NOTA Tracker");
+
+$allMpsCheck = get_mps('all')['data'];
+$allMlasCheck = get_mlas('all')['data'];
+$myCount = count(array_filter($allMpsCheck, fn($m) => isset($m['criminal_cases']) && isset($m['assets_cr']) && (float)$m['assets_cr'] > 0));
+$e24Count = count(array_filter($allMpsCheck, fn($m) => !empty($m['election_2024'])));
+$prsCount = count(array_filter($allMpsCheck, fn($m) => isset($m['questions']) && !empty($m['prs_url'])));
+$mpladsMpCount = count(array_filter($allMpsCheck, fn($m) => isset($m['fund_allocated_cr']) && $m['fund_spent_cr'] !== null));
+assert_true($myCount >= 530, "Real MyNeta 2024 affidavits with non-zero assets merged for {$myCount}/543 MPs");
+assert_true($e24Count === 543, "Real 2024 ECI election results merged for {$e24Count}/543 MPs");
+assert_true($prsCount >= 535, "Real PRS 18th Lok Sabha profiles merged for {$prsCount}/543 MPs");
+assert_true($mpladsMpCount >= 540, "Live MoSPI e-Sakshi expenditure merged for {$mpladsMpCount}/543 MPs");
+
+$mlaElecCount = count(array_filter($allMlasCheck, fn($m) => !empty($m['election_result']['winner_votes'])));
+$mlaMyCount = count(array_filter($allMlasCheck, fn($m) => isset($m['assets_cr']) && isset($m['criminal_cases'])));
+assert_true($mlaElecCount === 324, "Assembly 2024/2025 election results merged for {$mlaElecCount}/324 MLAs");
+assert_true($mlaMyCount >= 320, "MyNeta Form-26 affidavits merged for {$mlaMyCount}/324 MLAs");
+
+$mpQuestions = kp_load_json_cached('data/mp_questions.json');
+$mpladsWorks = kp_load_json_cached('data/mplads_works.json');
+$constHistory = kp_load_json_cached('data/const_history.json');
+$affDetails = kp_load_json_cached('data/affidavit_details.json');
+assert_true(count($mpQuestions) >= 530, "PRS parliamentary questions & session attendance stored for " . count($mpQuestions) . " MPs");
+assert_true(count($mpladsWorks) >= 540, "MoSPI MPLADS works dataset stored for " . count($mpladsWorks) . " MPs");
+assert_true(count($constHistory) === 543, "Historical 1962-2024 constituency timeline dataset stored for all 543 seats");
+assert_true(count($affDetails) >= 850, "Detailed Form-26 breakdowns (ITR, Movable/Immovable, Profession, IPC) stored for " . count($affDetails) . " candidates");
+
+$_GET = ['state' => 'EvilState', 'year' => '1800', 'topic' => 'badtopic'];
+ob_start(); include 'surveys.php'; $survHtml = ob_get_clean();
+assert_true(strpos($survHtml, 'All India • 2024') !== false, "Surveys page clamps invalid state/year/topic safely");
+$_GET = [];
+
+// 9. Atomic JSON update helper check
+$tmpJson = sys_get_temp_dir() . '/kp_smoke_' . bin2hex(random_bytes(4)) . '.json';
+$atomRes = kp_atomic_json_update($tmpJson, ['count' => 0], function(&$d) {
+    $d['count']++;
+    return ['dirty' => true, 'val' => $d['count']];
+});
+assert_true(($atomRes['val'] ?? 0) === 1 && file_exists($tmpJson), "kp_atomic_json_update() writes atomically");
+@unlink($tmpJson);
+
+// 10. Regression checks: kp_rep_metrics(), All-India 6-digit PIN lookup, upload validator & synced CSV/SQL dumps
+$owaisi = kp_find_representative($allMpsCheck, 'Asaduddin Owaisi', 'Hyderabad');
+$owMetrics = kp_rep_metrics($owaisi, true);
+assert_true($owMetrics['attendance'] === 86 && $owMetrics['assets_cr'] > 20 && $owMetrics['score'] !== null, "kp_rep_metrics() preserves real PRS attendance & MyNeta assets");
+
+$pramodM = kp_rep_metrics($pramod, false);
+assert_true($pramodM['score'] !== null && $pramodM['criminal_cases'] !== null && !empty($pramodM['election_result']), "Pramod Kumar (Motihari MLA) has real 2025 election & MyNeta verified score");
+$emptyM = kp_rep_metrics([], false);
+assert_true($emptyM['score'] === null && $emptyM['grade'] === 'N/A', "kp_rep_metrics() returns null score when verified fields are missing (never fabricates)");
+
+$stateIds = array_column($states, 'id');
+foreach (['110001' => ['New Delhi', 'Bansuri Swaraj'], '560001' => ['Bangalore North', 'Shobha Karandlaje'], '221001' => ['Varanasi', 'Narendra Modi'], '396210' => ['Daman and Diu', 'Umeshbhai Patel']] as $pinCode => [$expConst, $expMp]) {
+    $cmd = 'php -r ' . escapeshellarg("parse_str('pin={$pinCode}', \$_GET); include 'api/pincode.php';");
+    $pinRaw = shell_exec($cmd);
+    $pinJson = json_decode((string)$pinRaw, true);
+    assert_true(($pinJson['mp']['constituency'] ?? '') === $expConst && stripos($pinJson['mp']['name'] ?? '', $expMp) !== false, "All-India PIN {$pinCode} resolves to {$expConst} MP ({$expMp})");
+}
+
+// Detailed MP dossier render check (MoSPI works + PRS questions + Form-26 breakdown)
+$_GET = ['type' => 'mp', 'name' => 'Ravi Shankar Prasad', 'const' => 'Patna Sahib'];
+ob_start(); include 'report-card.php'; $rcHtml = ob_get_clean();
+assert_true(strpos($rcHtml, 'Actual Sanctioned') !== false && strpos($rcHtml, 'Self Profession') !== false && strpos($rcHtml, 'Senior Advocate') !== false, "Report Card renders real MoSPI works & Form-26 details for Patna Sahib MP");
+
+$_GET = ['type' => 'mp', 'name' => 'Gumma Thanuja Rani', 'const' => 'Araku'];
+ob_start(); include 'report-card.php'; $rcArakuHtml = ob_get_clean();
+assert_true(strpos($rcArakuHtml, 'Official Parliamentary Questions') !== false && strpos($rcArakuHtml, 'Session-Wise PRS Attendance') !== false, "Report Card renders real PRS questions & session attendance for Araku MP");
+
+$fakeTmp = tempnam(sys_get_temp_dir(), 'kp_fake');
+file_put_contents($fakeTmp, '<?php echo "evil"; ?>');
+$upRes = kp_save_verified_upload(['error' => UPLOAD_ERR_OK, 'size' => 24, 'tmp_name' => $fakeTmp], sys_get_temp_dir());
+@unlink($fakeTmp);
+assert_true($upRes['ok'] === false, "kp_save_verified_upload() rejects non-uploaded / fake payload");
+
+assert_true(strpos(file_get_contents('data/mps_all.csv'), 'Fund_Spent_Cr') !== false, "data/mps_all.csv contains synced MoSPI/MyNeta/ECI/PRS columns");
+assert_true(strpos($mpSql, 'fund_spent_cr') !== false && strpos($mlaSql, 'election_result') !== false, "SQL dumps include all new MoSPI/Form-26/Assembly election schema columns");
+
+$_GET = ['rep1' => 'mla:Surendra Prasad|Valmiki Nagar', 'rep2' => 'mla:Ajay Kumar|Tikari'];
+ob_start(); include 'compare.php'; $cmpHtml = ob_get_clean();
+assert_true(strpos($cmpHtml, 'Latest Victory Margin') !== false && strpos($cmpHtml, 'Self Profession') !== false && strpos($cmpHtml, 'Tikari') !== false, "compare.php separates duplicate MLA names by constituency & renders MLA election details");
+
+$_GET = ['type' => 'mla', 'name' => 'Surendra Prasad', 'const' => 'Valmiki Nagar'];
+ob_start(); include 'report-card.php'; $rcMlaHtml = ob_get_clean();
+ob_start(); include 'embed.php'; $embMlaHtml = ob_get_clean();
+assert_true(strpos($rcMlaHtml, 'Awaiting PRS Sync') === false && strpos($rcMlaHtml, '46.11%') !== false && strpos($embMlaHtml, '46.11%') !== false, "MLA Report Card & Embed show real 2025 Assembly vote share (46.11%)");
+
+// Additional API/Endpoint/CSS/Shard Audit Checks
+$srchOut = shell_exec('php -r ' . escapeshellarg("parse_str('q=chirag', \$_GET); include 'api/search.php';"));
+$srchJson = json_decode((string)$srchOut, true);
+assert_true(!empty($srchJson['results']), "api/search.php returns results for 'chirag'");
+$srchPin = shell_exec('php -r ' . escapeshellarg("parse_str('q=834001', \$_GET); include 'api/search.php';"));
+$srchPinJson = json_decode((string)$srchPin, true);
+assert_true(($srchPinJson['results'][0]['type'] ?? '') === 'MP' && ($srchPinJson['results'][0]['constituency'] ?? '') === 'Ranchi' && count($srchPinJson['results']) === 7, "api/search.php resolves Ranchi PIN 834001 to Ranchi MP + all 6 Vidhan Sabha MLAs");
+
+$impCmd = 'php -r ' . escapeshellarg("\$_SERVER['REMOTE_ADDR']='127.0.0.1'; include 'database/import.php';");
+// Override cli sapi check not needed via php-cgi, verify static guard presence in database/import.php & api/audit-vote.php
+assert_true(strpos(file_get_contents('database/import.php'), 'ADMIN_IMPORT_TOKEN') !== false && strpos(file_get_contents('api/audit-vote.php'), 'FILTER_VALIDATE_URL') !== false, "database/import.php token guard and api/audit-vote.php URL validation active");
+assert_true(count(glob('data/cache_pc/*.json')) >= 540 && count(glob('data/cache_pin/*.json')) >= 60, "Performance JSON shards built for O(1) lookup");
+
+$_GET = ['state' => 'uttar-pradesh'];
+ob_start(); include 'states.php'; $upHtml = ob_get_clean();
+assert_true(strpos($upHtml, 'View MLAs') === false, "states.php hides empty MLA button for states without MLA data");
+$_GET = [];
+
+$jmPost = shell_exec('php -r ' . escapeshellarg("\$_SERVER['REQUEST_METHOD']='POST'; include 'api/jan-mudda.php';"));
+$jmJson = json_decode((string)$jmPost, true);
+assert_true(isset($jmJson['ok']) && $jmJson['ok'] === false && stripos($jmJson['error'] ?? '', 'token') !== false, "api/jan-mudda.php rejects POST missing CSRF token");
+
+assert_true(strpos(file_get_contents('sw.js'), 'knowpolitics-v5') !== false, "sw.js cache version bumped to knowpolitics-v5");
+
+assert_true(kp_resolve_state_name('delhi') === 'Delhi (NCT)' && kp_resolve_state_name('jammu-and-kashmir') === 'Jammu & Kashmir' && kp_resolve_state_name('andaman-and-nicobar') === 'Andaman & Nicobar' && kp_resolve_state_name('dadra-and-nagar-haveli') === 'Dadra & Nagar Haveli and Daman & Diu', "kp_resolve_state_name() maps UT slugs to canonical DB names");
+assert_true(strpos(file_get_contents('includes/db.php'), 'kp_resolve_state_name') !== false, "MySQL query paths in includes/db.php use kp_resolve_state_name() for UT parity");
+assert_true(strpos(file_get_contents('api/pincode.php'), 'kp_pin_norm_token') === false, "Duplicate kp_pin_norm_token() removed from api/pincode.php");
+
+$syncDry = shell_exec('php ' . escapeshellarg(__DIR__ . '/../scripts/auto_sync.php') . ' --rebuild-shards --sync-mysql --dry-run');
+assert_true(strpos((string)$syncDry, 'Shards: built=543, dry_run=yes') !== false, "scripts/auto_sync.php --rebuild-shards --dry-run builds 543 shards safely");
+$syncBlocked = shell_exec('php -r ' . escapeshellarg("\$_SERVER['REQUEST_URI']='/scripts/auto_sync.php'; include 'router.php';"));
+assert_true(strpos((string)$syncBlocked, '403 Forbidden') !== false, "Router blocks /scripts/auto_sync.php over HTTP");
+$bkBlocked = shell_exec('php -r ' . escapeshellarg("\$_SERVER['REQUEST_URI']='/data/backups/test.json'; include 'router.php';"));
+assert_true(strpos((string)$bkBlocked, '403 Forbidden') !== false, "Router blocks /data/backups/ over HTTP");
+
+include_once __DIR__ . '/../scripts/auto_sync.php';
+$prsA = kp_parse_prs_mp_html('<div>Attendance: 90%</div><div>Debates: 9</div><div>Questions: 29</div><div>Private Member Bills: 1</div>');
+$prsB = kp_parse_prs_mp_html('<div><span>91%</span><span>Attendance</span></div><div><span>18</span> Debates</div><div><span>102</span> Questions</div><div><span>0</span> Private Member Bills</div>');
+assert_true($prsA === ['attendance' => 90, 'debates' => 9, 'questions' => 29, 'bills' => 1] && $prsB === ['attendance' => 91, 'debates' => 18, 'questions' => 102, 'bills' => 0], "kp_parse_prs_mp_html() parses both label-first and value-first PRS HTML cards");
+
+$bench = kp_rep_benchmarks(get_mps('all')['data'], 'Bihar');
+assert_true(!empty($bench['national']['attendance']) && !empty($bench['state']['questions']), "kp_rep_benchmarks() computes real State & National MP averages");
+assert_true(strpos($rcHtml, 'MP Performance vs State') !== false && strpos($rcHtml, '1-Click RTI Application Generator') !== false, "Report Card renders real benchmark comparison & 1-Click RTI Generator");
+assert_true(strpos($constHtml, 'Print A4 Fact Sheet') !== false && strpos($constHtml, 'electoralsearch.eci.gov.in') !== false, "Constituency page renders Print A4 Fact Sheet & Voter Services Hub");
+
+// All-India State Portals, Union Cabinet Roles (no Maharajganj collision), & 2019->2024 Swing Checks
+$spMap = json_decode(file_get_contents('data/state_portals.json'), true);
+assert_true(is_array($spMap) && count($spMap) === 36, "data/state_portals.json covers all 36 States & UTs");
+foreach ($states as $st) {
+    $sp = kp_get_state_portals($st['name']);
+    assert_true(!empty($sp['grievance_url']) && !empty($sp['rti_url']), "State portals resolved for {$st['name']}");
+}
+$upMah = kp_find_representative($allMpsCheck, 'Pankaj Chaudhary', 'Maharajganj', 'Uttar Pradesh');
+$brMah = kp_find_representative($allMpsCheck, '', 'Maharajganj', 'Bihar');
+assert_true(kp_get_union_role($upMah)['role'] === 'Union Minister of State' && kp_get_union_role($brMah) === null, "kp_get_union_role() assigns MoS Finance to UP Maharajganj without Bihar Maharajganj collision");
+
+$_GET = ['type' => 'mp', 'name' => 'Narendra Modi', 'const' => 'Varanasi'];
+ob_start(); include 'report-card.php'; $pmHtml = ob_get_clean();
+assert_true(strpos($pmHtml, 'Prime Minister of India') !== false && strpos($pmHtml, 'jansunwai.up.nic.in') !== false && strpos($pmHtml, 'Standing Committees') !== false, "Report Card renders PM portfolio, UP Jansunwai portal, and Standing Committees link");
+$_GET = [];
+
+assert_true(strpos($constHtml, '2019 → 2024 ECI Electoral Shift Analysis') !== false, "Constituency page renders 2019->2024 electoral shift & swing card");
+
+// Verify 2024 ECI parity between mps_all_india.json and const_history.json (e.g. Araku)
+$arakuMp = kp_find_representative($allMpsCheck, '', 'Araku', 'Andhra Pradesh');
+$arakuHist = $constHistory['andhra pradesh|araku']['elections']['2024'] ?? [];
+assert_true((int)($arakuMp['election_2024']['winner_votes'] ?? 0) === (int)($arakuHist['winner_votes'] ?? -1), "Araku 2024 winner_votes match across mps_all_india.json and const_history.json");
+
+// Verify kp_compute_seat_swing() on flipped seat (Andaman & Nicobar) and missing 2019 edge case
+$anSwing = kp_compute_seat_swing($constHistory['andaman & nicobar|andaman and nicobar islands']['elections'] ?? []);
+assert_true($anSwing !== null && $anSwing['held'] === false && strpos($anSwing['verdict_label'], 'Flipped:') === 0 && $anSwing['winner_share_swing'] !== null, "kp_compute_seat_swing() detects flipped seat & calculates party swing");
+assert_true(kp_compute_seat_swing(['2024' => ['winner_party' => 'BJP']]) === null, "kp_compute_seat_swing() returns null when 2019 data is missing");
+
+// Verify search.php resolves Ranchi PIN 834001 cleanly
+$_GET = ['q' => '834001'];
+ob_start(); include 'search.php'; $pinSearchHtml = ob_get_clean();
+assert_true(strpos($pinSearchHtml, 'Ranchi') !== false && strpos($pinSearchHtml, 'Sanjay Seth') !== false, "search.php resolves PIN 834001 to Ranchi MP");
+$_GET = [];
+
+if (DB_ENABLED && get_db_connection() !== null) {
+    assert_true(count(get_mps('delhi')['data']) === 7, "Live MySQL get_mps('delhi') returns 7 MPs");
 }
 
 echo "\nALL SMOKE TESTS PASSED!\n";

@@ -2,6 +2,10 @@
 .env
 .env.local
 
+# User uploads (keep .htaccess)
+uploads/issues/*
+!uploads/.htaccess
+
 # Operating System & IDE
 .DS_Store
 Thumbs.db

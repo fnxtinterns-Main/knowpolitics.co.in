@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 45
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 143,
+        "starred_count": 5,
+        "unstarred_count": 138,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Accidents on NHs due to Wild and Abandoned Animals",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Infrastructure For Science And Technology In Universities And Other Institutes",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4015_OObWyP.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "NDRF Guidelines for Fire Accidents",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3859_zu9tGK.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Auctions of Mementos and Gifts presented to Prime Minister",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3540_bSicmP.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Incidence of Gestational Diabetes Mellitus",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3314_XQ6wTa.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "National Manufacturing Mission",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3047_rYudQt.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Harassment of the Ration Card Holders",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2860_7fnXDZ.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Implementation of NLM-EDP",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2658_xTqPUJ.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Credit Card for Micro Enterprises",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2305_gIOTtC.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Increase in C-Section Deliveries",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2189_V123eA.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Pollution in Noyyal River",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1949_rSWgsn.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Review of Renewable Energy Expansion in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1702_4dMXpC.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Rehabilitation of Sanitation Workers",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1467_ypfTh7.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Infrastructure Status for Hospitality Sector",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1218_CuvRKy.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "National Waterways in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU951_rLnHWf.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,391,0,2,7",
+        "allocated_cr": 16.38,
+        "expenditure_cr": 7.95,
+        "works_recommended": 143,
+        "works_sanctioned": 71,
+        "works_completed": 49,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2024-2025\/151262-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Passenger Shelter in Emmegoundanpalayam Village, near Rasukutti thottam, Chettikapalayam Panchayat.",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 4.7,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2024-2025\/179575-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of Drain at Kinathumedu Gandhi nagar in ward no.12 of Anaimalai Town panchayat",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/179573-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Compound wall to Anganwadi building at vellarukkampalayam, devarayapuram panchayat",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 2.4,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/210288-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of passenger Shelter at No.10 Muthur H.o No.10 Muthur Panchayat",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2025-2026\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/210286-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of passenger Shelter at Kallapuaram H.oKuthiraiyalampalayam Panchayat",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2025-2026\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/210287-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of passenger Shelter at Muthugoundanur H.o Sokkanur Panchayat",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2025-2026\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/179574-9.2 Construction of water tanks",
+                "description": "Construction of 60000 ltr OHT near Thangaraj thottam at periyapodhu village Periyapodhu Panchayat",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 12.7,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/222977-10.2 Lighting of public spaces",
+                "description": "upply and Installation of solar lights at Opp of Amman Malihai kadai devanampalayam H.o Devanampalayam  Panchayar",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 4.75,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/222976-10.2 Lighting of public spaces",
+                "description": "Supply and Installation of solar lights at Jakkarpalayak Kadaiveethi Maithanam H.o Sirukalanthai Panchayar",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 4.75,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/179550-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus Shelter at ward no.9, samathuvapuram in Chettipalayam Panchayat",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/211784-10.2 Lighting of public spaces",
+                "description": "Providing a Highmast light Mariyamman Kovil Thital in Devanurputhur Panchayat",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2025-2026\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/229133-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of BT Road at Karikalan Cholan Street 1,2 in Ward No.5 of Suleeswaranpatti Town Panchayat",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 12,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2025-2026\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/179576-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement concrete pavement at Maariamman kovil Maithanam front side in Thondamuthur Town Panacahayat",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 17,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/234979-10.2 Lighting of public spaces",
+                "description": "Providing a Highmast light at Myvadi Juction H.o Kannamanaickanur panchahayt",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/179577-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Anganwadi Building at ward no.7 Kalishiwari mill street in Vetteikaranpudhur Town Panchayat",
+                "agency": "COIMBATORE(DISTRICT COLLECTOR COIMBATORE_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/211788-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of passenger Shelter at Kongalnagaram H.o Kongalnagaram Panchayat",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2025-2026\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/211787-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of passenger Shelter at sinthiluppu village H.o Anikadavu panchayat",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2025-2026\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/211789-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Constrution of Passenger Shelter at Moongiltholuvu H.o Moongiltholuvu panchayat",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2025-2026\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/235265-10.2 Lighting of public spaces",
+                "description": "Providing a Highmast light in near Mariamman Kovil at Periapatti village H.o Periapatti Panchayat",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18181\/2025-2026\/185236-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of Auditorium in ward no 18 SK puthur near Mariyamman Temple at Madathukulam Town panchayat",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18181\/2024-2025\/5"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Pollachi_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "AIADMK",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Chidambaram Subramaniam",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "Narayanan",
+                "party": "DMK"
+            },
+            {
+                "year": "1971",
+                "member": "Narayanan",
+                "party": "DMK"
+            },
+            {
+                "year": "1977",
+                "member": "K. A. Raju",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1980",
+                "member": "C. T. Dhandapani",
+                "party": "DMK"
+            },
+            {
+                "year": "1984",
+                "member": "R. Anna Nambi",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1989",
+                "member": "B. Raja Ravi Varma",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1991",
+                "member": "B. Raja Ravi Varma",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1996",
+                "member": "V. Kandasamy",
+                "party": "TMC(M)"
+            },
+            {
+                "year": "1998",
+                "member": "M. Thiyagarajan",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1999",
+                "member": "C. Krishnan",
+                "party": "MDMK"
+            },
+            {
+                "year": "2004",
+                "member": "C. Krishnan",
+                "party": "MDMK"
+            },
+            {
+                "year": "2009",
+                "member": "K. Sugumar",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2014",
+                "member": "C. Mahendran",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "K. Shamugasundaram",
+                "party": "DMK"
+            },
+            {
+                "year": "2024",
+                "member": "K. Eswarasamy",
+                "party": "DMK"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Eswarasamy",
+                "winner_party": "DMK",
+                "winner_votes": 533377,
+                "winner_pct": 47.37,
+                "runner_up": "A. Karthikeyan",
+                "runner_party": "ADMK",
+                "runner_votes": 281335,
+                "runner_pct": 24.98,
+                "margin_votes": 252042,
+                "margin_pct": 22.39,
+                "nota_votes": 14503,
+                "nota_pct": 1.29,
+                "turnout_pct": 70.41
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "K. Shamugasundaram",
+                "winner_party": "DMK",
+                "winner_votes": 554230,
+                "winner_pct": 51.44,
+                "runner_up": "C. Mahendran",
+                "runner_party": "AIADMK",
+                "runner_votes": 378347,
+                "runner_pct": 35.12,
+                "margin_votes": 175883,
+                "margin_pct": 16.32,
+                "nota_votes": 15110,
+                "nota_pct": 1.4,
+                "turnout_pct": 71.15
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "C. Mahendran",
+                "winner_party": "AIADMK",
+                "winner_votes": 417092,
+                "winner_pct": 41.72,
+                "runner_up": "E. R. Eswaran",
+                "runner_party": "KMDK",
+                "runner_votes": 276118,
+                "runner_pct": 27.62,
+                "margin_votes": 140974,
+                "margin_pct": 14.1,
+                "nota_votes": 12947,
+                "nota_pct": 1.3,
+                "turnout_pct": 73.31
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "K. Sugumar",
+                "winner_party": "AIADMK",
+                "winner_votes": 305935,
+                "winner_pct": 39.77,
+                "runner_up": "K. Shamugasundaram",
+                "runner_party": "DMK",
+                "runner_votes": 259910,
+                "runner_pct": 33.79,
+                "margin_votes": 46025,
+                "margin_pct": 5.98,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.8
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "C. Krishnan",
+                "winner_party": "MDMK",
+                "winner_votes": 364988,
+                "winner_pct": 56.76,
+                "runner_up": "G. Murugan",
+                "runner_party": "AIADMK",
+                "runner_votes": 244067,
+                "runner_pct": 37.96,
+                "margin_votes": 120921,
+                "margin_pct": 18.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.88
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "C. Krishnan",
+                "winner_party": "MDMK",
+                "winner_votes": 293038,
+                "winner_pct": 48.63,
+                "runner_up": "M. Thiyagarajan",
+                "runner_party": "AIADMK",
+                "runner_votes": 283523,
+                "runner_pct": 47.05,
+                "margin_votes": 9515,
+                "margin_pct": 1.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.09
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "M. Thiyagarajan",
+                "winner_party": "AIADMK",
+                "winner_votes": 306083,
+                "winner_pct": 55.22,
+                "runner_up": "N. Kovaithangam",
+                "runner_party": "TMC(M)",
+                "runner_votes": 210682,
+                "runner_pct": 38.01,
+                "margin_votes": 95401,
+                "margin_pct": 17.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.42
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "V. Kandasamy",
+                "winner_party": "TMC(M)",
+                "winner_votes": 361743,
+                "winner_pct": 55.18,
+                "runner_up": "R. Anna Nambi",
+                "runner_party": "AIADMK",
+                "runner_votes": 222852,
+                "runner_pct": 33.99,
+                "margin_votes": 138891,
+                "margin_pct": 21.19,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.89
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "B. Raja Ravi Varma",
+                "winner_party": "AIADMK",
+                "winner_votes": 414810,
+                "winner_pct": 65.65,
+                "runner_up": "C. T. Dhandapani",
+                "runner_party": "DMK",
+                "runner_votes": 208540,
+                "runner_pct": 33,
+                "margin_votes": 206270,
+                "margin_pct": 32.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.46
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "B. Raja Ravi Varma",
+                "winner_party": "AIADMK",
+                "winner_votes": 428704,
+                "winner_pct": 67.28,
+                "runner_up": "M. Aurmugham",
+                "runner_party": "CPI",
+                "runner_votes": 197395,
+                "runner_pct": 30.98,
+                "margin_votes": 231309,
+                "margin_pct": 36.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.04
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "R. Anna Nambi",
+                "winner_party": "AIADMK",
+                "winner_votes": 324200,
+                "winner_pct": 59.27,
+                "runner_up": "K. Krishnaswamy",
+                "runner_party": "DMK",
+                "runner_votes": 222770,
+                "runner_pct": 40.73,
+                "margin_votes": 101430,
+                "margin_pct": 18.54,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.37
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "C. T. Dhandapani",
+                "winner_party": "DMK",
+                "winner_votes": 233261,
+                "winner_pct": 51.41,
+                "runner_up": "M. A. M. Natarajan",
+                "runner_party": "AIADMK",
+                "runner_votes": 217526,
+                "runner_pct": 47.94,
+                "margin_votes": 15735,
+                "margin_pct": 3.47,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.77
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "K. A. Raju",
+                "winner_party": "AIADMK",
+                "winner_votes": 259388,
+                "winner_pct": 64.48,
+                "runner_up": "C. T. Dhandapani",
+                "runner_party": "DMK",
+                "runner_votes": 135194,
+                "runner_pct": 33.61,
+                "margin_votes": 124194,
+                "margin_pct": 30.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.71
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Narayanan",
+                "winner_party": "DMK",
+                "winner_votes": 267811,
+                "winner_pct": 64.66,
+                "runner_up": "K. R. Nallasivam",
+                "runner_party": "SSP",
+                "runner_votes": 141605,
+                "runner_pct": 34.19,
+                "margin_votes": 126206,
+                "margin_pct": 30.47,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.4
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Narayanan",
+                "winner_party": "DMK",
+                "winner_votes": 237035,
+                "winner_pct": 58.56,
+                "runner_up": "S. K. Paramasivam",
+                "runner_party": "INC",
+                "runner_votes": 155281,
+                "runner_pct": 38.36,
+                "margin_votes": 81754,
+                "margin_pct": 20.2,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.7
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Chidambaram Subramaniam",
+                "winner_party": "INC",
+                "winner_votes": 176512,
+                "winner_pct": 56.4,
+                "runner_up": "R. M. Ramasami",
+                "runner_party": "SWA",
+                "runner_votes": 76415,
+                "runner_pct": 24.41,
+                "margin_votes": 100097,
+                "margin_pct": 31.98,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.71
+            }
+        }
+    }
+}

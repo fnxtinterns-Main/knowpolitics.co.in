@@ -1,0 +1,460 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 144,
+        "starred_count": 8,
+        "unstarred_count": 136,
+        "recent_questions": [
+            {
+                "date": "05.08.2026",
+                "title": "Onboarding of Legislatures onto the NeVA",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2769_2b0M6y.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Implementation of e-Jagriti Platform",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2781_hQOpR7.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Grants to Startups in Technical Textiles",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2605_MkfMGz.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Tourism Competitiveness and Global Promotion of India",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2315_M4e16B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Promotion of Apprenticeship and DBT Support",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2326_DpCjrS.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Digital Transformation of Museums and Cultural Institutions",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2351_nr3jZW.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "National Institute of Pharmaceutical Education and Research",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2175_VpLJjH.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Satellite Centre at AIIMS Bhadohi",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2299_Hmw6lP.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Progress under PM-JANMAN",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1879_fpe3ok.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "MoU Signed for Digital Public Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1618_P06SQI.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Strengthening of Digital Public Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1675_21GY5G.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Consumer Protection and E-Commerce Regulation",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1680_rengiL.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Progress under NESIDS-OTRI",
+                "type": "Unstarred",
+                "ministry": "Development of North Eastern Region",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1726_NX0WLN.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Schemes to Uplift the Textile Industry",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1456_aLKHIZ.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,493,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 9.21,
+        "works_recommended": 566,
+        "works_sanctioned": 547,
+        "works_completed": 525,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149477-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Umapur me Kuldeep dubey ke Ghar ke pas",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149482-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Parwatpur me Manorama Singh ke ghar ke Pas Sadak par",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149484-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Barwa Khas me Ram Leela Sthal ke pas",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149480-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Jorai me Khel Maidan Hastal par",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149481-10.2 Lighting of public spaces",
+                "description": "Gram Sabha jhauva me Ramleela Maidan me",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149478-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Tiuri me Thakuran Basti me",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149479-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Puray Mudiya Shayamdhar Bind Ke ghar ke pas",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149483-10.2 Lighting of public spaces",
+                "description": "Gram  Sabha Bitthalpur me Ayush Asptal ke pas",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149485-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Baira Khas me Bind Basti ke Chaura Mata Mandir ke Pas",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149486-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Chak Harbansh Bhatan Kala (Gangapur) Shiv Mandir ke Pas",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149487-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Mohammadpur Me Shai Lal Maurya ke Clinic ke Pas",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149488-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Pursottampur me trimuhani par HDFC Bank ke Bagal me",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149489-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Ahimanpur me Dinesh Mishra Ki dukaan Ke samne",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149490-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Paranapur me talab ke pas Trimuhani ke pas",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149491-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Thegipur me Chhote lal Bind Ke ghar ke pas Trimuhani par",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149492-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Dhanvatiya me Gopalpur Chauraha par",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149493-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Durasi me Prathmik School ke pas",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149494-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Derva Uparvaar me Sheetala Mata Mandir ke pas",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149495-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Gauri me Shankar Viswakarma ke ghar ke pas",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18380\/2024-2025\/149496-10.2 Lighting of public spaces",
+                "description": "Gram Sabha Pipar gaon me Bablu tivari ke ghar ke pas",
+                "agency": "BHADOHI(DISTRICT MAGISTRATE BHADOHI_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18380\/2024-2025\/12"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bhadohi_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "2008",
+                "member": "Till 2008 : Constituency did not exist",
+                "party": "Till 2008 : Constituency did not exist"
+            },
+            {
+                "year": "2009",
+                "member": "Gorakh Nath Pandey",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2014",
+                "member": "Virendra Singh Mast",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Ramesh Chand Bind",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Vinod Kumar Bind",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Vinod Kumar Bind",
+                "winner_party": "BJP",
+                "winner_votes": 459982,
+                "winner_pct": 42.39,
+                "runner_up": "Lalitesh Pati Tripathi",
+                "runner_party": "AITC",
+                "runner_votes": 415910,
+                "runner_pct": 38.33,
+                "margin_votes": 44072,
+                "margin_pct": 4.06,
+                "nota_votes": 11229,
+                "nota_pct": 1.03,
+                "turnout_pct": 53.07
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Rameshchand Bind",
+                "winner_party": "BJP",
+                "winner_votes": 510029,
+                "winner_pct": 49.05,
+                "runner_up": "Rangnath Mishra",
+                "runner_party": "BSP",
+                "runner_votes": 466414,
+                "runner_pct": 44.85,
+                "margin_votes": 43615,
+                "margin_pct": 4.2,
+                "nota_votes": 9087,
+                "nota_pct": 0.87,
+                "turnout_pct": 53.51
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Virendra Singh Mast",
+                "winner_party": "BJP",
+                "winner_votes": 403695,
+                "winner_pct": 41.1,
+                "runner_up": "Rakeshdhar Tripathi",
+                "runner_party": "BSP",
+                "runner_votes": 245554,
+                "runner_pct": 25,
+                "margin_votes": 158039,
+                "margin_pct": 16.1,
+                "nota_votes": 8969,
+                "nota_pct": 0.91,
+                "turnout_pct": 53.54
+            }
+        }
+    }
+}

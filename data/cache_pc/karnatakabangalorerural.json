@@ -1,0 +1,492 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 82
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 25,
+        "starred_count": 2,
+        "unstarred_count": 23,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Service-Ready Under Bharatnet Project In Karnataka",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4109_YpVUi4.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Silk Samagra-2 Scheme",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3889_HF40Jm.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Effectiveness of Telemedicine Services",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS284_ZZWF4R.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Undocumented Habitations on Private Owned Lands",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3195_CVVN3N.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Institutional Framework for Auditing Artificial Intelligence",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2988_RjrNhx.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Promotion of Medical and Wellness Tourism",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2508_O0lRIh.pdf?source=lsapps"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Establishment of Additional CGHS Wellness Centres in Bengaluru",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5740_vePDkZ.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "Mapping of Renewable Energy Potential",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5475_FM545O.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Problems faced by Coconut Growers in Karnataka",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5258_azsiq4.pdf?source=pqals"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Grossly Polluting Industries",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5008_qet6GP.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "Persons Enrolled under AB-PMJAY in Karnataka",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4812_Ww3pzT.pdf?source=pqals"
+            },
+            {
+                "date": "19.03.2026",
+                "title": "Wayside facility on NH-275",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4583_xe9vi7.pdf?source=pqals"
+            },
+            {
+                "date": "16.12.2025",
+                "title": "Election in Zila Panchayats",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2734_TmPmuj.pdf?source=pqals"
+            },
+            {
+                "date": "15.12.2025",
+                "title": "Promotion of Medical and Wellness Tourism",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2515_KcLvtf.pdf?source=pqals"
+            },
+            {
+                "date": "12.12.2025",
+                "title": "Nano Urea Production",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AS188_IHdVvR.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "18,166,0,2,7",
+        "allocated_cr": 14.79,
+        "expenditure_cr": 6.9,
+        "works_recommended": 299,
+        "works_sanctioned": 172,
+        "works_completed": 77,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/148099-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Development of  burial ground at Harijana Colony, of Krishnapura Village, Virupakshipura Hobli, Chanapatna Taluk, Ramanagara District, Karnataka State",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/145674-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-sheds or bus-stops at Government Primary School Circle, Kempavaderahalli Village, Lakshmipura Grama Panchayath, Ramanagara Taluk and District, Karnataka",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/145656-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-sheds or bus-stops at Jayapura Gate, Bilagumba Grama Panchayath, Ramanagara Taluk and District, Karnataka",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/145654-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-sheds or bus-stops Mayaganahalli Circle (Ketohalli Road side), Mayaganahalli Grama Panchayath, Ramanagara District, Karnataka",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/145646-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-sheds or bus-stops at Santhe Mogenahalli Cross Road, Honganur Grama Panchayath, Channapatna Taluk, Ramanagara District, Karnataka",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/145644-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-sheds or bus-stops at Kondapura Village, Kodamballi Grama Panchayath, Channapatna Taluk, Ramanagara District, Karnataka",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/145643-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-sheds or bus-stops at Sri Anjaneya Swamy Temple Between Brahmanipura Huchaiahna Doddi and Yelachi Palya, Thagachakere Grama Panchayath, Channapatna Taluk, Ramanagara District, Karnataka",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/145740-15.1 Construction of new building for Bar Association",
+                "description": "Construction of New Building of Milk Producers Co-operative Society at Kodiyala Karenahalli, Byramangala Grama Panchayath, Bidadi Hobli, Ramanagara Taluk & District, Karnataka State.",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/148093-1.5 Construction of community centers and community halls",
+                "description": "Construction of community center at Bilagumba Village, Near Jalasiddeshwara Temple, Ramanagara Taluk And District, Karnataka State.",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2025-2026\/148096-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C.C Road at Aladamaradadoddi Village from Govindaiah's House to Hanumaiah's House.",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/148098-15.1 Construction of new building for Bar Association",
+                "description": "Construction of New Building for Milk Producers Co-Operative Society, Sabbakere Village, Hulikere-Gunnur Grama Panchayath, Ramanagara Taluk & District, Karnataka State.",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/148097-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Road to Dr. B.R Ambedkar Residential School, Gunnur, Hulikere-Gunnur Grama Panchayath, Ramanagara Taluk & District, Karnataka State.",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/47"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/161478-1.5 Construction of community centers and community halls",
+                "description": "Construction of community centers and community halls at Shivanahalli, Bannikuppe Grama Panchayath, Kailancha Hobli, Ramanagara Taluk & District, Karnataka State.",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/60"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/155579-1.5 Construction of community centers and community halls",
+                "description": "Construction of community centers and community halls at Hippemaradadoddi (Kanva) Shanubhoganahalli Grama Panchayath, Ramanagara Taluk & District, Karnataka State.",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/155585-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of  Road and drainage systems from Hanchikuppe- Maregowdanadoddi-Gavinagamangala Main Road to Kerepalya Village, Hanchikuppe Grama Panchayath, Madabal Hobli, Magadi Taluk, Ramanagara District, Karnataka Stat",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/162359-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of roads, link roads, pathways or any other road with or without drainage system at Channapatana Taluk, Kudlur Grama Panchayath, Kudlur Village, Ramanagara District, Karnataka State.",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/64"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/162354-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of roads, link roads, pathways or any other road with or without drainage system at Channapatna Taluk, Thittamarana Halli Grama Panchayath, Kunthurdoddi (Mangalawarpet), Ramanagara District, Karnataka State.",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/145673-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-sheds or bus-stops at Agalakote Village Gate, Agalakote Grama panchayath, Magadi Taluk, Ramanagara District, Karnataka",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/145739-1.5 Construction of community centers and community halls",
+                "description": "Construction of community centers and community halls at Byragi Colony, Bannikuppe Grama Panchayath, Bidadi Hobli, Ramanagara Taluk & District, Karnataka.",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18076\/2024-2025\/161262-1.5 Construction of community centers and community halls",
+                "description": "Construction of community centers and community halls, Sri Ranganatha Swamy Tigala Jananga Seva Samithi Charitable Trust, Bajane Mane Road, Hosapete, Magadi Town & Taluk Ramanagara District, Karnataka State.",
+                "agency": "Bengaluru South(DEPUTY COMMISSIONER RAMANAGARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18076\/2024-2025\/57"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bangalore_Rural_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "H. D. Kumaraswamy",
+                "party": "JD(S)"
+            },
+            {
+                "year": "2013",
+                "member": "D. K. Suresh",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "D. K. Suresh",
+                "party": "INC"
+            },
+            {
+                "year": "2019",
+                "member": "D. K. Suresh",
+                "party": "INC"
+            },
+            {
+                "year": "2024",
+                "member": "Dr. C. N. Manjunath",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "C. N. Manjunath",
+                "winner_party": "BJP",
+                "winner_votes": 1079002,
+                "winner_pct": 56.21,
+                "runner_up": "D. K. Suresh",
+                "runner_party": "INC",
+                "runner_votes": 809355,
+                "runner_pct": 42.16,
+                "margin_votes": 269647,
+                "margin_pct": 14.05,
+                "nota_votes": 10649,
+                "nota_pct": 0.55,
+                "turnout_pct": 68.52
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "D. K. Suresh",
+                "winner_party": "INC",
+                "winner_votes": 878258,
+                "winner_pct": 54.15,
+                "runner_up": "Ashwath Narayan Gowda",
+                "runner_party": "BJP",
+                "runner_votes": 671388,
+                "runner_pct": 41.4,
+                "margin_votes": 206870,
+                "margin_pct": 12.75,
+                "nota_votes": 12454,
+                "nota_pct": 0.77,
+                "turnout_pct": 64.98
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "D. K. Suresh",
+                "winner_party": "INC",
+                "winner_votes": 652723,
+                "winner_pct": 44.85,
+                "runner_up": "Muniraju Gowda P.",
+                "runner_party": "BJP",
+                "runner_votes": 421243,
+                "runner_pct": 28.95,
+                "margin_votes": 231480,
+                "margin_pct": 15.9,
+                "nota_votes": 9871,
+                "nota_pct": 0.68,
+                "turnout_pct": 66.45
+            },
+            "2013": {
+                "year": 2013,
+                "winner": "D. K. Suresh",
+                "winner_party": "INC",
+                "winner_votes": 578608,
+                "winner_pct": 54.92,
+                "runner_up": "Anitha Kumaraswamy",
+                "runner_party": "JD(S)",
+                "runner_votes": 441601,
+                "runner_pct": 41.92,
+                "margin_votes": 137007,
+                "margin_pct": 13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.04
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "H. D. Kumaraswamy",
+                "winner_party": "JD(S)",
+                "winner_votes": 493302,
+                "winner_pct": 44.73,
+                "runner_up": "C. P. Yogeeshwara",
+                "runner_party": "BJP",
+                "runner_votes": 363027,
+                "runner_pct": 32.92,
+                "margin_votes": 130275,
+                "margin_pct": 11.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.92
+            }
+        }
+    }
+}

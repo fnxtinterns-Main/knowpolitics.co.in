@@ -1,0 +1,497 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 71
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 102,
+        "starred_count": 7,
+        "unstarred_count": 95,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Status of Metro Rail Projects in Tamil Nadu",
+                "type": "Starred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Permissible Limits Of Broken Rice In Pds",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4087_giAKQF.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Establishing Olympic Academy in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3597_ZL3L7M.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Strengthening of Quality and Testing of AYUSH Medicines",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3229_BFqckG.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Review of Irrigation Situation",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3109_O7fS6H.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "New Mobile Manufacturing Initiative",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2820_NPBA5i.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "GI-Tagged Erode Turmeric",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2614_ImtLoH.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Implementation of CSR Provisions",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2436_MQRyq1.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Framework for AYUSH Institutions",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2133_SM1bwf.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Construction of Proposed Mekedatu Reservoir Project across Cauvery River",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1844_kj3uq0.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Review of PLI Scheme for Specialty Steel",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1496_ccgd6L.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Implementation of Khelo India in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1308_U9iiBM.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Export Promotion through Indian Missions",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1050_er4ryt.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Status of the Coimbatore-Erode-Tiruppur City Economic Region",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU800_S6ihZq.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Impact of LPG Price Hike on Railway Catering Service in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU572_SHeYGv.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,388,0,2,7",
+        "allocated_cr": 14.97,
+        "expenditure_cr": 8.91,
+        "works_recommended": 359,
+        "works_sanctioned": 160,
+        "works_completed": 145,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/149401-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and Supply of 80 sets Desk and Bench to Sivagiri Govt. Girls Higher secondary school",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/149345-6.11 Purchase of sports equipment, except consumable items",
+                "description": "Supply to School Lab Equipment for Arachalur Govt. Higher Secondary School 2024 - 2025",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/149424-6.11 Purchase of sports equipment, except consumable items",
+                "description": "Supply of School Lab Equipment for AvalPoondurai Govt. Higher Secondary School 2024 - 2025",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/156778-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "procurement and supply of 50 sets Desk and Bench to Lakkapuram govt higher secondary school (2024-25)",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/156781-6.11 Purchase of sports equipment, except consumable items",
+                "description": "supply of school lab equipment for Lakkapuram govt. higher secondary school (2024-25)",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/156780-6.11 Purchase of sports equipment, except consumable items",
+                "description": "Supply of school lab equipment for vellode govt. higher secondary school (2024-25)",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/160599-6.11 Purchase of sports equipment, except consumable items",
+                "description": "supply of school lab equipment for sivagiri govt. girls higher secondary school 2024-2025",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/149342-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and supply of 50 sets Desk and Benches to AvalPoondurai Govt. Higher Secondary School - 2024 - 2025",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/149343-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Procurement and supply of 70 sets Desk and Bench to Arachalur Govt. Higher Secondary School - 2024- 2025",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 8.75,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/156779-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "procurement and supply of 50 sets Desk and Bench to vellode Govt higher secondary school (2024 - 25)",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/149332-10.6 Street lights",
+                "description": "installation of New High tower Lamp (12 mtrs high) Inside the weekly market in ward no:11 in modakurichi Panchayat - 2024 - 2025",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/149334-10.6 Street lights",
+                "description": "Installation of New High tower light (12 mtrs high) at Alangkattu Valasu near karpaga vinayagar Kovil at ward no.13 in Modakurichi Town Panchayat - 2024- 2025",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/149336-10.6 Street lights",
+                "description": "installation of high tower light (12 mtrs high) at the emanur mariyamman temple front side, ward no - 2 and 3 in Kodumudi town panchayat 2024 - 25",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/168391-10.6 Street lights",
+                "description": "Installation of high Tower ligher (12 mtr Height) in government Primary health center premises in chithode Town panchayat 2024-2025",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/168394-10.6 Street lights",
+                "description": "Installation of High tower (12 mtr height) at Thai Nagar - Balaji Nagar Junction in Chithode town panchayat 2024- 25",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/149398-10.6 Street lights",
+                "description": "Installation of High tower light (12 mtrs high) on four roads where Erode Karur State Highway and Kolanalli Veerasangili Village Road Junction Near Veterinary Hospital (Kachakkaran Forest) in Vellottamparappu Townpanchay",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/149311-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Drainage at ward No;30 thindal medical nagar area IInd street and 1,2,3 cross street in Erode Corporation, Zone II - 2024-2025",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 18,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/152630-10.6 Street lights",
+                "description": "Installation of New high tower lamp (9mtr high) East Ambethkar street in ward No;33, zone-III, Erode Corporation (2024-25)",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/152631-10.6 Street lights",
+                "description": "Installation of New high tower lamp(9mtr) Elango street corporation school opposite in ward No.33, Zone-III, Erode Corporation (2024-25)",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18177\/2024-2025\/152632-10.6 Street lights",
+                "description": "Installation of New high tower lamp (9mtr High) S.S.P Nagar in Ward No.9 zone-II, Erode Corporation (2024-25)",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18177\/2024-2025\/23"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Erode_Lok_Sabha_constituency",
+        "swing_count": 4,
+        "dominant_party": "Dravida Munnetra Kazhagam",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Paramasiva Gounder",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Till 2009 : Constituency did not exist",
+                "party": "Till 2009 : Constituency did not exist"
+            },
+            {
+                "year": "2009",
+                "member": "A. Ganeshamurthi",
+                "party": "Marumalarchi Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "2014",
+                "member": "S. Selvakumara Chinnayan",
+                "party": "All India Anna Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "2019",
+                "member": "A. Ganeshamurthi",
+                "party": "Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "2024",
+                "member": "K. E. Prakash",
+                "party": "Dravida Munnetra Kazhagam"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "K. E. Prakash",
+                "winner_party": "DMK",
+                "winner_votes": 562339,
+                "winner_pct": 51.43,
+                "runner_up": "Aatral Ashok Kumar",
+                "runner_party": "ADMK",
+                "runner_votes": 332773,
+                "runner_pct": 29.79,
+                "margin_votes": 236566,
+                "margin_pct": 21.64,
+                "nota_votes": 13983,
+                "nota_pct": 1.28,
+                "turnout_pct": 70.59
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "A. Ganeshamurthi",
+                "winner_party": "DMK",
+                "winner_votes": 563591,
+                "winner_pct": 53.07,
+                "runner_up": "G. Manimaran",
+                "runner_party": "AIADMK",
+                "runner_votes": 352973,
+                "runner_pct": 33.23,
+                "margin_votes": 210618,
+                "margin_pct": 19.83,
+                "nota_votes": 14795,
+                "nota_pct": 1.39,
+                "turnout_pct": 73.11
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "S. Selvakumara Chinnayan",
+                "winner_party": "AIADMK",
+                "winner_votes": 466995,
+                "winner_pct": 47.06,
+                "runner_up": "A. Ganeshamurthi",
+                "runner_party": "MDMK",
+                "runner_votes": 255432,
+                "runner_pct": 25.74,
+                "margin_votes": 211563,
+                "margin_pct": 21.32,
+                "nota_votes": 16268,
+                "nota_pct": 1.64,
+                "turnout_pct": 76.39
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "A. Ganeshamurthi",
+                "winner_party": "MDMK",
+                "winner_votes": 284148,
+                "winner_pct": 37.12,
+                "runner_up": "E. V. K. S. Elangovan",
+                "runner_party": "INC",
+                "runner_votes": 234812,
+                "runner_pct": 30.67,
+                "margin_votes": 49336,
+                "margin_pct": 6.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.98
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Paramasiva Gounder",
+                "winner_party": "INC",
+                "winner_votes": 156739,
+                "winner_pct": 45.75,
+                "runner_up": "Narayanan",
+                "runner_party": "DMK",
+                "runner_votes": 117561,
+                "runner_pct": 34.32,
+                "margin_votes": 39178,
+                "margin_pct": 11.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.72
+            }
+        }
+    }
+}

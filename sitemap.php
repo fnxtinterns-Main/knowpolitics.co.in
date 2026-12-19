@@ -11,10 +11,13 @@ $states = json_decode(file_get_contents(__DIR__ . '/data/states_india.json'), tr
 $urls = [
     ['loc' => $base . '/', 'priority' => '1.0'],
     ['loc' => $base . '/states', 'priority' => '0.95'],
+    ['loc' => $base . '/constituency', 'priority' => '0.95'],
     ['loc' => $base . '/mp', 'priority' => '0.95'],
     ['loc' => $base . '/mla', 'priority' => '0.95'],
     ['loc' => $base . '/compare', 'priority' => '0.90'],
     ['loc' => $base . '/analytics', 'priority' => '0.90'],
+    ['loc' => $base . '/surveys', 'priority' => '0.90'],
+    ['loc' => $base . '/learn', 'priority' => '0.85'],
     ['loc' => $base . '/report-card', 'priority' => '0.90'],
     ['loc' => $base . '/methodology', 'priority' => '0.80'],
     ['loc' => $base . '/about', 'priority' => '0.70'],

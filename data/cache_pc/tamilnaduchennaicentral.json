@@ -1,0 +1,539 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 77
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 26
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 71
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 103,
+        "starred_count": 9,
+        "unstarred_count": 94,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Reform-linked MoUs under JJM 2 0",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Vehicle-To-Vehicle (V2V) Communication Technology",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4017_QbfJ77.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Comprehensive Assessment of the Actual Employment",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3666_6opEwV.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Development of Parandur Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3130_OmVs09.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Agreements on Trade",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2567_gJVmYN.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Direct Tax Collections",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2484_sqOpD9.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Rashtriya Chemicals and Fertilizers Ltd",
+                "type": "Starred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS190_afccx9.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Impact of Proposed Mekedatu Dam on Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2055_PVXF9f.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "AI Roadmaps for Governance and Public Service Delivery",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1627_yMUIUm.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Manufacturing Sector and MSMEs",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1513_O5Ccex.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Disaster Recovery and Business Continuity Mechanism",
+                "type": "Starred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS119_0b176P.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Impact of Ethanol-Blended Petrol on Vehicle Performance",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU776_Hq45XQ.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Upgradation of Chennai International Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU857_WpiETU.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Offshore Wind Projects in Tamil Nadu along Tamil Nadu's Coast",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU519_7k8zXR.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Textile Export Target and Policy Support",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU374_x0EBSS.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,378,0,2,7",
+        "allocated_cr": 14.86,
+        "expenditure_cr": 4.61,
+        "works_recommended": 11,
+        "works_sanctioned": 9,
+        "works_completed": 4,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP391\/2025-2026\/166885-10.2 Lighting of public spaces",
+                "description": "SETTING UP HIGH MAST LAMPS IN THIDEER NAGAR",
+                "agency": "CHENNAI(COMMISSIONER MUNCIPAL CORPORATION CHENNAI_IDA)",
+                "amount_lakh": 9.78,
+                "date": "",
+                "letter_no": "LN\/MP391\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP391\/2025-2026\/211751-6.4 Development of playground",
+                "description": "Forming of Boxing Accadamy inside a part of the Gopalapuram playground in  Dn-111, Unit 25, Zone -9, Chepauk Triplcane",
+                "agency": "CHENNAI(COMMISSIONER MUNCIPAL CORPORATION CHENNAI_IDA)",
+                "amount_lakh": 99.31,
+                "date": "",
+                "letter_no": "LN\/MP391\/2025-2026\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP391\/2025-2026\/146422-13.2 Construction of buildings for sports facilities",
+                "description": "CONSTRUCTION OF BOXING ACADEMY BUILDING IN GOPALAPURAM WARD 111, PART 25, ZONE 9 OF CHENNAI CENTRAL CONSITUENCY",
+                "agency": "CHENNAI(COMMISSIONER MUNCIPAL CORPORATION CHENNAI_IDA)",
+                "amount_lakh": 97.49,
+                "date": "",
+                "letter_no": "LN\/MP391\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP391\/2025-2026\/166886-13.2 Construction of buildings for sports facilities",
+                "description": "CONSTRUCTION OF BADMINTON COURT",
+                "agency": "CHENNAI(COMMISSIONER MUNCIPAL CORPORATION CHENNAI_IDA)",
+                "amount_lakh": 49.1,
+                "date": "",
+                "letter_no": "LN\/MP391\/2024-2025\/3"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP391\/2026-2027\/167531-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall in G.F and First Floor at Neval Hospital road in dn-58, u-14,  Zone-5.",
+                "agency": "CHENNAI(COMMISSIONER MUNCIPAL CORPORATION CHENNAI_IDA)",
+                "amount_lakh": 250,
+                "date": "29-Oct-2026",
+                "letter_no": "LN\/MP391\/2024-2025\/4"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Time Estimation",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP391\/2026-2027\/211743-1.5 Construction of community centers and community halls",
+                "description": "Construction of Multipurpose hall in First floor at Besent street in  Dn 116, U-23 , Zone -9",
+                "agency": "CHENNAI(COMMISSIONER MUNCIPAL CORPORATION CHENNAI_IDA)",
+                "amount_lakh": 80,
+                "date": "15-Dec-2026",
+                "letter_no": "LN\/MP391\/2025-2026\/5"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Time Estimation",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP391\/2026-2027\/273241-13.1 Construction of buildings for multi-gym",
+                "description": "Construction of Gym building at Villiwakam Assembly Constituency Zone 8, Ward 98 Ayanavaram, K.K. Nagar 10th Street",
+                "agency": "CHENNAI(COMMISSIONER MUNCIPAL CORPORATION CHENNAI_IDA)",
+                "amount_lakh": 47,
+                "date": "12-Dec-2026",
+                "letter_no": "LN\/MP391\/2025-2026\/9"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Time Estimation",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP391\/2026-2027\/273227-13.5 Development of playfields and sports grounds",
+                "description": "Formation of skating park in EVR Periyar Salai Kusal garden in Dv 100, zone 8",
+                "agency": "CHENNAI(COMMISSIONER MUNCIPAL CORPORATION CHENNAI_IDA)",
+                "amount_lakh": 49,
+                "date": "12-Dec-2026",
+                "letter_no": "LN\/MP391\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP391\/2026-2027\/273229-13.5 Development of playfields and sports grounds",
+                "description": "Formation of childran play field and open GYM at inside the Anibesent park at Kamarajar salai in division 116, Zone 9",
+                "agency": "CHENNAI(COMMISSIONER MUNCIPAL CORPORATION CHENNAI_IDA)",
+                "amount_lakh": 50,
+                "date": "28-Aug-2026",
+                "letter_no": "LN\/MP391\/2025-2026\/8"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Chennai_Central_Lok_Sabha_constituency",
+        "swing_count": 5,
+        "dominant_party": "DMK",
+        "timeline": [
+            {
+                "year": "1977",
+                "member": "P. Ramachandran",
+                "party": "INC(O)"
+            },
+            {
+                "year": "1980",
+                "member": "A. Kalanidhi",
+                "party": "DMK"
+            },
+            {
+                "year": "1984",
+                "member": "A. Kalanithi",
+                "party": "DMK"
+            },
+            {
+                "year": "1989",
+                "member": "Era. Anbarasu",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "Era. Anbarasu",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "Murasoli Maran",
+                "party": "DMK"
+            },
+            {
+                "year": "1998",
+                "member": "Murasoli Maran",
+                "party": "DMK"
+            },
+            {
+                "year": "1999",
+                "member": "Murasoli Maran",
+                "party": "DMK"
+            },
+            {
+                "year": "2004",
+                "member": "Dayanidhi Maran",
+                "party": "DMK"
+            },
+            {
+                "year": "2009",
+                "member": "Dayanidhi Maran",
+                "party": "DMK"
+            },
+            {
+                "year": "2014",
+                "member": "S. R. Vijayakumar",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "Dayanidhi Maran",
+                "party": "DMK"
+            },
+            {
+                "year": "2024",
+                "member": "Dayanidhi Maran",
+                "party": "DMK"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Dayanidhi Maran",
+                "winner_party": "DMK",
+                "winner_votes": 413848,
+                "winner_pct": 56.65,
+                "runner_up": "Vinoj P. Selvam",
+                "runner_party": "BJP",
+                "runner_votes": 169159,
+                "runner_pct": 23.16,
+                "margin_votes": 244689,
+                "margin_pct": 33.49,
+                "nota_votes": 11163,
+                "nota_pct": 1.53,
+                "turnout_pct": 53.96
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Dayanidhi Maran",
+                "winner_party": "DMK",
+                "winner_votes": 448911,
+                "winner_pct": 57.36,
+                "runner_up": "S. R. Sam Paul",
+                "runner_party": "PMK",
+                "runner_votes": 147391,
+                "runner_pct": 18.83,
+                "margin_votes": 301520,
+                "margin_pct": 38.52,
+                "nota_votes": 13822,
+                "nota_pct": 1.77,
+                "turnout_pct": 58.75
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "S. R. Vijayakumar",
+                "winner_party": "AIADMK",
+                "winner_votes": 333296,
+                "winner_pct": 42.03,
+                "runner_up": "Dayanidhi Maran",
+                "runner_party": "DMK",
+                "runner_votes": 287455,
+                "runner_pct": 36.25,
+                "margin_votes": 45841,
+                "margin_pct": 5.78,
+                "nota_votes": 21959,
+                "nota_pct": 2.77,
+                "turnout_pct": 59.71
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Dayanidhi Maran",
+                "winner_party": "DMK",
+                "winner_votes": 285783,
+                "winner_pct": 46.83,
+                "runner_up": "S. M. K. Mogamed Ali Jinnah",
+                "runner_party": "AIADMK",
+                "runner_votes": 252329,
+                "runner_pct": 41.35,
+                "margin_votes": 33454,
+                "margin_pct": 5.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.98
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Dayanidhi Maran",
+                "winner_party": "DMK",
+                "winner_votes": 316329,
+                "winner_pct": 61.68,
+                "runner_up": "N. Balaganga",
+                "runner_party": "AIADMK",
+                "runner_votes": 182151,
+                "runner_pct": 35.52,
+                "margin_votes": 134178,
+                "margin_pct": 26.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.06
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Murasoli Maran",
+                "winner_party": "DMK",
+                "winner_votes": 364565,
+                "winner_pct": 59,
+                "runner_up": "M. Abdul Lathief",
+                "runner_party": "AIADMK",
+                "runner_votes": 227616,
+                "runner_pct": 36.84,
+                "margin_votes": 136949,
+                "margin_pct": 22.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.46
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Murasoli Maran",
+                "winner_party": "DMK",
+                "winner_votes": 300774,
+                "winner_pct": 51.73,
+                "runner_up": "D. Jayakumar",
+                "runner_party": "AIADMK",
+                "runner_votes": 229047,
+                "runner_pct": 39.39,
+                "margin_votes": 71727,
+                "margin_pct": 12.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.5
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Murasoli Maran",
+                "winner_party": "DMK",
+                "winner_votes": 403867,
+                "winner_pct": 69.02,
+                "runner_up": "G. K. J. Bharathi",
+                "runner_party": "INC",
+                "runner_votes": 123400,
+                "runner_pct": 21.09,
+                "margin_votes": 280467,
+                "margin_pct": 47.93,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.69
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Era. Anbarasu",
+                "winner_party": "INC",
+                "winner_votes": 312302,
+                "winner_pct": 56.4,
+                "runner_up": "N. V. N. Somu",
+                "runner_party": "DMK",
+                "runner_votes": 209031,
+                "runner_pct": 37.75,
+                "margin_votes": 103271,
+                "margin_pct": 18.65,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.28
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Era. Anbarasu",
+                "winner_party": "INC",
+                "winner_votes": 329739,
+                "winner_pct": 53.35,
+                "runner_up": "A. Kalanidhi",
+                "runner_party": "DMK",
+                "runner_votes": 263333,
+                "runner_pct": 42.61,
+                "margin_votes": 66406,
+                "margin_pct": 10.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.76
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "A. Kalanithi",
+                "winner_party": "DMK",
+                "winner_votes": 313848,
+                "winner_pct": 58.21,
+                "runner_up": "E. Earnest Paul",
+                "runner_party": "GKC",
+                "runner_votes": 217104,
+                "runner_pct": 40.27,
+                "margin_votes": 96744,
+                "margin_pct": 17.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.14
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "A. Kalanidhi",
+                "winner_party": "DMK",
+                "winner_votes": 290199,
+                "winner_pct": 59.54,
+                "runner_up": "P. Ramachandran",
+                "runner_party": "JP",
+                "runner_votes": 185150,
+                "runner_pct": 37.99,
+                "margin_votes": 105049,
+                "margin_pct": 21.55,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.93
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "P. Ramachandran",
+                "winner_party": "INC(O)",
+                "winner_votes": 259437,
+                "winner_pct": 56.52,
+                "runner_up": "K. Raja Mohamed",
+                "runner_party": "AIADMK",
+                "runner_votes": 186026,
+                "runner_pct": 40.52,
+                "margin_votes": 73411,
+                "margin_pct": 15.99,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.12
+            }
+        }
+    }
+}

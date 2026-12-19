@@ -51,8 +51,7 @@ KnowPolitics.co.in/
 │   ├── india_map_paths.json # 36 States/UTs vector boundary paths & centroids
 │   ├── states_india.json    # State metadata (seats, capital, region)
 │   ├── mlas_all.json        # MLA database seed
-│   ├── mps_all_india.json   # Lok Sabha MP database seed
-│   └── works_data.json      # Development works catalogue
+│   └── mps_all_india.json   # Lok Sabha MP database seed
 ├── database/
 │   ├── import.php           # Web & CLI MySQL auto-importer
 │   ├── knowpolitics_mlas.sql # SQL table & data dump for MLAs

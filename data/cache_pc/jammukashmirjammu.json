@@ -1,0 +1,681 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 60
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 199,
+        "starred_count": 12,
+        "unstarred_count": 187,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "National Quantum Mission",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3940_24zlhI.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Heavy Water For Non-Nuclear Applications",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4052_8DVPOu.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Promotion of Digital Education in Jammu",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3661_FxDzeO.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Promotion of AYUSH Systems in Jammu",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3425_ofrmAt.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of SBM-U",
+                "type": "Starred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS275_mjD3CV.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Multimodal Logistics Parks under Bharatmala Pariyojana",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3005_Jocowh.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Bhoomi Rashi Portal for Land Acquisition",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3006_jMQaRJ.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "DBT in Implementation of Scholarship Schemes for Tribals",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3091_8zhQNN.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of IES",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3187_QulOQE.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Implementation of AYUSH Quality Mark",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2078_U0V4DS.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Expenditure on Evacuation Operations",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2081_RTvirB.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Reduction in Dependence on Imports of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2088_6H6hN3.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Research Projects in Jammu and Kashmir",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1823_QQzL7g.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Foreign Policy of India on J&K",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1108_nfvAmg.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "16,150,0,2,7",
+        "allocated_cr": 16.5,
+        "expenditure_cr": 3.94,
+        "works_recommended": 223,
+        "works_sanctioned": 202,
+        "works_completed": 51,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2024-2025\/178494-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Dedication of Prosthesis artificial limb leg to Mr Daleep Singh So Late Sh Roop Chand Ro Kakara Pyt Chinkah PO Arnas Tehsil Tahkrakote Block Thakrakote",
+                "agency": "REASI(DC Reasi_2)",
+                "amount_lakh": 9.94,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2024-2025\/140"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2024-2025\/161296-6.11 Purchase of sports equipment, except consumable items",
+                "description": "Dedication of sports kit (track suits) 500 Nos. to the players",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 4.96,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2024-2025\/128"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2025-2026\/178496-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of Balance work of Community Hall Shed near Radha Krishan Temple at ward No. 05 R.S Pura",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 5.23,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2024-2025\/142"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2024-2025\/174249-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of shed near Hanuman Temple Sarovar at Dwarkapuri village and Panchayat Chajjwal Block Samba",
+                "agency": "SAMBA(Deputy Commissioner Samba_IDA)",
+                "amount_lakh": 4.76,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2024-2025\/136"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2025-2026\/178503-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Lane With Tile Work near Pond to Netar Singh House Ward No 06 village Maney Pyt Upper Kathar",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 1.47,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2024-2025\/147"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP331\/2024-2025\/170171-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of lane for Mohalla Anil Kumar Ward No. 01 Pyt Purmandal Block Purmandal",
+                "agency": "SAMBA(Deputy Commissioner Samba_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2024-2025\/135"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2025-2026\/250159-8.6 Purchase of other aids \/ devices required for P \/M \/V \/H impaired for differently abled persons",
+                "description": "Dedication of Power Supply Unit of CPAP Machine to Sh Mohan Koul Ro 54 Ward No 46 Subash Nagar Digiana Jammu",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 0.08,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2025-2026\/265"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP331\/2025-2026\/178498-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Renovation of Pasenger Shed at Ward No. 06 Pyt Kishanpur Khadta",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 2.52,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2024-2025\/144"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2024-2025\/161330-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of Waiting Shed and sitting steps at Cremation ground at village naougran Pyt. Naougran Block Bishnah",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 3.05,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2024-2025\/131"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2025-2026\/175490-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Lane with Laying of Tiles for Mohalla Parveen Kumar Ward No 02 village and panchyat Kishanpur Kharta Block Dansal",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 1.48,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2024-2025\/138"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2025-2026\/189806-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of Protection work for Mohalla village Ban Panjgrain near house of Dr Nirmal Singh ward No 04 Pyt Nadore Block Nagrota",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 10.76,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2025-2026\/159"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2025-2026\/194381-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Lane with Tile work at ward no 02 near house of Kulwant Badyal at village and Panchayat Kishanpur Kharta Block Dansal",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2025-2026\/174"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2025-2026\/189802-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Lane with Laying and Fixing of Tiles from main road to Kashmir Singh House Ward No 01 at village and Pyt Kishanpur Block Dansal",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 2.08,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2025-2026\/156"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2025-2026\/178506-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Lane with Tile Work allied works near house of Uttam Singh at village Jamble pyt Bhatyari",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 2.06,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2024-2025\/150"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2025-2026\/178502-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Lane near house of Pritam Singh Ward No. 02 Village and Pyt Bhatyari",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 0.79,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2024-2025\/146"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2025-2026\/193838-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Various Links lanes in Ward No 04 nho Om Parkash nho Subash nho Uttam Master nho Girdhari Lal nho Omkar Singh nho Ajay Kumar Pandit nho Sanjay Kumar Om Parkash nho Suram Singh Davinder Sharma nho Sham lal",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 3.75,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2025-2026\/161"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2025-2026\/193841-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Lane with laying of Tiles at Mohalla Rajput Ward No 01 village and Panchayat Kishanpur Kharta",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 1.3,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2025-2026\/163"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2025-2026\/207237-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Lane and Drain from Bishan Singh House to Kapoor Singh House Mohalla Khaldia at ward no 01 village and panchayat Kishanpur Kharta Block Dansal",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 2.68,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2025-2026\/183"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2025-2026\/189803-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Lane with Laying and Fixing of Tiles at Mohalla SC Ward No 07 village and Pyt Kishanpur Block Dansal",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 2.25,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2025-2026\/157"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP331\/2024-2025\/161325-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Upgradation\/Renovation of Building of Chanber and Industry Jammu at Rail Head Complex",
+                "agency": "JAMMU(DEPUTY COMMISSIONER JAMMU_IDA)",
+                "amount_lakh": 19.58,
+                "date": "",
+                "letter_no": "LN\/\t MP331\/2024-2025\/130"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Jammu_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1967",
+                "member": "I. J. Malhotra",
+                "party": "INC"
+            },
+            {
+                "year": "1971",
+                "member": "Inderjit Malhotra",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Thakur Baldev Singh",
+                "party": "IND"
+            },
+            {
+                "year": "1980",
+                "member": "Girdhari Lal Dogra",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "Janak Raj Gupta",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Janak Rai Gupta",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "Mangat Ram Sharma",
+                "party": "INC"
+            },
+            {
+                "year": "1998",
+                "member": "Vaid Vishno Dutt",
+                "party": "BJP"
+            },
+            {
+                "year": "1999",
+                "member": "Vishno Datt Sharma",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "Madan Lal Sharma",
+                "party": "INC"
+            },
+            {
+                "year": "2009",
+                "member": "Madan Lal Sharma",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Jugal Kishore Sharma",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Jugal Kishore Sharma",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Jugal Kishore Sharma",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Jugal Kishore Sharma",
+                "winner_party": "BJP",
+                "winner_votes": 687588,
+                "winner_pct": 52.8,
+                "runner_up": "Raman Bhalla",
+                "runner_party": "INC",
+                "runner_votes": 552090,
+                "runner_pct": 42.4,
+                "margin_votes": 135498,
+                "margin_pct": 10.4,
+                "nota_votes": 4645,
+                "nota_pct": 0.36,
+                "turnout_pct": 72.22
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Jugal Kishore Sharma",
+                "winner_party": "BJP",
+                "winner_votes": 858066,
+                "winner_pct": 58.02,
+                "runner_up": "Raman Bhalla",
+                "runner_party": "INC",
+                "runner_votes": 555191,
+                "runner_pct": 37.54,
+                "margin_votes": 302875,
+                "margin_pct": 20.48,
+                "nota_votes": 2618,
+                "nota_pct": 0.18,
+                "turnout_pct": 72.5
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Jugal Kishore Sharma",
+                "winner_party": "BJP",
+                "winner_votes": 619995,
+                "winner_pct": 49.34,
+                "runner_up": "Madan Lal Sharma",
+                "runner_party": "INC",
+                "runner_votes": 362715,
+                "runner_pct": 28.87,
+                "margin_votes": 257280,
+                "margin_pct": 20.47,
+                "nota_votes": 4382,
+                "nota_pct": 0.35,
+                "turnout_pct": 67.83
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Madan Lal Sharma",
+                "winner_party": "INC",
+                "winner_votes": 382305,
+                "winner_pct": 45.25,
+                "runner_up": "Lila Karan Sharma",
+                "runner_party": "BJP",
+                "runner_votes": 260932,
+                "runner_pct": 30.88,
+                "margin_votes": 121373,
+                "margin_pct": 14.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.12
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Madan Lal Sharma",
+                "winner_party": "INC",
+                "winner_votes": 319994,
+                "winner_pct": 38.94,
+                "runner_up": "Dr. Nirmal Singh",
+                "runner_party": "BJP",
+                "runner_votes": 302426,
+                "runner_pct": 36.81,
+                "margin_votes": 17568,
+                "margin_pct": 2.13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Vishno Datt Sharma",
+                "winner_party": "BJP",
+                "winner_votes": 289412,
+                "winner_pct": 43.46,
+                "runner_up": "Rajinder Singh Chib",
+                "runner_party": "JKNC",
+                "runner_votes": 147393,
+                "runner_pct": 22.13,
+                "margin_votes": 142019,
+                "margin_pct": 21.33,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.77
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Vaid Vishno Dutt",
+                "winner_party": "BJP",
+                "winner_votes": 336472,
+                "winner_pct": 43.26,
+                "runner_up": "Janak Raj Gupta",
+                "runner_party": "JKNC",
+                "runner_votes": 208571,
+                "runner_pct": 26.81,
+                "margin_votes": 127901,
+                "margin_pct": 16.45,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.72
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Mangat Ram Sharma",
+                "winner_party": "INC",
+                "winner_votes": 194228,
+                "winner_pct": 34.24,
+                "runner_up": "Vaid Vishno Dutt",
+                "runner_party": "BJP",
+                "runner_votes": 147495,
+                "runner_pct": 26,
+                "margin_votes": 46733,
+                "margin_pct": 8.24,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.18
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Janak Rai Gupta",
+                "winner_party": "INC",
+                "winner_votes": 239701,
+                "winner_pct": 41.82,
+                "runner_up": "Rajinder Singh Chib",
+                "runner_party": "JD",
+                "runner_votes": 218006,
+                "runner_pct": 38.03,
+                "margin_votes": 21695,
+                "margin_pct": 3.79,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.89
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Janak Raj Gupta",
+                "winner_party": "INC",
+                "winner_votes": 262796,
+                "winner_pct": 46.51,
+                "runner_up": "Shabir Ahmed Salaria",
+                "runner_party": "JKNC",
+                "runner_votes": 142604,
+                "runner_pct": 25.24,
+                "margin_votes": 120192,
+                "margin_pct": 21.27,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Girdhari Lal Dogra",
+                "winner_party": "INC(I)",
+                "winner_votes": 249760,
+                "winner_pct": 62.46,
+                "runner_up": "Thakur Baldev Singh",
+                "runner_party": "JP",
+                "runner_votes": 115503,
+                "runner_pct": 28.88,
+                "margin_votes": 134257,
+                "margin_pct": 33.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.31
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Thakur Baldev Singh",
+                "winner_party": "IND",
+                "winner_votes": 153837,
+                "winner_pct": 44.6,
+                "runner_up": "Balraj Puri",
+                "runner_party": "JKNC",
+                "runner_votes": 125898,
+                "runner_pct": 36.5,
+                "margin_votes": 27939,
+                "margin_pct": 8.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.18
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Inderjit Malhotra",
+                "winner_party": "INC",
+                "winner_votes": 169009,
+                "winner_pct": 60.04,
+                "runner_up": "Abdul Rehman",
+                "runner_party": "ABJS",
+                "runner_votes": 84213,
+                "runner_pct": 29.91,
+                "margin_votes": 84796,
+                "margin_pct": 30.12,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.48
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "I. J. Malhotra",
+                "winner_party": "INC",
+                "winner_votes": 139036,
+                "winner_pct": 48.42,
+                "runner_up": "A. Rehman",
+                "runner_party": "ABJS",
+                "runner_votes": 80868,
+                "runner_pct": 28.17,
+                "margin_votes": 58168,
+                "margin_pct": 20.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.56
+            }
+        }
+    }
+}

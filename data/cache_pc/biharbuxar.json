@@ -1,0 +1,681 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 110,
+        "starred_count": 7,
+        "unstarred_count": 103,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Waste Dumping Sites in Bihar",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Taxes and Fees Levied by Gram Panchayats",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3860_RnZ79B.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Data on Highest Temperature Districts in Bihar",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3535_aJuoC2.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "All India Institute of Ayurveda",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3258_MC9WoW.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Construction of NH from Chausa to Varanasi",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3152_5QXIYE.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "ROB constructed near Itarhi Gumti (LC-70B) in Buxar",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2930_Jm82Z0.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Implementation of Mission for Atmanirbharta in Pulses",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2576_n0cRHJ.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Administrative and Financial Approval for Sports Projects",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2440_8ulmjK.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Status of Construction of AIIMS at Darbhanga",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2171_xs8Pvh.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Chausa-Varanasi Four-Lane Highway",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1963_XXgMxS.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Development of Buxar, Dumraon and Raghunathpur Stations under the ABSS",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1743_OImkYE.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Meeting of State Level Guidelines Committee",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1485_U62t8X.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Consolidated Record of NABARD Funds Utilized",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1151_jVNElM.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Arbitrary Consultation Fees Charged by Private Medical Practitioners",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS91_ZQilvc.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Food Processing Infrastructure in Eastern India",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU765_yQlktz.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "6,80,0,2,7",
+        "allocated_cr": 18.52,
+        "expenditure_cr": 13.79,
+        "works_recommended": 207,
+        "works_sanctioned": 190,
+        "works_completed": 117,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/134022-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from Sowan Kali Mandir (Chota pul) to Baburajmohan Singh House door",
+                "agency": "BUXAR(DISTRICT PLANNING OFFICER BUXAR_IDA)",
+                "amount_lakh": 14.97,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/134023-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from Rajan Singh's agricultural plot to Late Pradyuman Singh's Agricultural Plot at Sowan.",
+                "agency": "BUXAR(DISTRICT PLANNING OFFICER BUXAR_IDA)",
+                "amount_lakh": 14.96,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/134024-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from Raju Singh's Agricultural Plot to Nara (Barsadi Nadi).",
+                "agency": "BUXAR(DISTRICT PLANNING OFFICER BUXAR_IDA)",
+                "amount_lakh": 14.97,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/134037-13.6 Development of public parks",
+                "description": "Development of Public Park by adding soil at Bhargawan stadium",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 9.88,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/134041-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of new road from Village Main road to House of Harendra Rai",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 4.47,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/134034-13.6 Development of public parks",
+                "description": "Development of Mahuar Stadium by adding soil and drainage system for Park.",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 14.92,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/134026-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of new road from house of Atal Bind to Chandan Bind's house",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/136948-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of boundary of Urdu Primary School, Ramgarh",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/134038-9.5 Installing tube-wells and borewells",
+                "description": "Construction of new submersible and a room at north side of shankar ji ka talab Mahuwar village",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 9.92,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/136944-1.5 Construction of community centers and community halls",
+                "description": "construction of community hall at gorar(Durgawati)",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 7.96,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/136943-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase 4 Tricycle",
+                "agency": "BUXAR(DISTRICT PLANNING OFFICER BUXAR_IDA)",
+                "amount_lakh": 1.8,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/137009-9.5 Installing tube-wells and borewells",
+                "description": "N\/A",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/137013-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Boundary wall of High School, Baijnath",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 4.96,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/137001-1.5 Construction of community centers and community halls",
+                "description": "Construction of community hall at Narhan",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 7.11,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/163528-9.5 Installing tube-wells and borewells",
+                "description": "Install tube-well in west side of jevari village near temple",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/143625-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community hall at Pachilkhi(Durgawati)",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 7.97,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/136942-1.5 Construction of community centers and community halls",
+                "description": "Kushwaha Tola, Garra",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 7.37,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/143626-1.5 Construction of community centers and community halls",
+                "description": "Construction of community hall with toilet near Ram Janki pond at Nuaon",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 9.26,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/157315-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "?????? ??? ?????? ?????- 2 ??????? ??? ?? ?????? ???? ?? ?? ?? ?????? ?????",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 10.33,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18032\/2024-2025\/136951-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of boundary wall of public place at Baraura(Ramgarh)",
+                "agency": "KAIMUR (BHABUA)(DISTRICT PLANNING OFFICER KAIMUR BHABUA_IDA)",
+                "amount_lakh": 14.58,
+                "date": "",
+                "letter_no": "LN\/MP18032\/2024-2025\/16"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Buxar_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "1971",
+                "member": "Anant Prasad Sharma",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Rama Nand Tiwary",
+                "party": "JP"
+            },
+            {
+                "year": "1980",
+                "member": "K. K. Tiwari",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "Kamla Kant Tiwari",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Tej Narain Singh",
+                "party": "CPI"
+            },
+            {
+                "year": "1991",
+                "member": "Tej Narain Singh",
+                "party": "CPI"
+            },
+            {
+                "year": "1996",
+                "member": "Lal Muni Choubey",
+                "party": "BJP"
+            },
+            {
+                "year": "1998",
+                "member": "Lalmuni Chaubey",
+                "party": "BJP"
+            },
+            {
+                "year": "1999",
+                "member": "Lal Muni Choubey",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "Lalmuni Chaubey",
+                "party": "BJP"
+            },
+            {
+                "year": "2009",
+                "member": "Jagada Nand Singh",
+                "party": "RJD"
+            },
+            {
+                "year": "2014",
+                "member": "Ashwani Kumar Choubey",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Ashwani Kumar Choubey",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Sudhakar Singh",
+                "party": "RJD"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री सुधाकर सिंह (Sudhakar Singh)",
+                "winner_party": "RJD",
+                "winner_votes": 438345,
+                "winner_pct": 40.82,
+                "runner_up": "Mithilesh Tiwari",
+                "runner_party": "BJP",
+                "runner_votes": 408254,
+                "runner_pct": 38.02,
+                "margin_votes": 30091,
+                "margin_pct": 2.8,
+                "nota_votes": 9617,
+                "nota_pct": 0.9,
+                "turnout_pct": 55.39
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ashwani Kumar Choubey",
+                "winner_party": "BJP",
+                "winner_votes": 473053,
+                "winner_pct": 47.94,
+                "runner_up": "Jagada Nand Singh",
+                "runner_party": "RJD",
+                "runner_votes": 355444,
+                "runner_pct": 36.02,
+                "margin_votes": 117609,
+                "margin_pct": 11.92,
+                "nota_votes": 16447,
+                "nota_pct": 1.67,
+                "turnout_pct": 53.95
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ashwani Kumar Choubey",
+                "winner_party": "BJP",
+                "winner_votes": 319012,
+                "winner_pct": 35.88,
+                "runner_up": "Jagada Nand Singh",
+                "runner_party": "RJD",
+                "runner_votes": 186674,
+                "runner_pct": 20.99,
+                "margin_votes": 132338,
+                "margin_pct": 14.89,
+                "nota_votes": 9179,
+                "nota_pct": 1.03,
+                "turnout_pct": 54.14
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Jagada Nand Singh",
+                "winner_party": "RJD",
+                "winner_votes": 132614,
+                "winner_pct": 21.27,
+                "runner_up": "Lal Muni Choubey",
+                "runner_party": "BJP",
+                "runner_votes": 130376,
+                "runner_pct": 20.91,
+                "margin_votes": 2238,
+                "margin_pct": 0.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Lalmuni Chaubey",
+                "winner_party": "BJP",
+                "winner_votes": 205980,
+                "winner_pct": 31.73,
+                "runner_up": "Dadan Singh",
+                "runner_party": "Independent",
+                "runner_votes": 151114,
+                "runner_pct": 23.28,
+                "margin_votes": 54866,
+                "margin_pct": 8.45,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Lal Muni Choubey",
+                "winner_party": "BJP",
+                "winner_votes": 235968,
+                "winner_pct": 39.15,
+                "runner_up": "Shivanand Tiwary",
+                "runner_party": "RJD",
+                "runner_votes": 224362,
+                "runner_pct": 37.22,
+                "margin_votes": 11606,
+                "margin_pct": 1.93,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.2
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Lalmuni Chaubey",
+                "winner_party": "BJP",
+                "winner_votes": 266961,
+                "winner_pct": 41.05,
+                "runner_up": "Udai Pratap Singh",
+                "runner_party": "RJD",
+                "runner_votes": 182645,
+                "runner_pct": 28.09,
+                "margin_votes": 84316,
+                "margin_pct": 12.96,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.07
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Lal Muni Choubey",
+                "winner_party": "BJP",
+                "winner_votes": 265427,
+                "winner_pct": 45.34,
+                "runner_up": "Tej Narain Singh",
+                "runner_party": "CPI",
+                "runner_votes": 201663,
+                "runner_pct": 34.45,
+                "margin_votes": 63764,
+                "margin_pct": 10.89,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Tej Narain Singh",
+                "winner_party": "CPI",
+                "winner_votes": 234088,
+                "winner_pct": 41.44,
+                "runner_up": "Kamal Singh",
+                "runner_party": "BJP",
+                "runner_votes": 168088,
+                "runner_pct": 29.75,
+                "margin_votes": 66000,
+                "margin_pct": 11.69,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Tej Narain Singh",
+                "winner_party": "CPI",
+                "winner_votes": 212596,
+                "winner_pct": 38.89,
+                "runner_up": "Kamal Singh",
+                "runner_party": "BJP",
+                "runner_votes": 175274,
+                "runner_pct": 32.06,
+                "margin_votes": 37322,
+                "margin_pct": 6.83,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Kamla Kant Tiwari",
+                "winner_party": "INC",
+                "winner_votes": 207732,
+                "winner_pct": 46.26,
+                "runner_up": "Tej Narayan Singh",
+                "runner_party": "CPI",
+                "runner_votes": 152030,
+                "runner_pct": 33.86,
+                "margin_votes": 55702,
+                "margin_pct": 12.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.78
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "K. K. Tiwari",
+                "winner_party": "INC(I)",
+                "winner_votes": 133999,
+                "winner_pct": 37.82,
+                "runner_up": "Suraj Prasad",
+                "runner_party": "CPI",
+                "runner_votes": 102275,
+                "runner_pct": 28.87,
+                "margin_votes": 31724,
+                "margin_pct": 8.95,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Rama Nand Tiwary",
+                "winner_party": "JP",
+                "winner_votes": 286418,
+                "winner_pct": 65.04,
+                "runner_up": "Anant Prasad Sharma",
+                "runner_party": "INC",
+                "runner_votes": 82705,
+                "runner_pct": 18.78,
+                "margin_votes": 203713,
+                "margin_pct": 46.26,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.38
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Anant Prasad Sharma",
+                "winner_party": "INC",
+                "winner_votes": 112541,
+                "winner_pct": 39.34,
+                "runner_up": "Ram Subhag Singh",
+                "runner_party": "INC(O)",
+                "runner_votes": 82477,
+                "runner_pct": 28.83,
+                "margin_votes": 30064,
+                "margin_pct": 10.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            }
+        }
+    }
+}

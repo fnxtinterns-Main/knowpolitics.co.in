@@ -1,0 +1,597 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 42
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 62
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 86,
+        "starred_count": 10,
+        "unstarred_count": 76,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Projects In Bodoland",
+                "type": "Unstarred",
+                "ministry": "Development Of North Eastern Region",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3986_zBhApi.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Unutilised Fund under NPRD 2021",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3284_IlvqqO.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Impact of Solar Energy on Existing Infrastructure",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2876_k9EicE.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "VB-GRAM-G Scheme for Assam",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2711_jgtHxg.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Projects and Circuits Proposed under SDS 2 0 in Assam",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2428_TJiNtN.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Varishtha Pension Bima Yojana",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1192_OCUV0g.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Saksham Anganwadi and Poshan Scheme 2 0",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1067_dc4nds.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Status of AMRUT 2 0 in Assam",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU784_oq8P2d.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Renewable Energy Potential in North Eastern Region",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU660_GRqjQs.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "GI Tags in Assam",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU362_S9UH73.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Fugitive Economic Offenders",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU140_0zxJl5.pdf?source=lsapps"
+            },
+            {
+                "date": "11.03.2026",
+                "title": "Investment in North Eastern Region",
+                "type": "Unstarred",
+                "ministry": "Development of North Eastern Region",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3219_lFuyLa.pdf?source=pqals"
+            },
+            {
+                "date": "10.02.2026",
+                "title": "Rashtriya Gram Swaraj Abhiyan in North Eastern Region",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1830_OIpD37.pdf?source=pqals"
+            },
+            {
+                "date": "05.02.2026",
+                "title": "Smart Cities Mission in North Eastern Region",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1108_rkvyiJ.pdf?source=pqals"
+            },
+            {
+                "date": "04.02.2026",
+                "title": "Renewable Energy Projects in North Eastern Region",
+                "type": "Starred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS77_py0NWY.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "5,41,0,2,7",
+        "allocated_cr": 14.8,
+        "expenditure_cr": 7.67,
+        "works_recommended": 128,
+        "works_sanctioned": 87,
+        "works_completed": 22,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/206791-11.1 Construction of culverts and bridges",
+                "description": "Construction of Box culvert at North Baragarh under Kokrajhar Dev. Block",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 9.97,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/200706-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from Gossaigaon Sapatgram PWD road to Rashmikanta House under Gossaigaon Dev. block.",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/203118-11.1 Construction of culverts and bridges",
+                "description": "Construction of box culvert at Jogendrapur under Kachugaon Dev. block",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/214448-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC box culvert with approach road at No. 2 Jaleswari village under Jaleswari VCDC.",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 17.98,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/214447-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC box culvert with approach road at Romendrapur village under Nandipur VCDC.",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 17.98,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/206793-11.1 Construction of culverts and bridges",
+                "description": "Construction of Box culvert at Nandipur village near Gonesh Mandir under Kachugaon Dev. Block",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 14.99,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18026\/2025-2026\/214446-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Repair and renovation of Bashgaon Market Shed under Kachugaon Development Block.",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/200692-11.1 Construction of culverts and bridges",
+                "description": "Construction of box culvert at Asharkandi JJM road to Fulmohan Barman House under Gossaigaon Dev. Block.",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/200153-11.1 Construction of culverts and bridges",
+                "description": "Construction of Box culvert at Sukanjhora near Badarsing House under Kokrajhar Dev. Block",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/213990-11.1 Construction of culverts and bridges",
+                "description": "Construction of Box culvert at Nijwrapara village road under Karigaon Tarang Serfang VCDC",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 14.99,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/211178-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC box culvert at east Raikhumbari village under Kachugaon Dev. Block",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 9.97,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/211185-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community hall at Narabari village under Nepalpara VCDC",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/200695-11.1 Construction of culverts and bridges",
+                "description": "Construction of box culvert at Bamunee under Debitola Dev. block.",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 3.99,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/200684-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from Tulshijhora Geolang Bazar to Sagarfena bazar under Debitola Dev. Block",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/200685-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from from Duligaon Church to Lodahapaw village under Debitola Dev. Block.",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/200683-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from BTC border to Silaipar LP school under Debitola Dev. Block.",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/200682-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from Naigaon road to Daokona Paddy field under  Debitola Dev. block",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18026\/2025-2026\/211179-1.5 Construction of community centers and community halls",
+                "description": "Repair and Renovation of Community hall at Simbargaon near Simbargaon Bazar",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 19.99,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/213991-11.1 Construction of culverts and bridges",
+                "description": "Construction of box culvert at Daloabari Bagicha near Rasing  Bhagat house with approach road under Daloabari VCDC.",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 11.99,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18026\/2025-2026\/211171-11.1 Construction of culverts and bridges",
+                "description": "Construction of RRC box culvert with approach road under West Maligaon VCDC",
+                "agency": "KOKRAJHAR(DEPUTY COMMISSIONER KOKRAJHAR_IDA)",
+                "amount_lakh": 12.31,
+                "date": "",
+                "letter_no": "LN\/MP18026\/2025-2026\/27"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kokrajhar_Lok_Sabha_constituency",
+        "swing_count": 5,
+        "dominant_party": "IND",
+        "timeline": [
+            {
+                "year": "1984",
+                "member": "Samar Brahma Choudhury",
+                "party": "PTCA"
+            },
+            {
+                "year": "1991",
+                "member": "S. N. Brohmo Chaudhury",
+                "party": "IND"
+            },
+            {
+                "year": "1996",
+                "member": "Louis Islary",
+                "party": "IND"
+            },
+            {
+                "year": "1998",
+                "member": "S. K. Bwiswmuthiary",
+                "party": "IND"
+            },
+            {
+                "year": "1999",
+                "member": "S. K. Bwiswmuthiary",
+                "party": "IND"
+            },
+            {
+                "year": "2004",
+                "member": "S. K. Bwiswmuthiary",
+                "party": "IND"
+            },
+            {
+                "year": "2009",
+                "member": "S. K. Bwiswmuthiary",
+                "party": "BPF"
+            },
+            {
+                "year": "2014",
+                "member": "Naba Kumar Sarania (Hira)",
+                "party": "IND"
+            },
+            {
+                "year": "2019",
+                "member": "Naba Kumar Sarania",
+                "party": "Independent"
+            },
+            {
+                "year": "2024",
+                "member": "Joyanta Basumatary",
+                "party": "UPPL"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Joyanta Basumatary",
+                "winner_party": "OTH",
+                "winner_votes": 488995,
+                "winner_pct": 39.83,
+                "runner_up": "Kampa Borgoyari",
+                "runner_party": "BOPF",
+                "runner_votes": 437412,
+                "runner_pct": 35.63,
+                "margin_votes": 51583,
+                "margin_pct": 4.2,
+                "nota_votes": 13912,
+                "nota_pct": 1.12,
+                "turnout_pct": 83.95
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Naba Kumar Sarania",
+                "winner_party": "Independent",
+                "winner_votes": 484560,
+                "winner_pct": 32.75,
+                "runner_up": "Pramila Rani Brahma",
+                "runner_party": "BPF",
+                "runner_votes": 446774,
+                "runner_pct": 30.2,
+                "margin_votes": 37786,
+                "margin_pct": 2.55,
+                "nota_votes": 15988,
+                "nota_pct": 1.08,
+                "turnout_pct": 83.3
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Naba Kumar Sarania (Hira)",
+                "winner_party": "IND",
+                "winner_votes": 634428,
+                "winner_pct": 51.84,
+                "runner_up": "Urkhao Gwra Brahma",
+                "runner_party": "IND",
+                "runner_votes": 278649,
+                "runner_pct": 22.77,
+                "margin_votes": 355779,
+                "margin_pct": 29.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.23
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "S. K. Bwiswmuthiary",
+                "winner_party": "BPF",
+                "winner_votes": 495211,
+                "winner_pct": 48.8,
+                "runner_up": "Urkhao Gwra Brahma",
+                "runner_party": "IND",
+                "runner_votes": 304889,
+                "runner_pct": 30.04,
+                "margin_votes": 190322,
+                "margin_pct": 18.76,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.65
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "S. K. Bwiswmuthiary",
+                "winner_party": "IND",
+                "winner_votes": 689620,
+                "winner_pct": 71.32,
+                "runner_up": "Sabda Ram Rabha",
+                "runner_party": "IND",
+                "runner_votes": 205491,
+                "runner_pct": 21.25,
+                "margin_votes": 484129,
+                "margin_pct": 50.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "S. K. Bwiswmuthiary",
+                "winner_party": "IND",
+                "winner_votes": 334367,
+                "winner_pct": 37.57,
+                "runner_up": "Theodore Kisku Rapaz",
+                "runner_party": "URMCA",
+                "runner_votes": 246942,
+                "runner_pct": 27.75,
+                "margin_votes": 87425,
+                "margin_pct": 9.82,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.96
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "S. K. Bwiswmuthiary",
+                "winner_party": "IND",
+                "winner_votes": 192975,
+                "winner_pct": 25.55,
+                "runner_up": "Theodor Kisku Rapaz",
+                "runner_party": "URMCA",
+                "runner_votes": 151543,
+                "runner_pct": 20.07,
+                "margin_votes": 41432,
+                "margin_pct": 5.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.2
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Louis Islary",
+                "winner_party": "IND",
+                "winner_votes": 185688,
+                "winner_pct": 24.36,
+                "runner_up": "Rabi Ram Brahma",
+                "runner_party": "IND",
+                "runner_votes": 154134,
+                "runner_pct": 20.22,
+                "margin_votes": 31554,
+                "margin_pct": 4.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 82.62
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "S. N. Brohmo Chaudhury",
+                "winner_party": "IND",
+                "winner_votes": 426727,
+                "winner_pct": 53.2,
+                "runner_up": "Louis Islary",
+                "runner_party": "INC",
+                "runner_votes": 163588,
+                "runner_pct": 20.39,
+                "margin_votes": 263139,
+                "margin_pct": 32.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 84.55
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Samar Brahma Choudhury",
+                "winner_party": "PTCA",
+                "winner_votes": 184508,
+                "winner_pct": 30.03,
+                "runner_up": "Prasenjit Brahma",
+                "runner_party": "IND",
+                "runner_votes": 170744,
+                "runner_pct": 27.79,
+                "margin_votes": 13764,
+                "margin_pct": 2.24,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 87.77
+            }
+        }
+    }
+}

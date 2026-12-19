@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 97,
+        "starred_count": 7,
+        "unstarred_count": 90,
+        "recent_questions": [
+            {
+                "date": "11.08.2026",
+                "title": "Promotion of Steel usage in Rural Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3718_UPq4pz.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Redesigning of PMKVY Courses",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3548_56wnAk.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "MSME Procurement and Payments by Oil PSUs",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3178_b83fLY.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Resettlement and Rehabilitation Policy for Coal Mining Projects",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2888_RCQ2X2.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Implementation of e-Jagriti Platform",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2781_hQOpR7.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Disposal of Steel Scrap",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2641_eH4n9Y.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Filling up of Board-level positions in CPSEs",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2528_kPjRTY.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Domestic PNG Expansion under CGD",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2001_71Ej94.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Record Coal Production in Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1816_YGs2rm.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Modernisation of Railway Infrastructure in Bihar, Jharkhand, Chhattisgarh and Delhi\/NCR",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1714_c07QNZ.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU932_rqqLzM.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Implementation of Mission Shakti",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU926_qncZYH.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Metro Rail Expansion and Urban Mass Transit Projects in Ranchi",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU858_iouzPk.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Implementation of Viability Gap Funding Scheme for BESS",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU697_cnoTct.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Commercial Coal Mining in Jharkhand",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU495_MLmcBc.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "17,160,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 5.9,
+        "works_recommended": 517,
+        "works_sanctioned": 469,
+        "works_completed": 81,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/200716-1.5 Construction of community centers and community halls",
+                "description": "Construction of Pensioner Building",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/234811-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of mitti moram road from pakkikaran road to Pipratanr samshan ghat, Village - pipratanr, Panchayat - Loharshi",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/278"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/234832-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of Mitti Moram road from Aam ped to house of Bali Yadav",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/279"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/210089-5.3 Construction of rainwater harvesting structures",
+                "description": "Construction of drain from tajiya milan tand to malay nadi (Block-Satbarwa, Panchayat-bohita, Village-Kulia)",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/208"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/210088-5.3 Construction of rainwater harvesting structures",
+                "description": "Construction of Gaurdwall near shiv mandir (Block-Panki, Panchayat-Nawdiha-2, Village-Sirma)",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/207"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/234809-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of Muram Road from REO road house of Sumant Singh to Gentha Samshan Ghatm Village - Gentha , Panchayat - Chaura",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/277"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/243909-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Road from Ahar to Nahar tak village-Sarauna, Panchait-Tetrai, Block-Panki",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/307"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/243915-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of P.C.C. Road from House of Bikesh Upadhyay to House of Brijdeo Lal in village-Basdiha, Panchait-Dandar Kalan, Block-panki",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/311"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/242991-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of mitti murum road from Badhar Tola to Jasiya Tand, Vill -Kakargarh, Panchayat -Kakargarh, Block - Panki",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/287"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/243839-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "construction of Shmshan Shed in village-Adauriya, Panchait-Chak, Block-Manatu",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/288"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/243900-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of P.C.C. Road from PWD Road-2 Devi Mandap in village- Pipra Kalan, Panchait-Sunri, Block-Panki",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/302"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/243856-5.3 Construction of rainwater harvesting structures",
+                "description": "construction of Drain from Pani Tanki to House of Lakshman Bhuiyan of village-Rajkheta, Tola-Barahmoria, Panchait-Rangiya, Block-Manatu",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/292"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/243868-12.5 Renovation of ponds and lakes",
+                "description": "construction of Sirhi in Pasiya Talab of village- Pasiya, panchait-Chak, Block-Manatu",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/293"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/243847-1.5 Construction of community centers and community halls",
+                "description": "construction of Wiwah Mandap of village- Bansikhurd, Panchait- Bansikhurd, Block- Manatu",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/290"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/244618-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of P.C.C. Road from House of Sanjay Tiwari to House of Rajeshwar Tiwari vill-Kurainpatra, Panchait-Kurainpatra, Block-Nilamber-Pitambarpur (Lesliganj)",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/328"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/252352-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Repair of Road from house of Dhanu Bhuiyan to house of Sudeshar Singh in vill-Chandrapur, Panchait-karar, Block-Panki",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/468"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/249616-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of P.C.C. path from main Road to house of Late Girendra Singh vill-Nima chak, Panchait-Panki Pachami, Block-Panki",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/417"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/244613-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of P.C.C. Road from House of Praveen Singh to House of Surjdeo Singh in vill-Nawadhi Bhakasi, Panchait-Rajhara, Block-Nilambar-Pitampberpur (Lesliganj)",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/327"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/244654-5.2 Construction of public irrigation facilities",
+                "description": "construction of Nali from House of Banshi Ram to Malai nadi vill-Munaria, Panchait-Purnadih, Block-Nilambar-pitambarpur",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/336"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18071\/2025-2026\/243844-1.5 Construction of community centers and community halls",
+                "description": "Construction of Wiwah Mandap near Pahari mandir viollage- Karaila, Panchait-Nawadiha, Block- Manatu",
+                "agency": "PALAMU(DEPUTY COMMISSIONER PALAMAU_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18071\/2025-2026\/289"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Chatra_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Vijaya Raje",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1967",
+                "member": "Vijaya Raje",
+                "party": "Independent"
+            },
+            {
+                "year": "1971",
+                "member": "Shankar Dayal Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Sukhdeo Prasad Verma",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Ranjit Singh",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Yogeshwar Prasad Yogesh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Upendra Nath Verma",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Upendra Nath Verma",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1996",
+                "member": "Dhirendra Agarwal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Dhirendra Agarwal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Nagmani",
+                "party": "Rashtriya Janata Dal"
+            },
+            {
+                "year": "2004",
+                "member": "Dhirendra Agarwal",
+                "party": "Rashtriya Janata Dal"
+            },
+            {
+                "year": "2009",
+                "member": "Inder Singh Namdhari",
+                "party": "Independent"
+            },
+            {
+                "year": "2014",
+                "member": "Sunil Kumar Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Sunil Kumar Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Kalicharan Singh",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री काली चरण सिंह (Kalicharan Singh)",
+                "winner_party": "BJP",
+                "winner_votes": 143867,
+                "winner_pct": 54.64,
+                "runner_up": "Krishna Nand Tripathi",
+                "runner_party": "INC",
+                "runner_votes": 76022,
+                "runner_pct": 28.87,
+                "margin_votes": 67845,
+                "margin_pct": 25.77,
+                "nota_votes": 8511,
+                "nota_pct": 0.78,
+                "turnout_pct": 64.35
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sunil Kumar Singh",
+                "winner_party": "BJP",
+                "winner_votes": 528077,
+                "winner_pct": 57.03,
+                "runner_up": "Manoj Kumar Yadav",
+                "runner_party": "INC",
+                "runner_votes": 150206,
+                "runner_pct": 16.22,
+                "margin_votes": 377871,
+                "margin_pct": 40.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.97
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Sunil Kumar Singh",
+                "winner_party": "BJP",
+                "winner_votes": 295862,
+                "winner_pct": 41.5,
+                "runner_up": "Dhiraj Prasad Sahu",
+                "runner_party": "INC",
+                "runner_votes": 117836,
+                "runner_pct": 16.53,
+                "margin_votes": 178026,
+                "margin_pct": 24.97,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.32
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Inder Singh Namdhari",
+                "winner_party": "Independent",
+                "winner_votes": 108336,
+                "winner_pct": 22.86,
+                "runner_up": "Dhiraj Prasad Sahu",
+                "runner_party": "INC",
+                "runner_votes": 92158,
+                "runner_pct": 19.44,
+                "margin_votes": 16178,
+                "margin_pct": 3.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 45.67
+            }
+        }
+    }
+}

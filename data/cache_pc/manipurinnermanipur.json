@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 77
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 61
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 76
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 61,
+        "starred_count": 2,
+        "unstarred_count": 59,
+        "recent_questions": [
+            {
+                "date": "10.08.2026",
+                "title": "Special Financial Package for Manipur",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3569_otFPEe.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Strengthening Pharmacy Education in Manipur",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3285_xqGn0i.pdf?source=lsapps"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "PM-Schools in Manipur",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5882_bjnFIL.pdf?source=pqals"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Increase of Mental Health Disorders",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5585_KHVyJ4.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Issues under DDU-GKY",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5182_K0QPBw.pdf?source=pqals"
+            },
+            {
+                "date": "16.03.2026",
+                "title": "Foreign and Domestic Tourist inflow",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3834_u2C5AO.pdf?source=pqals"
+            },
+            {
+                "date": "13.02.2026",
+                "title": "Release of Funds for OSCs",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2412_tyovZw.pdf?source=pqals"
+            },
+            {
+                "date": "10.02.2026",
+                "title": "PM-KISAN in Manipur",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1676_SuNqvG.pdf?source=pqals"
+            },
+            {
+                "date": "05.02.2026",
+                "title": "Criteria for Inclusion in the Scheduled Tribe List",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1091_fsq7rk.pdf?source=pqals"
+            },
+            {
+                "date": "04.02.2026",
+                "title": "Increase in MPLADS",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU821_qpTR8u.pdf?source=pqals"
+            },
+            {
+                "date": "02.02.2026",
+                "title": "Special Financial Package or Financial Assistance to Manipur",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU250_pIOJ0O.pdf?source=pqals"
+            },
+            {
+                "date": "19.12.2025",
+                "title": "Mental Health Issues faced by IDPs",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "15.12.2025",
+                "title": "Student Enrollment in Private and Government Schools",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2500_DhiC5Z.pdf?source=pqals"
+            },
+            {
+                "date": "12.12.2025",
+                "title": "Women Employed under Various Schemes",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2208_26mZ6e.pdf?source=pqals"
+            },
+            {
+                "date": "11.12.2025",
+                "title": "Housing Initiatives for Internally Displaced Persons in Manipur",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2060_Q7UUcQ.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "22,294,0,2,7",
+        "allocated_cr": 14.71,
+        "expenditure_cr": 9.75,
+        "works_recommended": 56,
+        "works_sanctioned": 45,
+        "works_completed": 21,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2024-2025\/162865-9.1 Construction of public toilets and bathrooms",
+                "description": "Public Lavatory for Kwakeithel bazaar, Akham Leikai.",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 19.33,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2024-2025\/162864-9.6 Providing drains and gutters for public drainage",
+                "description": "Drain construction for AMWJU press colony.",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 14.5,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2024-2025\/162863-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Boundary wall of the AMWJU press colony.",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 24.17,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2024-2025\/162866-1.5 Construction of community centers and community halls",
+                "description": "1st phase of Community Media Centre at Soibam leikai, Public Mongpham, Porompat.",
+                "agency": "IMPHAL EAST(Deputy Commissioner Imphal East_IDA)",
+                "amount_lakh": 49,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2024-2025\/162868-13.5 Development of playfields and sports grounds",
+                "description": "A Badminton court at (Indoor Hall) ESU CAMPUS.",
+                "agency": "IMPHAL EAST(Deputy Commissioner Imphal East_IDA)",
+                "amount_lakh": 21,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2024-2025\/179160-1.5 Construction of community centers and community halls",
+                "description": "Contruction of a community hall at Lamjing Meira Ching, Awaching, Imphal East.",
+                "agency": "IMPHAL EAST(Deputy Commissioner Imphal East_IDA)",
+                "amount_lakh": 40,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2024-2025\/177743-8.5 Purchase of hospital equipment",
+                "description": "Medical Equipment to be Fitted in Ambulance, Multiparameter Cardiac Monitor, Autoloader Collapsible Stretcher, Oxygen Cylinder, and Artificial Manual Breathing Unit.",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 9.1,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2024-2025\/181100-6.9 Purchase of sanitary pad vending machine and incinerators",
+                "description": "Purchase of sanitary pad vending machine and incinerators for schools and colleges",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2024-2025\/177739-8.3 Purchase of ambulances (Four, Three and Two wheelers)",
+                "description": "Purchase of  ambulances",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 49.92,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2024-2025\/162867-13.6 Development of public parks",
+                "description": "1st phase of Athoupung Leikol, a Public park at Arapti Maning Leikai (Paona Mongpham), Lilong.",
+                "agency": "THOUBAL(Deputy Commissioner Thoubal MPLADS_ida)",
+                "amount_lakh": 49,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2025-2026\/205542-8.5 Purchase of hospital equipment",
+                "description": "Medical Equipment to be Fitted in Ambulance, Multiparameter Cardiac Monitor, Autoloader Collapsible Stretcher, Oxygen Cylinder, and Artificial Manual Breathing Unit.",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2025-2026\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2025-2026\/205787-9.6 Providing drains and gutters for public drainage",
+                "description": "2nd Phase of Drain construction for AMWJU press colony",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 12.7,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2025-2026\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2025-2026\/205788-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "2nd Phase of construction for boundary wall for AMWJU press colony.",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 6.05,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2025-2026\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2025-2026\/206218-2.9 Purchase of motor boats for flood and cyclone prone areas",
+                "description": "Rescue boats to deal with the flood in Manipur.",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 4.7,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2025-2026\/209334-9.3 Installing community drinking water plants",
+                "description": "N\/A",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 60,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2025-2026\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2025-2026\/209847-2.9 Purchase of motor boats for flood and cyclone prone areas",
+                "description": "N\/A",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 5.5,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2025-2026\/205980-1.5 Construction of community centers and community halls",
+                "description": "Construction of community hall at Lilong Arapti.",
+                "agency": "THOUBAL(Deputy Commissioner Thoubal MPLADS_ida)",
+                "amount_lakh": 28.5,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2025-2026\/237931-9.1 Construction of public toilets and bathrooms",
+                "description": "2nd Phase of Construction of Public Lavatory for Kwakeithel bazaar, Akham Leikai",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2025-2026\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2025-2026\/240201-9.3 Installing community drinking water plants",
+                "description": "Installation of Iron cage  for Community water plant",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2025-2026\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18371\/2025-2026\/240202-8.5 Purchase of hospital equipment",
+                "description": "Medical Equipment to be Fitted in Ambulance, Multiparameter Cardiac Monitor, Autoloader Collapsible Stretcher, Oxygen Cylinder, and Artificial Manual Breathing Unit.",
+                "agency": "IMPHAL WEST(Deputy Commissioner Imphal West MPLADS_IDA)",
+                "amount_lakh": 7.5,
+                "date": "",
+                "letter_no": "LN\/MP18371\/2025-2026\/22"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Inner_Manipur_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Salam Tombi Singh",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "M. Meghachandra",
+                "party": "CPI"
+            },
+            {
+                "year": "1971",
+                "member": "N. Tombi Singh",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "N. Tombi Singh",
+                "party": "INC"
+            },
+            {
+                "year": "1980",
+                "member": "Ngangom Mohendra",
+                "party": "CPI"
+            },
+            {
+                "year": "1984",
+                "member": "N. Tombi Singh",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "N. Tombi Singh",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "Yamnam Yaima",
+                "party": "MPP"
+            },
+            {
+                "year": "1996",
+                "member": "Th. Chaoba",
+                "party": "INC"
+            },
+            {
+                "year": "1998",
+                "member": "Thounaojam Chaoba Singh",
+                "party": "MSCP"
+            },
+            {
+                "year": "1999",
+                "member": "Th. Chaoba",
+                "party": "MSCP"
+            },
+            {
+                "year": "2004",
+                "member": "Dr. Thokchom Meinya",
+                "party": "INC"
+            },
+            {
+                "year": "2009",
+                "member": "Thokchom Meinya",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Thokchom Meinya",
+                "party": "INC"
+            },
+            {
+                "year": "2019",
+                "member": "R.K. Ranjan Singh",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Angomcha Bimol Akoijam",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Angomcha Bimol Akoijam",
+                "winner_party": "INC",
+                "winner_votes": 374017,
+                "winner_pct": 47.16,
+                "runner_up": "T. Basanta Kumar Singh",
+                "runner_party": "BJP",
+                "runner_votes": 264216,
+                "runner_pct": 33.31,
+                "margin_votes": 109801,
+                "margin_pct": 13.85,
+                "nota_votes": 3797,
+                "nota_pct": 0.48,
+                "turnout_pct": 80.51
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "R.K. Ranjan Singh",
+                "winner_party": "BJP",
+                "winner_votes": 263632,
+                "winner_pct": 34.72,
+                "runner_up": "Oinam Nabakishore Singh",
+                "runner_party": "INC",
+                "runner_votes": 245877,
+                "runner_pct": 32.38,
+                "margin_votes": 17755,
+                "margin_pct": 2.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.12
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Thokchom Meinya",
+                "winner_party": "INC",
+                "winner_votes": 292102,
+                "winner_pct": 45.58,
+                "runner_up": "Moirangthem Nara",
+                "runner_party": "CPI",
+                "runner_votes": 197428,
+                "runner_pct": 30.81,
+                "margin_votes": 94678,
+                "margin_pct": 14.77,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.98
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Thokchom Meinya",
+                "winner_party": "INC",
+                "winner_votes": 230876,
+                "winner_pct": 39.59,
+                "runner_up": "Moirangthem Nara",
+                "runner_party": "CPI",
+                "runner_votes": 199916,
+                "runner_pct": 34.28,
+                "margin_votes": 30960,
+                "margin_pct": 5.31,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.54
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Dr. Thokchom Meinya",
+                "winner_party": "INC",
+                "winner_votes": 154055,
+                "winner_pct": 37,
+                "runner_up": "Moirangthem Nara",
+                "runner_party": "CPI",
+                "runner_votes": 104722,
+                "runner_pct": 25.15,
+                "margin_votes": 49333,
+                "margin_pct": 11.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.22
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Th. Chaoba",
+                "winner_party": "MSCP",
+                "winner_votes": 153387,
+                "winner_pct": 34.65,
+                "runner_up": "Khaidem Mani",
+                "runner_party": "MPP",
+                "runner_votes": 145192,
+                "runner_pct": 32.8,
+                "margin_votes": 8195,
+                "margin_pct": 1.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.88
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Thounaojam Chaoba Singh",
+                "winner_party": "MSCP",
+                "winner_votes": 131972,
+                "winner_pct": 30.54,
+                "runner_up": "Okram Joy Singh",
+                "runner_party": "MPP",
+                "runner_votes": 115785,
+                "runner_pct": 26.79,
+                "margin_votes": 16187,
+                "margin_pct": 3.75,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.09
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Th. Chaoba",
+                "winner_party": "INC",
+                "winner_votes": 119881,
+                "winner_pct": 29.3,
+                "runner_up": "Nongmaithem Pahari",
+                "runner_party": "FPM",
+                "runner_votes": 83293,
+                "runner_pct": 20.36,
+                "margin_votes": 36588,
+                "margin_pct": 8.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.18
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Yamnam Yaima",
+                "winner_party": "MPP",
+                "winner_votes": 169692,
+                "winner_pct": 46.09,
+                "runner_up": "R. K. Jainchandra Singh",
+                "runner_party": "INC",
+                "runner_votes": 148595,
+                "runner_pct": 40.36,
+                "margin_votes": 21097,
+                "margin_pct": 5.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.47
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "N. Tombi Singh",
+                "winner_party": "INC",
+                "winner_votes": 154679,
+                "winner_pct": 39.63,
+                "runner_up": "Haobam Bhuban",
+                "runner_party": "MPP",
+                "runner_votes": 147128,
+                "runner_pct": 37.7,
+                "margin_votes": 7551,
+                "margin_pct": 1.93,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.01
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "N. Tombi Singh",
+                "winner_party": "INC",
+                "winner_votes": 104091,
+                "winner_pct": 24.33,
+                "runner_up": "Oinam Tomba",
+                "runner_party": "IND",
+                "runner_votes": 89362,
+                "runner_pct": 20.89,
+                "margin_votes": 14729,
+                "margin_pct": 3.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 85.94
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Ngangom Mohendra",
+                "winner_party": "CPI",
+                "winner_votes": 69670,
+                "winner_pct": 18.85,
+                "runner_up": "Ningthoujam Benoy Singh",
+                "runner_party": "INC(I)",
+                "runner_votes": 57724,
+                "runner_pct": 15.62,
+                "margin_votes": 11946,
+                "margin_pct": 3.23,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.16
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "N. Tombi Singh",
+                "winner_party": "INC",
+                "winner_votes": 105740,
+                "winner_pct": 42.67,
+                "runner_up": "Alimudin",
+                "runner_party": "MPP",
+                "runner_votes": 80081,
+                "runner_pct": 32.32,
+                "margin_votes": 25659,
+                "margin_pct": 10.35,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.69
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "N. Tombi Singh",
+                "winner_party": "INC",
+                "winner_votes": 40933,
+                "winner_pct": 29.3,
+                "runner_up": "M. Meghachandra",
+                "runner_party": "CPI",
+                "runner_votes": 38900,
+                "runner_pct": 27.85,
+                "margin_votes": 2033,
+                "margin_pct": 1.45,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.79
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "M. Meghachandra",
+                "winner_party": "CPI",
+                "winner_votes": 91131,
+                "winner_pct": 45.72,
+                "runner_up": "R. K. J. Singh",
+                "runner_party": "INC",
+                "runner_votes": 74148,
+                "runner_pct": 37.2,
+                "margin_votes": 16983,
+                "margin_pct": 8.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.72
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Salam Tombi Singh",
+                "winner_party": "INC",
+                "winner_votes": 46281,
+                "winner_pct": 31.85,
+                "runner_up": "Laisram Achaw Singh",
+                "runner_party": "Socialist",
+                "runner_votes": 33965,
+                "runner_pct": 23.38,
+                "margin_votes": 12316,
+                "margin_pct": 8.47,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.27
+            }
+        }
+    }
+}

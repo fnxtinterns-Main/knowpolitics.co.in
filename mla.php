@@ -71,25 +71,14 @@ include __DIR__ . '/includes/header.php';
                 </div>
                 <p class="text-xs text-slate-300">
                     <?php echo ($current_lang === 'hi') 
-                        ? 'संपूर्ण 325 विधायकों का सत्यापित डेटा MySQL, CSV या JSON में डाउनलोड व शेयर करें:' 
-                        : 'Download and share all 325 verified MLA records in MySQL, CSV, or JSON:'; ?>
+                        ? 'संपूर्ण 324 विधायकों का सत्यापित डेटा Excel / CSV में डाउनलोड करें:' 
+                        : 'Download all 324 verified MLA records in Excel / CSV:'; ?>
                 </p>
             </div>
             <div class="flex flex-wrap items-center gap-2">
-                <a href="database/knowpolitics_mlas.sql" download class="inline-flex items-center gap-1.5 bg-brandOrange hover:bg-brandOrangeDark text-white text-xs font-black px-3.5 py-2 rounded-xl transition-all shadow-sm">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                    <span>MySQL .SQL Dump</span>
-                </a>
-                <a href="data/mlas_all.csv" download class="inline-flex items-center gap-1.5 bg-slate-700 hover:bg-slate-600 text-white text-xs font-bold px-3.5 py-2 rounded-xl border border-slate-600 transition-all">
-                    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                <a href="data/mlas_all.csv" download class="inline-flex items-center gap-1.5 bg-brandOrange hover:bg-brandOrangeDark text-white text-xs font-black px-4 py-2 rounded-xl transition-all shadow-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
                     <span>Excel / CSV</span>
-                </a>
-                <a href="data/mlas_all.json" download class="inline-flex items-center gap-1.5 bg-slate-700 hover:bg-slate-600 text-white text-xs font-bold px-3.5 py-2 rounded-xl border border-slate-600 transition-all">
-                    <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
-                    <span>JSON API</span>
-                </a>
-                <a href="database/import.php" class="inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white text-xs font-bold px-3 py-2 rounded-xl border border-slate-700 transition-all">
-                    <span>⚙️ Setup DB</span>
                 </a>
             </div>
         </div>

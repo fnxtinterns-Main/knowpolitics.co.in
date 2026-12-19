@@ -1,0 +1,492 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 194,
+        "starred_count": 5,
+        "unstarred_count": 189,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "FASTag-based Toll Collection",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Strengthening MSME Clusters and Common Facility Centres",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Quantity Of Wheat And Rice",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3988_x1OMMd.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Target and Status for Construction of House under PMAY-G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3769_t1y4Rf.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "PM-VBRY",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3507_6ykosQ.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Prevention and Control of NCDs",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3438_mnCLz1.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Promotion of Semiconductor Manufacturing and Strengthening of Electronics Ecosystem",
+                "type": "Starred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS246_4supby.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Operationalisation of the Panchayat Devolution Index",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2584_xd2uaN.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Progress of AB-PMJAY",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2111_GmDWoT.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Promotion of Digital Technologies in Water Resources Management",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1941_ZFToGx.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "MATSYA 6000",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1633_oCyLiz.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "BharatTradeNet",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1552_bv9hA7.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Promoting Sports and Physical Fitness in Gujarat",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1341_RJgT9C.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Use of Artificial Intelligence in AYUSH System",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1064_JKaWZV.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "27,120,0,2,7",
+        "allocated_cr": 18.96,
+        "expenditure_cr": 3.95,
+        "works_recommended": 224,
+        "works_sanctioned": 164,
+        "works_completed": 79,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2024-2025\/151158-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Bhenkavad village of Bhanvad taluka is RCC in Kublavdar area. For construction of shed.",
+                "agency": "DEVBHUMI DWARKA(DISTRICT COLLECTOR DEVBHUMI DWARKA_IDA)",
+                "amount_lakh": 2.98,
+                "date": "",
+                "letter_no": "LN\/MP588\/2024-2025\/379"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/161448-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Paver block work on the road to the Leuva Patel community in Mota Panchdevda village",
+                "agency": "JAMNAGAR(DISTRICT COLLECTOR JAMNAGAR_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP588\/2024-2025\/381"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/163060-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "For paver block work on the road from the corner of Ram Mandir in Sadodar village to the place of Khadiya Sheri Surapura Dada",
+                "agency": "JAMNAGAR(DISTRICT COLLECTOR JAMNAGAR_IDA)",
+                "amount_lakh": 3.99,
+                "date": "",
+                "letter_no": "LN\/MP588\/2024-2025\/387"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/202376-9.2 Construction of water tanks",
+                "description": "Lack of grant construction of drinking water tank ancillary pipeline and tap etc behind Machhu Mandir in Machhu Nagar",
+                "agency": "JAMNAGAR(DISTRICT COLLECTOR JAMNAGAR_IDA)",
+                "amount_lakh": 0.49,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/406"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/198731-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "For paver block work from main market to Ram Mandir Chora in Bawdidal village of Jamjodhpur taluka",
+                "agency": "JAMNAGAR(DISTRICT COLLECTOR JAMNAGAR_IDA)",
+                "amount_lakh": 3.49,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/401"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/202417-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "For paver block work in the cowshed in Vavdi village",
+                "agency": "JAMNAGAR(DISTRICT COLLECTOR JAMNAGAR_IDA)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/416"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/202421-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "From Suma Naga shop to Veja Khima house in Nana Khadba village of Lalpur taluka for paver block work",
+                "agency": "JAMNAGAR(DISTRICT COLLECTOR JAMNAGAR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/420"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/202429-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "For paver block work in Khimlia village Samajwadi",
+                "agency": "JAMNAGAR(DISTRICT COLLECTOR JAMNAGAR_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/424"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/213399-1.5 Construction of community centers and community halls",
+                "description": "For the work of community hall in Paniya Nesh scheduled tribe area in Satapar village",
+                "agency": "JAMNAGAR(DISTRICT COLLECTOR JAMNAGAR_IDA)",
+                "amount_lakh": 4.45,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/469"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/190064-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Work on cremation roof in Bankodi-Keshavpur village of Kalyanpur taluka",
+                "agency": "DEVBHUMI DWARKA(DISTRICT COLLECTOR DEVBHUMI DWARKA_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/397"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/202368-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C C Road work on the road from Lilabhai house to Keshubhai house in Gorana village",
+                "agency": "DEVBHUMI DWARKA(DISTRICT COLLECTOR DEVBHUMI DWARKA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/405"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/197530-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Paver block work on the road to the cemetery in Junifot village of Khambhaliya taluka",
+                "agency": "DEVBHUMI DWARKA(DISTRICT COLLECTOR DEVBHUMI DWARKA_IDA)",
+                "amount_lakh": 3.48,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/399"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/202624-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "For paver block work from Amarshi Ganesh house to Radhu Manji house in Motaitala village",
+                "agency": "JAMNAGAR(DISTRICT COLLECTOR JAMNAGAR_IDA)",
+                "amount_lakh": 4.93,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/451"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/175005-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "For paver block work in  Rajeshbhai Raymalbhai house",
+                "agency": "JAMNAGAR(DISTRICT COLLECTOR JAMNAGAR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP588\/2024-2025\/392"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/213370-11.1 Construction of culverts and bridges",
+                "description": "new Uvativaru bridge near Pitha Ranmal farm in Khajuriya village",
+                "agency": "DEVBHUMI DWARKA(DISTRICT COLLECTOR DEVBHUMI DWARKA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/458"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/202419-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "For the work of paver blocks that are missing in the main market in Rangpar village",
+                "agency": "JAMNAGAR(DISTRICT COLLECTOR JAMNAGAR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/418"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/208023-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "For paver block work on the road from Bharat Raymal s house to Theba in Hapa village",
+                "agency": "JAMNAGAR(DISTRICT COLLECTOR JAMNAGAR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/457"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/213423-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "For paver block work in the Scheduled  tribe area near the temple of Jojari Momai Mataji in Kalyanpur village",
+                "agency": "DEVBHUMI DWARKA(DISTRICT COLLECTOR DEVBHUMI DWARKA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/477"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/196482-1.5 Construction of community centers and community halls",
+                "description": "Mota Kalavad village of Bhanvad taluka, next to the Ahir community, opposite Pirkhakhara, work on a community hall",
+                "agency": "DEVBHUMI DWARKA(DISTRICT COLLECTOR DEVBHUMI DWARKA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/398"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP588\/2025-2026\/213386-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Paver block work on the main road connecting Ahir Samaj to Khambhaliya damar road in Kolva village",
+                "agency": "DEVBHUMI DWARKA(DISTRICT COLLECTOR DEVBHUMI DWARKA_IDA)",
+                "amount_lakh": 4.87,
+                "date": "",
+                "letter_no": "LN\/MP588\/2025-2026\/465"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Jamnagar_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2004",
+                "member": "Ahir Vikrambhai Arjanbhai Madam",
+                "party": "INC"
+            },
+            {
+                "year": "2009",
+                "member": "Ahir Vikrambhai Arjanbhai Madam",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Poonamben Hematbhai Maadam",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Poonamben Hematbhai Maadam",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Poonamben Hematbhai Maadam",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Poonamben Maadam",
+                "winner_party": "BJP",
+                "winner_votes": 620049,
+                "winner_pct": 58.93,
+                "runner_up": "J. P. Maraviya",
+                "runner_party": "INC",
+                "runner_votes": 382041,
+                "runner_pct": 36.31,
+                "margin_votes": 238008,
+                "margin_pct": 22.62,
+                "nota_votes": 11084,
+                "nota_pct": 1.05,
+                "turnout_pct": 57.84
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Poonamben Hematbhai Maadam",
+                "winner_party": "BJP",
+                "winner_votes": 591588,
+                "winner_pct": 58.52,
+                "runner_up": "Ahir Mulubhai Ranmalbhai Kandoriya",
+                "runner_party": "INC",
+                "runner_votes": 354784,
+                "runner_pct": 35.09,
+                "margin_votes": 236804,
+                "margin_pct": 23.43,
+                "nota_votes": 7799,
+                "nota_pct": 0.77,
+                "turnout_pct": 61.03
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Poonamben Hematbhai Maadam",
+                "winner_party": "BJP",
+                "winner_votes": 484412,
+                "winner_pct": 56.81,
+                "runner_up": "Ahir Vikrambhai Arjanbhai Madam",
+                "runner_party": "INC",
+                "runner_votes": 309123,
+                "runner_pct": 36.25,
+                "margin_votes": 175289,
+                "margin_pct": 20.56,
+                "nota_votes": 6588,
+                "nota_pct": 0.77,
+                "turnout_pct": 57.99
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Ahir Vikrambhai Arjanbhai Madam",
+                "winner_party": "INC",
+                "winner_votes": 281403,
+                "winner_pct": 47.33,
+                "runner_up": "Rameshbhai Mungra",
+                "runner_party": "BJP",
+                "runner_votes": 254976,
+                "runner_pct": 42.89,
+                "margin_votes": 26418,
+                "margin_pct": 2.03,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 45.79
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Ahir Vikrambhai Arjanbhai Madam",
+                "winner_party": "INC",
+                "winner_votes": 204468,
+                "winner_pct": 47.17,
+                "runner_up": "Chandresh Patel Kordia",
+                "runner_party": "BJP",
+                "runner_votes": 198875,
+                "runner_pct": 45.88,
+                "margin_votes": 5593,
+                "margin_pct": 1.93,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 40.43
+            }
+        }
+    }
+}

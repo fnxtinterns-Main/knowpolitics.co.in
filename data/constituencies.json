@@ -7832,7 +7832,20 @@
             "type": "Lok Sabha"
         }
     ],
-    "dadra-and-nagar-haveli": [],
+    "dadra-and-nagar-haveli": [
+        {
+            "name_en": "Dadra and Nagar Haveli",
+            "name_hi": "Dadra and Nagar Haveli",
+            "type": "Lok Sabha",
+            "rep": "Kalaben Delkar"
+        },
+        {
+            "name_en": "Daman and Diu",
+            "name_hi": "Daman and Diu",
+            "type": "Lok Sabha",
+            "rep": "Umeshbhai Patel"
+        }
+    ],
     "ladakh": [
         {
             "id": "ladakh-ls-1",
@@ -7852,26 +7865,6 @@
             "name_en": "Lakshadweep",
             "rep": "Muhammed Hamdulla Sayeed",
             "party": "INC",
-            "type": "Lok Sabha"
-        }
-    ],
-    "dadra-and-nh-and-daman-and-diu": [
-        {
-            "id": "dadra-and-nh-and-daman-and-diu-ls-1",
-            "no": 1,
-            "name_hi": "Dadra and Nagar Haveli",
-            "name_en": "Dadra and Nagar Haveli",
-            "rep": "Kalaben Delkar",
-            "party": "BJP",
-            "type": "Lok Sabha"
-        },
-        {
-            "id": "dadra-and-nh-and-daman-and-diu-ls-2",
-            "no": 2,
-            "name_hi": "Daman and Diu",
-            "name_en": "Daman and Diu",
-            "rep": "Umeshbhai Patel",
-            "party": "IND",
             "type": "Lok Sabha"
         }
     ]

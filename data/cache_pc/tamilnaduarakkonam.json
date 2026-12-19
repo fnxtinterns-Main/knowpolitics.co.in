@@ -1,0 +1,660 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 36
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 23
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 52
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 57
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 53
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 50
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 25
+            }
+        ],
+        "total_questions": 160,
+        "starred_count": 2,
+        "unstarred_count": 158,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Assessment of rising Electricity Demand",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Opportunities For Researchers, Innovators And Technology Professionals",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3989_PnuLMx.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Sustainable Agricultural Practices",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3821_zRvVM2.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Integration of Artificial Intelligence in Liberal Arts Education",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3493_JanZxM.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Widespread Sleep Disorders",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3369_0bgWN3.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Pedestrian Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3035_OaJYbR.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Expansion of Sovereign Artificial Intelligence Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2807_hKyI1X.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Crop Diversification and Micro Irrigation",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2719_uvbpaX.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Protection of Existing Natural Forests",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2451_T3qpTW.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Drugs and Magic Remedies Act 1954",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2095_OxDQCW.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Domestic Oil and Natural Gas Production",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1862_0ZPxb6.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Measures to Reinforce Trust in Digital Governance System",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1622_K0sdIX.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Crop Insurance Assessment Systems",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1453_FZDdNa.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Tree Felling and Timber Transit Framework",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1236_TijF3u.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Availability of DAP",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1051_RzDlt4.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,364,0,2,7",
+        "allocated_cr": 19.18,
+        "expenditure_cr": 7.55,
+        "works_recommended": 167,
+        "works_sanctioned": 135,
+        "works_completed": 78,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2024-2025\/143499-4.5 Construction of veterinary hospitals and dispensaries",
+                "description": "Compound Wall and Other Work In rural Vetrinery Dispencery at Velanchery Village",
+                "agency": "THIRUVALLUR(DISTRICT COLLECTOR TIRUVALLUR_IDA)",
+                "amount_lakh": 9.97,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2024-2025\/143500-12.5 Renovation of ponds and lakes",
+                "description": "Chekkanur to Ramakrishnapuram Road Big Lake Retaining Work",
+                "agency": "THIRUVALLUR(DISTRICT COLLECTOR TIRUVALLUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2024-2025\/166512-1.5 Construction of community centers and community halls",
+                "description": "Construction of Multi Purpose Building at draupadi Amman Koil Street",
+                "agency": "THIRUVALLUR(DISTRICT COLLECTOR TIRUVALLUR_IDA)",
+                "amount_lakh": 11.99,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2024-2025\/166510-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of Retainning Wall around Kosasthali River near Sangeetkuppam",
+                "agency": "THIRUVALLUR(DISTRICT COLLECTOR TIRUVALLUR_IDA)",
+                "amount_lakh": 9.9,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2024-2025\/160039-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Cement road at Thanigaipolur,Melkandigai village",
+                "agency": "Ranipet(District Collector, Ranipet_2)",
+                "amount_lakh": 14.99,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/166511-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of kaliyarangam at Govt High School karimbedu panchayat in pallipet union ,Tiruvallur District",
+                "agency": "THIRUVALLUR(DISTRICT COLLECTOR TIRUVALLUR_IDA)",
+                "amount_lakh": 6.65,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/161188-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of retaining Wall",
+                "agency": "THIRUVALLUR(DISTRICT COLLECTOR TIRUVALLUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/160043-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "construction of Storm water Drain at ward no 2",
+                "agency": "Ranipet(District Collector, Ranipet_2)",
+                "amount_lakh": 3.5,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/160025-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of Cement Road on the way to Burial Ground near Reddivalam",
+                "agency": "Ranipet(District Collector, Ranipet_2)",
+                "amount_lakh": 7.5,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/160042-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of Cement road at MAdurputhu kandigai village on way to Burial ground",
+                "agency": "Ranipet(District Collector, Ranipet_2)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/160057-2.1 Construction of bus-sheds or bus-stops",
+                "description": "construction of bus shed",
+                "agency": "THIRUVALLUR(DISTRICT COLLECTOR TIRUVALLUR_IDA)",
+                "amount_lakh": 6.48,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/160031-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "Constrution of Paver block in Community health center Melvisharam",
+                "agency": "Ranipet(District Collector, Ranipet_2)",
+                "amount_lakh": 15.99,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/160054-9.1 Construction of public toilets and bathrooms",
+                "description": "Construction of Public Toilet",
+                "agency": "Ranipet(District Collector, Ranipet_2)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/169194-9.9 Providing supply pipelines for drinking water",
+                "description": "Construction of Culvert at 10th ward Nannumiyan Saibu street",
+                "agency": "Ranipet(District Collector, Ranipet_2)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/169191-9.9 Providing supply pipelines for drinking water",
+                "description": "Construction of Culvert at 10th ward jabar Masthan darga Road",
+                "agency": "Ranipet(District Collector, Ranipet_2)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/169195-9.5 Installing tube-wells and borewells",
+                "description": "Installation of Borewell",
+                "agency": "Ranipet(District Collector, Ranipet_2)",
+                "amount_lakh": 2.1,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/160030-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Anganwadi Building at Ward no22- MarketSchool",
+                "agency": "Ranipet(District Collector, Ranipet_2)",
+                "amount_lakh": 17.5,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/160058-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Boundary walls and Paver block",
+                "agency": "THIRUVALLUR(DISTRICT COLLECTOR TIRUVALLUR_IDA)",
+                "amount_lakh": 6.5,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/170398-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Caonstruction of Cement road at rendadi",
+                "agency": "Ranipet(District Collector, Ranipet_2)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/60"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP017\/2025-2026\/160041-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of Head master Room at Saynapuram Government School and Paver block installation",
+                "agency": "Ranipet(District Collector, Ranipet_2)",
+                "amount_lakh": 12.98,
+                "date": "",
+                "letter_no": "LN\/MP017\/2024-2025\/52"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Arakkonam_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1977",
+                "member": "O. V. Alagesan",
+                "party": "INC"
+            },
+            {
+                "year": "1980",
+                "member": "A. M. Velu",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "Jeevarathinam Rangaswamy",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Jeevarathinam Rangaswamy",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "Jeevarathinam Rangaswamy",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "A. M. Velu",
+                "party": "TMC(M)"
+            },
+            {
+                "year": "1998",
+                "member": "C. Gopal",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1999",
+                "member": "S. Jagathrakshakan",
+                "party": "DMK"
+            },
+            {
+                "year": "2004",
+                "member": "R. Velu",
+                "party": "PMK"
+            },
+            {
+                "year": "2009",
+                "member": "S. Jagathrakshakan",
+                "party": "DMK"
+            },
+            {
+                "year": "2014",
+                "member": "G. Hari",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "S. Jagathrakshakan",
+                "party": "DMK"
+            },
+            {
+                "year": "2024",
+                "member": "S. Jagathrakshakan",
+                "party": "DMK"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "S. Jagathrakshakan",
+                "winner_party": "DMK",
+                "winner_votes": 563216,
+                "winner_pct": 48.39,
+                "runner_up": "A. L. Vijayan",
+                "runner_party": "ADMK",
+                "runner_votes": 256656,
+                "runner_pct": 22.05,
+                "margin_votes": 306559,
+                "margin_pct": 26.34,
+                "nota_votes": 12613,
+                "nota_pct": 1.08,
+                "turnout_pct": 74.19
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "S. Jagathrakshakan",
+                "winner_party": "DMK",
+                "winner_votes": 672190,
+                "winner_pct": 57.47,
+                "runner_up": "A. K. Moorthy",
+                "runner_party": "PMK",
+                "runner_votes": 343234,
+                "runner_pct": 29.34,
+                "margin_votes": 328956,
+                "margin_pct": 28.12,
+                "nota_votes": 12179,
+                "nota_pct": 1.04,
+                "turnout_pct": 77.98
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "G. Hari",
+                "winner_party": "AIADMK",
+                "winner_votes": 493534,
+                "winner_pct": 45.75,
+                "runner_up": "N. R. Elango",
+                "runner_party": "DMK",
+                "runner_votes": 252768,
+                "runner_pct": 23.43,
+                "margin_votes": 240766,
+                "margin_pct": 22.32,
+                "nota_votes": 10370,
+                "nota_pct": 0.96,
+                "turnout_pct": 76.95
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "S. Jagathrakshakan",
+                "winner_party": "DMK",
+                "winner_votes": 415041,
+                "winner_pct": 48.75,
+                "runner_up": "R. Velu",
+                "runner_party": "PMK",
+                "runner_votes": 305245,
+                "runner_pct": 35.85,
+                "margin_votes": 109796,
+                "margin_pct": 12.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.5
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "R. Velu",
+                "winner_party": "PMK",
+                "winner_votes": 586911,
+                "winner_pct": 49.9,
+                "runner_up": "N. Shanmugam",
+                "runner_party": "AIADMK",
+                "runner_votes": 484715,
+                "runner_pct": 36.72,
+                "margin_votes": 102196,
+                "margin_pct": 13.18,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.83
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "S. Jagathrakshakan",
+                "winner_party": "DMK",
+                "winner_votes": 346520,
+                "winner_pct": 47.72,
+                "runner_up": "K. V. Thangkabalu",
+                "runner_party": "INC",
+                "runner_votes": 250876,
+                "runner_pct": 34.55,
+                "margin_votes": 95644,
+                "margin_pct": 13.17,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.32
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "C. Gopal",
+                "winner_party": "AIADMK",
+                "winner_votes": 359431,
+                "winner_pct": 51.56,
+                "runner_up": "A. M. Velu",
+                "runner_party": "TMC(M)",
+                "runner_votes": 309943,
+                "runner_pct": 44.46,
+                "margin_votes": 49488,
+                "margin_pct": 7.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.26
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "A. M. Velu",
+                "winner_party": "TMC(M)",
+                "winner_votes": 425974,
+                "winner_pct": 59.05,
+                "runner_up": "R. Raviram",
+                "runner_party": "INC",
+                "runner_votes": 161129,
+                "runner_pct": 22.34,
+                "margin_votes": 264845,
+                "margin_pct": 36.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.21
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Jeevarathinam Rangaswamy",
+                "winner_party": "INC",
+                "winner_votes": 348516,
+                "winner_pct": 53.9,
+                "runner_up": "M. Kannaiyan",
+                "runner_party": "DMK",
+                "runner_votes": 171806,
+                "runner_pct": 26.57,
+                "margin_votes": 176710,
+                "margin_pct": 27.33,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.23
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Jeevarathinam Rangaswamy",
+                "winner_party": "INC",
+                "winner_votes": 299587,
+                "winner_pct": 42.77,
+                "runner_up": "K. Murthy",
+                "runner_party": "DMK",
+                "runner_votes": 237194,
+                "runner_pct": 33.86,
+                "margin_votes": 62393,
+                "margin_pct": 8.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.07
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Jeevarathinam Rangaswamy",
+                "winner_party": "INC",
+                "winner_votes": 292606,
+                "winner_pct": 52.2,
+                "runner_up": "Pulavar K Govindan",
+                "runner_party": "DMK",
+                "runner_votes": 231664,
+                "runner_pct": 41.33,
+                "margin_votes": 60942,
+                "margin_pct": 10.87,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 78.26
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "A. M. Velu",
+                "winner_party": "INC(I)",
+                "winner_votes": 278516,
+                "winner_pct": 60.83,
+                "runner_up": "A. M. Ragunathan",
+                "runner_party": "AIADMK",
+                "runner_votes": 161155,
+                "runner_pct": 35.2,
+                "margin_votes": 117361,
+                "margin_pct": 25.63,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.74
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "O. V. Alagesan",
+                "winner_party": "INC",
+                "winner_votes": 243818,
+                "winner_pct": 52.4,
+                "runner_up": "N. Veeraswami",
+                "runner_party": "DMK",
+                "runner_votes": 185954,
+                "runner_pct": 39.96,
+                "margin_votes": 57864,
+                "margin_pct": 12.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.62
+            }
+        }
+    }
+}

@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 19
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 38
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 70
+            }
+        ],
+        "total_questions": 136,
+        "starred_count": 6,
+        "unstarred_count": 130,
+        "recent_questions": [
+            {
+                "date": "11.08.2026",
+                "title": "Gaps in Agriculture Data Collection System",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3720_9Dk9uq.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Integration of SWAYAM and MOOCs in HEIs Curriculum",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3498_ezhBtn.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Proposal for NEET PA Entrance Test",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3433_RLC9Ps.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Response of States to Rooftop Solar Installations",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2806_bFn9By.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Oilseed and Palm Oil Production",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2630_fig7lJ.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Insulin Awiqi of Novo Nordisk",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2168_IQfb4W.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Rollout of E-25 Petrol",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1870_eSmLhU.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Legislation for Artificial Intelligence",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1645_Bh5k9F.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Transmission Infrastructure for Evacuation of Renewable Energy",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1780_lHw4XE.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Launching of VB-G RAM-G Scheme",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1587_wzWjeM.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Low rate of realisation under IBC",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1195_LsRlTR.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Disinvestment and Asset Monetisation",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1364_v8aLA0.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Internship Stipend of FMGs",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU956_yngEiL.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Roadmap on Pumped Storage Projects",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU707_YiLyKh.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Prices of Petrol and Petroleum Products",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU881_O8RfME.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,366,0,2,7",
+        "allocated_cr": 15.56,
+        "expenditure_cr": 8.67,
+        "works_recommended": 117,
+        "works_sanctioned": 78,
+        "works_completed": 69,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2024-2025\/141240-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "11th ward, sasthiri street,consrection of cc road at tirupur corpration",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 7.5,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2024-2025\/138590-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Providing speech processor Nucleus -8 OT the Cochlear Medical Device company Restore hearing at the very earliest  at S.P.shivani priya D\/o. shanmugarm, Thendral nagar, Perundurai.",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 7.3,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2024-2025\/181799-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PATTLUR PANCHAYAT - PROVIDING CC ROAD FROM BOMMANPATTI TO PERUMAL KOVIL -ERODE DISTRICT",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 20.15,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2024-2025\/181802-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PROVIDING THAR ROAD FROM THANNEERPALLAM ROAD TO KOPPUKADU ROAD , KOMARAYANUR PANCHAYAT, ERODE DISTRICT",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 25,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2024-2025\/141294-10.2 Lighting of public spaces",
+                "description": "ward no 8th, kanga nagar, nall road near at tiruppur corpration",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 5.3,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2024-2025\/141295-10.2 Lighting of public spaces",
+                "description": "ward no 8, palanissamy nagar,nanthaa nagar naal road near at tiruppur corpration",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 5.34,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2024-2025\/138572-9.2 Construction of water tanks",
+                "description": "Construction of 30000 ltr OHT at Aathiyur Kalaivani garden H\/o. Veliampathi, Uthukuli Block",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2024-2025\/138564-10.2 Lighting of public spaces",
+                "description": "Providing Highmass light at ward no 43 Vetathallankadu Ration shop near - Tiruppur corporation",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 5.39,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2024-2025\/141245-10.2 Lighting of public spaces",
+                "description": "ward no 36th, suusaiyaapuram near T.M.C colany at tirupur corpration",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 5.35,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2025-2026\/141430-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Anthiyur,ammapettai thaalukka,maanikkamplaiyam  H\/o consraction of road at erode",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 18.07,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2025-2026\/146609-9.2 Construction of water tanks",
+                "description": "Construction of 30000lr OHT  Ward No. 14 old Arisana Colony at Athani TP",
+                "agency": "ERODE(DISTRICT_COLLECTORE_ERODE_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2025-2026\/141300-10.2 Lighting of public spaces",
+                "description": "ward no 10th,aaththuppalaiyam road near at tiruppur corpration",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 5.28,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2025-2026\/138574-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing BT Road at Mallankattupudur H\/o. Punjaithalavaipalayam, Uthukuli block",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 15.01,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2025-2026\/141246-10.2 Lighting of public spaces",
+                "description": "ward no 18th, katta pomman nagar near main road at tiruppuur corpration",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 5.27,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2025-2026\/138563-10.2 Lighting of public spaces",
+                "description": "Providing Highmass light at ward no-32 Golden nagar -Tiruppur corporation",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 5.11,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2025-2026\/138591-10.2 Lighting of public spaces",
+                "description": "Providing Highmass light at ward no.25 near Solipalayam Bus stop - Tiruppur corporation",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 5.35,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2025-2026\/138565-10.2 Lighting of public spaces",
+                "description": "Providing Highmass light at ward no 24 Sathya nagar - Tiruppur corporation",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 5.1,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2025-2026\/141243-10.2 Lighting of public spaces",
+                "description": "ward no 14th, arulmiku sri maakaliyamman kovil at tiruppur corpration",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 5.33,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2025-2026\/181810-10.2 Lighting of public spaces",
+                "description": "PROVIDING HIGHMASS LIGHT AT MARIYAPURAM , MERKUPATHI PANCHAYAT, TIRUPPUR DIST.",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 5.49,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP745\/2025-2026\/141247-11.8 Construction of road under bridge",
+                "description": "ward no 11th, puthukkaalani,thiyaaki kumaran extention street,near at tiruppuur corpration",
+                "agency": "TIRUPPUR(DISTRICT COLLECTOR TIRUPPUR_IDA)",
+                "amount_lakh": 5.5,
+                "date": "",
+                "letter_no": "LN\/MP745\/2024-2025\/41"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Tiruppur_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "AIADMK",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "C. Sivasamy",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2014",
+                "member": "V. Sathyabama",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "K. Subbarayan",
+                "party": "CPI"
+            },
+            {
+                "year": "2024",
+                "member": "K. Subbarayan",
+                "party": "CPI"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "K. Subbarayan",
+                "winner_party": "CPI",
+                "winner_votes": 472739,
+                "winner_pct": 41.38,
+                "runner_up": "P. Arunachalam",
+                "runner_party": "ADMK",
+                "runner_votes": 346811,
+                "runner_pct": 30.35,
+                "margin_votes": 125928,
+                "margin_pct": 11.03,
+                "nota_votes": 17737,
+                "nota_pct": 1.55,
+                "turnout_pct": 70.62
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "K. Subbarayan",
+                "winner_party": "CPI",
+                "winner_votes": 508725,
+                "winner_pct": 45.6,
+                "runner_up": "M. S. M. Anandan",
+                "runner_party": "AIADMK",
+                "runner_votes": 415357,
+                "runner_pct": 37.23,
+                "margin_votes": 93368,
+                "margin_pct": 8.37,
+                "nota_votes": 21861,
+                "nota_pct": 1.96,
+                "turnout_pct": 73.21
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "V. Sathyabama",
+                "winner_party": "AIADMK",
+                "winner_votes": 442778,
+                "winner_pct": 42.73,
+                "runner_up": "N. Dinesh Kumar",
+                "runner_party": "DMDK",
+                "runner_votes": 263463,
+                "runner_pct": 25.42,
+                "margin_votes": 179315,
+                "margin_pct": 17.3,
+                "nota_votes": 13941,
+                "nota_pct": 1.35,
+                "turnout_pct": 76.38
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "C. Sivasamy",
+                "winner_party": "AIADMK",
+                "winner_votes": 295731,
+                "winner_pct": 39.92,
+                "runner_up": "S. K. Kharventhan",
+                "runner_party": "INC",
+                "runner_votes": 210385,
+                "runner_pct": 28.4,
+                "margin_votes": 85346,
+                "margin_pct": 11.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.64
+            }
+        }
+    }
+}

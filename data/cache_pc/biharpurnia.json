@@ -1,0 +1,513 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 82
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 74
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 76
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 70
+            }
+        ],
+        "total_questions": 141,
+        "starred_count": 15,
+        "unstarred_count": 126,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Development of Greenfield Airports",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Gram Panchayats",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3686_OOeXME.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Financial Irregularities in Cooperative Societies",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3806_2VxZoy.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Transparency in Appointment of Judges",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3450_cRasjS.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Projects to increase Power Generation, Transmission and Distribution Capacity",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3209_MYEKuB.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Development of Katihar Junction",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS245_oml0tP.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Review of Organic Farming",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2742_XQlqHn.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Digital Education in Rural and Deprived Areas",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2500_DjoOEG.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Arbitrary Fees at Private Clinics",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2295_OPYLvQ.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Status of Expressway Projects in Bihar",
+                "type": "Starred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS174_E9AHYG.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Status of Irrigation Projects",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1858_C64nqH.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Mega Food Parks and Food Processing Projects",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1967_mHdiDR.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Modern Farming and Agro Processing",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1582_B61I9b.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Time-bound Disposal of Cases in ESIC",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1176_FlXmlO.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Development of Purnia Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU877_Y1sVTZ.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "6,57,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 8.9,
+        "works_recommended": 171,
+        "works_sanctioned": 96,
+        "works_completed": 46,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/143095-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light ramnagar chauk ke pas aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/143094-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light K.P. Market chauk ke pas aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/142800-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light renu udhan (line bajar) me aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/142795-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light DRC bhawan ke samne aek adad\n adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/142733-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light maranga chauk bypass aek adad  adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/142797-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light samharnalay parishar me aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/142796-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light domrahi income tax office ke samne\n aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/143093-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light maranga durga mandir ke bagal me aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/143092-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light ufrail sharma tola me kumud yadav ke ghar ke samne aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/143091-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light ufrail gaon me shree krishn mandir ke pas aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/143126-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light maranga oli tola me aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/143129-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light marnga bind toli me aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/143123-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light guddu pokhar ke sima par aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/143087-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light purniya medical college aewm asptal parishar me char  adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 34,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/142798-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light loha patti me aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/143122-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light rifuji colony me aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/143121-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light hasada paswan tola me aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/142799-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light rajani chauk aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/143096-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light madhopada badi masjid ke bagal me aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18041\/2024-2025\/143120-10.6 Street lights",
+                "description": "16 miter unchai wale L.E.D. (150*8) high mask light line bajar V.I.P. tola chauk me aek adad adhisthapit karne ki anusansha ki jati hai",
+                "agency": "PURNIA(DISTRICT PLANNING OFFICER PURNIA_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP18041\/2024-2025\/6"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Purnia_Lok_Sabha_constituency",
+        "swing_count": 3,
+        "dominant_party": "Independent",
+        "timeline": [
+            {
+                "year": "1999",
+                "member": "Rajesh Ranjan",
+                "party": "Independent"
+            },
+            {
+                "year": "2004",
+                "member": "Uday Singh",
+                "party": "BJP"
+            },
+            {
+                "year": "2009",
+                "member": "Uday Singh",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Santosh Kumar Kushwaha",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2019",
+                "member": "Santosh Kumar Kushwaha",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2024",
+                "member": "Pappu Yadav",
+                "party": "Independent"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री राजेश रंजन (पप्पू यादव)",
+                "winner_party": "IND",
+                "winner_votes": 567556,
+                "winner_pct": 47.46,
+                "runner_up": "Santosh Kumar",
+                "runner_party": "JD(U)",
+                "runner_votes": 543709,
+                "runner_pct": 45.47,
+                "margin_votes": 23847,
+                "margin_pct": 1.99,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.08
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Santosh Kumar Kushwaha",
+                "winner_party": "JD(U)",
+                "winner_votes": 632924,
+                "winner_pct": 54.85,
+                "runner_up": "Uday Singh",
+                "runner_party": "INC",
+                "runner_votes": 369463,
+                "runner_pct": 32.02,
+                "margin_votes": 263461,
+                "margin_pct": 22.83,
+                "nota_votes": 18569,
+                "nota_pct": 1.61,
+                "turnout_pct": 65.37
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Santosh Kumar Kushwaha",
+                "winner_party": "JD(U)",
+                "winner_votes": 418826,
+                "winner_pct": 41.15,
+                "runner_up": "Uday Singh",
+                "runner_party": "BJP",
+                "runner_votes": 302157,
+                "runner_pct": 29.69,
+                "margin_votes": 116669,
+                "margin_pct": 11.46,
+                "nota_votes": 11982,
+                "nota_pct": 1.18,
+                "turnout_pct": 64.31
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Uday Singh",
+                "winner_party": "BJP",
+                "winner_votes": 362952,
+                "winner_pct": 51.5,
+                "runner_up": "Shanti Priya Chandranarayan Yadav",
+                "runner_party": "IND.",
+                "runner_votes": 176725,
+                "runner_pct": 25.08,
+                "margin_votes": 186227,
+                "margin_pct": 26.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.99
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Uday Singh",
+                "winner_party": "BJP",
+                "winner_votes": 244426,
+                "winner_pct": 34.47,
+                "runner_up": "Rajesh Ranjan alias Pappu Yadav",
+                "runner_party": "LJP",
+                "runner_votes": 231543,
+                "runner_pct": 32.66,
+                "margin_votes": 12883,
+                "margin_pct": 1.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Rajesh Ranjan",
+                "winner_party": "Independent",
+                "winner_votes": 438193,
+                "winner_pct": 63.17,
+                "runner_up": "Jay Krishna Mandal",
+                "runner_party": "BJP",
+                "runner_votes": 185627,
+                "runner_pct": 26.76,
+                "margin_votes": 252566,
+                "margin_pct": 36.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            }
+        }
+    }
+}

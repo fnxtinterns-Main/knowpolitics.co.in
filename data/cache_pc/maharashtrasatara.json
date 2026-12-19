@@ -1,0 +1,617 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 6
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 0
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 5
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 60
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 55
+            }
+        ],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "21,281,0,2,7",
+        "allocated_cr": 14.99,
+        "expenditure_cr": 2.1,
+        "works_recommended": 134,
+        "works_sanctioned": 128,
+        "works_completed": 19,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2024-2025\/148464-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Constructing of concrete road anc closed drainage at Beghar Vasti at Satara Road",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148560-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "creation of concrete road from Waghoshi Road to Bahgwat Kolekar Road",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148562-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Creation of Concrete road at Haripur",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148559-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "creation of Concrete road at Vekhandwadi",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 6.64,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148516-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "creation of paver block road adjacent to jyotirling mandir at Gharalwadi",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148564-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "creation of concrete road of janani Mata Mandir",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148571-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "creation of concrete road from house of Vamanrao Salunkhe to Prakash Thorat House",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148507-1.5 Construction of community centers and community halls",
+                "description": "Construction of community hall adjacent to Balsiddha Mandir",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 14.9,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148567-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "creation of retention wall from Main road to Cremation ground",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 9.49,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148515-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "creation of paver block road adjacent to Mahadev Mandir Khochrewadi",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148915-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Boundary Wall and laying of Paver Block at Vithlai Mandir at Hanumantwadi (Yevati)",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148457-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Road and Closed drainage Behind Vitthal Ward Mandir",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/254602-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Internal Road at Village Renavale",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148480-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of Closed drain at Hirai Garden at Shiwade",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 6.95,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148477-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of concrete road at Andharwadi.",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 6.93,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148572-9.6 Providing drains and gutters for public drainage",
+                "description": "Provision of RCC Drain at Sabalwadi",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 4.93,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/253823-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction or creation of road with drainage at Village Varye",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/253828-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Creation of concrete road from house of Prashant Deshmukh to House of Yuvraj Phadtare",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18133\/2025-2026\/148513-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Creation of Crematiorium and Smashanbhumi Dahini at Malkhed",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 9.92,
+                "date": "",
+                "letter_no": "LN\/MP18133\/2024-2025\/4"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18133\/2025-2026\/148450-1.5 Construction of community centers and community halls",
+                "description": "Repair\/Construction of Community hall at Kaloshi",
+                "agency": "SATARA(DISTRICT COLLECTOR SATARA_IDA)",
+                "amount_lakh": 10,
+                "date": "22-Apr-2025",
+                "letter_no": "LN\/MP18133\/2024-2025\/1"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Satara_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Kisan Mahadeo Veer",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "Yashwantrao Balawantrao Chavan",
+                "party": "INC"
+            },
+            {
+                "year": "1971",
+                "member": "Yashwantrao Balawantrao Chavan",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Yashwantrao Balawantrao Chavan",
+                "party": "INC"
+            },
+            {
+                "year": "1980",
+                "member": "Yashwantrao Balawantrao Chavan",
+                "party": "INC(U)"
+            },
+            {
+                "year": "1984",
+                "member": "Prataprao Baburao Bhosale",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Prataprao Baburao Bhosale",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "Prataprao Baburao Bhosale",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "Hindurao Naik Nimbalkar",
+                "party": "SS"
+            },
+            {
+                "year": "1998",
+                "member": "Abhaysinh Shahumaharaj Bhosale",
+                "party": "INC"
+            },
+            {
+                "year": "1999",
+                "member": "Laxmanrao Pandurang Jadhav (Patil)",
+                "party": "NCP"
+            },
+            {
+                "year": "2004",
+                "member": "Laxmanrao Pandurang Jadhav (Patil)",
+                "party": "NCP"
+            },
+            {
+                "year": "2009",
+                "member": "Udayanraje Pratapsinh Bhosale",
+                "party": "NCP"
+            },
+            {
+                "year": "2014",
+                "member": "Udayanraje Pratapsinh Bhosale",
+                "party": "NCP"
+            },
+            {
+                "year": "2019",
+                "member": "Shriniwas Patil",
+                "party": "NCP"
+            },
+            {
+                "year": "2024",
+                "member": "Udayanraje Bhosale",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Udayanraje Bhosale",
+                "winner_party": "BJP",
+                "winner_votes": 571134,
+                "winner_pct": 47.59,
+                "runner_up": "Shashikant Shinde",
+                "runner_party": "NCP-SP",
+                "runner_votes": 538363,
+                "runner_pct": 44.86,
+                "margin_votes": 32771,
+                "margin_pct": 2.73,
+                "nota_votes": 5522,
+                "nota_pct": 0.46,
+                "turnout_pct": 63.08
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Shriniwas Patil",
+                "winner_party": "NCP",
+                "winner_votes": 636620,
+                "winner_pct": 51.04,
+                "runner_up": "Udayanraje Bhosale",
+                "runner_party": "BJP",
+                "runner_votes": 548903,
+                "runner_pct": 44.01,
+                "margin_votes": 87717,
+                "margin_pct": 7.02,
+                "nota_votes": 10159,
+                "nota_pct": 0.81,
+                "turnout_pct": 67.15
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Udayanraje Pratapsinh Bhosale",
+                "winner_party": "NCP",
+                "winner_votes": 522531,
+                "winner_pct": 53.5,
+                "runner_up": "Purushottam Bajirao Jadhav",
+                "runner_party": "Independent",
+                "runner_votes": 155937,
+                "runner_pct": 15.97,
+                "margin_votes": 366594,
+                "margin_pct": 37.53,
+                "nota_votes": 10589,
+                "nota_pct": 1.08,
+                "turnout_pct": 56.78
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Udayanraje Pratapsinh Bhosale",
+                "winner_party": "NCP",
+                "winner_votes": 532583,
+                "winner_pct": 65.22,
+                "runner_up": "Purushottam Bajirao Jadhav",
+                "runner_party": "SS",
+                "runner_votes": 235068,
+                "runner_pct": 28.78,
+                "margin_votes": 297515,
+                "margin_pct": 36.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.81
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Laxmanrao Pandurang Jadhav (Patil)",
+                "winner_party": "NCP",
+                "winner_votes": 281577,
+                "winner_pct": 41.71,
+                "runner_up": "Hindurao Naik Nimbalkar",
+                "runner_party": "SS",
+                "runner_votes": 277620,
+                "runner_pct": 41.11,
+                "margin_votes": 3957,
+                "margin_pct": 0.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.73
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Laxmanrao Pandurang Jadhav (Patil)",
+                "winner_party": "NCP",
+                "winner_votes": 313325,
+                "winner_pct": 46.82,
+                "runner_up": "Hindurao Naik Nimbalkar",
+                "runner_party": "SS",
+                "runner_votes": 188554,
+                "runner_pct": 28.17,
+                "margin_votes": 124771,
+                "margin_pct": 18.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.41
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Abhaysinh Shahumaharaj Bhosale",
+                "winner_party": "INC",
+                "winner_votes": 389238,
+                "winner_pct": 65.2,
+                "runner_up": "Hindurao Naik Nimbalkar",
+                "runner_party": "SS",
+                "runner_votes": 207762,
+                "runner_pct": 34.8,
+                "margin_votes": 181476,
+                "margin_pct": 30.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.7
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Hindurao Naik Nimbalkar",
+                "winner_party": "SS",
+                "winner_votes": 190526,
+                "winner_pct": 35.66,
+                "runner_up": "Prataprao Baburao Bhosale",
+                "runner_party": "INC",
+                "runner_votes": 178717,
+                "runner_pct": 33.45,
+                "margin_votes": 11809,
+                "margin_pct": 2.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.77
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Prataprao Baburao Bhosale",
+                "winner_party": "INC",
+                "winner_votes": 261129,
+                "winner_pct": 66.85,
+                "runner_up": "Hindurao Naik Nimbalkar",
+                "runner_party": "SS",
+                "runner_votes": 101917,
+                "runner_pct": 26.09,
+                "margin_votes": 159212,
+                "margin_pct": 40.76,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 42.73
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Prataprao Baburao Bhosale",
+                "winner_party": "INC",
+                "winner_votes": 369467,
+                "winner_pct": 81.94,
+                "runner_up": "D.D. Ranavare",
+                "runner_party": "JD",
+                "runner_votes": 52476,
+                "runner_pct": 11.64,
+                "margin_votes": 316991,
+                "margin_pct": 70.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.96
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Prataprao Baburao Bhosale",
+                "winner_party": "INC",
+                "winner_votes": 270110,
+                "winner_pct": 58.48,
+                "runner_up": "Dadaraje Khardekar",
+                "runner_party": "IC(S)",
+                "runner_votes": 174590,
+                "runner_pct": 37.8,
+                "margin_votes": 95520,
+                "margin_pct": 20.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.45
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Yashwantrao Balawantrao Chavan",
+                "winner_party": "INC(U)",
+                "winner_votes": 223213,
+                "winner_pct": 53.95,
+                "runner_up": "Shalinitai Vasantrao Patil",
+                "runner_party": "INC(I)",
+                "runner_votes": 170180,
+                "runner_pct": 41.13,
+                "margin_votes": 53033,
+                "margin_pct": 12.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.47
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Yashwantrao Balawantrao Chavan",
+                "winner_party": "INC",
+                "winner_votes": 260562,
+                "winner_pct": 76.38,
+                "runner_up": "Nitin Jagannath Lavangare",
+                "runner_party": "JP",
+                "runner_votes": 68961,
+                "runner_pct": 20.21,
+                "margin_votes": 191601,
+                "margin_pct": 56.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.6
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Yashwantrao Balawantrao Chavan",
+                "winner_party": "INC",
+                "winner_votes": 246100,
+                "winner_pct": 77.22,
+                "runner_up": "Keshavrao Patloji Pawar",
+                "runner_party": "PWPI",
+                "runner_votes": 69270,
+                "runner_pct": 21.74,
+                "margin_votes": 176830,
+                "margin_pct": 55.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.39
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Yashwantrao Balawantrao Chavan",
+                "winner_party": "INC",
+                "winner_votes": 207895,
+                "winner_pct": 68.78,
+                "runner_up": "Keshavrao Patloji Pawar",
+                "runner_party": "PWPI",
+                "runner_votes": 80059,
+                "runner_pct": 26.49,
+                "margin_votes": 127836,
+                "margin_pct": 42.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.1
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Kisan Mahadeo Veer",
+                "winner_party": "INC",
+                "winner_votes": 165879,
+                "winner_pct": 64.07,
+                "runner_up": "Nana Ramchandra Patil",
+                "runner_party": "CPI",
+                "runner_votes": 62188,
+                "runner_pct": 24.02,
+                "margin_votes": 103691,
+                "margin_pct": 40.04,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.83
+            }
+        }
+    }
+}

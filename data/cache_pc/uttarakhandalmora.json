@@ -1,0 +1,408 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "32,502,0,2,7",
+        "allocated_cr": 14.99,
+        "expenditure_cr": 0.98,
+        "works_recommended": 160,
+        "works_sanctioned": 124,
+        "works_completed": 3,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP477\/2024-2025\/180823-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Vipin Chandra Tripathi Kumaun engineering college Dwarahat main esthit Kendriya Vidhyalay ke asthai bhawan main maintenance kary hetu (Karydai Sastha Vikaskhand Dwarahat)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 4.55,
+                "date": "",
+                "letter_no": "LN\/MP477\/2024-2025\/219"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP477\/2024-2025\/173114-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Almora mai Munshi Hari Prasad tamta dharmshala aur craft myujiyam main fasaat wa any atirikt kary hetu(karydai sastha nagar nigam almora)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP477\/2024-2025\/218"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP477\/2025-2026\/197676-13.6 Development of public parks",
+                "description": "Panchmukhi Balajee Hanuman Mandir ke sameep esthal vikas kary hetu(karydai sastha vikaskhand Gangolihat)",
+                "agency": "PITHORAGARH(NRLM , pithoragarh)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP477\/2025-2026\/220"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2025-2026\/258919-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Almora ke NTD mai Children park ke sameep yatri vishram ke liye sheds nirman.(Karydai Sasntha Vikaskhand Hawalbag)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 1,
+                "date": "20-Mar-2026",
+                "letter_no": "LN\/MP477\/2025-2026\/227"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2025-2026\/258979-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Almora nagar ke Gururanikhola me Dhunee mandir ke sameep Jan Milan Kendra ke marg me Tin Sheds niramn hetu (Karydai Sanstha Vikaskhand Hawalbag)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 1,
+                "date": "20-Mar-2026",
+                "letter_no": "LN\/MP477\/2025-2026\/228"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Time Estimation",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2026-2027\/274254-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Garam Panchayat Dautha mai Gangnath mandir ke sameep teen shead wa farsh nirman kary(Karydai Sanstha Vikaskhand Lamgara)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 1,
+                "date": "15-May-2026",
+                "letter_no": "LN\/MP477\/2025-2026\/234"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Time Estimation",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2026-2027\/274289-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Gram Gauli Mahar mai Devi Mandir ke sameep Teen Shead nirman (Karydai Sanstha Vikaskhand Lamgara)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 1,
+                "date": "15-May-2026",
+                "letter_no": "LN\/MP477\/2025-2026\/235"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2026-2027\/318535-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Almora mai ward 38 Indira Colony mai Shri Pratap Singh ke Ghar ke sameep surkha Diwar Nirman Kary (Karydai Sanstha Vikaskhand Hawalbag)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "13-Nov-2026",
+                "letter_no": "LN\/MP477\/2026-2027\/262"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2026-2027\/283775-1.3 Construction of buildings for community cultural activities",
+                "description": "Gram Panchayat Ghursun Post NTD Almora mai Dhuni mandir ke sameep esthal vikas (Karydai sanstha Vikaskhand Hawalbag)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "05-Sep-2026",
+                "letter_no": "LN\/MP477\/2026-2027\/250"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2026-2027\/278540-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Almora ke Chitai mai Shishu Mandir Chitai mai Kaksh nirman hetu (Karydai Sanstha Jila panchayat)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 3,
+                "date": "22-May-2026",
+                "letter_no": "LN\/MP477\/2026-2027\/245"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2026-2027\/278541-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Bagwalipokhar main Sarswati Vidhya Mandir Inter college Bagwalipokhar main Kaksh nirman hetu(Karydai Sanstha Jila Panchayat)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 10,
+                "date": "09-Jul-2026",
+                "letter_no": "LN\/MP477\/2026-2027\/245"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2026-2027\/274293-9.9 Providing supply pipelines for drinking water",
+                "description": "Gram Panchayat Chamtola mai Dewal Siri payjal Line ka marmat kary (Karydai Sanstha Jila Panchayat)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 1,
+                "date": "15-May-2026",
+                "letter_no": "LN\/MP477\/2025-2026\/235"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Time Estimation",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP477\/2026-2027\/279791-9.9 Providing supply pipelines for drinking water",
+                "description": "Vikaskhand Chaukhutiya ke Gram Dhnar me malla Pani payjal yojna ka marmmat kary  (Karydai Sanstha Vikaskhand Chaukhutiya)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "06-Aug-2026",
+                "letter_no": "LN\/MP477\/2026-2027\/249"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2026-2027\/278205-9.1 Construction of public toilets and bathrooms",
+                "description": "Almora Nagar ke Arya Kanya Inter college mai Shauchalay Nirman hetu (Karydai Sasntha Jila Panchayat Almora)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 2,
+                "date": "22-May-2026",
+                "letter_no": "LN\/MP477\/2026-2027\/244"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Time Estimation",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP477\/2026-2027\/279787-5.2 Construction of public irrigation facilities",
+                "description": "Vikaskhand Chaukhutiya ke Jethuwa tok Purana Dang me kshtigrast Gul ke marmmat kary hetu (Karydai Sanstha Vikaskhand Chaukhutiya)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "06-Aug-2026",
+                "letter_no": "LN\/MP477\/2026-2027\/249"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Time Estimation",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2026-2027\/279792-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Vikaskhand Dwarahat ke Malli mirai me C.C. marg nirman (Karydai Sanstha Vikaskhand Dwarahat)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "02-Jul-2026",
+                "letter_no": "LN\/MP477\/2026-2027\/249"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2026-2027\/279794-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Vikaskhand Dwarahat ke Gram Sabha Kotila me C.C. marg nirman (Karydai Sanstha Vikaskhand Dwarahat)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 1,
+                "date": "02-Jul-2026",
+                "letter_no": "LN\/MP477\/2026-2027\/249"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2026-2027\/279783-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Vikaskhand Bhikiasain ke Gram Sabha Muniya Chura me Nahshyaree me C.C. marg nirman(Karydai Sanstha Vikaskhand Bhikiasain)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 1,
+                "date": "06-Aug-2026",
+                "letter_no": "LN\/MP477\/2026-2027\/249"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2026-2027\/274294-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Panchayat Dauligarh mai Kandanaula se Kanda ki aor road baind kating kary (Karydai Sanstha Jila Panchayat)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 1,
+                "date": "15-May-2026",
+                "letter_no": "LN\/MP477\/2025-2026\/235"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP477\/2026-2027\/274280-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gurdabanj se Talar jane wale road ka nirman kary (Karydai Sanstha Jila Panchayat)",
+                "agency": "ALMORA(DISTRICT MAGISTRATE ALMORA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "15-May-2026",
+                "letter_no": "LN\/MP477\/2025-2026\/235"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Almora_Lok_Sabha_constituency",
+        "swing_count": 5,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Jang Bahadur Singh Bisht",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Jang Bahadur Singh Bisht",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Narendra Singh Bisht",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Murli Manohar Joshi",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Harish Rawat",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Harish Rawat",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Harish Rawat",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Jeewan Sharma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Bachi Singh Rawat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Bachi Singh Rawat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Bachi Singh Rawat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Bachi Singh Rawat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Pradeep Tamta",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Ajay Tamta",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Ajay Tamta",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Ajay Tamta",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Ajay Tamta",
+                "winner_party": "BJP",
+                "winner_votes": 27099,
+                "winner_pct": 57.65,
+                "runner_up": "Pradeep Tamta",
+                "runner_party": "INC",
+                "runner_votes": 17148,
+                "runner_pct": 36.48,
+                "margin_votes": 9951,
+                "margin_pct": 21.17,
+                "nota_votes": 17019,
+                "nota_pct": 2.55,
+                "turnout_pct": 49.33
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ajay Tamta",
+                "winner_party": "BJP",
+                "winner_votes": 444651,
+                "winner_pct": 64.03,
+                "runner_up": "Pradeep Tamta",
+                "runner_party": "INC",
+                "runner_votes": 211665,
+                "runner_pct": 30.48,
+                "margin_votes": 232986,
+                "margin_pct": 33.55,
+                "nota_votes": 15505,
+                "nota_pct": 2.23,
+                "turnout_pct": 52.31
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ajay Tamta",
+                "winner_party": "BJP",
+                "winner_votes": 348186,
+                "winner_pct": 53,
+                "runner_up": "Pradeep Tamta",
+                "runner_party": "INC",
+                "runner_votes": 252496,
+                "runner_pct": 38.44,
+                "margin_votes": 95690,
+                "margin_pct": 14.56,
+                "nota_votes": 15245,
+                "nota_pct": 2.32,
+                "turnout_pct": 52.37
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Pradeep Tamta",
+                "winner_party": "INC",
+                "winner_votes": 202228,
+                "winner_pct": 41.7,
+                "runner_up": "Ajay Tamta",
+                "runner_party": "BJP",
+                "runner_votes": 195705,
+                "runner_pct": 40.36,
+                "margin_votes": 6523,
+                "margin_pct": 1.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 45.86
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Bachi Singh Rawat",
+                "winner_party": "BJP",
+                "winner_votes": 225742,
+                "winner_pct": 44.68,
+                "runner_up": "Renuka Rawat",
+                "runner_party": "INC",
+                "runner_votes": 215690,
+                "runner_pct": 42.69,
+                "margin_votes": 10052,
+                "margin_pct": 1.99,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.37
+            }
+        }
+    }
+}

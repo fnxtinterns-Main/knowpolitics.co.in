@@ -1,0 +1,669 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 299,
+        "starred_count": 17,
+        "unstarred_count": 282,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Garbage Free Cities and Solid Waste Management",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "FHTCs under Jal Jeevan Mission",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Millet Procurement And Distribution Under The Public Distribution System",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3926_z9wZw4.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Foodgrain Stock Position And Procurement",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3935_03Luxd.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Promotion of Steel usage in Rural Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3718_UPq4pz.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Development of Iconic Tourist Centres to Global Scale Initiative",
+                "type": "Starred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS315_gUpurq.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Indian Culture Portal Version 2 0",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3481_XwTTpM.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Ek Ped Maa Ke Naam Campaign",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3511_6JEFtj.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expansion of National Gas Grid and CGD Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3002_WgvZci.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of MAHA Water Mission",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3032_wL2qqT.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Frameworks to Track and Monitor Mineral Block",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2814_vUBjng.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "MPLADS Funds",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2887_YqZH4s.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Telecommunications Act, 2023",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2940_sOmSPS.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayat Empowerment & Accountability Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2564_mGei5q.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Grants to Startups in Technical Textiles",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2605_MkfMGz.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "25,299,0,2,7",
+        "allocated_cr": 15.22,
+        "expenditure_cr": 5.18,
+        "works_recommended": 491,
+        "works_sanctioned": 379,
+        "works_completed": 95,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2024-2025\/169718-10.2 Lighting of public spaces",
+                "description": "INSTALLATION OF SOLAR HIGH MAST STREET LIGHT (4NOS,60 WATT) NEAR MAHAPURUSHA ACHYUTANANDA JANMAPITHA, TILAKANA, CUTTACK",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/158"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2024-2025\/180912-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CC ROAD FROM INDIRA AWAS COLONY TO JODAMBA CHHAK, WARD NO -10, BARAMBAGARH GP, CUTTACK",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/165"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2024-2025\/169719-10.2 Lighting of public spaces",
+                "description": "INSTALLATION OF SOLAR HIGH MAST STREET LIGHT (4NOS, 60 WATT)NEAR NAKEISUNI PITHA, TILAKANA, CUTTACK",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/158"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/185536-10.2 Lighting of public spaces",
+                "description": "INSTALLATION OF ELECTRIC SEMI HIGH MAST STREET LIGHT 4 NOS, 90 WATT, NEAR MAHIMA CULTURAL CENTRE, WARD NO.3",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/174"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/185537-10.2 Lighting of public spaces",
+                "description": "INSTALLATION OF ELECTRIC SEMI HIGH MAST STREET LIGHT 6 NOS.90WATT, AT LALBAHADUR BIDYAPITHA, WARD NO.10, ORIKANTA",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/174"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/185503-10.2 Lighting of public spaces",
+                "description": "INSTALLATION OF HI-MAST LIGHT NEAR FULURA MALLIK SAI, SAIMANDAP",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/172"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/185504-10.2 Lighting of public spaces",
+                "description": "INSTALLATION OF HI-MAST LIGHT NEAR KALARABANKA MAHAVIR MANDAP",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/172"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/185505-10.2 Lighting of public spaces",
+                "description": "INSTALLATION OF SEMI HI-MAST LIGHT AT BODARA, CUTTACK -PARADEEP ROAD, MANAPUR G.P.",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/172"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/185534-10.2 Lighting of public spaces",
+                "description": "INSTALLATION OF ELECTRIC SEMI-HIGH MAST STREET LIGHT 4 NOS. 90 WATT, NEAR UDAYA MALLIK HOUSE, WARD NO.4 PALADA",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/174"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/185535-10.2 Lighting of public spaces",
+                "description": "INSTALLATION OF ELECTRIC SEMI-HIGH MAST STREET LIGHT 4 NOS, 90WATT, NEAR KHETRABASI SAMAL HOUSE, WARD NO.7, PALADA",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/174"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/185292-6.2 Construction of rooms and halls in school and colleges",
+                "description": "CONSTRUCTION OF BELESWAR MAHADEV SANSKRIT MAHAVIDYALAYA BUILDING PURUNAPARI, LENDURA, CUTTACK",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/168"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/186031-1.5 Construction of community centers and community halls",
+                "description": "CONSTRUCTION OF COMMUNITY CENTRE NEAR SWAM DHIPI PATHANI PATACHANDI",
+                "agency": "Nayagada(DISTRICT COLLECTOR  NAYAGARH_IDA)",
+                "amount_lakh": 1.99,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/180"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/186033-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF GOPALPRASAD SMASAN ROAD PAVER BLOCK",
+                "agency": "Nayagada(DISTRICT COLLECTOR  NAYAGARH_IDA)",
+                "amount_lakh": 1.99,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/180"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/185527-10.2 Lighting of public spaces",
+                "description": "INSTALLATION OF SOLAR STREET LIGHT IN MANAPUR G.P. AT  BODARA WARD NO 7, TWO NOS. 28000, EACH",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 0.56,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/173"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/185526-10.2 Lighting of public spaces",
+                "description": "INSTALLATION OF  SOLAR STREET LIGHT IN MANAPUR G.P. AT AINIPUR WARD NO. 12,13 FIVE NOS. EACH 28000",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 1.4,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/173"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/185709-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF MADHAPUR  NUASAHI SMASAN PADA CC ROAD",
+                "agency": "Nayagada(DISTRICT COLLECTOR  NAYAGARH_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/175"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/185718-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CC ROAD FROM KARABAR TO HIGH SCHOOL ROAD",
+                "agency": "Nayagada(DISTRICT COLLECTOR  NAYAGARH_IDA)",
+                "amount_lakh": 1.99,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/176"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/185992-1.5 Construction of community centers and community halls",
+                "description": "CONSTRUCTION OF MAHULABERANA COMMUNITY CENTRE",
+                "agency": "Nayagada(DISTRICT COLLECTOR  NAYAGARH_IDA)",
+                "amount_lakh": 1.99,
+                "date": "",
+                "letter_no": "LN\/MP372\/2024-2025\/177"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/202231-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CONCRETE CEMENT ROAD FROM PURUSHA TUTHA TO MAHILA TUTHA OF KAINCHHA POKHARI,KADANA",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP372\/2025-2026\/201"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP372\/2025-2026\/202252-6.2 Construction of rooms and halls in school and colleges",
+                "description": "CONSTRUCTION OF CLASS ROOM OF GODIPATANA PRIMARY SCHOOL, WARD NO.17, MANIABANDHA",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP372\/2025-2026\/207"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Cuttack_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Nityanand Kanungo",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Srinibas Mishra",
+                "party": "Praja Socialist Party"
+            },
+            {
+                "year": "1971",
+                "member": "Janaki Ballabh Patnaik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Sarat Kumar Kar",
+                "party": "Bharatiya Lok Dal"
+            },
+            {
+                "year": "1980",
+                "member": "Janaki Ballabh Patnaik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1981",
+                "member": "Jayanti Patnaik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Jayanti Patnaik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Srikant Kumar Jena",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Srikant Kumar Jena",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1996",
+                "member": "Biju Patnaik",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1996",
+                "member": "Anadi Charan Sahu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Bhartruhari Mahtab",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "1999",
+                "member": "Bhartruhari Mahtab",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2004",
+                "member": "Bhartruhari Mahtab",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2009",
+                "member": "Bhartruhari Mahtab",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2014",
+                "member": "Bhartruhari Mahtab",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2019",
+                "member": "Bhartruhari Mahtab",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2024",
+                "member": "Bhartruhari Mahtab",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Bhartruhari Mahtab",
+                "winner_party": "BJP",
+                "winner_votes": 531601,
+                "winner_pct": 47.43,
+                "runner_up": "Santrupt Mishra",
+                "runner_party": "BJD",
+                "runner_votes": 474524,
+                "runner_pct": 42.34,
+                "margin_votes": 57077,
+                "margin_pct": 5.09,
+                "nota_votes": 8159,
+                "nota_pct": 0.73,
+                "turnout_pct": 71.2
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Bhartruhari Mahtab",
+                "winner_party": "BJD",
+                "winner_votes": 524592,
+                "winner_pct": 49.51,
+                "runner_up": "Prakash Mishra",
+                "runner_party": "BJP",
+                "runner_votes": 403391,
+                "runner_pct": 38.07,
+                "margin_votes": 121201,
+                "margin_pct": 11.44,
+                "nota_votes": 7236,
+                "nota_pct": 0.68,
+                "turnout_pct": 69.81
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Bhartruhari Mahtab",
+                "winner_party": "BJD",
+                "winner_votes": 526085,
+                "winner_pct": 53.75,
+                "runner_up": "Aparajita Mohanty",
+                "runner_party": "INC",
+                "runner_votes": 219323,
+                "runner_pct": 22.41,
+                "margin_votes": 306762,
+                "margin_pct": 31.34,
+                "nota_votes": 8889,
+                "nota_pct": 0.9,
+                "turnout_pct": 71.49
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Bhartruhari Mahtab",
+                "winner_party": "BJD",
+                "winner_votes": 465089,
+                "winner_pct": 57.15,
+                "runner_up": "Bibhuti Bhusan Mishra",
+                "runner_party": "INC",
+                "runner_votes": 228797,
+                "runner_pct": 28.11,
+                "margin_votes": 236292,
+                "margin_pct": 29.05,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.38
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Srikanta Jena",
+                "winner_party": "JD",
+                "winner_votes": 287907,
+                "winner_pct": 49.89,
+                "runner_up": "Janakiballav Patnaik",
+                "runner_party": "INC",
+                "runner_votes": 244214,
+                "runner_pct": 42.32,
+                "margin_votes": 43693,
+                "margin_pct": 7.57,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.37
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Srikanta Jena",
+                "winner_party": "JD",
+                "winner_votes": 414828,
+                "winner_pct": 64.6,
+                "runner_up": "Jayanti Patnaik",
+                "runner_party": "INC",
+                "runner_votes": 210143,
+                "runner_pct": 32.72,
+                "margin_votes": 204685,
+                "margin_pct": 31.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.02
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Jayanti Patnaik",
+                "winner_party": "INC",
+                "winner_votes": 263960,
+                "winner_pct": 55.46,
+                "runner_up": "Jogesh Chandra Rout",
+                "runner_party": "JP",
+                "runner_votes": 185039,
+                "runner_pct": 38.88,
+                "margin_votes": 78921,
+                "margin_pct": 16.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.32
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Janaki Ballav Patnaik",
+                "winner_party": "INC(I)",
+                "winner_votes": 219831,
+                "winner_pct": 61.54,
+                "runner_up": "Trilochan Kanugo",
+                "runner_party": "INC(U)",
+                "runner_votes": 95879,
+                "runner_pct": 26.84,
+                "margin_votes": 123952,
+                "margin_pct": 34.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.28
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Sarat Kumar Kar",
+                "winner_party": "JP",
+                "winner_votes": 176445,
+                "winner_pct": 55.03,
+                "runner_up": "Janaki Ballav Patnaik",
+                "runner_party": "INC",
+                "runner_votes": 116043,
+                "runner_pct": 36.19,
+                "margin_votes": 60402,
+                "margin_pct": 18.84,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.92
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Janki Ballav Patnaik",
+                "winner_party": "INC",
+                "winner_votes": 154707,
+                "winner_pct": 54.48,
+                "runner_up": "Biren Mitra",
+                "runner_party": "Utkal Congress",
+                "runner_votes": 74615,
+                "runner_pct": 26.27,
+                "margin_votes": 80092,
+                "margin_pct": 28.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.8
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "S. Misra",
+                "winner_party": "PSP",
+                "winner_votes": 103710,
+                "winner_pct": 39.24,
+                "runner_up": "B. C. Mohanti",
+                "runner_party": "INC",
+                "runner_votes": 91572,
+                "runner_pct": 34.65,
+                "margin_votes": 12138,
+                "margin_pct": 4.59,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.56
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Nityanand Kanungo",
+                "winner_party": "INC",
+                "winner_votes": 88340,
+                "winner_pct": 56.5,
+                "runner_up": "Nishamani Khuntia",
+                "runner_party": "PSP",
+                "runner_votes": 64387,
+                "runner_pct": 41.18,
+                "margin_votes": 23953,
+                "margin_pct": 15.32,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 33.56
+            }
+        }
+    }
+}

@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 82
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 55
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 170,
+        "starred_count": 13,
+        "unstarred_count": 157,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Loan Disbursement for FPIs",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Delay\/Late Arrival Of Trains",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3916_IbG43l.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Third-Party Security Audits Of Nuclear Power Plants",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4129_RR6Nb5.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Financial Structure of VB-G RAM G",
+                "type": "Starred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS323_9YGR9m.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Status of Employment Generation Schemes",
+                "type": "Starred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS312_LchjmD.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Shortage of DAP",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3242_YvoOp6.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Projects under Jal Shakti Abhiyan",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3099_i4stPu.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "New Railway Line Projects in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2853_bz5BsG.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Technical Training for Small and Marginal Farmers",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2697_uTwFNi.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Increasing Deforestation",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2313_DyyYv5.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Growth of MSMEs in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1882_KzbsPD.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Internet Services in Hilly and High-Altitude Areas",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1640_hv44An.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Digital Connectivity Initiatives",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1407_RHmJSv.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Employment Trends and Formal Job Creation",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1186_zvIfhd.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Indian Fishermen Detained Abroad",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU945_7Im49t.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,376,0,2,7",
+        "allocated_cr": 14.76,
+        "expenditure_cr": 9.29,
+        "works_recommended": 86,
+        "works_sanctioned": 85,
+        "works_completed": 70,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/141751-10.2 Lighting of public spaces",
+                "description": "Installation of Highmass Light (LED) in Nathikkudi village and Panchayat",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/141760-10.2 Lighting of public spaces",
+                "description": "Installation of Highmass Light (LED) in Anbinnagaram village at Kangarakkottai Panchayat",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/152182-1.5 Construction of community centers and community halls",
+                "description": "Construction of Additional Work in Sivagnanapuram Community Hall at Sivagnanapuram Village and Panchayat.",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/47"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/136699-9.3 Installing community drinking water plants",
+                "description": "Providing RO plant in special armed reserve Police  force Complex at Anaiyur Panchayat",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/136700-9.3 Installing community drinking water plants",
+                "description": "Providing RO Plant in Vadapatti village and Panchayat",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/140329-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Centre in Meenampatti village at Anuppankulam panchayat",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 24.99,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2024-2025\/136647-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community center in Koothiyarkundu village at Nilaiyur Bit 1 panchayat",
+                "agency": "MADURAI(DISTRICT COLLECTOR MADURAI_IDA)",
+                "amount_lakh": 23.7,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2024-2025\/135704-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall in Valayapatti Village and panchayat. Thirupparankundram Panchayat Union.",
+                "agency": "MADURAI(DISTRICT COLLECTOR MADURAI_IDA)",
+                "amount_lakh": 24.96,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/147476-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter in Kandiyapuram village at Muthusamypuram Panchayat",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 7.5,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/147477-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Centre in valavanthalpuram village at Kattalampatti panchayat",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 25,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/181344-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-shelter in Nallamanaickenpatti village and panchayat",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 7.49,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/141755-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter in Muthandiapuram village and Panchayat",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 7.48,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/141757-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter in Guhanparai village and Panchayat",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 7.33,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/141758-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter in Ondiveeran colony at Vetrilaiyoorani village and Panchayat",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 7.48,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/181336-6.3 Construction of toilet blocks",
+                "description": "Construction of Sanitary Complex in Devangar Higher Secondary School at ward no.25 in Aruppulottai Municipality",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 25,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/195941-10.2 Lighting of public spaces",
+                "description": "Installation of Mini high mass light in Velan nagar Ward no 22 at Sivakasi Corporation",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 4.47,
+                "date": "",
+                "letter_no": "LN\/MP747\/2025-2026\/74"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/205135-10.2 Lighting of public spaces",
+                "description": "Installation of Highmass light in front of Crazy Art, opposite Plaal Compound, between these two areas in Ward No. 48, Kaliyappa Nagar, J. Nagar, at Sivakasi Corporation. (2024-2025)",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 4.47,
+                "date": "",
+                "letter_no": "LN\/MP747\/2025-2026\/87"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/205068-10.2 Lighting of public spaces",
+                "description": "Installation of Highmass light in Madurai-Thoothukudi NH Road at Kovilangulam Junction of Kovilangulam Village and Panchayat. (2024-2025)",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 8.5,
+                "date": "",
+                "letter_no": "LN\/MP747\/2025-2026\/82"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/195994-9.1 Construction of public toilets and bathrooms",
+                "description": "Providing Borewell and bathtub for women with compound wall in Samanatham village and panchayat",
+                "agency": "MADURAI(DISTRICT COLLECTOR MADURAI_IDA)",
+                "amount_lakh": 6.98,
+                "date": "",
+                "letter_no": "LN\/MP747\/2025-2026\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP747\/2025-2026\/141753-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter in Ethirkkottai village at Ettakkapatti Panchayat",
+                "agency": "VIRUDHUNAGAR(DISTRICT COLLECTOR VIRUDHUNAGAR_IDA)",
+                "amount_lakh": 7.48,
+                "date": "",
+                "letter_no": "LN\/MP747\/2024-2025\/44"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Virudhunagar_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "B. Manickam Tagore",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "T. Radhakrishnan",
+                "party": "All India Anna Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "2019",
+                "member": "B. Manickam Tagore",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2024",
+                "member": "B. Manickam Tagore",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Manickam Tagore",
+                "winner_party": "INC",
+                "winner_votes": 385256,
+                "winner_pct": 36.28,
+                "runner_up": "V. Vijaya Prabakaran",
+                "runner_party": "DMDK",
+                "runner_votes": 380877,
+                "runner_pct": 35.87,
+                "margin_votes": 4379,
+                "margin_pct": 0.41,
+                "nota_votes": 9408,
+                "nota_pct": 0.89,
+                "turnout_pct": 70.22
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "B. Manickam Tagore",
+                "winner_party": "INC",
+                "winner_votes": 470883,
+                "winner_pct": 43.77,
+                "runner_up": "R. Alagarsamy",
+                "runner_party": "DMDK",
+                "runner_votes": 316329,
+                "runner_pct": 29.4,
+                "margin_votes": 154554,
+                "margin_pct": 14.37,
+                "nota_votes": 17292,
+                "nota_pct": 1.61,
+                "turnout_pct": 72.41
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "T. Radhakrishnan",
+                "winner_party": "AIADMK",
+                "winner_votes": 406694,
+                "winner_pct": 40.2,
+                "runner_up": "Vaiko",
+                "runner_party": "MDMK",
+                "runner_votes": 261143,
+                "runner_pct": 25.81,
+                "margin_votes": 145551,
+                "margin_pct": 14.39,
+                "nota_votes": 12225,
+                "nota_pct": 1.21,
+                "turnout_pct": 74.86
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "B. Manickam Tagore",
+                "winner_party": "INC",
+                "winner_votes": 307187,
+                "winner_pct": 40.02,
+                "runner_up": "Vaiko",
+                "runner_party": "MDMK",
+                "runner_votes": 291423,
+                "runner_pct": 37.96,
+                "margin_votes": 15764,
+                "margin_pct": 2.06,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.39
+            }
+        }
+    }
+}

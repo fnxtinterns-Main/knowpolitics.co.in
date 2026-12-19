@@ -1,0 +1,541 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 94
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 33
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 60
+            }
+        ],
+        "total_questions": 84,
+        "starred_count": 6,
+        "unstarred_count": 78,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Verna-Dabolim Flyover Project",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Impact Assessment of Diversion of Mhadei River",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3566_b3abYL.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Damage to Roads and Flyovers",
+                "type": "Starred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS280_wRJt0T.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Protection of Agricultural Land",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2737_n3rXi2.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Environmental Clearance for Handling of Coal\/Coke",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2346_ZnI4QE.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Conservation and Maintenance of Protected Monuments",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2331_JmA9TO.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Competency Examination in MMD, Goa",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2130_5ec24x.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Temporary COCOs Inherited from IBP",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU733_yaB6XJ.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Civil Aircraft Operations at Dabolim Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6382_Lu7gYe.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "New Goa Coastal Zone Management Authority",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5824_EhhNn9.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Export of Beef",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5265_Oreasu.pdf?source=pqals"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Implementation of NEP related to School Instructional Hours",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5010_36tFbq.pdf?source=pqals"
+            },
+            {
+                "date": "19.03.2026",
+                "title": "Operational Status of Airports",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4585_pCWif1.pdf?source=pqals"
+            },
+            {
+                "date": "16.03.2026",
+                "title": "Smuggling Activities at Dabolim International Airport",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3859_bjFNQs.pdf?source=pqals"
+            },
+            {
+                "date": "11.03.2026",
+                "title": "Double Tracking Project (South Western Railways)",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3209_yXsVD7.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "12,105,0,2,7",
+        "allocated_cr": 15.17,
+        "expenditure_cr": 6.76,
+        "works_recommended": 163,
+        "works_sanctioned": 81,
+        "works_completed": 47,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/173993-6.13 Purchase of vans and buses for educational institutions",
+                "description": "To Purchase and provide a School Bus for ROSARY HIGHER SECONDARY SCHOOL, Navelim.",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 24.74,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/179144-6.13 Purchase of vans and buses for educational institutions",
+                "description": "To provide School Bus under MPLAD scheme to St. Anthony High School, Majorda, Salcete",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 21.67,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/191565-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "To provide 4 nos Notice boards of size 4ft x 6ft",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 0.18,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/191564-6.15 Setting up of kitchen and pantries",
+                "description": "To Provide and Intall One Water Filter (Hot and Cold) to  SHREE SHANTADURGA EDUCATION SOCIETY",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 0.5,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/212214-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "To provide one Tri-Wheeler Motorised bike to Shri. Rosy Fernandes resident of Sao Jose De Areal (Ct), Igorjewaddo, Velim who is a Differently abled individual under the MPLADS Fund.",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 1.02,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/47"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/212206-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "To provide one Tri-Wheeler Motorised bike to Shri. Perpetuo Basilio Do Rosario Fernandes who is a Differently abled individual under the MPLADS Fund.",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 1.02,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/212352-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "To provide one Tri-Wheeler Motorised bike to Shri. Rajesh Kamlask Kamat resident of Barcem,Velipwada Quepem who is a Differently abled individual under the MPLADS Fund.",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 1.02,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/212236-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "To Provide one Motorised Tricycle to Mr. Deepak Anand Mestri who is a differently able person under MPLADS.",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 1.02,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/199352-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "To provide 4nos green Boards to St. Theresa of Jesus Higher Secondary School.",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 0.23,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/197252-6.13 Purchase of vans and buses for educational institutions",
+                "description": "To provide School bus for students for Infant Jusus High School, Cuncolim, Salcete, Goa.",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 24.79,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/222925-6.15 Setting up of kitchen and pantries",
+                "description": "Provide Water Filter to Jamiya E Maqbuliya High School, K.G.N. Nagar, Karaswada, Bethora, Ponda, Goa complete with installation.",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 0.5,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/66"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/222907-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "To provide IT systems Jamiya E Maqbuliya High School, K.G.N. Nagar, Karaswada, Bethora, Ponda, Goa as per specifications indicated herewith complete with supply, installation, testing end user training, local support ser",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 3.74,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/66"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/198691-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "To provide to Shree Katyayani Baneshwar Vidyalaya the IT system as per specifications indicated herewith complete with supply, installation, testing end user training, local support service center for minimum 3 years, an",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 9.35,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/188143-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "To provide IT systems to VIVEKANAND HIGHER SECONDARY SCHOOL, Balli, Quepem as per specifications indicated herewith complete with supply, installation, testing end user training, local support service center for minimum ",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 3.74,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/191562-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "To provide 2nos interective smart board panels to OUR LADY OF LOURDES HIGH SCHOOL, UTORDA, A. T. POST MAJORDA, SALCETE, GOA as per specifications indicated herewith complete with supply, installation, testing end user tr",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 3.74,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/188136-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "To provide IT systems to IMMACULATE CONCEPTION HIGH SCHOOL at Avedem, Paroda, Quepem,  Goa as per specifications indicated herewith complete with supply, installation, testing end user training, local support service cen",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 3.74,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/188150-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "To provide IT systems to GOA EDUCATION SOCIETY OF FATORPA, Cotta, Fatorpa, Quepem as per specifications indicated herewith complete with supply, installation, testing end user training, local support service center for m",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 9.35,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/188867-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "To provide IT systems to BETHANY CONVENT HIGH SCHOOL as per specifications indicated herewith complete with supply, installation, testing end user training, local support service center for minimum 3 years, and minimum 3",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 12.66,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2024-2025\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/220269-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "To provide 12nos green Boards of Size 6ft x 4ft  to St. Theresa of Jesus High School.",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 0.52,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18052\/2025-2026\/191563-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "To provide IT systems to SHREE SHANTADURGA EDUCATION SOCIETY as per specifications indicated herewith attached. (Discard the attachment of VELSAO PALE EDUCATION SOCIETY as its mistakenly uploaded.) Revised scope and spec",
+                "agency": "SOUTH GOA(DISTRICT COLLECTOR SOUTH GOA_IDA)",
+                "amount_lakh": 6.61,
+                "date": "",
+                "letter_no": "LN\/MP18052\/2025-2026\/31"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/South_Goa_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Antonio Colaço^^",
+                "party": "Goa Provincial Congress"
+            },
+            {
+                "year": "1962",
+                "member": "Mukund Shinkre^^^",
+                "party": "Maharashtrawadi Gomantak Party"
+            },
+            {
+                "year": "1967",
+                "member": "Erasmo de Sequeira",
+                "party": "United Goans Party"
+            },
+            {
+                "year": "1971",
+                "member": "Erasmo de Sequeira",
+                "party": "United Goans Party"
+            },
+            {
+                "year": "1977",
+                "member": "Eduardo Faleiro",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Eduardo Faleiro",
+                "party": "Indian National Congress (U)"
+            },
+            {
+                "year": "1984",
+                "member": "Eduardo Faleiro",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Eduardo Faleiro",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Eduardo Faleiro",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Churchill Alemao",
+                "party": "United Goans Democratic Party"
+            },
+            {
+                "year": "1998",
+                "member": "Francisco Sardinha",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Ramakant Angle",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Churchill Alemao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2007",
+                "member": "Francisco Sardinha",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Francisco Sardinha",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Narendra Sawaikar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Francisco Sardinha",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2024",
+                "member": "Viriato Fernandes",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Viriato Fernandes",
+                "winner_party": "INC",
+                "winner_votes": 217836,
+                "winner_pct": 48.88,
+                "runner_up": "Pallavi Shrinivas Dempo",
+                "runner_party": "BJP",
+                "runner_votes": 204301,
+                "runner_pct": 45.84,
+                "margin_votes": 13535,
+                "margin_pct": 3.04,
+                "nota_votes": 4837,
+                "nota_pct": 1.07,
+                "turnout_pct": 75.29
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Francisco Sardinha",
+                "winner_party": "INC",
+                "winner_votes": 201561,
+                "winner_pct": 47.47,
+                "runner_up": "Narendra Keshav Sawaikar",
+                "runner_party": "BJP",
+                "runner_votes": 191806,
+                "runner_pct": 45.18,
+                "margin_votes": 9755,
+                "margin_pct": 2.3,
+                "nota_votes": 5436,
+                "nota_pct": 1.28,
+                "turnout_pct": 73.31
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Narendra Keshav Sawaikar",
+                "winner_party": "BJP",
+                "winner_votes": 198776,
+                "winner_pct": 48.44,
+                "runner_up": "Aleixo Lourenco",
+                "runner_party": "INC",
+                "runner_votes": 166446,
+                "runner_pct": 40.56,
+                "margin_votes": 32330,
+                "margin_pct": 7.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.27
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Francisco Sardinha",
+                "winner_party": "INC",
+                "winner_votes": 127494,
+                "winner_pct": 46.87,
+                "runner_up": "Narendra Keshav Sawaikar",
+                "runner_party": "BJP",
+                "runner_votes": 114978,
+                "runner_pct": 42.27,
+                "margin_votes": 12516,
+                "margin_pct": 4.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.95
+            }
+        }
+    }
+}

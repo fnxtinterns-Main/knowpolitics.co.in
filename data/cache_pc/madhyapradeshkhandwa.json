@@ -1,0 +1,541 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 244,
+        "starred_count": 16,
+        "unstarred_count": 228,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Solar Energy Projects",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3950_HghF2w.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Objectives Of Launching The Pmgkay",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4133_MhXXaJ.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "PM-DAKSH",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3878_zOq8AX.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Promotion of Indian Classical Dances amongst Students",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3551_ziVuqH.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Shortage of Judges",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3239_rNylJ2.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Preventive Healthcare and Screening Programmes",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3252_vSiJvD.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Greenfield Airports",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3026_ODl1K9.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Railway Lines in Maharashtra\/Madhya Pradesh and Northeast Frontier Railway Zone",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2885_FoqIdD.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Pradhan Mantri Kisan Maan Dhan Yojana",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2662_Af1iq1.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Working Days under VB-G RAM-G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2725_c7bTcS.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Proposal to Open New Medical Collage under ESIC",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2403_CQh2S7.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Allocation of Funds under Various Schemes",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2501_AMWH0i.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Upgraded ITIs under PM-SETU",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2507_zuaSti.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Operational PMBJAKs",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2279_sru6XE.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Reforms in 52 Weeks Initiative 1817",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1817_WpfLAQ.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "20,222,0,2,7",
+        "allocated_cr": 15.64,
+        "expenditure_cr": 9.19,
+        "works_recommended": 441,
+        "works_sanctioned": 360,
+        "works_completed": 234,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2024-2025\/135993-10.2 Lighting of public spaces",
+                "description": "HIGH MASK SOLAR LIGHTS",
+                "agency": "Khargone (West Nimar)(DISTRICT COLLECTOR KHARGONE_IDA)",
+                "amount_lakh": 3.66,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/93"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2024-2025\/136011-10.2 Lighting of public spaces",
+                "description": "HIG MASK SOLAR LIGHTS",
+                "agency": "Khargone (West Nimar)(DISTRICT COLLECTOR KHARGONE_IDA)",
+                "amount_lakh": 3.66,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/94"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2024-2025\/136017-9.12 Purchase of mobile water tankers",
+                "description": "GI WATER TENKER WITH FIRE FIGHTER 900*16 TYRE INCLUDE",
+                "agency": "Khargone (West Nimar)(DISTRICT COLLECTOR KHARGONE_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/95"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2024-2025\/136988-9.12 Purchase of mobile water tankers",
+                "description": "g.r.water tanker with 5000 litre capacity and fire fighter system",
+                "agency": "Khargone (West Nimar)(DISTRICT COLLECTOR KHARGONE_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/101"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2024-2025\/146601-10.1 Improvement of electricity distribution infrastructure",
+                "description": "vidhyut transformer and vidhyut line karya",
+                "agency": "BURHANPUR(District Collector Burhanpur_IDA)",
+                "amount_lakh": 2.63,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/130"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2024-2025\/146602-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "chabutra shed nirman asir",
+                "agency": "BURHANPUR(District Collector Burhanpur_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/131"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2024-2025\/139577-15.2 Purchase of books and periodicals to Bar Association libraries \/ digitization of library books",
+                "description": "books suplly at various schools of khandwa district",
+                "agency": "Khandwa (East Nimar)(DISTRICT COLLECTOR EAST NIMAR_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/102"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2024-2025\/139594-15.2 Purchase of books and periodicals to Bar Association libraries \/ digitization of library books",
+                "description": "supply of books for various schools at khandwa district",
+                "agency": "Khandwa (East Nimar)(DISTRICT COLLECTOR EAST NIMAR_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/103"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2024-2025\/164769-9.12 Purchase of mobile water tankers",
+                "description": "water tankers",
+                "agency": "Khargone (West Nimar)(DISTRICT COLLECTOR KHARGONE_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/149"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2024-2025\/146415-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "shed nirman at gram devlamafi at ward num 10",
+                "agency": "Khandwa (East Nimar)(DISTRICT COLLECTOR EAST NIMAR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/121"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2024-2025\/164764-9.4 Installing hand pumps",
+                "description": "gram mohamadpura civil nyalay mai motorpump sthapna",
+                "agency": "BURHANPUR(District Collector Burhanpur_IDA)",
+                "amount_lakh": 0.99,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/148"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2025-2026\/146319-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "tin shed nirman near rajput dharmshala",
+                "agency": "Khandwa (East Nimar)(DISTRICT COLLECTOR EAST NIMAR_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/108"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2025-2026\/164065-10.6 Street lights",
+                "description": "9 street lights",
+                "agency": "Khandwa (East Nimar)(DISTRICT COLLECTOR EAST NIMAR_IDA)",
+                "amount_lakh": 5.42,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/143"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2025-2026\/164068-10.6 Street lights",
+                "description": "5 street lights",
+                "agency": "Khandwa (East Nimar)(DISTRICT COLLECTOR EAST NIMAR_IDA)",
+                "amount_lakh": 2.26,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/144"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2025-2026\/164072-10.6 Street lights",
+                "description": "8 street lights",
+                "agency": "Khandwa (East Nimar)(DISTRICT COLLECTOR EAST NIMAR_IDA)",
+                "amount_lakh": 3.61,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/145"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2025-2026\/164194-10.6 Street lights",
+                "description": "11 street lights",
+                "agency": "Khandwa (East Nimar)(DISTRICT COLLECTOR EAST NIMAR_IDA)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/146"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2025-2026\/164196-10.6 Street lights",
+                "description": "10 street lights",
+                "agency": "Khandwa (East Nimar)(DISTRICT COLLECTOR EAST NIMAR_IDA)",
+                "amount_lakh": 4.52,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/147"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2025-2026\/163502-10.6 Street lights",
+                "description": "SOLAR STREET LIGHT FOR VARIOUS TOWNS AND VILLAGES OF KHANDWA DISTRICT",
+                "agency": "Khandwa (East Nimar)(DISTRICT COLLECTOR EAST NIMAR_IDA)",
+                "amount_lakh": 4.06,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/134"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2025-2026\/163518-10.2 Lighting of public spaces",
+                "description": "solar high mast for various locations of khandwa district",
+                "agency": "Khandwa (East Nimar)(DISTRICT COLLECTOR EAST NIMAR_IDA)",
+                "amount_lakh": 3.64,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/135"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP643\/2024-2025\/146357-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "sarvajanik shed nirman ekhand",
+                "agency": "Khandwa (East Nimar)(DISTRICT COLLECTOR EAST NIMAR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP643\/2024-2025\/115"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Khandwa_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Mahesh Dutta Mishra",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Gangacharan Dixit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Gangacharan Dixit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Paramanand Govindjiwala",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1979",
+                "member": "Kushabhau Thakre",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Thakur Shivkumar Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Kalicharan Sakargay",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Amritlal Tarwala",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Thakur Mahendra Kumar Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Nandkumar Singh Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Nandkumar Singh Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Nandkumar Singh Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Nandkumar Singh Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Arun Yadav",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Nandkumar Singh Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Nandkumar Singh Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2021",
+                "member": "Gyaneswar Patil",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Gyaneswar Patil",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Gyaneswar Patil",
+                "winner_party": "BJP",
+                "winner_votes": 862679,
+                "winner_pct": 57.04,
+                "runner_up": "Narendra Patel",
+                "runner_party": "INC",
+                "runner_votes": 592708,
+                "runner_pct": 39.19,
+                "margin_votes": 269971,
+                "margin_pct": 17.85,
+                "nota_votes": 12839,
+                "nota_pct": 0.85,
+                "turnout_pct": 71.52
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Nandkumar Singh Chauhan",
+                "winner_party": "BJP",
+                "winner_votes": 838909,
+                "winner_pct": 57.14,
+                "runner_up": "Arun Subhashchandra Yadav",
+                "runner_party": "INC",
+                "runner_votes": 565566,
+                "runner_pct": 38.52,
+                "margin_votes": 273343,
+                "margin_pct": 18.62,
+                "nota_votes": 16005,
+                "nota_pct": 1.09,
+                "turnout_pct": 76.9
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Nandkumar Singh Chauhan",
+                "winner_party": "BJP",
+                "winner_votes": 717357,
+                "winner_pct": 57.04,
+                "runner_up": "Arun Subhashchandra Yadav",
+                "runner_party": "INC",
+                "runner_votes": 457643,
+                "runner_pct": 36.39,
+                "margin_votes": 259714,
+                "margin_pct": 20.65,
+                "nota_votes": 17149,
+                "nota_pct": 1.36,
+                "turnout_pct": 71.48
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Arun Subhashchandra Yadav",
+                "winner_party": "INC",
+                "winner_votes": 394241,
+                "winner_pct": 48.48,
+                "runner_up": "Nandkumar Singh Chauhan",
+                "runner_party": "BJP",
+                "runner_votes": 345160,
+                "runner_pct": 42.45,
+                "margin_votes": 49801,
+                "margin_pct": 6.04,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.01
+            }
+        }
+    }
+}

@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 104,
+        "starred_count": 2,
+        "unstarred_count": 102,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Outstanding commercial debts of DISCOMs",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Analytical Indicators And Socio-Economic Metrics",
+                "type": "Unstarred",
+                "ministry": "Planning",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4118_yzCSku.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Restoration of OPS",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3636_4p95Uf.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Critical Minerals Reserves",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2978_4TVdAQ.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Progress of AgriStack Initiative",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2753_GXk4hg.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Dropout Rates of SC\/ST\/OBC\/EWS Students in HEIs",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2402_klGRZY.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Implementation of Tribal Welfare Schemes in Budaun",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6261_sdrKnl.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Railway Stations",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6075_bMGSbB.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Internet Connectivity Impact on Digital Teaching",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5850_1TivE6.pdf?source=pqals"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Status of Traditional Medicine",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5662_Ku6QIO.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "Network Congestion",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5375_fKupiI.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Agricultural Expansion Services",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5222_7EcLiI.pdf?source=pqals"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Establishment of New ITIs in Budaun District",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4903_dxol1y.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "Shortage of Medical facilities in Budaun",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4722_2oRg5E.pdf?source=pqals"
+            },
+            {
+                "date": "19.03.2026",
+                "title": "Industrial Development in Budaun",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4437_iAEtvG.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,437,0,2,7",
+        "allocated_cr": 14.79,
+        "expenditure_cr": 10.29,
+        "works_recommended": 167,
+        "works_sanctioned": 150,
+        "works_completed": 50,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154494-10.2 Lighting of public spaces",
+                "description": "nagla mandir ke pas",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154493-10.2 Lighting of public spaces",
+                "description": "bheem rav ambedkar park jila hospital ke samne 9.5 light",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154499-10.2 Lighting of public spaces",
+                "description": "police line chouraha kaitholic church ke nikat light",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 9.42,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154506-10.2 Lighting of public spaces",
+                "description": "navada bhagat singh murti ke pas light",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 9.42,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154505-10.2 Lighting of public spaces",
+                "description": "lalpul nikat mukti dham pul ke pas light",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 6.76,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154496-10.2 Lighting of public spaces",
+                "description": "dm chouraha par light",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 6.76,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154495-10.2 Lighting of public spaces",
+                "description": "private bus stand ke pas",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 6.76,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154497-10.2 Lighting of public spaces",
+                "description": "gouri shanker mandir ke pas",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 6.76,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154458-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "rajesh ke avash se anekpal singh ke plot tak cc road nali",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 3.81,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154451-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "baguli naglla majhra mein main road se veerpal ke ghar tak cc nali",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 2.55,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2025-2026\/154455-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "shabban ke ghar se ishrat ke ghar ki taraf cc nali",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2025-2026\/154457-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "jishan ki chakki se panchayat ghar ki taraf cc nali",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 7.83,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2025-2026\/154418-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "deepu inter collage ke samne dadra chourahe par",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 21.64,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2025-2026\/154436-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "pushpendra ke ghar se uyaadram ke ghar tak inetrlocking",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 7.13,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2025-2026\/154422-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "kubri majra mein mandir se ram singh pradhan ke ghar tak interlocking",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 11.66,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2025-2026\/204862-10.2 Lighting of public spaces",
+                "description": "district badaun mein diffrent place par  7 semi high mast l.e.d light work amount-1187200.00 and 6 highmast light work amount-4056000.00",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 52.43,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2025-2026\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154463-9.3 Installing community drinking water plants",
+                "description": "mandir par pyau",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 2.68,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154462-9.3 Installing community drinking water plants",
+                "description": "islamanagr behjoi road par saheed mohit rathor ki smiriti par pyau",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 2.68,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154461-9.3 Installing community drinking water plants",
+                "description": "samjwadi party office par pyau",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 2.68,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18203\/2024-2025\/154466-9.3 Installing community drinking water plants",
+                "description": "santokh singh tirahe ke pas mandir ke nikat pyau",
+                "agency": "BUDAUN(DISTRICT MAGISTRATE BUDAUN_IDA)",
+                "amount_lakh": 2.68,
+                "date": "",
+                "letter_no": "LN\/MP18203\/2024-2025\/12"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Badaun_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Samajwadi Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Onkar Singh",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1967",
+                "member": "Onkar Singh",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1971",
+                "member": "Karan Singh Yadav",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Onkar Singh",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Mohammad Asrar Ahmad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Saleem Iqbal Shervani",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Sharad Yadav",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Swami Chinmayanand",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Saleem Iqbal Shervani",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "1998",
+                "member": "Saleem Iqbal Shervani",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "1999",
+                "member": "Saleem Iqbal Shervani",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2004",
+                "member": "Saleem Iqbal Shervani",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "Dharmendra Yadav",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2014",
+                "member": "Dharmendra Yadav",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2019",
+                "member": "Sanghmitra Maurya",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Aditya Yadav",
+                "party": "Samajwadi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Aditya Yadav",
+                "winner_party": "SP",
+                "winner_votes": 501855,
+                "winner_pct": 45.97,
+                "runner_up": "Durvijay Singh Shakya",
+                "runner_party": "BJP",
+                "runner_votes": 466864,
+                "runner_pct": 42.76,
+                "margin_votes": 34991,
+                "margin_pct": 3.21,
+                "nota_votes": 8562,
+                "nota_pct": 0.78,
+                "turnout_pct": 54.35
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sanghmitra Maurya",
+                "winner_party": "BJP",
+                "winner_votes": 511352,
+                "winner_pct": 47.3,
+                "runner_up": "Dharmendra Yadav",
+                "runner_party": "SP",
+                "runner_votes": 492898,
+                "runner_pct": 45.59,
+                "margin_votes": 18454,
+                "margin_pct": 1.71,
+                "nota_votes": 8606,
+                "nota_pct": 0.8,
+                "turnout_pct": 57.17
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Dharmendra Yadav",
+                "winner_party": "SP",
+                "winner_votes": 498378,
+                "winner_pct": 48.5,
+                "runner_up": "Vagish Pathak",
+                "runner_party": "BJP",
+                "runner_votes": 332031,
+                "runner_pct": 32.31,
+                "margin_votes": 166347,
+                "margin_pct": 16.19,
+                "nota_votes": 6286,
+                "nota_pct": 0.61,
+                "turnout_pct": 58.09
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Dharmendra Yadav",
+                "winner_party": "SP",
+                "winner_votes": 233744,
+                "winner_pct": 31.7,
+                "runner_up": "Dharam Pal Yadav",
+                "runner_party": "BSP",
+                "runner_votes": 201202,
+                "runner_pct": 27.29,
+                "margin_votes": 32542,
+                "margin_pct": 4.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.45
+            }
+        }
+    }
+}

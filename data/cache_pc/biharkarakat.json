@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 109,
+        "starred_count": 7,
+        "unstarred_count": 102,
+        "recent_questions": [
+            {
+                "date": "06.08.2026",
+                "title": "Toll Policy in Bihar",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3080_NcJiUF.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Resumption of Mining in Karwandia",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2957_kZW5fO.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Pradhan Mantri Anusuchit Jaati Abhyuday Yojana",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2555_T9kwZd.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Integrated Tourism Development of Rohtasgarh Fort",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2435_XmramO.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Implementation of the National AYUSH Mission in Bihar",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2266_2Cx7EC.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Welfare Schemes for Scheduled Tribes in Bihar",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2057_phN7ys.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Fund Disbursed\/utilised in ANRF",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1837_gKPzJK.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Viksit Gram Panchayat Plan",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1571_oblvQh.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Import of Standard Quality Chemicals",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU952_B0UlmZ.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Jal Jeevan Mission in Bihar",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU885_081ElW.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Aspirational Blocks Programme in Bihar",
+                "type": "Unstarred",
+                "ministry": "Planning",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU644_5tAbf6.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Crop Diversification Programme",
+                "type": "Starred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS36_cgEwsO.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Tourism Development in Bihar",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU205_8E01fE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Complaints of Sexual Harassment in SAI and NSFs",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5807_FzBAFd.pdf?source=pqals"
+            },
+            {
+                "date": "18.03.2026",
+                "title": "Complaints Received by National Commission for Minorities",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4355_YcMRsd.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "6,50,0,2,7",
+        "allocated_cr": 14.78,
+        "expenditure_cr": 9.46,
+        "works_recommended": 330,
+        "works_sanctioned": 291,
+        "works_completed": 119,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/173410-13.7 Installation of fixed garden gym equipment",
+                "description": "outdoor gym",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 12.48,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/173412-13.7 Installation of fixed garden gym equipment",
+                "description": "outdoor gyb",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 12.48,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/159043-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction PCC road and drainage from ambedkar nagar dom toli to main road to station road to kalidas mohalla.",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 6.86,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/158822-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Road in ward no 27. From Ramakant home to Arvind Mehta home via Arunjay Prajapati home.",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 4.45,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/169125-13.6 Development of public parks",
+                "description": "Soler High Mast Pole Light at Talab",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/169126-13.6 Development of public parks",
+                "description": "High Mast soler Light",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/169127-13.6 Development of public parks",
+                "description": "High Mast Soler Light",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/169128-13.6 Development of public parks",
+                "description": "High Mast Soler Light",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/169129-13.6 Development of public parks",
+                "description": "High Mast Soler Light",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/169130-13.6 Development of public parks",
+                "description": "High Mast Soler Light",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/169132-13.6 Development of public parks",
+                "description": "High Mast Soler Light",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/176948-13.6 Development of public parks",
+                "description": "Vill - Bara, Panchayat  - Tol men High maast light",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/82"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/169131-13.6 Development of public parks",
+                "description": "High Mast Soler Light",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/173384-10.2 Lighting of public spaces",
+                "description": "Lighting of public spaces",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2024-2025\/177019-13.6 Development of public parks",
+                "description": "Gram - Dhundhua men surya mandir prangan men High Maast Light",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2025-2026\/159016-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction room in lalu prasad yadav mahavidyalay, shankarpur, akorhi gola.",
+                "agency": "ROHTAS(District Planning Officer Rohtas_IDA)",
+                "amount_lakh": 7.8,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2025-2026\/173407-13.7 Installation of fixed garden gym equipment",
+                "description": "outdoor gym",
+                "agency": "ROHTAS(District Planning Officer Rohtas_IDA)",
+                "amount_lakh": 12.48,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2025-2026\/192802-13.6 Development of public parks",
+                "description": "Prakhand  Obra  Panchayat  Mahuaon men Shravan Kumar ke ghar se kameswar singh ke ghar hote hue nahar tak surakcha diwal, nali dhakkan evam PCC path nirman",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 4.92,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2025-2026\/158905-9.6 Providing drains and gutters for public drainage",
+                "description": "Drainage from Rajkumar Mistiri house to Nahar via Umesh and chitaranjan house. Mahuawan village, block Obra",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 2.94,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18037\/2025-2026\/191789-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Prrakhand - Obra, Panchayat - Dihra, men Navner Ucch Vidyalaya tak mukhya Sadak marg se PCC sadak nirman",
+                "agency": "AURANGABAD(DISTRICT PLANNING OFFICER AURANGABAD_IDA)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP18037\/2025-2026\/109"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Karakat_Lok_Sabha_constituency",
+        "swing_count": 3,
+        "dominant_party": "JD(U)",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Mahabali Singh",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2014",
+                "member": "Upendra Kushwaha",
+                "party": "RLSP"
+            },
+            {
+                "year": "2019",
+                "member": "Mahabali Singh",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2024",
+                "member": "Raja Ram Singh Kushwaha",
+                "party": "CPI(ML)L"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री राजा राम सिंह (Raja Ram Kushwaha)",
+                "winner_party": "CPI",
+                "winner_votes": 380581,
+                "winner_pct": 36.89,
+                "runner_up": "Pawan Singh",
+                "runner_party": "IND",
+                "runner_votes": 274723,
+                "runner_pct": 26.63,
+                "margin_votes": 105858,
+                "margin_pct": 10.26,
+                "nota_votes": 21595,
+                "nota_pct": 2.09,
+                "turnout_pct": 54.68
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Mahabali Singh",
+                "winner_party": "JD(U)",
+                "winner_votes": 398408,
+                "winner_pct": 45.86,
+                "runner_up": "Upendra Kushwaha",
+                "runner_party": "RLSP",
+                "runner_votes": 313866,
+                "runner_pct": 36.13,
+                "margin_votes": 84542,
+                "margin_pct": 9.73,
+                "nota_votes": 22104,
+                "nota_pct": 2.54,
+                "turnout_pct": 49.09
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Upendra Kushwaha",
+                "winner_party": "RLSP",
+                "winner_votes": 338892,
+                "winner_pct": 42.9,
+                "runner_up": "Kanti Singh",
+                "runner_party": "RJD",
+                "runner_votes": 233651,
+                "runner_pct": 29.58,
+                "margin_votes": 105241,
+                "margin_pct": 13.32,
+                "nota_votes": 10185,
+                "nota_pct": 1.29,
+                "turnout_pct": 50.01
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Mahabali Singh",
+                "winner_party": "JD(U)",
+                "winner_votes": 196946,
+                "winner_pct": 34.13,
+                "runner_up": "Kanti Singh",
+                "runner_party": "RJD",
+                "runner_votes": 176463,
+                "runner_pct": 30.58,
+                "margin_votes": 20483,
+                "margin_pct": 3.55,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            }
+        }
+    }
+}

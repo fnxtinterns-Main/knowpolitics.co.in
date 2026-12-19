@@ -1,0 +1,547 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 138,
+        "starred_count": 12,
+        "unstarred_count": 126,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "PMUY Connections and LPG Distribution in Rajasthan",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Recycling Capacity Of Solar Panel Waste",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3913_nkj6SZ.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Vibrant Village Programme",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3744_HPg0pD.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Microplastic Pollution in Urban Areas",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3459_ycMpGz.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Implementation of Mission Vatsalya in Rajasthan",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3330_1mk64i.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "MSEs in Border Districts of Rajasthan",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2992_8NfgmG.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Status of Traditional Artisan Livelihoods Among Minority Communities",
+                "type": "Starred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS257_IPMykn.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Drug Smuggling Network",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2566_YMXwZu.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Facilitation camps in Rajasthan",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2320_bPn7Di.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Geopolitical Disruptions and Inland Economic Corridors",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2188_jgbUWW.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Commercial Flight Services from Uttarlai Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1913_wT6LKT.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Use of Renewable Energy for Production of Green Ammonia",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1619_S3mqfq.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "CGSS in Rajasthan",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1482_beFeTJ.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Implementation of Samagra Shiksha in Rajasthan",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1172_chvlyy.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Telemedicine Services in Border Areas",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU984_9Uufp5.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "28,335,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 7.1,
+        "works_recommended": 193,
+        "works_sanctioned": 169,
+        "works_completed": 112,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2024-2025\/164423-6.2 Construction of rooms and halls in school and colleges",
+                "description": "GUPS VARIYA CLASSROOM WORK",
+                "agency": "Balotra(DISTRICT COLLECTOR Balotra_IDA)",
+                "amount_lakh": 5.34,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2024-2025\/164877-6.2 Construction of rooms and halls in school and colleges",
+                "description": "CONSTRUCTION OF CLASS ROOM IN GSSS MANPURA GIDA",
+                "agency": "Balotra(DISTRICT COLLECTOR Balotra_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2024-2025\/164417-6.2 Construction of rooms and halls in school and colleges",
+                "description": "GPS HANUMAN SUTHAR KI DHANI AND GUPS SUTHARON KI DHANI TIN SHED",
+                "agency": "BARMER(DISTRICT COLLECTOR BARMER_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2024-2025\/164524-6.2 Construction of rooms and halls in school and colleges",
+                "description": "GUPS HINDIYA CLASSROOM WORK",
+                "agency": "BARMER(DISTRICT COLLECTOR BARMER_IDA)",
+                "amount_lakh": 7.98,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2024-2025\/165007-6.2 Construction of rooms and halls in school and colleges",
+                "description": "CLASS ROOM AND SMART CLASS BOARD WITH INVERTER GSSS SAGRANIYON KI BERI",
+                "agency": "BARMER(DISTRICT COLLECTOR BARMER_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2024-2025\/165021-13.6 Development of public parks",
+                "description": "FOR PLANTATION OF TREES AND DEVELOPMENT OF GARDEN WITH ROAD LIGHTS ETC. IN THE PREMISES OF GRAM PACHAYAT BHAWAN",
+                "agency": "BARMER(DISTRICT COLLECTOR BARMER_IDA)",
+                "amount_lakh": 9.04,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2024-2025\/164525-6.2 Construction of rooms and halls in school and colleges",
+                "description": "GSSS DHGARI CLASSROOM WORK",
+                "agency": "BARMER(DISTRICT COLLECTOR BARMER_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2025-2026\/177049-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "1. SMART CLASS BOARD WITH INVERTER IN GSSS KHIWALIYA",
+                "agency": "Balotra(DISTRICT COLLECTOR Balotra_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/70"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2025-2026\/177053-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "3. SMART CLASS BOARD WITH INVERTER IN GSSS Rojiya Nada",
+                "agency": "Balotra(DISTRICT COLLECTOR Balotra_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/72"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2025-2026\/177055-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "4. SMART CLASS BOARD WITH INVERTER IN GSSS HEMJI KA TALA",
+                "agency": "Balotra(DISTRICT COLLECTOR Balotra_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/73"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2025-2026\/177056-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "5. SMART CLASS BOARD WITH INVERTER IN GSSS JOGASAR",
+                "agency": "Balotra(DISTRICT COLLECTOR Balotra_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/74"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2025-2026\/177057-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "6. SMART CLASS BOARD WITH INVERTER IN GSSS AKDARA",
+                "agency": "Balotra(DISTRICT COLLECTOR Balotra_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2025-2026\/177058-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "8. SMART CLASS BOARD WITH INVERTER IN GSSS CHHITAR KAPAR",
+                "agency": "BARMER(DISTRICT COLLECTOR BARMER_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/76"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2025-2026\/177059-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "2. SMART CLASS BOARD WITH INVERTER IN GSSS DURGONIYON KA TALA",
+                "agency": "BARMER(DISTRICT COLLECTOR BARMER_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/77"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2025-2026\/177065-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "1. SMART CLASS BOARD WITH INVERTER IN GSSS KARALIYA BERA",
+                "agency": "Balotra(DISTRICT COLLECTOR Balotra_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2025-2026\/177066-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "2. SMART CLASS BOARD WITH INVERTER IN GSSS HIRA KI DHANI",
+                "agency": "Balotra(DISTRICT COLLECTOR Balotra_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/84"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2025-2026\/177067-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "3. SMART CLASS BOARD WITH INVERTER IN GSSS FATEHNAGAR",
+                "agency": "Balotra(DISTRICT COLLECTOR Balotra_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/85"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2025-2026\/177068-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "4. SMART CLASS BOARD WITH INVERTER IN GSSS HOLANI",
+                "agency": "Balotra(DISTRICT COLLECTOR Balotra_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/86"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2025-2026\/177069-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "5. SMART CLASS BOARD WITH INVERTER IN GSSS KHUMANIYO JAKHADO KI DHANI",
+                "agency": "Balotra(DISTRICT COLLECTOR Balotra_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/87"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18160\/2025-2026\/176121-6.4 Development of playground",
+                "description": "Play Ground Boundary As Per Attachment",
+                "agency": "Balotra(DISTRICT COLLECTOR Balotra_IDA)",
+                "amount_lakh": 9.62,
+                "date": "",
+                "letter_no": "LN\/MP18160\/2024-2025\/59"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Barmer_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Tan Singh Mahecha",
+                "party": "Ram Rajya Parishad"
+            },
+            {
+                "year": "1967",
+                "member": "Amrit Nahata",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Amrit Nahata",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Tan Singh Mahecha",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Virdhi Chand Jain",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Virdhi Chand Jain",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Kalyan Singh Kalvi",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Ram Niwas Mirdha",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Sona Ram Choudhary",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Sona Ram Choudhary",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Sona Ram Choudhary",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Manvendra Singh Jasol",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Harish Chaudhary",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Sona Ram Choudhary",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Kailash Choudhary",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Ummeda Ram Beniwal",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Ummeda Ram Beniwal",
+                "winner_party": "INC",
+                "winner_votes": 704676,
+                "winner_pct": 41.74,
+                "runner_up": "Ravindra Singh Bhati",
+                "runner_party": "IND",
+                "runner_votes": 573777,
+                "runner_pct": 34.74,
+                "margin_votes": 118176,
+                "margin_pct": 7,
+                "nota_votes": 17903,
+                "nota_pct": 1.06,
+                "turnout_pct": 75.93
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Kailash Choudhary",
+                "winner_party": "BJP",
+                "winner_votes": 846526,
+                "winner_pct": 59.52,
+                "runner_up": "Manvendra Singh",
+                "runner_party": "INC",
+                "runner_votes": 522718,
+                "runner_pct": 36.75,
+                "margin_votes": 323808,
+                "margin_pct": 22.77,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.3
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Sona Ram Choudhary",
+                "winner_party": "BJP",
+                "winner_votes": 488747,
+                "winner_pct": 40.62,
+                "runner_up": "Jaswant Singh",
+                "runner_party": "IND.",
+                "runner_votes": 401286,
+                "runner_pct": 33.35,
+                "margin_votes": 87461,
+                "margin_pct": 7.17,
+                "nota_votes": 15889,
+                "nota_pct": 1.3,
+                "turnout_pct": 72.56
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Harish Chaudhary",
+                "winner_party": "INC",
+                "winner_votes": 416497,
+                "winner_pct": 53.04,
+                "runner_up": "Manvendra Singh",
+                "runner_party": "BJP",
+                "runner_votes": 297391,
+                "runner_pct": 37.87,
+                "margin_votes": 119106,
+                "margin_pct": 15.17,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.47
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Manvendra Singh",
+                "winner_party": "BJP",
+                "winner_votes": 631851,
+                "winner_pct": 60.25,
+                "runner_up": "Sona Ram Choudhry",
+                "runner_party": "INC",
+                "runner_votes": 359963,
+                "runner_pct": 34.32,
+                "margin_votes": 271888,
+                "margin_pct": 25.93,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.99
+            }
+        }
+    }
+}

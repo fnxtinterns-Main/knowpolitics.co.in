@@ -1,0 +1,728 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 59
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 71
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 40
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 43
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 73
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 35
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 55
+            }
+        ],
+        "total_questions": 146,
+        "starred_count": 16,
+        "unstarred_count": 130,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Development of Value Chains and Export Infrastructure in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Chips To Startup Programme",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3959_kAN7c2.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Watershed Development Projects under PMKSY-WDC",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3824_Zk7ayb.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Evaluation of adverse effect of El Nino",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3848_mYBJsl.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "NCS Infrastructure in Andhra Pradesh",
+                "type": "Starred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS317_F6emcb.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Impact of Reduced Outlay for Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3343_D7XQe4.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Public Debt and Fiscal Sustainability of Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2408_OchGGb.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Targeted and Sanctioned Houses under PMAY-G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1578_uICWDa.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Strategy for Securing DAP Supply Chain",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1073_ggSaMf.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Central Road and Infrastructure Fund",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU872_tavTa5.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Railway Projects in Andhra Pradesh",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS45_mfFCQ3.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Evaluation of Voluntary Premium-paying Model under PMFBY",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU310_XIe0Nx.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "SGST and IGST Settlements and Special Assistance to Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU100_akDOuX.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "MSME Units in YSR Kadapa District, Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6251_qWOeq9.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Quality of Telecom Services in YSR Kadapa District, Andhra Pradesh",
+                "type": "Starred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS535_SxDsbV.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "2,21,0,2,7",
+        "allocated_cr": 15.81,
+        "expenditure_cr": 5.89,
+        "works_recommended": 322,
+        "works_sanctioned": 245,
+        "works_completed": 58,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/146049-9.6 Providing drains and gutters for public drainage",
+                "description": "Providing 600 mm CC drain from Anjaneya swamy temple to Karnati Ramakrishna Reddy house along kogatam main road of Kamalapuram mandal.",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 24.97,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/140442-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Improvements to the Road from old Kadiri Road to New Kadiri Road of Kanampalli GP of Pulivendula Mandal",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/140440-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Compound wall and backfilling between retaining wall and pack house at Brahmanapalli village of Pulivendula Mandal",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.76,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/140441-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Kerb wall at Integrated pack house near Brahmanapalli village of Pulivendula Mandal",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.34,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/147538-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Providing side slope protection for Burial Ground side of Bridge approaches on Alireddypalli side at Vempalli mandal",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/147537-11.1 Construction of culverts and bridges",
+                "description": "Providing side slope protection for both sides of Bridge approaches on Alireddypalli side at Vempalli mandal",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/147540-11.8 Construction of road under bridge",
+                "description": "Providing side slope protection for RHS of Bridge approaches on Vempalli side at Vempalli mandal",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/147539-11.8 Construction of road under bridge",
+                "description": "Providing side slope protection for LHS of Bridge approaches on Vempalli side at Vempalli mandal",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/146047-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Flooring with Granite stone to First Floor Right side Wing Corridor and Class rooms to Govt. Polytechnic College at Kamalapuram (V&M) in YSR District",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/146046-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Flooring with Granite stone to First Floor Wing Corridor and Class rooms to Govt. Polytechnic College at Kamalapuram (V&M) in YSR District",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/146045-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Flooring with Granite stone to First Floor Left side Wing corridor and Class rooms to Govt. Polytechnic College at Kamalapuram (V&M) in YSR District",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.89,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/135772-1.5 Construction of community centers and community halls",
+                "description": "Completion of Incomplete community Hall in 4th ward in Vempalli (V &M), YSR District.",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 9.8,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/148601-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall (Near Subramanayam Setty House) in Peddajuturu (V &GP) of Vemula Mandal",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/148599-1.5 Construction of community centers and community halls",
+                "description": "Consrtruction of Community Hall (Beside Ramalayam) in Peddajuturu (V&GP) of Vemula Mandal",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.92,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/148600-1.5 Construction of community centers and community halls",
+                "description": "Improvements to Community Hall (Beside Ramalayam) in Peddajuturu (V&GP) of Vemula Mandal",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/148602-1.5 Construction of community centers and community halls",
+                "description": "Improvements to Community Hall (Near Subramanyam Setty House) in Peddajuturu (V&GP) of Vemula Mandal",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.94,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2025-2026\/165993-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing of CC road from Urban Helath Centre to Niranjan Nagar Colony, Main road in Prakash Nagar",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 27.94,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/150354-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Improvements to the Main Road to  K.Velamavaripalli road 120 meters of Pulivendula",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.9,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2024-2025\/143789-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Formation and Strengthening of R\/s Embankment (bund) from Km.1.700km to 2.700 Km of No.2 Distributory of chapadu channel near Pallavolu (V),of Chapadu(M) of YSR District",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 4.78,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP526\/2025-2026\/166438-5.4 Establishing public ground water recharging facilities",
+                "description": "Desilting of Local vanka near Muddamvaripalli village of Pidugupalli GP , Kalasapadu Mandal",
+                "agency": "Y.S.R. Kadapa(DISTRICT COLLECTOR CUDDAPAH_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP526\/2024-2025\/44"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kadapa_Lok_Sabha_constituency",
+        "swing_count": 5,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Y. Eswara Reddy",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1967",
+                "member": "Y. Eswara Reddy",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1971",
+                "member": "Y. Eswara Reddy",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1977",
+                "member": "Kandula Obul Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Kandula Obul Reddy",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "D. Narayana Reddy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "Y. S. Rajasekhara Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Y. S. Rajasekhara Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Y. S. Rajasekhara Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Y. S. Rajasekhara Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Y. S. Vivekananda Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Y. S. Vivekananda Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Y. S. Jagan Mohan Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2011",
+                "member": "Y. S. Jagan Mohan Reddy",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2014",
+                "member": "Y. S. Avinash Reddy",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2019",
+                "member": "Y. S. Avinash Reddy",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "Y. S. Avinash Reddy",
+                "party": "YSR Congress Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Y. S. Avinash Reddy",
+                "winner_party": "YSRCP",
+                "winner_votes": 605143,
+                "winner_pct": 45.78,
+                "runner_up": "Chadipiralla Bhupesh Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 542448,
+                "runner_pct": 41.03,
+                "margin_votes": 62695,
+                "margin_pct": 4.75,
+                "nota_votes": 16846,
+                "nota_pct": 1.27,
+                "turnout_pct": 80.89
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Y. S. Avinash Reddy",
+                "winner_party": "YSRCP",
+                "winner_votes": 783499,
+                "winner_pct": 63.79,
+                "runner_up": "Ch. Adinarayana Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 402773,
+                "runner_pct": 32.79,
+                "margin_votes": 380726,
+                "margin_pct": 31,
+                "nota_votes": 14692,
+                "nota_pct": 1.2,
+                "turnout_pct": 78.22
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Y. S. Avinash Reddy",
+                "winner_party": "YSRCP",
+                "winner_votes": 671983,
+                "winner_pct": 55.97,
+                "runner_up": "Srinivasa Reddy Reddeppagari",
+                "runner_party": "TDP",
+                "runner_votes": 481660,
+                "runner_pct": 40.12,
+                "margin_votes": 190323,
+                "margin_pct": 15.85,
+                "nota_votes": 6058,
+                "nota_pct": 0.5,
+                "turnout_pct": 77.45
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Y. S. Jagan Mohan Reddy",
+                "winner_party": "INC",
+                "winner_votes": 542611,
+                "winner_pct": 52.87,
+                "runner_up": "Palem Srikanth Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 363765,
+                "runner_pct": 35.44,
+                "margin_votes": 178846,
+                "margin_pct": 17.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.15
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Y. S. Vivekananda Reddy",
+                "winner_party": "INC",
+                "winner_votes": 461431,
+                "winner_pct": 56.33,
+                "runner_up": "M. V. Mysura Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 329757,
+                "runner_pct": 40.25,
+                "margin_votes": 131674,
+                "margin_pct": 16.08,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.65
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Y. S. Vivekananda Reddy",
+                "winner_party": "INC",
+                "winner_votes": 367833,
+                "winner_pct": 50.89,
+                "runner_up": "Kandula Rajamohan Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 341236,
+                "runner_pct": 47.21,
+                "margin_votes": 26597,
+                "margin_pct": 3.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.77
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Y. S. Rajasekhara Reddy",
+                "winner_party": "INC",
+                "winner_votes": 374762,
+                "winner_pct": 50.69,
+                "runner_up": "Kandula Rajamohana Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 320881,
+                "runner_pct": 43.4,
+                "margin_votes": 53881,
+                "margin_pct": 7.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.79
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Y. S. Rajasekhara Reddy",
+                "winner_party": "INC",
+                "winner_votes": 368611,
+                "winner_pct": 48.75,
+                "runner_up": "Kandula Raja Mohana Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 363166,
+                "runner_pct": 48.03,
+                "margin_votes": 5445,
+                "margin_pct": 0.72,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.62
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Y. S. Rajasekhara Reddy",
+                "winner_party": "INC",
+                "winner_votes": 583953,
+                "winner_pct": 75.29,
+                "runner_up": "C. Ramachandraiah",
+                "runner_party": "TDP",
+                "runner_votes": 165028,
+                "runner_pct": 21.28,
+                "margin_votes": 418925,
+                "margin_pct": 54.01,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.75
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Y. S. Rajasekhara Reddy",
+                "winner_party": "INC",
+                "winner_votes": 480524,
+                "winner_pct": 60.16,
+                "runner_up": "M. V. Ramana Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 313772,
+                "runner_pct": 39.28,
+                "margin_votes": 166752,
+                "margin_pct": 20.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.17
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "D. N. Reddy",
+                "winner_party": "TDP",
+                "winner_votes": 332915,
+                "winner_pct": 52.11,
+                "runner_up": "Obula Reddy Kandula",
+                "runner_party": "INC",
+                "runner_votes": 278607,
+                "runner_pct": 43.61,
+                "margin_votes": 54308,
+                "margin_pct": 8.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.89
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "K. Obul Reddy",
+                "winner_party": "INC(I)",
+                "winner_votes": 256204,
+                "winner_pct": 50.88,
+                "runner_up": "P. V. S. Murthy",
+                "runner_party": "JP",
+                "runner_votes": 205658,
+                "runner_pct": 40.85,
+                "margin_votes": 50546,
+                "margin_pct": 10.03,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.21
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Kandala Obul Reddy",
+                "winner_party": "INC",
+                "winner_votes": 232351,
+                "winner_pct": 48.84,
+                "runner_up": "Vutukuru Rami Reddy",
+                "runner_party": "JP",
+                "runner_votes": 224789,
+                "runner_pct": 47.25,
+                "margin_votes": 7562,
+                "margin_pct": 1.59,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.7
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Y. Eswara Reddy",
+                "winner_party": "CPI",
+                "winner_votes": 200713,
+                "winner_pct": 60.26,
+                "runner_up": "Vutukuru Rami Reddy",
+                "runner_party": "INC(O)",
+                "runner_votes": 107099,
+                "runner_pct": 32.16,
+                "margin_votes": 93614,
+                "margin_pct": 28.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.78
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Y. E. Reddy",
+                "winner_party": "CPI",
+                "winner_votes": 191736,
+                "winner_pct": 49.25,
+                "runner_up": "K. Ramasubbamma",
+                "runner_party": "INC",
+                "runner_votes": 154017,
+                "runner_pct": 39.56,
+                "margin_votes": 37719,
+                "margin_pct": 9.69,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.44
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Yeddula Eswara Reddy",
+                "winner_party": "CPI",
+                "winner_votes": 158877,
+                "winner_pct": 44.02,
+                "runner_up": "Vuntukuru Rami Reddy",
+                "runner_party": "INC",
+                "runner_votes": 138010,
+                "runner_pct": 38.23,
+                "margin_votes": 20867,
+                "margin_pct": 5.79,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.81
+            }
+        }
+    }
+}

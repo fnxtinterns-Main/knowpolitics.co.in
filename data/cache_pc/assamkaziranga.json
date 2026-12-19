@@ -1,0 +1,408 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 42
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 72,
+        "starred_count": 3,
+        "unstarred_count": 69,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Development of Micro Food Processing Enterprises",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "FASTag-based Toll Collection",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Shifting Of The Railway Goods Yard From Jorhat Town",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4137_L6KrHl.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Development of Tourism in the North-Eastern Region",
+                "type": "Starred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS308_3OVnkq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Projects under the North Eastern-Region Urban Development Programme",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3198_YMGvM7.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Measures to Curb Monkey Menace",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2325_sHpoYK.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "National Health Mission in Assam",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2161_KxHxlE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Electric Vehicles",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1956_NQ8q4A.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Upgradation\/Modernisation of AWCs",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU962_J537cP.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Role of Integrated Command and Control Centres in Smart Cities",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU828_D1pI3X.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Sustainable Coal Mining Practices",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU522_6mbyHV.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Scholarship for EWS Students under PM-YASASVI",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU278_XHX8Sf.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Protection and Preservation of Wetlands in Assam",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU208_rBn2Cd.pdf?source=lsapps"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Performance of NCS Portal",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4959_4axXli.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "Food Packaging and Recycling Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4733_swrrY0.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "5,40,0,2,7",
+        "allocated_cr": 14.8,
+        "expenditure_cr": 3.6,
+        "works_recommended": 101,
+        "works_sanctioned": 67,
+        "works_completed": 0,
+        "works": [
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2025-2026\/230610-1.5 Construction of community centers and community halls",
+                "description": "Improvement of Gari Gaon Natya Mancha. Vill. GariGaon. G.P. Kachupathar. Block. Kothalguri Central, Facilitator, Munindra Mohan Gogoi, 7002594820",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 5,
+                "date": "24-Feb-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/6"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2025-2026\/230624-1.5 Construction of community centers and community halls",
+                "description": "Construction of Dergaon Purbanchalik Santimilan Natya Mandir, Vill. Khongia. G.P. Barua Bamun Gaon Block. Dergaon North, Facilitator. Monoj Hazarika, 9101033270",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 20,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2026-2027\/230625-1.5 Construction of community centers and community halls",
+                "description": "Construction of Notun Chapori Dadhor SabhaGriha. Vill. Naton Chapori Dadhora. G.P. Pub Brahmaputra. Block. Dergaon North, Facilitator. Promod Bora, 7086289504",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 15,
+                "date": "23-Jun-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/9"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2025-2026\/230626-1.5 Construction of community centers and community halls",
+                "description": "Improvement of Joraguri Durga Community Hall. Vill. Joraguri. G.P. Pachim Brahmaputra. South Dev. Block, Facilitator. Porag Bora, 9101529522",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 3,
+                "date": "11-Mar-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/10"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2026-2027\/230627-1.5 Construction of community centers and community halls",
+                "description": "Construction of Dhemaji Miri Puroni Gaon Ranga Mancha. Vill Miri puroni . G.P. Pub Brahmaputra. Dergaon North Block, Facilitator. Ajit Pegu, 6000392608",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 10,
+                "date": "13-Jul-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/11"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2025-2026\/230628-1.5 Construction of community centers and community halls",
+                "description": "Construction of Negherting Borline Yuva Sangha Office Building. Negherting T.E. G.P. Dergaon Dergaon North Block, Facilitator. Samir Hazarika, 8135981865",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 25,
+                "date": "11-Mar-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/12"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2026-2027\/230632-1.5 Construction of community centers and community halls",
+                "description": "Construction of Balijan Notun Line Sabha Griha, Vill. Negherting T.E. G.P. Sital Pathar. Dergaon North Block, Facilitator. Lakhi Kurmi, 6002500104",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 15,
+                "date": "23-Jun-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/14"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2025-2026\/230731-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sokalating Rangamancha, Village Sokalating T.E., Uttar Thengal Khongia Block, Dergaon North. Facilitator Guru Giri, 8133843300",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 5,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/16"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2025-2026\/230780-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sangsuwa Khelmati Zim Club Ranga Mancha,Vill. SangSuwa T.E. G.P. Uttar Thengal Khongia, G.P. Dergaon North, Facilitator. Kiran Ganjam, 9678025941",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 5,
+                "date": "11-Mar-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/17"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2026-2027\/230786-1.5 Construction of community centers and community halls",
+                "description": "Construction of Lt.Durgeswar Dutta Rajohuwa Ranga Mancha, Vill. Satria G.P.Madhya Thengal Khongia,Dergaon North Block, Facilitator. Sunaram Kumar,9365146707",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 10,
+                "date": "16-May-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2026-2027\/230788-1.5 Construction of community centers and community halls",
+                "description": "Construction of Udyasiri Yuva Sangha Ranga mancha, Vill. Mohbondha T.E. G.P. Madhya Thengal, Dergaon North Block, Facilitator. Gulap Turi, 9859868254",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 5,
+                "date": "16-May-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/19"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2025-2026\/230797-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sungsuwa Office Line Sabha Griha, Vill, Sangsuwa T.E. G.P. Madhya Thengal, Dergaon North Block, Facilitator. Suneswar Guwala, 936546495",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 8,
+                "date": "11-Mar-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/20"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2025-2026\/230812-1.5 Construction of community centers and community halls",
+                "description": "Construction of Gorkha Sanmilan Office, Dhonkhuloi, Vill. Dhonkhuloi, G.P. Parbotia, Dergaon North Block, Facilitator. Monoj Chetry, 8473976537",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 6,
+                "date": "09-Feb-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/21"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2026-2027\/230813-1.5 Construction of community centers and community halls",
+                "description": "Construction fo Madhya Gorumora Kristi Bikash Kendra, Vill. Madhya Gorumora, G.P. Parbotia, Dergaon North Block, Facilitator. Debojit Bora, 9365252632",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 15,
+                "date": "23-Jun-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/22"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2025-2026\/230814-1.5 Construction of community centers and community halls",
+                "description": "Construction of Dergaon Samabai Samiti Store Building, Dergaon Municipalty Board, Ward No. 9, Facilitator. Kushal Dutta, 9957573183",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 15,
+                "date": "21-Feb-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2026-2027\/229735-1.5 Construction of community centers and community halls",
+                "description": "Improvement of Hawtoli Bagan Community Hall, Hawtoli T.E., GP-Habichowa, Block-Golaghat Central. Facilitator-Bokul Garh Ph No. 7002214159",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 5,
+                "date": "08-Oct-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2025-2026\/230593-1.5 Construction of community centers and community halls",
+                "description": "Construction of Communty Hall at Chawdang Pathar Kalakhetra,Vill.Chawdang Pathar, Nowjan Chuk, G.P.Chowdang Pathar, Block. Gomariguri, Facilitator. KukilBora, 9678781014",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 25,
+                "date": "04-Nov-2025",
+                "letter_no": "LN\/MP18025\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2026-2027\/230596-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Naharzan. G.P. Jamuguri. Block. Padumoni,Facilitator. Junaki Karmakar, 7099484676",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 20,
+                "date": "30-Sep-2026",
+                "letter_no": "LN\/MP18025\/2025-2026\/3"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2025-2026\/230598-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Arunachal. 5 No. Gomari Gaon. G.P. Arunchal. Block. Gomari Gaon, Facilitator. Purna Bora, 702282472",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 15,
+                "date": "04-Nov-2025",
+                "letter_no": "LN\/MP18025\/2025-2026\/4"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18025\/2025-2026\/230832-1.5 Construction of community centers and community halls",
+                "description": "Construction of Simanta Gaon Pradhan Association, Vill. Uriamghat, G.P. Uriamghat, South Dev. Block Golaghat, Facilitator. Pradip Swargiary, 8011276335",
+                "agency": "GOLAGHAT(Deputy Commissioner Golaghat_IDA)",
+                "amount_lakh": 10,
+                "date": "16-Dec-2025",
+                "letter_no": "LN\/MP18025\/2025-2026\/26"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kaziranga_Lok_Sabha_constituency",
+        "swing_count": 0,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2024",
+                "member": "Kamakhya Prasad Tasa",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Kamakhya Prasad Tasa",
+                "winner_party": "BJP",
+                "winner_votes": 897043,
+                "winner_pct": 55.87,
+                "runner_up": "Roselina Tirkey",
+                "runner_party": "INC",
+                "runner_votes": 648096,
+                "runner_pct": 40.37,
+                "margin_votes": 248947,
+                "margin_pct": 15.5,
+                "nota_votes": 24431,
+                "nota_pct": 1.5,
+                "turnout_pct": 79.64
+            }
+        }
+    }
+}

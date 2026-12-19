@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 198,
+        "starred_count": 19,
+        "unstarred_count": 179,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Subsidy Framework for MSMEs",
+                "type": "Starred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Strengthening India'S Indigenous Nuclear Energy Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4103_dG6rwS.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Cultivation of Kala Namak Rice",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3866_5DBeHE.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Formulation of National Framework for Cultural Diplomacy",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3663_6VWAk4.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Fisheries Cooperatives",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2598_wx05z4.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Gyan Bharatam Mission and Preservation of Manuscript Heritage",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2307_AmrxnK.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo Bharat Niti and Grassroots Sports Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2336_tQOJ0B.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Progress of AB-PMJAY",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2111_GmDWoT.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "National Urban Digital Mission",
+                "type": "Starred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS167_zPGSjT.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Implementation of PM-SGMBY",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1612_Zzc0xr.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Funds to DDRS",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1404_9KHyRu.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cyber Crime Mitigation Centre",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1431_aEhUf7.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Pollution Control, River Rejuvenation and Environmental Governance",
+                "type": "Starred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS105_4hTDo4.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Differential use of Ingredients in Food Products",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1080_lXCnOc.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,491,0,2,7",
+        "allocated_cr": 16.06,
+        "expenditure_cr": 7.21,
+        "works_recommended": 140,
+        "works_sanctioned": 70,
+        "works_completed": 1,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2026-2027\/252220-10.5 Setting up public non-conventional energy plants",
+                "description": "rampyare lal memoriyal school dhandhara itwa me solar painal lagane ka kary",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 3.5,
+                "date": "",
+                "letter_no": "LN\/MP791\/2025-2026\/126"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2026-2027\/252221-6.2 Construction of rooms and halls in school and colleges",
+                "description": "pandit deen dayal upadhyay kanya inter collage me extra class room ka nirman",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 5,
+                "date": "22-May-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/127"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2026-2027\/252222-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Thakur vani singh saraswati vidya mandir udayrajgnj chilihya me ek xtra class room ka nirman",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 5,
+                "date": "17-Aug-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/128"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2026-2027\/252223-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Saraswati vidya mandir lotan me extra class room nirman",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 5,
+                "date": "20-Nov-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/129"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2026-2027\/252225-6.2 Construction of rooms and halls in school and colleges",
+                "description": "janta inter collage me atrikt class room ka nirman",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 5,
+                "date": "15-Jun-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/131"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2026-2027\/252226-6.2 Construction of rooms and halls in school and colleges",
+                "description": "harihar prasad sahni inter college dulha me extra class room nirman",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 3,
+                "date": "18-Jun-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/132"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2026-2027\/252227-6.2 Construction of rooms and halls in school and colleges",
+                "description": "saraswati uccatar madyamick vidalya bhart bhari me extra room ka nirman",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 5,
+                "date": "13-May-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/133"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2026-2027\/252228-6.2 Construction of rooms and halls in school and colleges",
+                "description": "maa gayatri devi inter collage karauda nankar me extra room ka nirman",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 3,
+                "date": "16-Dec-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/134"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2026-2027\/252230-6.2 Construction of rooms and halls in school and colleges",
+                "description": "vimla inter nasnol inter college shyampur bhawaniganj dumariyaanj me xtra room nirman",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 5,
+                "date": "10-Apr-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/136"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2025-2026\/252229-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "gayghat ke mahuarwa me ramachal gupta ke ghar ke samne 100 meetar interlocking sadak nirman",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 8.75,
+                "date": "03-Feb-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/135"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP791\/2025-2026\/252067-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Tiwari Pur Pitch Road par Rajbali ke khet se Pintu Singh ke ghar tak 230m interlocking road nirmaan karya",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 20.12,
+                "date": "10-Feb-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/62"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP791\/2025-2026\/252089-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Jamlajot me janardan singh ke khat se kali mata sthan tak 120. Meetar interlocking road nirman kary",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 10.5,
+                "date": "10-Feb-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/63"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP791\/2025-2026\/252111-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Bansi dumariyaganj road par khamariya khurd se siswa gav tak 700 meetar pich road nirman kary",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 63,
+                "date": "28-Feb-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/64"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2025-2026\/252116-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "bhadariya chandradeep ghat marg khantara D Y se pikaura tak 800 meetr pich road kary",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 66,
+                "date": "28-Feb-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/65"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2025-2026\/252124-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "kathela gaurdeeh marg par dobha se navel sesh 700 meetar pich road kary",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 63,
+                "date": "28-Feb-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/66"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2025-2026\/252126-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Uska brijmanganj marg se gangadhar pur hote hua baghi gav 1400 meetar pic road kary",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 115,
+                "date": "28-Feb-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/67"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2025-2026\/252128-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "gram panchayat akdangwa samudaik swasth kendra se bhawani singh ke ghar tak 105 me interlocking kary",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 9.19,
+                "date": "03-Feb-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/68"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2025-2026\/252130-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "khesraha ke banuhiya bujurg me pich road ke pass dayaram gupta ke khet se galahi yadav ke ghar tak 200 meetar interlocking sadak nirman kary",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 17.5,
+                "date": "03-Feb-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/69"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2025-2026\/252131-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "khesraha ke gram tikur me lalji panday ke ghar se amarpal panday ke ghar tak 100 meetar interlocking sadak nirman kary",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 8.75,
+                "date": "10-Feb-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/70"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP791\/2025-2026\/252132-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "khesraha ke bakainiya gram me 150 meetar interlocking sadak nirman kary",
+                "agency": "Siddharthnagar(DISTRICT MAGISTRATE SIDDHARTH NAGAR_IDA)",
+                "amount_lakh": 13.1,
+                "date": "11-Feb-2026",
+                "letter_no": "LN\/MP791\/2025-2026\/71"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Domariyaganj_Lok_Sabha_constituency",
+        "swing_count": 12,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Kripa Shanker",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Narayan Swaroop Sharma",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1971",
+                "member": "Keshav Dev Malviya",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Madhav Prasad Tripathi",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Kazi Jalil Abbasi",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Kazi Jalil Abbasi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Brij Bhushan Tiwari",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Rampal Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Brij Bhushan Tiwari",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "1998",
+                "member": "Rampal Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Rampal Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Mohammed Muqueem",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2009",
+                "member": "Jagdambika Pal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Jagdambika Pal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Jagdambika Pal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Jagdambika Pal",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Jagdambika Pal",
+                "winner_party": "BJP",
+                "winner_votes": 463303,
+                "winner_pct": 45.47,
+                "runner_up": "Bhishma Shankar Tiwari",
+                "runner_party": "SP",
+                "runner_votes": 420575,
+                "runner_pct": 41.27,
+                "margin_votes": 42728,
+                "margin_pct": 4.2,
+                "nota_votes": 9447,
+                "nota_pct": 0.93,
+                "turnout_pct": 51.97
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Jagdambika Pal",
+                "winner_party": "BJP",
+                "winner_votes": 492253,
+                "winner_pct": 49.96,
+                "runner_up": "Aftab Alam",
+                "runner_party": "BSP",
+                "runner_votes": 386932,
+                "runner_pct": 39.27,
+                "margin_votes": 105321,
+                "margin_pct": 10.69,
+                "nota_votes": 11757,
+                "nota_pct": 1.19,
+                "turnout_pct": 52.26
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Jagdambika Pal",
+                "winner_party": "BJP",
+                "winner_votes": 298845,
+                "winner_pct": 31.96,
+                "runner_up": "Mohammed Muqueem",
+                "runner_party": "BSP",
+                "runner_votes": 195257,
+                "runner_pct": 20.88,
+                "margin_votes": 103588,
+                "margin_pct": 11.08,
+                "nota_votes": 6776,
+                "nota_pct": 0.72,
+                "turnout_pct": 53.08
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Jagdambika Pal",
+                "winner_party": "INC",
+                "winner_votes": 229872,
+                "winner_pct": 31.24,
+                "runner_up": "Jai Pratap Singh",
+                "runner_party": "BJP",
+                "runner_votes": 153306,
+                "runner_pct": 20.83,
+                "margin_votes": 76566,
+                "margin_pct": 10.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 7
+            }
+        }
+    }
+}

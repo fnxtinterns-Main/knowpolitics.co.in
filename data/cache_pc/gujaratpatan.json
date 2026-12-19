@@ -1,0 +1,547 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 60,
+        "starred_count": 4,
+        "unstarred_count": 56,
+        "recent_questions": [
+            {
+                "date": "04.08.2026",
+                "title": "National Livestock Mission and Dairy Development",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2579_owNrz4.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Atal Bihari Vajpayee National Institute for Sports Training of Divyangjans",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2563_JSrk1j.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Green Credit Programme",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2328_aGqfFi.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Corporate Social Responsibility Spending in States",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2312_KlGFeG.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Uninterrupted and Adequate availability of Petroleum Fuels",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1863_MSyn5e.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Implementation and Impact of Atal Bhujal Yojana",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1855_hPMjoC.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Export Performance under Active FTA",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1457_ZfAEN4.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cyber Crime Mitigation Centre",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1431_aEhUf7.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Post-Matric and Pre-Matric Scholarship Schemes",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1398_LwMUnr.pdf?source=lsapps"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Extension of Rupay Kisan Credit Card to Cooperative Societies",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4831_EyUdR1.pdf?source=pqals"
+            },
+            {
+                "date": "17.03.2026",
+                "title": "Rashtriya Gram Swaraj Abhiyan",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3946_gHPRrX.pdf?source=pqals"
+            },
+            {
+                "date": "17.03.2026",
+                "title": "AgriSURE Fund",
+                "type": "Unstarred",
+                "ministry": "Agriculture And Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3947_AclTtT.pdf?source=pqals"
+            },
+            {
+                "date": "17.03.2026",
+                "title": "Long Term Career Progression under DDU-GKY",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3964_UIXOj8.pdf?source=pqals"
+            },
+            {
+                "date": "13.03.2026",
+                "title": "Progress under AOGUSY",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3492_cjYS5X.pdf?source=pqals"
+            },
+            {
+                "date": "13.03.2026",
+                "title": "Indian Council for Cultural Relations",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3478_CQWjvx.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "27,117,0,2,7",
+        "allocated_cr": 15.17,
+        "expenditure_cr": 9.28,
+        "works_recommended": 365,
+        "works_sanctioned": 322,
+        "works_completed": 205,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2024-2025\/142790-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "narsang sumrabhai men rod thi bhatha para taraf d.p sudhi c.c. road nu kam",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/271"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2024-2025\/159804-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Ravindra game anusuchit jati vasma peva block (sc)",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/276"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/183665-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "thakor badarsang na gharthi dudh sagar dairy taraf pavar block work",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/346"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/182792-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "anusuchit jati vas(sc) ma pavar block work",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/331"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/183672-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "bharvad nagajibhaina gharthi thakor nathabhai ni dukan taraf pavar block work",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/349"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/181044-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "vachali vat bajaji thakorna maholla taraf c c road work",
+                "agency": "BANAS KANTHA(DISTRICT COLLECTOR BANAS KANTHA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/302"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/181045-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "kasara game anusuchit jati (sc) vasma pavar block work",
+                "agency": "BANAS KANTHA(DISTRICT COLLECTOR BANAS KANTHA_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/303"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/183666-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "sankra game rudabhai amathabhai na vasna chok ma pavar block work",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/347"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/183671-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "chabkha savasada game primary school na aagalna chokma pavar block work",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/348"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/183682-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Sarel game chaudhary vasma pavar block work",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/355"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/160173-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "bukoli game bena vasma shed nu kam",
+                "agency": "BANAS KANTHA(DISTRICT COLLECTOR BANAS KANTHA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/278"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2024-2025\/160681-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "HINDU SMASHAN BHUMI - VARAHI  NI FARATE Compound wall WORK",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/280"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/187905-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Aritha Game Primary School Na Aagal Na Bhage Pavar Block work",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/367"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/187906-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Buda Game Thakor Dashrathji Ni Dukan thi Thakor Melajina Ghar Taraf Pavar Block Work",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/368"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/187907-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Dunavada Game Raval Vas Ma Pavar Block Work",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/369"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/188428-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Paver block work in the open space towards Thakor Lebajiji house",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/383"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/188517-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "malsund game anusuchit vas ma pavar block work",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/409"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/188518-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "bhalana game main chock ma pavar block",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/410"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/188519-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "anusuchit vas (sc) ma pavar block work",
+                "agency": "PATAN(DISTRICT COLLECTOR PATAN_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/411"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP574\/2025-2026\/181027-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "adhgam game panchayat gharni  bajuma dalit vasma pavar block nu kam",
+                "agency": "BANAS KANTHA(DISTRICT COLLECTOR BANAS KANTHA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP574\/2024-2025\/294"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Patan_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Purushottamdas Ranchhoddas Patel",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "D.R. Parmar",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1971",
+                "member": "Khemchanbhai Somabhai Chavda",
+                "party": "Indian National Congress (O)"
+            },
+            {
+                "year": "1977",
+                "member": "Khemchanbhai Somabhai Chavda",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Parmar Hiralal Ranchhoddas",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Vankar Punamchand Mithabhai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Khemchanbhai Somabhai Chavda",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Mahesh Kanodia",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Mahesh Kanodia",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Mahesh Kanodia",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Praveen Rashtrapal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Mahesh Kanodia",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Jagdish Thakor",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Liladharbhai Vaghela",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Bharatsinhji Dabhi Thakor",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Bharatsinhji Dabhi Thakor",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Bharatsinhji Dabhi",
+                "winner_party": "BJP",
+                "winner_votes": 591947,
+                "winner_pct": 49.51,
+                "runner_up": "Chandanji Thakor",
+                "runner_party": "INC",
+                "runner_votes": 560071,
+                "runner_pct": 46.85,
+                "margin_votes": 31876,
+                "margin_pct": 2.66,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.13
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Bharatsinhji Dabhi Thakor",
+                "winner_party": "BJP",
+                "winner_votes": 633368,
+                "winner_pct": 56.24,
+                "runner_up": "Jagdish Thakor",
+                "runner_party": "INC",
+                "runner_votes": 439489,
+                "runner_pct": 39.02,
+                "margin_votes": 193879,
+                "margin_pct": 17.22,
+                "nota_votes": 14327,
+                "nota_pct": 1.27,
+                "turnout_pct": 62.45
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Liladhar Vaghela",
+                "winner_party": "BJP",
+                "winner_votes": 518538,
+                "winner_pct": 54.25,
+                "runner_up": "Bhavsinh Rathod",
+                "runner_party": "INC",
+                "runner_votes": 379819,
+                "runner_pct": 39.74,
+                "margin_votes": 138719,
+                "margin_pct": 14.51,
+                "nota_votes": 12061,
+                "nota_pct": 1.26,
+                "turnout_pct": 58.74
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Jagdish Thakor",
+                "winner_party": "INC",
+                "winner_votes": 283772,
+                "winner_pct": 44.82,
+                "runner_up": "Bhavsinh Rathod",
+                "runner_party": "BJP",
+                "runner_votes": 265271,
+                "runner_pct": 41.9,
+                "margin_votes": 18054,
+                "margin_pct": 2.92,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 44.67
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Mahesh Kanodia",
+                "winner_party": "BJP",
+                "winner_votes": 273970,
+                "winner_pct": 50.9,
+                "runner_up": "Pravin Rastrapal",
+                "runner_party": "INC",
+                "runner_votes": 250346,
+                "runner_pct": 46.51,
+                "margin_votes": 23624,
+                "margin_pct": 4.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47.5
+            }
+        }
+    }
+}

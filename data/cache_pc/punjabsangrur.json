@@ -1,0 +1,616 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 77
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 80
+            }
+        ],
+        "total_questions": 100,
+        "starred_count": 5,
+        "unstarred_count": 95,
+        "recent_questions": [
+            {
+                "date": "11.08.2026",
+                "title": "Amritsar Textile Cluster",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3830_FbMFSE.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Tourism Promotion in Amritsar",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3654_l8WRDa.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Targets under SCM",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3148_K5Zkdu.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Prohibition of Holding Social Media Accounts for Children under 16 Years",
+                "type": "Starred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS248_6ZlrJC.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Faculty Positions in HEIs",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2387_pn9d0G.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Kartarpur Sahib Corridor",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2262_JPPB7F.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Namo Cities' under NCR Regional Plan-2041",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1927_174y79.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Mumbai-Ahmedabad High-Speed Rail (MAHSR) Project",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1751_2oNH9D.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Bharat Taxi",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1494_6HdVbj.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Separate Toilets for Girl Students at School Level",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1230_l3eSxy.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Ethanol Blending in Premium Petrol",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU782_7EHBKr.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Rajpura-Mohali Railway Project",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU659_smdwFT.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Trade through Attari-Wagah Border",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU303_O10REI.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Funds for Environmental and Climate Challenges",
+                "type": "Starred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS12_ZBT4UQ.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "MSME Clusters in Punjab",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6399_gT4ATh.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "1,327,0,2,7",
+        "allocated_cr": 14.92,
+        "expenditure_cr": 6.88,
+        "works_recommended": 506,
+        "works_sanctioned": 467,
+        "works_completed": 212,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2024-2025\/141074-9.5 Installing tube-wells and borewells",
+                "description": "Installation of Submersible Motors for Drinking Water For Public Near Gabbar Singh Home Ward No 17 Roade Fatak Barnala MC Barnala",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 0.72,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2024-2025\/141072-9.5 Installing tube-wells and borewells",
+                "description": "Installation of  Submersible Motors for Drinking Water For Public W.No 28. Baba Jiwan Singh Nagar, Nanaksar basti,Near Railway Station Barnala MC Barnala",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 0.72,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2024-2025\/141413-9.5 Installing tube-wells and borewells",
+                "description": "Installation of Submersible Motor Drinking W.no 2 Jiwan Singh Nagar Near Gaja Chokidar House Handaiya",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 0.71,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2024-2025\/141411-9.5 Installing tube-wells and borewells",
+                "description": "Installation of Submersible Motor Drinking Water Qilla Patti,Sansi Mohalla,(W.no 7 (old) 4(new) Handaiya NP Handaiya",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 0.71,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2024-2025\/141402-13.6 Development of public parks",
+                "description": "Development\/Beautification of Park W.no 5 Back Side Aam Admi Center Handaiya \/NP Handaiya",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 0.98,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2024-2025\/141409-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Development Work of Ravidas Dharmshala Saddo Patti W.no 6, Handaiya Nagar Panchayat Handaiya",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 2.94,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18314\/2024-2025\/141407-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "For Repair\/Development Work of W.No 1 Bazigar Basti Dharmshala Handaiya NP Handaiya",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 1.47,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2024-2025\/141414-6.3 Construction of toilet blocks",
+                "description": "Construction of toilets in G.S.S.S (Smart) Handaiya W.no 9, NP Handaiya",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18314\/2024-2025\/141334-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "For Repair\/Development Work of W.No 19 Ravidas Dharmshala Near Kake Diya Berian Barnala MC Barnala",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 2.17,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2024-2025\/141077-9.5 Installing tube-wells and borewells",
+                "description": "Installation of Submersible Motor Drinking Water For Public in Dharmshala Bajwa Patti, Ward no 13 Barnala MC Barnala",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 0.71,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2024-2025\/141073-9.5 Installing tube-wells and borewells",
+                "description": "Installation of Submersible Motors for Drinking Water For Public Near Jatinder Singh Home Ward No 3 Gandhi Nagar Barnala",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 0.72,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2024-2025\/141075-9.5 Installing tube-wells and borewells",
+                "description": "installation of 2 Submersible Motors for Drinking Water For Public Babra Wala Paha Barnala MC Barnala",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 1.43,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2024-2025\/141404-1.5 Construction of community centers and community halls",
+                "description": "Construction of Shed In Bajwa Patti Dharmshala W.no 13,Barnala MC Barnala",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 2.02,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2025-2026\/177350-13.8 Installation of multi-gym equipment",
+                "description": "Purchase of Multi gym equipment W.No 14 Barnala, janda Wala Road, Bajwa Patti, Near G.s.s.s ( Girls) Barnala MC Barnala",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 3.42,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18314\/2024-2025\/141332-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "For Repair\/Development Work of W.No 6 Ratharia Mohala Dharmshala W.no 6 Barnala",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 2.67,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2024-2025\/141410-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Development Work of Khara patti Dharmshala W.no 1 Sanghera MC Barnala",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 3.45,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2025-2026\/177646-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "For Repair Development Work of Bazigar Basti Dharmshala SANGHERA  w.no 3 (MC Barnala)",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 0.97,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2025-2026\/230891-9.12 Purchase of mobile water tankers",
+                "description": "Water tanker fogging machines and gensets  for flood affected Village to 100 in District Amritsar",
+                "agency": "AMRITSAR(DEPUTY COMMISSIONER AMRITSAR_IDA)",
+                "amount_lakh": 2.15,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2025-2026\/25"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2025-2026\/206701-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Purchase of Interactive Flat Panel Digital Board systems, including hardware and software for educational purposes Govt High School Dhurkot  Block Barnala",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2025-2026\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18314\/2025-2026\/190956-9.12 Purchase of mobile water tankers",
+                "description": "Purchase of Mobile Steel Water tanker Without Shower (3000 liters) Gram Panchayat Dhillwan Patiala",
+                "agency": "BARNALA(DEPUTY COMMISSIONER BARNALA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18314\/2025-2026\/9"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Sangrur_Lok_Sabha_constituency",
+        "swing_count": 14,
+        "dominant_party": "Shiromani Akali Dal",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Sardar Ranjit Singh",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1967",
+                "member": "Nirlep Kaur",
+                "party": "Shiromani Akali Dal"
+            },
+            {
+                "year": "1971",
+                "member": "Teja Singh Swatantra",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1977",
+                "member": "Surjit Singh Barnala",
+                "party": "Shiromani Akali Dal"
+            },
+            {
+                "year": "1980",
+                "member": "Gurcharan Singh Nihalsinghwala",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Balwant Singh Ramoowalia",
+                "party": "Shiromani Akali Dal"
+            },
+            {
+                "year": "1989",
+                "member": "Rajdev Singh",
+                "party": "Shiromani Akali Dal (Amritsar)"
+            },
+            {
+                "year": "1991",
+                "member": "Gurcharan Singh Dadhahoor",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Surjit Singh Barnala",
+                "party": "Shiromani Akali Dal"
+            },
+            {
+                "year": "1998",
+                "member": "Surjit Singh Barnala",
+                "party": "Shiromani Akali Dal"
+            },
+            {
+                "year": "1999",
+                "member": "Simranjit Singh Mann",
+                "party": "Shiromani Akali Dal (Amritsar)"
+            },
+            {
+                "year": "2004",
+                "member": "Sukhdev Singh Dhindsa",
+                "party": "Shiromani Akali Dal"
+            },
+            {
+                "year": "2009",
+                "member": "Vijay Inder Singla",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Bhagwant Mann",
+                "party": "Aam Aadmi Party"
+            },
+            {
+                "year": "2019",
+                "member": "Bhagwant Mann",
+                "party": "Aam Aadmi Party"
+            },
+            {
+                "year": "2022",
+                "member": "Simranjit Singh Mann",
+                "party": "Shiromani Akali Dal (Amritsar)"
+            },
+            {
+                "year": "2024",
+                "member": "Gurmeet Singh Meet Hayer",
+                "party": "Aam Aadmi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Gurmeet Singh Meet Hayer",
+                "winner_party": "AAP",
+                "winner_votes": 364085,
+                "winner_pct": 36.02,
+                "runner_up": "Sukhpal Khaira",
+                "runner_party": "INC",
+                "runner_votes": 191525,
+                "runner_pct": 18.95,
+                "margin_votes": 172560,
+                "margin_pct": 17.07,
+                "nota_votes": 3820,
+                "nota_pct": 0.38,
+                "turnout_pct": 64.63
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Bhagwant Mann",
+                "winner_party": "AAP",
+                "winner_votes": 413561,
+                "winner_pct": 37.4,
+                "runner_up": "Kewal Singh Dhillon",
+                "runner_party": "INC",
+                "runner_votes": 303350,
+                "runner_pct": 27.43,
+                "margin_votes": 110211,
+                "margin_pct": 9.97,
+                "nota_votes": 6490,
+                "nota_pct": 0.59,
+                "turnout_pct": 72.4
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Bhagwant Mann",
+                "winner_party": "AAP",
+                "winner_votes": 533237,
+                "winner_pct": 48.47,
+                "runner_up": "Sukhdev Singh Dhindsa",
+                "runner_party": "SAD",
+                "runner_votes": 321516,
+                "runner_pct": 29.23,
+                "margin_votes": 211721,
+                "margin_pct": 19.24,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.21
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Vijay Inder Singla",
+                "winner_party": "INC",
+                "winner_votes": 358670,
+                "winner_pct": 38.52,
+                "runner_up": "Sukhdev Singh Dhindsa",
+                "runner_party": "SAD",
+                "runner_votes": 317798,
+                "runner_pct": 34.13,
+                "margin_votes": 40872,
+                "margin_pct": 4.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.41
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Sukhdev Singh Dhindsa",
+                "winner_party": "SAD",
+                "winner_votes": 286828,
+                "winner_pct": 34.2,
+                "runner_up": "Arvind Khanna",
+                "runner_party": "INC",
+                "runner_votes": 259551,
+                "runner_pct": 31,
+                "margin_votes": 27277,
+                "margin_pct": 3.2,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Simranjit Singh Mann",
+                "winner_party": "SAD(A)",
+                "winner_votes": 298846,
+                "winner_pct": 41.7,
+                "runner_up": "Surjit Singh Barnala",
+                "runner_party": "SAD",
+                "runner_votes": 212529,
+                "runner_pct": 29.7,
+                "margin_votes": 86317,
+                "margin_pct": 12.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.5
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Surjit Singh Barnala",
+                "winner_party": "SAD",
+                "winner_votes": 297393,
+                "winner_pct": 39.8,
+                "runner_up": "Simranjit Singh Mann",
+                "runner_party": "SAD(A)",
+                "runner_votes": 215228,
+                "runner_pct": 28.8,
+                "margin_votes": 82165,
+                "margin_pct": 11,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.4
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Surjit Singh Barnala",
+                "winner_party": "SAD",
+                "winner_votes": 238131,
+                "winner_pct": 31.4,
+                "runner_up": "Simranjit Singh Mann",
+                "runner_party": "SAD(A)",
+                "runner_votes": 162479,
+                "runner_pct": 21.4,
+                "margin_votes": 75652,
+                "margin_pct": 10,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.6
+            },
+            "1992": {
+                "year": 1992,
+                "winner": "Gurcharan Singh Dadahoor",
+                "winner_party": "INC",
+                "winner_votes": 43908,
+                "winner_pct": 44.33,
+                "runner_up": "Chand Singh Chopra",
+                "runner_party": "CPI(M)",
+                "runner_votes": 38610,
+                "runner_pct": 38.98,
+                "margin_votes": 5298,
+                "margin_pct": 5.35,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 10.35
+            }
+        }
+    }
+}

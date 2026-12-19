@@ -1,0 +1,541 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 96,
+        "starred_count": 5,
+        "unstarred_count": 91,
+        "recent_questions": [
+            {
+                "date": "11.08.2026",
+                "title": "Assessment of Impact of PM-KISAN",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3787_cyiPAP.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Shortage of Doctors",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3393_R8qy61.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Bhoomi Rashi Portal for Land Acquisition",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3006_jMQaRJ.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Manufacturing of Flex-fuel and Electric Vehicles",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2689_m8eDGs.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Corporate Social Responsibility Spending in States",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2312_KlGFeG.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao, Beti Padhao Scheme in Punjab",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2231_PaqFiY.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Groundwater Management under Namami Gange Programme",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1894_DZ4eEN.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cyber Financial Frauds",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1484_wSTFOV.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Digital Skill Development Platform",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1187_FbDIpm.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "ESIC Facilities in Punjab",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1280_cSpewd.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Medical Treatment under AB-PMJAY in Punjab",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1046_6L4LAB.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Usage of Sustainable Fuel in Aircrafts",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU799_voKNIj.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Inequality in MPLADs Works",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU617_JR2o97.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "1,322,0,2,7",
+        "allocated_cr": 15.46,
+        "expenditure_cr": 7.38,
+        "works_recommended": 344,
+        "works_sanctioned": 315,
+        "works_completed": 99,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/168137-10.2 Lighting of public spaces",
+                "description": "Light for Stadium. The working agency will be XEN, PWD Batala",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 3.86,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/178486-9.5 Installing tube-wells and borewells",
+                "description": "Borewells at Village for drinking water. The working agency will be Gram Panchayat",
+                "agency": "PATHANKOT(DEPUTY COMMISSIONER PATHANKOT_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/181273-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PCC road work. The working agency will be Mandi Board",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 4.39,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/166577-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Street in the Village, The working agency will be Mandi Board",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 4.89,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/168136-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of interlock wali gali, the working agency will be XEN, PWD Batala",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 2.85,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/168135-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Jagmeet Lal wali gali, from link road to house of Mr. Ramesh Lal. The working agency will be XEN, PWD Batala",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 2.77,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/166568-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Street in the Village, The working agency will be Gram Panchayat",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/162962-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "P-L BMPC In Gali Baba Tehal Singh Colony Ward No 8, The working agency will be concerned Municipal Corporation",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 12.57,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/196162-13.7 Installation of fixed garden gym equipment",
+                "description": "Purchase of equipment of GYM in Panchayat. The working agency will be Gram Panchayat",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2025-2026\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP18154\/2025-2026\/177107-9.5 Installing tube-wells and borewells",
+                "description": "D bore at Village Mirzapur, The working agency will be Guru Nank Dev Social Welfare Education Society.",
+                "agency": "PATHANKOT(DEPUTY COMMISSIONER PATHANKOT_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP18154\/2025-2026\/178000-6.3 Construction of toilet blocks",
+                "description": "Construction of Toilet  and renovation work.",
+                "agency": "PATHANKOT(DEPUTY COMMISSIONER PATHANKOT_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/203538-9.5 Installing tube-wells and borewells",
+                "description": "Deep boring in Village. The working agency will be Gram Panchayat",
+                "agency": "PATHANKOT(DEPUTY COMMISSIONER PATHANKOT_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2025-2026\/64"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/196164-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Street and Drain work in Village. The working agency will be Gram Panchayat",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2025-2026\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/172391-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "SHED and OTHER WORK AT BABA GARIB DAS GAUSHALA, MASHRALA. The working agency will be Mandi Board",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/162952-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "P-L 60 mm Interlocking Tiles Back Side Himalya School, The working agency will be concerned Municipal Corporation",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 5.04,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/182011-10.6 Street lights",
+                "description": "10 solar street light, 30 watt, 6 feet poll, 5 years guarantee, the working agency will be Mandi Board",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 1.45,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/205313-9.5 Installing tube-wells and borewells",
+                "description": "Deep bore in Village. The working agency will be Gram Panchayat",
+                "agency": "PATHANKOT(DEPUTY COMMISSIONER PATHANKOT_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2025-2026\/68"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2024-2025\/164231-10.6 Street lights",
+                "description": "5 (Five light) 30 watt solar led 6 meter poll, 5 years full warranty from manufacture company. The working agency will be XEN, PWD",
+                "agency": "PATHANKOT(DEPUTY COMMISSIONER PATHANKOT_IDA)",
+                "amount_lakh": 0.85,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/216456-10.6 Street lights",
+                "description": "Installation of Street Lights and Construction of drains The working agency will be gram Panchayat",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2025-2026\/73"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18154\/2025-2026\/215777-10.6 Street lights",
+                "description": "Installation of Solar light. the working agency will be gram panchayat",
+                "agency": "GURDASPUR(DEPUTY COMMISSIONER GURDASPUR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18154\/2025-2026\/73"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Gurdaspur_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Diwan Chand Sharma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Diwan Chand Sharma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1968",
+                "member": "Prabodh Chandra",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Prabodh Chandra",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Yagya Dutt Sharma",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Sukhbuns Kaur",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Sukhbuns Kaur",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Sukhbuns Kaur",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Sukhbuns Kaur",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Sukhbuns Kaur",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Vinod Khanna",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Vinod Khanna",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Vinod Khanna",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Partap Singh Bajwa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Vinod Khanna",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2017",
+                "member": "Sunil Jakhar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Sunny Deol",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Sukhjinder Singh Randhawa",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Sukhjinder Singh Randhawa",
+                "winner_party": "INC",
+                "winner_votes": 364043,
+                "winner_pct": 33.68,
+                "runner_up": "Dinesh Singh",
+                "runner_party": "BJP",
+                "runner_votes": 281182,
+                "runner_pct": 26.01,
+                "margin_votes": 82861,
+                "margin_pct": 7.67,
+                "nota_votes": 3354,
+                "nota_pct": 0.31,
+                "turnout_pct": 66.42
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sunny Deol",
+                "winner_party": "BJP",
+                "winner_votes": 558719,
+                "winner_pct": 50.61,
+                "runner_up": "Sunil Kumar Jakhar",
+                "runner_party": "INC",
+                "runner_votes": 476260,
+                "runner_pct": 43.14,
+                "margin_votes": 82459,
+                "margin_pct": 7.47,
+                "nota_votes": 9560,
+                "nota_pct": 0.87,
+                "turnout_pct": 69.26
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Vinod Khanna",
+                "winner_party": "BJP",
+                "winner_votes": 482255,
+                "winner_pct": 46.25,
+                "runner_up": "Partap Singh Bajwa",
+                "runner_party": "INC",
+                "runner_votes": 346190,
+                "runner_pct": 33.2,
+                "margin_votes": 136065,
+                "margin_pct": 13.05,
+                "nota_votes": 4625,
+                "nota_pct": 0.44,
+                "turnout_pct": 69.5
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Partap Singh Bajwa",
+                "winner_party": "INC",
+                "winner_votes": 447994,
+                "winner_pct": 48,
+                "runner_up": "Vinod Khanna",
+                "runner_party": "BJP",
+                "runner_votes": 439652,
+                "runner_pct": 47.1,
+                "margin_votes": 8342,
+                "margin_pct": 0.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.77
+            }
+        }
+    }
+}

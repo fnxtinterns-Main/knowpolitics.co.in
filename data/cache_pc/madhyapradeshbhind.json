@@ -1,0 +1,595 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 82
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 69,
+        "starred_count": 6,
+        "unstarred_count": 63,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Groundwater Recharge and River Rejuvenation Policy",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Action Plan For Energy Self-Reliance",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3928_dx7M2X.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Integrated Master Plan for Rural Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3726_kQU80I.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "National Centre of Excellence",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3572_nCTwX4.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Availability of Quality and Specialised Health Services",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3260_BSkeeS.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Renewable Energy Schemes in Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2877_dMv9WI.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Development Works under various Schemes",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2593_mPNJNB.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Development of Tourist Destinations of Bhind and Datia",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2477_pm8bDZ.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Quality and Purity of Food Items",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2076_0qjmdm.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "District Water Accounts and Water Security Report",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1974_sJVwYC.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Marketing of Local Products, Handicrafts and Products of Women Self-help Groups",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1771_iWWigO.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Women Product Marketing and Training Centre",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1490_JkPcF8.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Remunerative Price for Milk",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1461_7eZ5De.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Social Security and Welfare of Employees in the Private Sector",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1219_mFsNkM.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Smt Integrated Child Care Centres",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1010_0mBQoO.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "20,224,0,2,7",
+        "allocated_cr": 16.34,
+        "expenditure_cr": 2.52,
+        "works_recommended": 122,
+        "works_sanctioned": 118,
+        "works_completed": 61,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/201414-9.12 Purchase of mobile water tankers",
+                "description": "GI FIREFIGHTER TANKER WATER SYSTEM CAPACITY 5000 LITERS",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/\t MP655\/2025-2026\/113"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/201422-9.12 Purchase of mobile water tankers",
+                "description": "GI FIREFIGHTER TANKER WATER SYSTEM CAPACITY 5000 LITERS",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/\t MP655\/2025-2026\/114"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/201423-9.12 Purchase of mobile water tankers",
+                "description": "GI FIREFIGHTER TANKER WATER SYSTEM CAPACITY 5000 LITERS",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/\t MP655\/2025-2026\/115"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/201430-9.12 Purchase of mobile water tankers",
+                "description": "GI FIREFIGHTER TANKER WATER SYSTEM CAPACITY 5000 LITERS",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/\t MP655\/2025-2026\/116"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/201452-9.12 Purchase of mobile water tankers",
+                "description": "GI FIREFIGHTER TANKER WATER SYSTEM CAPACITY 5000 LITERS",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/\t MP655\/2025-2026\/117"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/208525-9.12 Purchase of mobile water tankers",
+                "description": "GI FIREFIGHTER WATER SYSTEM CAPACITY 5000 LET.",
+                "agency": "DATIA(District Collector Datia_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/\t MP655\/2025-2026\/121"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/208531-9.12 Purchase of mobile water tankers",
+                "description": "GI FIREFIGHTER WATER SYSTEM CAPACITY 5000 LET.",
+                "agency": "DATIA(District Collector Datia_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/\t MP655\/2025-2026\/122"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/225191-9.12 Purchase of mobile water tankers",
+                "description": "G.I. FIREFIGHTER WATER SYSTEM CAPACITY 5000 LIT.",
+                "agency": "DATIA(District Collector Datia_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/\t MP655\/2025-2026\/146"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/201499-9.12 Purchase of mobile water tankers",
+                "description": "GI FIREFIGHTER TANKER WATER SYSTEM CAPACITY 5000 LITERS",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/\t MP655\/2025-2026\/119"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/226814-9.12 Purchase of mobile water tankers",
+                "description": "GI FIREGHTER WATER SYSTEM CAPACITY 5000 LIT.",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/\t MP655\/2025-2026\/148"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/258244-13.7 Installation of fixed garden gym equipment",
+                "description": "Open gym for public health system 12 equipment per set",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 7.72,
+                "date": "16-Feb-2026",
+                "letter_no": "LN\/\t MP655\/2025-2026\/156"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/258246-13.7 Installation of fixed garden gym equipment",
+                "description": "Open gym for public health system 12 equipment per set",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 7.72,
+                "date": "16-Feb-2026",
+                "letter_no": "LN\/\t MP655\/2025-2026\/157"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/258248-13.7 Installation of fixed garden gym equipment",
+                "description": "Open gym for public health system 12 equipment per set",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 7.72,
+                "date": "16-Feb-2026",
+                "letter_no": "LN\/\t MP655\/2025-2026\/158"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/258267-13.7 Installation of fixed garden gym equipment",
+                "description": "Open gym for public health system 12 equipment per set",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 7.72,
+                "date": "16-Feb-2026",
+                "letter_no": "LN\/\t MP655\/2025-2026\/159"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/258295-13.7 Installation of fixed garden gym equipment",
+                "description": "Open gym for public health system 12 equipment per set",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 7.72,
+                "date": "16-Feb-2026",
+                "letter_no": "LN\/\t MP655\/2025-2026\/160"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/258303-13.7 Installation of fixed garden gym equipment",
+                "description": "Open gym for public health system 12 equipment per set",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 7.72,
+                "date": "16-Feb-2026",
+                "letter_no": "LN\/\t MP655\/2025-2026\/161"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/258304-13.7 Installation of fixed garden gym equipment",
+                "description": "Open gym for public health system 12 equipment per set",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 7.72,
+                "date": "16-Feb-2026",
+                "letter_no": "LN\/\t MP655\/2025-2026\/162"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/258346-13.7 Installation of fixed garden gym equipment",
+                "description": "Open gym for public health system 12 equipment per set",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 7.72,
+                "date": "16-Feb-2026",
+                "letter_no": "LN\/\t MP655\/2025-2026\/163"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/258349-13.7 Installation of fixed garden gym equipment",
+                "description": "Open gym for public health system 12 equipment per set",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 7.72,
+                "date": "16-Feb-2026",
+                "letter_no": "LN\/\t MP655\/2025-2026\/164"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP655\/2025-2026\/258352-13.7 Installation of fixed garden gym equipment",
+                "description": "Open gym for public health system 12 equipment per set",
+                "agency": "BHIND(DISTRICT COLLECTOR BHIND_IDA)",
+                "amount_lakh": 7.72,
+                "date": "16-Feb-2026",
+                "letter_no": "LN\/\t MP655\/2025-2026\/165"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bhind_Lok_Sabha_constituency",
+        "swing_count": 5,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Suraj Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Yashwant Singh Kushwah",
+                "party": "Independent"
+            },
+            {
+                "year": "1971",
+                "member": "Vijaya Raje Scindia",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1977",
+                "member": "Raghubir Singh Machhand",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Kali Charan Sharma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Rao Krishnapal (Maharaj Krishna Singh Judeo Datia)",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Narsingh Rao Dixit",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Yoganand Saraswati",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Ram Lakhan Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Ram Lakhan Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Ram Lakhan Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Ram Lakhan Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Ashok Argal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Bhagirath Prasad",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Sandhya Ray",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Sandhya Ray",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Sandhya Ray",
+                "winner_party": "BJP",
+                "winner_votes": 537065,
+                "winner_pct": 51.2,
+                "runner_up": "Phool Singh Baraiya",
+                "runner_party": "INC",
+                "runner_votes": 472225,
+                "runner_pct": 45.02,
+                "margin_votes": 64840,
+                "margin_pct": 6.18,
+                "nota_votes": 6534,
+                "nota_pct": 0.62,
+                "turnout_pct": 54.93
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sandhya Rai",
+                "winner_party": "BJP",
+                "winner_votes": 527694,
+                "winner_pct": 54.93,
+                "runner_up": "Devashish Jarariya",
+                "runner_party": "INC",
+                "runner_votes": 327809,
+                "runner_pct": 34.12,
+                "margin_votes": 199885,
+                "margin_pct": 20.83,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.53
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Bhagirath Prasad",
+                "winner_party": "BJP",
+                "winner_votes": 404474,
+                "winner_pct": 55.46,
+                "runner_up": "Imarti Devi",
+                "runner_party": "INC",
+                "runner_votes": 244513,
+                "runner_pct": 33.52,
+                "margin_votes": 159961,
+                "margin_pct": 21.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.03
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Ashok Argal",
+                "winner_party": "BJP",
+                "winner_votes": 227365,
+                "winner_pct": 43.4,
+                "runner_up": "Bhagirath Prasad",
+                "runner_party": "INC",
+                "runner_votes": 208479,
+                "runner_pct": 39.8,
+                "margin_votes": 18886,
+                "margin_pct": 3.61,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 38.39
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Ram Lakhan Singh",
+                "winner_party": "BJP",
+                "winner_votes": 234712,
+                "winner_pct": 40.66,
+                "runner_up": "Satyadev Katare",
+                "runner_party": "INC",
+                "runner_votes": 227766,
+                "runner_pct": 39.45,
+                "margin_votes": 6946,
+                "margin_pct": 1.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 5
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Ram Lakhan Singh",
+                "winner_party": "BJP",
+                "winner_votes": 270766,
+                "winner_pct": 40.94,
+                "runner_up": "Satyadev Katare",
+                "runner_party": "INC",
+                "runner_votes": 217192,
+                "runner_pct": 32.84,
+                "margin_votes": 53574,
+                "margin_pct": 8.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 6
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Ram Lakhan Singh",
+                "winner_party": "BJP",
+                "winner_votes": 292682,
+                "winner_pct": 42.27,
+                "runner_up": "Kedar Nath Kachhi",
+                "runner_party": "BSP",
+                "runner_votes": 193774,
+                "runner_pct": 27.99,
+                "margin_votes": 98908,
+                "margin_pct": 14.28,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 6
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Ram Lakhan Singh",
+                "winner_party": "BJP",
+                "winner_votes": 198109,
+                "winner_pct": 39.21,
+                "runner_up": "Kedar Nath Kushwah (Kachhi)",
+                "runner_party": "BSP",
+                "runner_votes": 182311,
+                "runner_pct": 36.08,
+                "margin_votes": 15798,
+                "margin_pct": 3.13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 5
+            }
+        }
+    }
+}

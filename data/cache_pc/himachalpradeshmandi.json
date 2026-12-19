@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 82
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 58
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 183,
+        "starred_count": 11,
+        "unstarred_count": 172,
+        "recent_questions": [
+            {
+                "date": "10.08.2026",
+                "title": "Implementation of Mission LiFE and Green Credit Programme",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3627_H6wcSv.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Status of Mandi Northern Bypass Project",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3041_zvQnum.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "ONORC in Himachal Pradesh",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2914_ZIU7Vd.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Performance of Multipurpose Primary Agricultural Credit Societies",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2724_qMKDv9.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Bulk Drug Park Scheme in Himachal Pradesh",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2233_BdAYOf.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Institutional Credit for MSMEs in Himachal Pradesh",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1884_FdQlKs.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Bhanupalli�Bilaspur�Beri Railway line",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1646_Kx5Mou.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Increasing use of AI and Deepfake Technologies",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1764_s2gmAu.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Funds to Himachal Pradesh under AIF",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1410_ji9Phf.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Self-Defence Training Initiatives for Girls in Schools",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1170_Ql2SFu.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Food Safety Enforcement against Adulteration and Harmful Additives",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU985_J79qdv.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Development of Aviation Infrastructure",
+                "type": "Starred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS76_eLjLBm.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Commercialisation and Transfer of Government-Developed Technologies",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU513_I9QuSD.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "PM E-DRIVE Scheme",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU237_sxEJzU.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "NYV Scheme and NYKS Programmes in Himachal Pradesh",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU8_ALdquP.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "15,146,0,2,7",
+        "allocated_cr": 15.17,
+        "expenditure_cr": 7.45,
+        "works_recommended": 369,
+        "works_sanctioned": 337,
+        "works_completed": 127,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2024-2025\/138242-10.2 Lighting of public spaces",
+                "description": "Installation of Solar Lights, Lightning of Public Spaces. Installation of One Solar Light (12 Watt) to the house of Jamna Devi W\/o Late Sh. Devki Nandan, Village Khuiri Dom, PO- Rajgarh, Tehsil-Balh, District-Mandi, H.P.",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 0.15,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2024-2025\/138243-10.2 Lighting of public spaces",
+                "description": "Installation of Solar Lights, Lightning of Public Spaces. Installation of One Solar Light (12 Watt) to the house of Deepak Thakur S\/o Late Sh. Devki Nandan, Village Khuiri Dom, PO- Rajgarh, Tehsil-Balh, District-Mandi, H",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 0.15,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2024-2025\/138244-10.2 Lighting of public spaces",
+                "description": "Installation of Solar Lights, Lightning of Public Spaces. Installation of One Solar Light (12 Watt) near the house of Suneel Kumar S\/o Gulaba Ram, Village Kalehri, PO- Balhara, Tehsil-Baldwara, District-Mandi, H.P. PIN-1",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 0.15,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2024-2025\/148531-10.6 Street lights",
+                "description": "Installation and commission of High Mast Solar Light with 4x50 Ah (200Ah) Li-FePO4 Battery, 4x110wp (440wp) Mono Crystal Solar PV Module, 7 Meter Pole and other hardware\/ accessories complete in all respect including 5 y",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 1.08,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2024-2025\/140063-6.4 Development of playground",
+                "description": "Development of Playground along with protection wall Near Sheed Samark at GSSS Gopalpur, District Mandi HP\nWork Execute By- BDO Gopalpur.",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2024-2025\/148157-11.1 Construction of culverts and bridges",
+                "description": "Construction of Check Wall \/ Crate Wall, Culvert near Gramang Nalla, Village Gramang, GP Dunkharigahar\n Work Executed By- GP Dunkharigahar",
+                "agency": "KULLU(DEPUTY COMMISSIONER KULLU_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2024-2025\/149980-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Laying of Interlock Tiles from Khatedpal Mandir to Jagdish Chand House Palan, in GP Poolan.Work Execute By:- BDO Bharmour",
+                "agency": "CHAMBA(DEPUTY COMMISSIONER CHAMBA_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2024-2025\/144156-13.6 Development of public parks",
+                "description": "Development of public parks, Cunstruction of  Fencing, Boundary wall, Protection wall Mela Ground Khyod, In GP Bassa.\nWork Executive Agency- BDO Gohar.",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2024-2025\/144153-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction (Concreting) of link road of GP Lot of village Marhawala to Grarigad. Executive Agency - BDO Gohar.",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2024-2025\/148152-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Road from Redu School to Grady pull (Bridge) in GP Fatehpur.\nWork Executed By:- BDO Goplapur",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2024-2025\/144162-1.5 Construction of community centers and community halls",
+                "description": "Construction of Asha Mahila Mandal Bhawan Shadabai in GP Mashgan, Development block Bhunter.",
+                "agency": "KULLU(DEPUTY COMMISSIONER KULLU_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2024-2025\/148186-11.1 Construction of culverts and bridges",
+                "description": "Construction of Bridge on Ghanghal Khadd, GP Ghanghal.\nWork Executed By- GP Ghangal, Development Block Dhanotu",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2024-2025\/138239-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of protection walls of existing public and community buildings.\nC\/o PCC wall behind school building of GHS Chansari, District Kullu. HP.\nWork Execute By-HPPWD Kullu, Eastimate attached",
+                "agency": "KULLU(DEPUTY COMMISSIONER KULLU_IDA)",
+                "amount_lakh": 19,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2025-2026\/191728-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF Concrete Road Pipal to Upper Dhandrasi in GP Beena. Work Executing Agency- BDO Sundernagar.",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2025-2026\/191706-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Link Road from GPS Maloh to Shamshanghat. GP Bhanwar, Work Executing Agency- BDO Sundernagar",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2025-2026\/191725-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF Link Road from Dharnda road Beena Pool to Shamshanghat Tak in GP Khilra. Work Executing Agency- BDO Sundernagar",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2025-2026\/191726-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF Ambulance Road village Dhaneshwari in GP Kalahod. Work Executing Agency- BDO Sundernagar.",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2025-2026\/191727-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF Ambulance Road village Bhon-Bari in GP Kalahod. Work Executing Agency- BDO Sundernagar.",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2025-2026\/191720-13.5 Development of playfields and sports grounds",
+                "description": "CONSTRUCTION OF Fencing of Playground at village Bhuvana in GP Jarol. Work Executing Agency- BDO Sundernagar.",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18328\/2025-2026\/191721-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF Concrete Road at village Lower Salwana in GP Salwana.  Work Executing Agency- BDO Sundernagar.",
+                "agency": "MANDI(DEPUTY COMMISSIONER MANDI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18328\/2025-2026\/12"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Mandi_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Lalit Sen",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "Lalit Sen",
+                "party": "INC"
+            },
+            {
+                "year": "1971",
+                "member": "Virbhadra Singh",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Ganga Singh Thakur",
+                "party": "JP"
+            },
+            {
+                "year": "1980",
+                "member": "Virbhadra Singh",
+                "party": "IC(S)"
+            },
+            {
+                "year": "1984",
+                "member": "Sukh Ram",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Maheshwar Singh",
+                "party": "BJP"
+            },
+            {
+                "year": "1991",
+                "member": "Sukh Ram",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "Sukh Ram",
+                "party": "INC"
+            },
+            {
+                "year": "1998",
+                "member": "Maheshwar Singh",
+                "party": "BJP"
+            },
+            {
+                "year": "1999",
+                "member": "Maheshwar Singh",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "Pratibha Singh",
+                "party": "INC"
+            },
+            {
+                "year": "2009",
+                "member": "Virbhadra Singh",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Ram Swaroop Sharma",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Ram Swaroop Sharma",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Kangana Ranaut",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Kangana Ranaut",
+                "winner_party": "BJP",
+                "winner_votes": 537022,
+                "winner_pct": 53.16,
+                "runner_up": "Vikramaditya Singh",
+                "runner_party": "INC",
+                "runner_votes": 462267,
+                "runner_pct": 45.76,
+                "margin_votes": 74755,
+                "margin_pct": 7.4,
+                "nota_votes": 5645,
+                "nota_pct": 0.56,
+                "turnout_pct": 73.97
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ram Swaroop Sharma",
+                "winner_party": "BJP",
+                "winner_votes": 647189,
+                "winner_pct": 68.75,
+                "runner_up": "Aashray Sharma",
+                "runner_party": "INC",
+                "runner_votes": 241730,
+                "runner_pct": 25.68,
+                "margin_votes": 405459,
+                "margin_pct": 43.07,
+                "nota_votes": 5298,
+                "nota_pct": 0.56,
+                "turnout_pct": 73.6
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ram Swaroop Sharma",
+                "winner_party": "BJP",
+                "winner_votes": 362824,
+                "winner_pct": 49.94,
+                "runner_up": "Pratibha Singh",
+                "runner_party": "INC",
+                "runner_votes": 322968,
+                "runner_pct": 44.46,
+                "margin_votes": 39856,
+                "margin_pct": 5.48,
+                "nota_votes": 6191,
+                "nota_pct": 0.85,
+                "turnout_pct": 63.12
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Virbhadra Singh",
+                "winner_party": "INC",
+                "winner_votes": 340973,
+                "winner_pct": 47.82,
+                "runner_up": "Maheshwar Singh",
+                "runner_party": "BJP",
+                "runner_votes": 326976,
+                "runner_pct": 45.85,
+                "margin_votes": 13997,
+                "margin_pct": 1.97,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.09
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Pratibha Singh",
+                "winner_party": "INC",
+                "winner_votes": 357623,
+                "winner_pct": 53.41,
+                "runner_up": "Maheshwar Singh",
+                "runner_party": "BJP",
+                "runner_votes": 291057,
+                "runner_pct": 43.47,
+                "margin_votes": 66566,
+                "margin_pct": 9.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.91
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Maheshwar Singh",
+                "winner_party": "BJP",
+                "winner_votes": 325929,
+                "winner_pct": 62.05,
+                "runner_up": "Kaul Singh",
+                "runner_party": "INC",
+                "runner_votes": 194904,
+                "runner_pct": 37.11,
+                "margin_votes": 131025,
+                "margin_pct": 24.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.56
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Maheshwar Singh",
+                "winner_party": "BJP",
+                "winner_votes": 304210,
+                "winner_pct": 62.44,
+                "runner_up": "Pratibha Singh",
+                "runner_party": "INC",
+                "runner_votes": 172378,
+                "runner_pct": 35.38,
+                "margin_votes": 131832,
+                "margin_pct": 27.06,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 4
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Sukh Ram",
+                "winner_party": "INC",
+                "winner_votes": 328186,
+                "winner_pct": 62.44,
+                "runner_up": "Adan Singh Thakur",
+                "runner_party": "BJP",
+                "runner_votes": 174963,
+                "runner_pct": 33.29,
+                "margin_votes": 153223,
+                "margin_pct": 29.15,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 5
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Sukh Ram",
+                "winner_party": "INC",
+                "winner_votes": 233380,
+                "winner_pct": 49.7,
+                "runner_up": "Maheshwar Singh",
+                "runner_party": "BJP",
+                "runner_votes": 206753,
+                "runner_pct": 44.03,
+                "margin_votes": 26627,
+                "margin_pct": 5.67,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 4
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Maheshwar Singh",
+                "winner_party": "BJP",
+                "winner_votes": 234164,
+                "winner_pct": 50.36,
+                "runner_up": "Sukh Ram",
+                "runner_party": "INC",
+                "runner_votes": 206095,
+                "runner_pct": 44.33,
+                "margin_votes": 28069,
+                "margin_pct": 6.03,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 4
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Sukh Ram",
+                "winner_party": "INC",
+                "winner_votes": 224146,
+                "winner_pct": 67.52,
+                "runner_up": "Madhukar Singh",
+                "runner_party": "BJP",
+                "runner_votes": 92495,
+                "runner_pct": 27.86,
+                "margin_votes": 131651,
+                "margin_pct": 39.66,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 3
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Virbhadra Singh",
+                "winner_party": "IC(S)",
+                "winner_votes": 166949,
+                "winner_pct": 56.6,
+                "runner_up": "Ganga Singh",
+                "runner_party": "JP",
+                "runner_votes": 108595,
+                "runner_pct": 36.82,
+                "margin_votes": 58354,
+                "margin_pct": 19.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Ganga Singh Thakur",
+                "winner_party": "JP",
+                "winner_votes": 138638,
+                "winner_pct": 53.52,
+                "runner_up": "Virbhadra Singh",
+                "runner_party": "INC",
+                "runner_votes": 102143,
+                "runner_pct": 39.19,
+                "margin_votes": 36495,
+                "margin_pct": 14.33,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Virbhadra Singh",
+                "winner_party": "INC",
+                "winner_votes": 114957,
+                "winner_pct": 71.95,
+                "runner_up": "Mandhar Lal",
+                "runner_party": "LRP",
+                "runner_votes": 25780,
+                "runner_pct": 16.14,
+                "margin_votes": 89177,
+                "margin_pct": 55.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Lalit Sen",
+                "winner_party": "INC",
+                "winner_votes": 62596,
+                "winner_pct": 51.65,
+                "runner_up": "I. Singh",
+                "runner_party": "Independent",
+                "runner_votes": 28331,
+                "runner_pct": 23.38,
+                "margin_votes": 34265,
+                "margin_pct": 28.27,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Lalit Sen",
+                "winner_party": "INC",
+                "winner_votes": 46856,
+                "winner_pct": 63.56,
+                "runner_up": "Ambika Kumari",
+                "runner_party": "SWA",
+                "runner_votes": 20600,
+                "runner_pct": 27.95,
+                "margin_votes": 26256,
+                "margin_pct": 35.61,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            }
+        }
+    }
+}

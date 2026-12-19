@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Budget Session 2026",
+                "pct": 84
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            },
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 82
+            }
+        ],
+        "total_questions": 103,
+        "starred_count": 6,
+        "unstarred_count": 97,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Air Connectivity under RCS-UDAN",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Garbage Free Cities and Solid Waste Management",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Central Adoption Resource Authority",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3279_zhtmCq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Namo Bharat Regional Rapid Transit System",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3000_xDlvcO.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Onboarding of Legislatures onto the NeVA",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2769_2b0M6y.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Atal Bihari Vajpayee National Institute for Sports Training of Divyangjans",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2563_JSrk1j.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayat Empowerment & Accountability Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2564_mGei5q.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "National Road Safety Strategy and Action Plan",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU809_e15ZbD.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Upgraded National Youth Parliament Scheme (NYPS 2 0) Portal",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU485_iQ0szT.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Phase-wise Construction of Rural Roads under PMGSY",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU244_aq6qmK.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "GREAT Scheme",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU283_cnnfUw.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Scheme to Promote Manufacturing of Electric Passenger Cars (SPMEPC)",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU449_I3tLMq.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Strengthening of Higher Education Institutions and Implementation of NEP 2020 Reforms",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2_o4Q92M.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "MY Bharat and NSS Volunteers",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU91_peXe1F.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "27,108,0,2,7",
+        "allocated_cr": 15.77,
+        "expenditure_cr": 8.84,
+        "works_recommended": 230,
+        "works_sanctioned": 219,
+        "works_completed": 85,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/156612-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Kotwali gam mi balwadi ma shed ni kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/158425-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Fatipura-1 vahivati ward No.6 Vir Bhagatsinh prathmik sada (bapor) ma smart balvatika banavvani kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 4.09,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/158427-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Sayajigunj-10 VahivatiwardNo.11 Dr.Vikaram Sarabhai prathmik sada ma smart balvatika banavva n kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 4.09,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/158428-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "sher-1 Fatipura vahivati wardNo.8 chhatrapati Shivaji Maharaj prathmik sada (Bapor) ma smart balvatika banavva n kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 4.09,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/158426-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Sayajigunj-22 laxmipura vahivati wardNo.09 shyamji krushna varma prathmik sada ma samrt balvatika banavva n kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 4.09,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/158424-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Sayajigunj-20 Nizampura AtitiGruh pachas vahivati wardNo.1 Maharshi Arvind Prathmik Sada (Bapor)Ma Smart Balvatika banavva n kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 4.09,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/156611-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Jarod kumar parthmik sada ma shed banavva ni kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/156613-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "DHANORA GAMPANCHYAT (RAMPURA) MUKAME BADIYADEV MANDIR THI JOGNI MATAJI MANDIR SUDHI RCC ROAD NI KAMGIRI",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/156615-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "DHANORA GRAMPANCHAYT (RAMPURA) MUKAME GAM TADAV THI SIM TARAF RCC ROAD NI KAMGIRI",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/156609-9.9 Providing supply pipelines for drinking water",
+                "description": "Anagadh gam hathipur bor thi laxman Bhagat na ghar sushi pani ni line ni kamagiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/156614-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ANAGADH GAM RAMJI MANDIR NI BAJU NI JAGYA MA PAVER BLOCK NI KAMGIRI",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2025-2026\/182496-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "kishanwadi khate avel pujay valabhachary prathmik sala ma dome shed bannavva ni kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 4.9,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/178682-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "makrpura Airforce pachad Babaji pura -33 vahivati ward19 kedavnikar gijubhai badhika prathmik sada (savar) ma smart balvatika bannavva ni kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 4.09,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/178686-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "vadi-24 alvanaka,GIDC Road Manjalpur vahivati ward 18 Dr. C.V.Raman prathmik sada (bapoor) ma smart balvatika bannavva ni kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 4.09,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/178685-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Babajipura-20 Makrpura gam vahivati ward19 dr. homibhabh prathmik sada (savar) ma smart balvatika bananvava ni kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 4.09,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/178684-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "City -30 vaghodiya road vahivati ward-15 aarybhatt prathmik sada ma smart balvatika banavavva ni kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 4.09,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/178683-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "vahivati ward 12 shivji mandir ni pase talaste road kalali gam ,shree lalaji maharaj prathmik sala ma smart class ni kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 4.09,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/172415-12.7 Tree plantation for community",
+                "description": "no24 save no 147 par forestvibhag dwara vruksharona mate niyamit pani puro Padava atyantjaruri che j mate mahisagar nadi Mathi pani uthavav mate jaruri sadhno pura Padova n kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2024-2025\/172083-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "sandhasal game  goma nadi thi mandir tarf na raste RCC road n kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18058\/2025-2026\/179061-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "nava shihora game mahisagar nadi tart javana rasti RCC road ni kamgiri",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 4.5,
+                "date": "",
+                "letter_no": "LN\/MP18058\/2024-2025\/11"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Vadodara_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Fatehsinghrao Gaekwad",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "P. C. Patel",
+                "party": "SWA"
+            },
+            {
+                "year": "1971",
+                "member": "Fatehsinghrao Gaekwad",
+                "party": "INC(O)"
+            },
+            {
+                "year": "1977",
+                "member": "Fatehsinghrao Gaekwad",
+                "party": "INC"
+            },
+            {
+                "year": "1980",
+                "member": "Ranjitsinh Pratapsinh Gaekwad",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "Ranjitsinh Pratapsinh Gaekwad",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Prakash Koko Brahmbhatt",
+                "party": "JD"
+            },
+            {
+                "year": "1991",
+                "member": "Deepika Chikhalia",
+                "party": "BJP"
+            },
+            {
+                "year": "1996",
+                "member": "Satyasinh Dilipsinh Gaekwad",
+                "party": "INC"
+            },
+            {
+                "year": "1998",
+                "member": "Jayaben Bharatkumar Thakkar",
+                "party": "BJP"
+            },
+            {
+                "year": "1999",
+                "member": "Jayaben Bharatkumar Thakkar",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "Jayaben Thakkar",
+                "party": "BJP"
+            },
+            {
+                "year": "2009",
+                "member": "Balkrishna Khanderao Shukla",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Ranjanben Dhananjay Bhatt",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Ranjanben Dhananjay Bhatt",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Hemang Joshi",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Hemang Joshi",
+                "winner_party": "BJP",
+                "winner_votes": 873189,
+                "winner_pct": 71.94,
+                "runner_up": "Jashpalsinh Padhiyar",
+                "runner_party": "INC",
+                "runner_votes": 291063,
+                "runner_pct": 23.98,
+                "margin_votes": 582126,
+                "margin_pct": 47.96,
+                "nota_votes": 18388,
+                "nota_pct": 1.52,
+                "turnout_pct": 62.24
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ranjanben Dhananjay Bhatt",
+                "winner_party": "BJP",
+                "winner_votes": 883719,
+                "winner_pct": 72.3,
+                "runner_up": "Prashant Chandubhai Patel",
+                "runner_party": "INC",
+                "runner_votes": 294542,
+                "runner_pct": 24.1,
+                "margin_votes": 589177,
+                "margin_pct": 48.2,
+                "nota_votes": 16999,
+                "nota_pct": 1.39,
+                "turnout_pct": 68.18
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ranjanben Dhananjay Bhatt",
+                "winner_party": "BJP",
+                "winner_votes": 526763,
+                "winner_pct": 71.93,
+                "runner_up": "Narendra Ambalal Ravat",
+                "runner_party": "INC",
+                "runner_votes": 197256,
+                "runner_pct": 26.94,
+                "margin_votes": 329507,
+                "margin_pct": 44.99,
+                "nota_votes": 14257,
+                "nota_pct": 1.95,
+                "turnout_pct": 45.57
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Balkrishna Khanderao Shukla",
+                "winner_party": "BJP",
+                "winner_votes": 428833,
+                "winner_pct": 57.4,
+                "runner_up": "Satyajitsinh Dulipsinh Gaekwad",
+                "runner_party": "INC",
+                "runner_votes": 292805,
+                "runner_pct": 39.19,
+                "margin_votes": 136028,
+                "margin_pct": 18.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.02
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Jayaben Thakkar",
+                "winner_party": "BJP",
+                "winner_votes": 316089,
+                "winner_pct": 48.45,
+                "runner_up": "Satyajitsinh Duleepsinh Gaekwad",
+                "runner_party": "INC",
+                "runner_votes": 309486,
+                "runner_pct": 47.44,
+                "margin_votes": 6603,
+                "margin_pct": 1.01,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 652
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Jayaben Bharatkumar Thakkar",
+                "winner_party": "BJP",
+                "winner_votes": 322758,
+                "winner_pct": 55.17,
+                "runner_up": "Urmilaben Chimanbhai Patel",
+                "runner_party": "INC",
+                "runner_votes": 230109,
+                "runner_pct": 39.33,
+                "margin_votes": 92649,
+                "margin_pct": 15.84,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.47
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Jayaben Bharatkumar Thakkar",
+                "winner_party": "BJP",
+                "winner_votes": 387798,
+                "winner_pct": 49.36,
+                "runner_up": "Satyasinh Duleepsinh Gaekwad",
+                "runner_party": "INC",
+                "runner_votes": 335381,
+                "runner_pct": 42.68,
+                "margin_votes": 52417,
+                "margin_pct": 6.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.02
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Satyasinh Dilipsinh Gaekwad",
+                "winner_party": "INC",
+                "winner_votes": 131248,
+                "winner_pct": 30.97,
+                "runner_up": "Jitendra Ratilal Sukhadia (Jitubhai)",
+                "runner_party": "BJP",
+                "runner_votes": 131231,
+                "runner_pct": 30.96,
+                "margin_votes": 17,
+                "margin_pct": 0.01,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 31.31
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Deepika Chikhalia",
+                "winner_party": "BJP",
+                "winner_votes": 276038,
+                "winner_pct": 49.98,
+                "runner_up": "Ranjitsinh Pratapsinh Gaekwad",
+                "runner_party": "INC",
+                "runner_votes": 241850,
+                "runner_pct": 43.79,
+                "margin_votes": 34188,
+                "margin_pct": 6.19,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.66
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Prakash Koko Brahmbhatt",
+                "winner_party": "JD",
+                "winner_votes": 346397,
+                "winner_pct": 50.59,
+                "runner_up": "Ranjitsinh Pratapsinh Gaekwad",
+                "runner_party": "INC",
+                "runner_votes": 293499,
+                "runner_pct": 42.87,
+                "margin_votes": 52898,
+                "margin_pct": 7.72,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.49
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Ranjitsinh Pratapsinh Gaekwad",
+                "winner_party": "INC",
+                "winner_votes": 296716,
+                "winner_pct": 54.99,
+                "runner_up": "Jaspalsing Niranjansing",
+                "runner_party": "BJP",
+                "runner_votes": 144614,
+                "runner_pct": 26.8,
+                "margin_votes": 152102,
+                "margin_pct": 28.19,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.73
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Ranjitsinh Pratapsinh Gaekwad",
+                "winner_party": "INC(I)",
+                "winner_votes": 265277,
+                "winner_pct": 56.67,
+                "runner_up": "Patel Prabhudas Khushalbhai",
+                "runner_party": "JP",
+                "runner_votes": 169784,
+                "runner_pct": 36.27,
+                "margin_votes": 95493,
+                "margin_pct": 20.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.38
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Fatehsinghrao Gaekwad",
+                "winner_party": "INC",
+                "winner_votes": 219101,
+                "winner_pct": 54.18,
+                "runner_up": "Patel Manubhai Motilal",
+                "runner_party": "JP",
+                "runner_votes": 178178,
+                "runner_pct": 44.06,
+                "margin_votes": 40923,
+                "margin_pct": 10.12,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.14
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Fatehsinghrao Gaekwad",
+                "winner_party": "INC(O)",
+                "winner_votes": 169382,
+                "winner_pct": 62.79,
+                "runner_up": "Sanat Mehta",
+                "runner_party": "PSP",
+                "runner_votes": 97418,
+                "runner_pct": 36.11,
+                "margin_votes": 71964,
+                "margin_pct": 26.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.17
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "P. C. Patel",
+                "winner_party": "SWA",
+                "winner_votes": 152903,
+                "winner_pct": 52.86,
+                "runner_up": "N. D. Choksi",
+                "runner_party": "INC",
+                "runner_votes": 130586,
+                "runner_pct": 45.15,
+                "margin_votes": 22317,
+                "margin_pct": 7.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.08
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Fatehsinghrao Gaekwad",
+                "winner_party": "INC",
+                "winner_votes": 189562,
+                "winner_pct": 73.08,
+                "runner_up": "Mithabhai Jorabhai Patel",
+                "runner_party": "Independent",
+                "runner_votes": 45590,
+                "runner_pct": 17.58,
+                "margin_votes": 143972,
+                "margin_pct": 55.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.22
+            }
+        }
+    }
+}

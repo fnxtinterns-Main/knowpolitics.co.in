@@ -1,0 +1,12 @@
+[
+    {
+        "started_at": "2026-12-19T12:55:30+05:30",
+        "dry_run": false,
+        "actions": {
+            "rebuild_shards": {
+                "built": 543
+            }
+        },
+        "finished_at": "2026-12-19T12:55:34+05:30"
+    }
+]

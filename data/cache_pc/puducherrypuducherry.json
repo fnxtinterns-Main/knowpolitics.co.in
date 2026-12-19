@@ -1,0 +1,702 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 45
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 71,
+        "starred_count": 4,
+        "unstarred_count": 67,
+        "recent_questions": [
+            {
+                "date": "10.08.2026",
+                "title": "Compilation of Rural Wage Statistics",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3639_98tIRd.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Impact of Ultra-Processed Foods",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3421_S8QRzV.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Youth Participation in Organic Farming",
+                "type": "Starred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS235_YZUgeM.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "CSR Resources towards Research and Innovation",
+                "type": "Starred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS201_7w8S3b.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Strengthening of Agricultural Marketing",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1609_wzWAzZ.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Decline in Domestic Production of Fertiliser",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1094_fnydwx.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Maritime India Vision 2030",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU927_Q1ssYz.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Rising Electricity Demand",
+                "type": "Starred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS73_a6F3iF.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Status of MSMEs in Puducherry",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6265_xVH4Wd.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Development of Tourism in Puducherry",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5844_JJ4mx4.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "Hindi Name Boards at Tiruchirappalli Divisional Railway Office, Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5361_029DRE.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Import and Export of Agricultural Products",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5080_IY3Kxu.pdf?source=pqals"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Integration of Preventive Health and Lifestyle Education in Curriculum",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4970_69rKFC.pdf?source=pqals"
+            },
+            {
+                "date": "19.03.2026",
+                "title": "Measures on Food Loss and Wastage",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4373_CvfcjI.pdf?source=pqals"
+            },
+            {
+                "date": "17.03.2026",
+                "title": "Marine Stewardship Council Certification",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4055_s8z2Ud.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "26,547,0,2,7",
+        "allocated_cr": 21.04,
+        "expenditure_cr": 4.79,
+        "works_recommended": 80,
+        "works_sanctioned": 41,
+        "works_completed": 13,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2024-2025\/146442-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Balance work of Construction of U drain at Annaitherasa Nagar, Murungapakkam, Puducherry",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 17.17,
+                "date": "",
+                "letter_no": "LN\/MP710\/2024-2025\/79"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2024-2025\/146369-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "“Raising and Improvements to the Chalakkara Punnol road, Chalakkara, Mahe, Puducherry”",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 29.03,
+                "date": "",
+                "letter_no": "LN\/MP710\/2024-2025\/77"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2024-2025\/152563-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Balance work of Construction of Additional Block with connecting corridor in Thiruvalluvar Government Girls Hr.Sec. School, Laporte Street, Puducherry - Phase-1",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 15.29,
+                "date": "",
+                "letter_no": "LN\/MP710\/2024-2025\/94"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2024-2025\/157150-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Formation of Road for Dhanalakshmi Colony, kanakalapeta, Yanam, Puducherry",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 18.2,
+                "date": "",
+                "letter_no": "LN\/MP710\/2024-2025\/98"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2024-2025\/152566-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Providing M.S.Grill around Multipurpose Hall near temple at Jeeva Nagar in Kamaraj Nagar Constituency",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 3.5,
+                "date": "",
+                "letter_no": "LN\/MP710\/2024-2025\/96"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2024-2025\/152568-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Balance work of Construction of additional class room at Hussainia Government High School, Neravy, Karaikal",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP710\/2024-2025\/97"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2025-2026\/146370-8.5 Purchase of hospital equipment",
+                "description": "Purchase of 28 Nos of Aire Puro to be installed in procedure rooms and OPDs in for Mahatma Gandhi Post Graduate Institute of Dental Sciences, Puducherry",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 16.14,
+                "date": "",
+                "letter_no": "LN\/MP710\/2024-2025\/78"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2025-2026\/149820-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Formation and providing WBM Gr.1 to the  Gnanasambandam Nagar  and WBM Gr.2 to the   Balaji Nagar, Muthupillaipalayam, Oulgaret Municipality, Puducherry.",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 8.46,
+                "date": "",
+                "letter_no": "LN\/MP710\/2024-2025\/82"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2024-2025\/152564-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Balance work of Providing road facilities to Sri Sakthi Nagar and east layout in Thirubhuvanai periapet at Mannadipet Commune",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 1.39,
+                "date": "",
+                "letter_no": "LN\/MP710\/2024-2025\/95"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2025-2026\/149935-10.6 Street lights",
+                "description": "Providing street lights in various colonies of Pudhuthurai, Dharmapuram, Keezhputhamangalam in Karaikal South Constituency, Karaikal",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 19.69,
+                "date": "",
+                "letter_no": "LN\/MP710\/2024-2025\/90"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2025-2026\/149858-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Formation of road to the John Kumar Nagar, Extention, Srinivasa nagar and AKD Nagar including approach roads to Mothilal nagar, Moolakulam in Oulgaret Municipality, Puducherry.",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 33.45,
+                "date": "",
+                "letter_no": "LN\/MP710\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2025-2026\/182609-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing cement concrete road and drainage facilities to Jeevanandham Street and Swamy Vivekananda Street at Ashok Nagar in Lawspet Constituency.",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 31.94,
+                "date": "",
+                "letter_no": "LN\/MP710\/2024-2025\/99"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2025-2026\/149889-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing WBM road facilities from Nagooranthottam to Sri Pichavaram swamy temple at Veerampattinam village in Ariankuppam Commune Panchayat, Puducherry",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 12.3,
+                "date": "",
+                "letter_no": "LN\/MP710\/2024-2025\/87"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2026-2027\/252944-8.3 Purchase of ambulances (Four, Three and Two wheelers)",
+                "description": "Purchase of two numbers of Force Trax Cruiser Road Ambulance (Non AC) for transport of patients of Public Health Centre, UT of Puducherry",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 25.32,
+                "date": "19-May-2026",
+                "letter_no": "LN\/MP710\/2025-2026\/117"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2026-2027\/255864-8.3 Purchase of ambulances (Four, Three and Two wheelers)",
+                "description": "Purchase of one number of Force Trax Cruiser Road Ambulance (Non AC) for transport of patients of Government General Hospital, Karaikal, Puducherry.",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 12.66,
+                "date": "18-Dec-2026",
+                "letter_no": "LN\/MP710\/2025-2026\/122"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2026-2027\/268597-4.8 Setting up processing plants, cold storages etc. for fish \/ fisheries products for community use",
+                "description": "Construction of net mending shed at the southern side of seashore of Veerampattinam village, Puducherry.",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 25,
+                "date": "28-Aug-2026",
+                "letter_no": "LN\/MP710\/2025-2026\/128"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2026-2027\/272324-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Road and Drainage Facilities to the 12th Cross I Street 2nd Link Road and Extension at Krishna Nagar in Kamaraj Nagar Constituency, Puducherry",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 7,
+                "date": "27-Oct-2026",
+                "letter_no": "LN\/MP710\/2025-2026\/131"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2026-2027\/255875-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Topping the Third Cross Street at Thirumudi Seduraman nagar in Kamaraj nagar Constituency, Puducherry.",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 3.25,
+                "date": "28-Aug-2026",
+                "letter_no": "LN\/MP710\/2025-2026\/123"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2026-2027\/280787-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Formation of road at First main road and second main road in Mass Nagar Extension, Karaikal South Constituency, Karaikal.",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 22.93,
+                "date": "15-May-2026",
+                "letter_no": "LN\/MP710\/2026-2027\/143"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP710\/2026-2027\/272532-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Improvements to the 8th Cross at Krishna Nagar in Kamaraj Nagar Constituency, Puducherry.",
+                "agency": "Puducherry(PROJECT DIRECTOR RDA PUDUCHERRY_IDA)",
+                "amount_lakh": 18.31,
+                "date": "27-Oct-2026",
+                "letter_no": "LN\/MP710\/2025-2026\/133"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Puducherry_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1967",
+                "member": "Thirumudi N. Sethuraman",
+                "party": "INC"
+            },
+            {
+                "year": "1971",
+                "member": "Mohan Kumaramangalam",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Aravinda Bala Pajanor",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1980",
+                "member": "P. Shanmugam",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "P. Shanmugam",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "P. Shanmugam",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "M. O. H. Farook",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "M. O. H. Farook",
+                "party": "INC"
+            },
+            {
+                "year": "1998",
+                "member": "S. Arumugham",
+                "party": "DMK"
+            },
+            {
+                "year": "1999",
+                "member": "M. O. H. Farook",
+                "party": "INC"
+            },
+            {
+                "year": "2004",
+                "member": "M. Ramadass",
+                "party": "PMK"
+            },
+            {
+                "year": "2009",
+                "member": "V. Narayanasamy",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "R. Radhakrishnan",
+                "party": "AINRC"
+            },
+            {
+                "year": "2019",
+                "member": "V. Vaithilingam",
+                "party": "INC"
+            },
+            {
+                "year": "2024",
+                "member": "V. Vaithilingam",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "V. Vaithilingam",
+                "winner_party": "INC",
+                "winner_votes": 426005,
+                "winner_pct": 53.37,
+                "runner_up": "A. Namassivayam",
+                "runner_party": "BJP",
+                "runner_votes": 289489,
+                "runner_pct": 36.27,
+                "margin_votes": 136516,
+                "margin_pct": 17.1,
+                "nota_votes": 9763,
+                "nota_pct": 1.21,
+                "turnout_pct": 78.92
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "V. Vaithilingam",
+                "winner_party": "INC",
+                "winner_votes": 444981,
+                "winner_pct": 56.27,
+                "runner_up": "Dr. Narayanasamy Kesavan",
+                "runner_party": "AINRC",
+                "runner_votes": 247956,
+                "runner_pct": 31.36,
+                "margin_votes": 197025,
+                "margin_pct": 24.91,
+                "nota_votes": 12199,
+                "nota_pct": 1.54,
+                "turnout_pct": 81.25
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "R. Radhakrishnan",
+                "winner_party": "AINRC",
+                "winner_votes": 255826,
+                "winner_pct": 34.57,
+                "runner_up": "V. Narayanasamy",
+                "runner_party": "INC",
+                "runner_votes": 194972,
+                "runner_pct": 26.35,
+                "margin_votes": 60854,
+                "margin_pct": 8.22,
+                "nota_votes": 22268,
+                "nota_pct": 3.01,
+                "turnout_pct": 81.25
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "V. Narayanasamy",
+                "winner_party": "INC",
+                "winner_votes": 300391,
+                "winner_pct": 49.67,
+                "runner_up": "M. Ramadass",
+                "runner_party": "PMK",
+                "runner_votes": 208619,
+                "runner_pct": 34.49,
+                "margin_votes": 91772,
+                "margin_pct": 15.18,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 79.74
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "M. Ramadass",
+                "winner_party": "PMK",
+                "winner_votes": 241653,
+                "winner_pct": 51.49,
+                "runner_up": "Lalitha Kumaramangalam",
+                "runner_party": "BJP",
+                "runner_votes": 172472,
+                "runner_pct": 36.75,
+                "margin_votes": 69181,
+                "margin_pct": 14.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.07
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "M. O. H. Farook",
+                "winner_party": "INC",
+                "winner_votes": 165108,
+                "winner_pct": 37.17,
+                "runner_up": "M. Ramadass",
+                "runner_party": "PMK",
+                "runner_votes": 140920,
+                "runner_pct": 31.73,
+                "margin_votes": 24188,
+                "margin_pct": 5.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.27
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "S. Arumugham",
+                "winner_party": "DMK",
+                "winner_votes": 168122,
+                "winner_pct": 41.11,
+                "runner_up": "P. Shanmugam",
+                "runner_party": "INC",
+                "runner_votes": 131348,
+                "runner_pct": 32.12,
+                "margin_votes": 36774,
+                "margin_pct": 8.99,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.78
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "M. O. H. Farook",
+                "winner_party": "INC",
+                "winner_votes": 183986,
+                "winner_pct": 39.97,
+                "runner_up": "S. Arumugham",
+                "runner_party": "DMK",
+                "runner_votes": 183702,
+                "runner_pct": 39.91,
+                "margin_votes": 284,
+                "margin_pct": 0.06,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.35
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "M. O. H. Farook",
+                "winner_party": "INC",
+                "winner_votes": 207922,
+                "winner_pct": 53.07,
+                "runner_up": "P. K. Lognathan",
+                "runner_party": "DMK",
+                "runner_votes": 140313,
+                "runner_pct": 35.81,
+                "margin_votes": 67609,
+                "margin_pct": 17.26,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.71
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "P. Shanmugam",
+                "winner_party": "INC",
+                "winner_votes": 190562,
+                "winner_pct": 50.47,
+                "runner_up": "N. Manimaran",
+                "runner_party": "DMK",
+                "runner_votes": 157250,
+                "runner_pct": 41.65,
+                "margin_votes": 33312,
+                "margin_pct": 8.82,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.71
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "P. Shanmugam",
+                "winner_party": "INC",
+                "winner_votes": 159376,
+                "winner_pct": 58.86,
+                "runner_up": "C. P. Thirunavukkarasu",
+                "runner_party": "DMK",
+                "runner_votes": 97672,
+                "runner_pct": 36.07,
+                "margin_votes": 61704,
+                "margin_pct": 22.79,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.28
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "P. Shanmugam",
+                "winner_party": "INC(I)",
+                "winner_votes": 164589,
+                "winner_pct": 66.45,
+                "runner_up": "M. R. Lakshminarayanan",
+                "runner_party": "JP",
+                "runner_votes": 66025,
+                "runner_pct": 26.66,
+                "margin_votes": 98564,
+                "margin_pct": 39.79,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.36
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Aravinda Bala Pajanor",
+                "winner_party": "AIADMK",
+                "winner_votes": 115302,
+                "winner_pct": 53.32,
+                "runner_up": "Ansari Duraisamy",
+                "runner_party": "INC(O)",
+                "runner_votes": 96101,
+                "runner_pct": 44.44,
+                "margin_votes": 19201,
+                "margin_pct": 8.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.63
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Mohan Kumaramangalam",
+                "winner_party": "INC",
+                "winner_votes": 112714,
+                "winner_pct": 66.27,
+                "runner_up": "Thirumudi N. Sethuraman",
+                "runner_party": "INC(O)",
+                "runner_votes": 47550,
+                "runner_pct": 27.96,
+                "margin_votes": 65164,
+                "margin_pct": 38.31,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.1
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Thirumudi N. Sethuraman",
+                "winner_party": "INC",
+                "winner_votes": 63286,
+                "winner_pct": 39.83,
+                "runner_up": "S. Sadagopan",
+                "runner_party": "IND",
+                "runner_votes": 52861,
+                "runner_pct": 33.27,
+                "margin_votes": 10425,
+                "margin_pct": 6.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.85
+            }
+        }
+    }
+}

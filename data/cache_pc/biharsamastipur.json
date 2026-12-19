@@ -1,0 +1,618 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 227,
+        "starred_count": 16,
+        "unstarred_count": 211,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Sewerage Infrastructure Projects under Namami Gange Programme",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Project Sanctioned under PMKSY",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Twenty Point Programme",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3964_WXJqYr.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Production Linked Incentive (Pli)",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3975_EcbiWz.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Modernization Of Fci Godowns",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3998_V09Kpf.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Vande Bharat Express\/Amrit Bharat Express Trains",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4120_30efmN.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Construction of Rural Roads under PMGSY",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3730_qEGZVg.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "District Export Hubs Scheme",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3758_h0uABx.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Status and Operational Efficacy of PMFBY",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3766_b6omet.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Dekho Apna Desh Initiative",
+                "type": "Starred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS318_iRGI13.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Respiratory Tracking System for Workers of Mining Sector",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3518_hWlicO.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3348_FIUpeT.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "PM Vishwakarma Scheme",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3072_87raWT.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expressway Projects under Bharatmala Pariyojana",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3114_baMEWt.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "FHTCs under JJM in Bihar",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3208_fUqI1w.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "6,68,0,2,7",
+        "allocated_cr": 14.79,
+        "expenditure_cr": 5.85,
+        "works_recommended": 128,
+        "works_sanctioned": 113,
+        "works_completed": 55,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259723-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PCC construction work on the road leading from Kaijiya Vishnupur Chowk Mahadalit Bhawan towards Kachra Bhawan in Ward-13 of Chakle Vaini Panchayat under Pusa Block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 11.96,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259701-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Construction work of staircase ghat in Chandauli pond in village Chandauli of Raipur Panchayat under Warisnagar block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259645-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Construction work of staircase ghat in Amal Jha pond, Ward-08 of Lakhanpatti Panchayat under Warisnagar block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 6.99,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259718-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Construction work of staircase ghat in Moin Pokhar pond near Shiva temple located in ward-02 of Kusaiya Panchayat under Warisnagar block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 7.99,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259721-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PCC construction work on the road from near Vijay Kumar Ghar to Ramphal Mahto Ghar in Ward-06 of Thahara Panchayat under Pusa Block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 7.97,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259724-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Construction of staircase ghat from the northern side of Jamuari river in Ward-05 of Mohammadpur Koari under Pusa block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 6.96,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259693-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction work of a roofed platform at Brahmasthan located in Ward-05 of Gohi Panchayat under Warisnagar Block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259442-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Construction of staircase ghat in Pokhar Ward 13 in front of Bariyapur Ram Janaki Temple of Gohi Panchayat under Warisnagar Block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 6.99,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259651-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Construction work of staircase ghat on the roadside in the canal in front of Sanjeev Mishra camp in Rahua Paschmi Panchayat Ward-01 under Warisnagar block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 6.98,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259719-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Construction of staircase ghat in the pond near Dih Chandauli Shiva Temple of Chandauli Panchayat under Pusa Block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 7.98,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259642-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Construction work of staircase ghat in all four ponds of Purnahi Panchayat Ward-11 under Warisnagar block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 6.99,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/274814-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Construction work of staircase ghat on North Bhinda of Chandauli Pokhar of Raipur Panchayat under Warisnagar block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 8.98,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/120"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259767-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PCC road construction work in Ward-06 of Mordiva Panchayat under Samastipur Block, in the road going north from Samastipur-Rosera main road.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 9.91,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/260758-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PCC road construction work from Ajit Prasad Dev Ghar to Wakhar Pokhar in Barheta Panchayat Ward-08 under Kalyanpur Block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 5.88,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/72"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259722-9.1 Construction of public toilets and bathrooms",
+                "description": "Construction of womens toilet cum summer toilet in the premises of Birauli College in Morsand Panchayat under Pusa Block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 5.97,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259727-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Construction of staircase ghat in Bagmati river near Durga temple located in Hasanpur Panchayat Ward-05 under Khanpur block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 11.99,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259755-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PCC road construction work on the road leading to Dubeypur from near Gunanand Jhadi Higher Secondary School Parwana in Dumra Mohan Panchayat under Shivajinagar Block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 7.98,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2026-2027\/259762-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PCC road construction work in the road leading to Ram Janaki Temple from Tajpur Road main road in Dudhpura Ward-04 under Samastipur block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 6.97,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2025-2026\/259638-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Construction work of staircase ghat in Mohiuddinpur Panchayat Ward-15 Pennipur Pond under Warisnagar Block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18042\/2026-2027\/259725-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PCC construction work in the road leading from Praveen Sharma door to the main road in ward-13 of Vishanpur Bathua under Pusa block.",
+                "agency": "SAMASTIPUR(DISTRICT PLANNING OFFICER SAMASTIPUR_IDA)",
+                "amount_lakh": 7.91,
+                "date": "",
+                "letter_no": "LN\/MP18042\/2025-2026\/17"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Samastipur_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Satya Narayan Sinha",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "Y. P. Mandal",
+                "party": "INC"
+            },
+            {
+                "year": "1971",
+                "member": "Yamuna Prasad Mandal",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Karpoori Thakur",
+                "party": "JP"
+            },
+            {
+                "year": "1980",
+                "member": "Ajit Kumar Mehta",
+                "party": "JP(S)"
+            },
+            {
+                "year": "1984",
+                "member": "Ramdeo Rai",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Manjai Lal",
+                "party": "JD"
+            },
+            {
+                "year": "1991",
+                "member": "Manjay Lal",
+                "party": "JD"
+            },
+            {
+                "year": "2014",
+                "member": "Ram Chandra Paswan",
+                "party": "LJP"
+            },
+            {
+                "year": "2019",
+                "member": "Ram Chandra Paswan",
+                "party": "LJP"
+            },
+            {
+                "year": "2024",
+                "member": "Shambhavi Choudhary",
+                "party": "LJP(RV)"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्रीमती शाम्भवी (Shambhavi Choudhary)",
+                "winner_party": "LJP(RV)",
+                "winner_votes": 579786,
+                "winner_pct": 52.97,
+                "runner_up": "Sunny Hazari",
+                "runner_party": "INC",
+                "runner_votes": 392535,
+                "runner_pct": 35.86,
+                "margin_votes": 187251,
+                "margin_pct": 17.11,
+                "nota_votes": 32668,
+                "nota_pct": 2.98,
+                "turnout_pct": 60.11
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ram Chandra Paswan",
+                "winner_party": "LJP",
+                "winner_votes": 562443,
+                "winner_pct": 55.19,
+                "runner_up": "Ashok Kumar",
+                "runner_party": "INC",
+                "runner_votes": 310800,
+                "runner_pct": 30.5,
+                "margin_votes": 251643,
+                "margin_pct": 24.69,
+                "nota_votes": 35417,
+                "nota_pct": 3.48,
+                "turnout_pct": 60.74
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ram Chandra Paswan",
+                "winner_party": "LJP",
+                "winner_votes": 273654,
+                "winner_pct": 31.33,
+                "runner_up": "Ashok Kumar",
+                "runner_party": "INC",
+                "runner_votes": 263529,
+                "runner_pct": 30.53,
+                "margin_votes": 10128,
+                "margin_pct": 0.8,
+                "nota_votes": 29211,
+                "nota_pct": 3.38,
+                "turnout_pct": 57.38
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Manjay Lal",
+                "winner_party": "JD",
+                "winner_votes": 430450,
+                "winner_pct": 60.99,
+                "runner_up": "Baliram Bhagat",
+                "runner_party": "INC",
+                "runner_votes": 191418,
+                "runner_pct": 27.12,
+                "margin_votes": 239032,
+                "margin_pct": 33.87,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.91
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Manjai Lal",
+                "winner_party": "JD",
+                "winner_votes": 451477,
+                "winner_pct": 64.96,
+                "runner_up": "Ramdeo Rai",
+                "runner_party": "INC",
+                "runner_votes": 213796,
+                "runner_pct": 30.76,
+                "margin_votes": 237681,
+                "margin_pct": 34.2,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.5
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Ramdeo Rai",
+                "winner_party": "INC",
+                "winner_votes": 327585,
+                "winner_pct": 57.76,
+                "runner_up": "Karpoori Thakur",
+                "runner_party": "LKD",
+                "runner_votes": 219224,
+                "runner_pct": 38.65,
+                "margin_votes": 108361,
+                "margin_pct": 19.11,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.68
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Ajit Kumar Mehta",
+                "winner_party": "JP(S)",
+                "winner_votes": 236436,
+                "winner_pct": 50.28,
+                "runner_up": "K. K. Mandal",
+                "runner_party": "INC(I)",
+                "runner_votes": 149912,
+                "runner_pct": 31.88,
+                "margin_votes": 86524,
+                "margin_pct": 18.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.9
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Karpoori Thakur",
+                "winner_party": "JP",
+                "winner_votes": 401935,
+                "winner_pct": 78.22,
+                "runner_up": "Yamuna Prasad Mandal",
+                "runner_party": "INC",
+                "runner_votes": 74501,
+                "runner_pct": 14.5,
+                "margin_votes": 327434,
+                "margin_pct": 63.72,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.69
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Yamuna Prasad Mandal",
+                "winner_party": "INC",
+                "winner_votes": 166827,
+                "winner_pct": 49.14,
+                "runner_up": "Valmiki Prasad Singh",
+                "runner_party": "ABJS",
+                "runner_votes": 91111,
+                "runner_pct": 26.84,
+                "margin_votes": 75716,
+                "margin_pct": 22.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.24
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Y. P. Mandal",
+                "winner_party": "INC",
+                "winner_votes": 128148,
+                "winner_pct": 41.17,
+                "runner_up": "C. L. Rai",
+                "runner_party": "SSP",
+                "runner_votes": 96476,
+                "runner_pct": 30.99,
+                "margin_votes": 31672,
+                "margin_pct": 10.18,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.84
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Satya Narayan Sinha",
+                "winner_party": "INC",
+                "winner_votes": 82522,
+                "winner_pct": 41.49,
+                "runner_up": "Rajendra Mahto",
+                "runner_party": "PSP",
+                "runner_votes": 60972,
+                "runner_pct": 30.66,
+                "margin_votes": 21550,
+                "margin_pct": 10.83,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.31
+            }
+        }
+    }
+}

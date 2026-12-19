@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 143,
+        "starred_count": 7,
+        "unstarred_count": 136,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Electricity Generation from Coal-based and Gas-based Power Plants",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Regulation And Misuse Of Artificial Intelligence",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3970_w3WhIK.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Crops Procured under MSP",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3828_ObltkM.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Household Debt and Borrowing Trends in the Country",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3625_sZUCe6.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "River Ports on National Waterways",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3253_sNSid6.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Average Annual and Monthly Income of Rural Households",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2948_xftYH1.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Compensation for Crop Losses under PMFBY",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2583_qAnqED.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Human-Animal Conflicts and Measures for Wildlife Protection",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2367_mlPaz2.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Promotion of Unani System of Medicine and Education",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2106_Zq4y8W.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Udyam Assist Portal",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1892_Vlih8E.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Policy for Expansion of Domestic Airlines",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1902_DSozP0.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Delay in Constitution of State Haj Committees",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1673_v9uJcv.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Welfare and Rehabilitation of Children engaged in Begging",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1386_HdXqAC.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Financial Assistance for Privately Owned Heritage Properties",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1209_ozva4m.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Prohibition of Child Marriage Act, 2006",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU998_Bjffcq.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "6,53,0,2,7",
+        "allocated_cr": 14.87,
+        "expenditure_cr": 9.69,
+        "works_recommended": 203,
+        "works_sanctioned": 183,
+        "works_completed": 130,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145925-10.2 Lighting of public spaces",
+                "description": "DIGHALBANK PRAKHAND ANTARGART TULSHIA PANCHAYAT KE TULSHIA SHIV MANDIR KE SAMNE (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145926-10.2 Lighting of public spaces",
+                "description": "DIGHALBANK PRAKHAND ANTARGART PATHARGHATTI PANCHAYAT KE PATTHARGHATTI MANREGA BHAWAN KE SAMNE (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145927-10.2 Lighting of public spaces",
+                "description": "DIGHALBANK PRAKHAND ANTARGART JHANGIRPUR PADAMPUR PANCHAYAT KE SOMNI HAAT ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145928-10.2 Lighting of public spaces",
+                "description": "DIGHALBANK PRAKHAND ANTARGART DAHIBHAT PANCHAYAT KE CHANDANI CHOWK ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145929-10.2 Lighting of public spaces",
+                "description": "DIGHALBANK PRAKHAND ANTARGART TULSHIA PANCHAYAT KE PURANA HAAT TULSHIA ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145932-10.2 Lighting of public spaces",
+                "description": "KOCHADHAMAN PRAKHAND ANTARGART MAJGAMA PANCHAYAT KE GULUM CHOWK ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145933-10.2 Lighting of public spaces",
+                "description": "TEDHAGACHH PRAKHAND ANTARGART BEGANA PANCHAYAT KE BELGAACHHI CHOWK ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145934-10.2 Lighting of public spaces",
+                "description": "TEDHAGACHH PRAKHAND ANTARGART CHIHANIA PANCHAYAT KE SUHIYA HAAT ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145937-10.2 Lighting of public spaces",
+                "description": "TEDHAGACHH PRAKHAND ANTARGART HAWAKOL PANCHAYAT KE KUTTI GAMHARYA HAAT ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145939-10.2 Lighting of public spaces",
+                "description": "TEDHAGACHH PRAKHAND ANTARGART DAK POKHAR PANCHAYAT KE BENUGADH HAAT ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145940-10.2 Lighting of public spaces",
+                "description": "TEDHAGACHH PRAKHAND ANTARGART BAIGNA PANCHAYAT KE FUTANI CHOWK ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145957-10.2 Lighting of public spaces",
+                "description": "BAHADURGANJ PRAKHAND ANTARGART CHANDWAR PANCHAYAT KE BANGALI CHOWK ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145959-10.2 Lighting of public spaces",
+                "description": "BAHADURGANJ PRAKHAND ANTARGART MOHAMMADNAGAR PANCHAYAT KE KHUDAGANJ CHOWK ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145960-10.2 Lighting of public spaces",
+                "description": "BAHADURGANJ PRAKHAND ANTARGART PALASMANI PANCHAYAT KE BALUBARI CHOWK ME(12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145962-10.2 Lighting of public spaces",
+                "description": "KISHANGANJ PRAKHAND ANTARGART DAULA PANCHAYAT KE SAMDHA CHOWK ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145963-10.2 Lighting of public spaces",
+                "description": "KISHANGANJ PRAKHAND ANTARGART GACHHPARA PANCHAYAT KE NAYA HAAT SALKI ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145964-10.2 Lighting of public spaces",
+                "description": "KISHANGANJ PRAKHAND ANTARGART TEOSA PANCHAYAT KE TAHSILDAR (SATTAR CHOWK) ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145965-10.2 Lighting of public spaces",
+                "description": "KISHANGANJ PRAKHAND ANTARGART CHAKLA PANCHAYAT KE SINGHIA CHOWK ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145966-10.2 Lighting of public spaces",
+                "description": "THAKURGANJ PRAKHAND ANTARGART PATESARI PANCHAYAT KE MAHANANDA NADI KE SHABDAGRAH KE PASS ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP319\/2024-2025\/145974-10.2 Lighting of public spaces",
+                "description": "THAKURGANJ PRAKHAND ANTARGART DALLEGAON PANCHAYAT KE PATAMARI CHOWK ME (12METER) HIGH MAST LIGHT.",
+                "agency": "KISHANGANJ(DISTRICT PLANNING OFFICER KISHANGANJ_IDA)",
+                "amount_lakh": 6.49,
+                "date": "",
+                "letter_no": "LN\/\t MP319\/2024-2025\/32"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kishanganj_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Mohammad Tahir",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "L. L. Kapoor",
+                "party": "PSP"
+            },
+            {
+                "year": "1971",
+                "member": "Jamilur Rahman",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Halimuddin Ahmed",
+                "party": "JP"
+            },
+            {
+                "year": "1980",
+                "member": "Zamilur Rahman",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "Jamilur Rahman",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "M. J. Akbar",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "Syed Shahabuddin",
+                "party": "JD"
+            },
+            {
+                "year": "1996",
+                "member": "Taslimuddin",
+                "party": "JD"
+            },
+            {
+                "year": "1998",
+                "member": "Mohammed Taslimuddin",
+                "party": "RJD"
+            },
+            {
+                "year": "1999",
+                "member": "Syed Shahnawaz Hussain",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "Mohammed Taslimuddin",
+                "party": "RJD"
+            },
+            {
+                "year": "2009",
+                "member": "Mohammad Asrarul Haque",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Mohammad Asrarul Haque",
+                "party": "INC"
+            },
+            {
+                "year": "2019",
+                "member": "Mohammad Jawed",
+                "party": "INC"
+            },
+            {
+                "year": "2024",
+                "member": "Mohammad Jawed",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "डा0 मोहम्मद जावेद (Mohammad Jawed)",
+                "winner_party": "INC",
+                "winner_votes": 402850,
+                "winner_pct": 35,
+                "runner_up": "Mujahid Alam",
+                "runner_party": "JD(U)",
+                "runner_votes": 343158,
+                "runner_pct": 29.81,
+                "margin_votes": 59692,
+                "margin_pct": 5.19,
+                "nota_votes": 24966,
+                "nota_pct": 2.17,
+                "turnout_pct": 62.84
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Mohammad Jawed",
+                "winner_party": "INC",
+                "winner_votes": 367017,
+                "winner_pct": 33.32,
+                "runner_up": "Syed Mahmood Ashraf",
+                "runner_party": "JD(U)",
+                "runner_votes": 332551,
+                "runner_pct": 30.19,
+                "margin_votes": 34461,
+                "margin_pct": 3.13,
+                "nota_votes": 19722,
+                "nota_pct": 1.79,
+                "turnout_pct": 66.38
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Mohammad Asrarul Haque",
+                "winner_party": "INC",
+                "winner_votes": 493461,
+                "winner_pct": 53.15,
+                "runner_up": "Dr. Dilip Kumar Jaiswal",
+                "runner_party": "BJP",
+                "runner_votes": 298849,
+                "runner_pct": 32.19,
+                "margin_votes": 194612,
+                "margin_pct": 20.96,
+                "nota_votes": 17206,
+                "nota_pct": 1.85,
+                "turnout_pct": 64.52
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Mohammad Asrarul Haque",
+                "winner_party": "INC",
+                "winner_votes": 239405,
+                "winner_pct": 38.19,
+                "runner_up": "Syed Mahmood Ashraf",
+                "runner_party": "JD(U)",
+                "runner_votes": 159136,
+                "runner_pct": 25.38,
+                "margin_votes": 80269,
+                "margin_pct": 12.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.84
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Mohammed Taslimuddin",
+                "winner_party": "RJD",
+                "winner_votes": 420331,
+                "winner_pct": 51.7,
+                "runner_up": "Syed Shahnawaz Hussain",
+                "runner_party": "BJP",
+                "runner_votes": 259834,
+                "runner_pct": 31.9,
+                "margin_votes": 160497,
+                "margin_pct": 19.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.6
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Syed Shahnawaz Hussain",
+                "winner_party": "BJP",
+                "winner_votes": 258035,
+                "winner_pct": 35.5,
+                "runner_up": "Mohammed Taslimuddin",
+                "runner_party": "RJD",
+                "runner_votes": 249387,
+                "runner_pct": 34.3,
+                "margin_votes": 8648,
+                "margin_pct": 1.2,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.4
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Mohammed Taslimuddin",
+                "winner_party": "RJD",
+                "winner_votes": 236744,
+                "winner_pct": 32.47,
+                "runner_up": "Asrarul Haq Qasmi",
+                "runner_party": "SP",
+                "runner_votes": 230256,
+                "runner_pct": 31.58,
+                "margin_votes": 6488,
+                "margin_pct": 0.99,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.51
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Taslimuddin",
+                "winner_party": "JD",
+                "winner_votes": 381530,
+                "winner_pct": 55.74,
+                "runner_up": "Vishwanath Kejriwal",
+                "runner_party": "BJP",
+                "runner_votes": 216947,
+                "runner_pct": 31.69,
+                "margin_votes": 164583,
+                "margin_pct": 24.05,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.39
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Syed Shahabuddin",
+                "winner_party": "JD",
+                "winner_votes": 231703,
+                "winner_pct": 44.1,
+                "runner_up": "Vishwanath Kejriwal",
+                "runner_party": "BJP",
+                "runner_votes": 152075,
+                "runner_pct": 28.95,
+                "margin_votes": 79628,
+                "margin_pct": 15.15,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.47
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "M. J. Akbar",
+                "winner_party": "INC",
+                "winner_votes": 178556,
+                "winner_pct": 32.53,
+                "runner_up": "Asrarul Haque",
+                "runner_party": "IND",
+                "runner_votes": 152565,
+                "runner_pct": 27.8,
+                "margin_votes": 25991,
+                "margin_pct": 4.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.55
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Jamilur Rahman",
+                "winner_party": "INC",
+                "winner_votes": 191754,
+                "winner_pct": 44.19,
+                "runner_up": "M. Mushtak",
+                "runner_party": "LKD",
+                "runner_votes": 75624,
+                "runner_pct": 17.43,
+                "margin_votes": 116130,
+                "margin_pct": 26.76,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.75
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Zamilur Rahman",
+                "winner_party": "INC(I)",
+                "winner_votes": 170662,
+                "winner_pct": 54.22,
+                "runner_up": "Halimuddin Ahmad",
+                "runner_party": "JP",
+                "runner_votes": 71613,
+                "runner_pct": 22.75,
+                "margin_votes": 99049,
+                "margin_pct": 31.47,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 45.63
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Halimuddin Ahmed",
+                "winner_party": "JP",
+                "winner_votes": 168175,
+                "winner_pct": 58.58,
+                "runner_up": "Jamilur Rahman",
+                "runner_party": "INC",
+                "runner_votes": 88045,
+                "runner_pct": 30.67,
+                "margin_votes": 80130,
+                "margin_pct": 27.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.91
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Jamilur Rahman",
+                "winner_party": "INC",
+                "winner_votes": 122619,
+                "winner_pct": 58.53,
+                "runner_up": "Bal Krishna Jha",
+                "runner_party": "ABJS",
+                "runner_votes": 41705,
+                "runner_pct": 19.91,
+                "margin_votes": 80914,
+                "margin_pct": 38.62,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.8
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "L. L. Kapoor",
+                "winner_party": "PSP",
+                "winner_votes": 84834,
+                "winner_pct": 42.97,
+                "runner_up": "M. Tahir",
+                "runner_party": "INC",
+                "runner_votes": 50551,
+                "runner_pct": 25.61,
+                "margin_votes": 34283,
+                "margin_pct": 17.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 44.85
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Mohammad Tahir",
+                "winner_party": "INC",
+                "winner_votes": 64522,
+                "winner_pct": 35.65,
+                "runner_up": "Bokai Mandal",
+                "runner_party": "SWA",
+                "runner_votes": 49967,
+                "runner_pct": 27.61,
+                "margin_votes": 14555,
+                "margin_pct": 8.04,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 39.72
+            }
+        }
+    }
+}

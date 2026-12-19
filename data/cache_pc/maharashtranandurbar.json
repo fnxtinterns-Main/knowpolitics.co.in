@@ -1,0 +1,536 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 156,
+        "starred_count": 9,
+        "unstarred_count": 147,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Rising Cost in Aviation Sector",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "National Crash-Level Surveillance System",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Phase I Of National Ai Skilling Initiative",
+                "type": "Unstarred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4108_XA3fXp.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Diversion of Sugarcane for Ethanol Production",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3890_pJwfqs.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Doping Violations in India",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3531_e3gyCG.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Out-of-Pocket Expenditure on Healthcare",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3415_wsyb89.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expression of Interest for APC Scheme",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3015_jyNEqz.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Girdawari Survey",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2772_oXLicm.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayati Raj Devolution and Grassroots Governance",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2615_Pdn328.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Decline of Government Schools in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2427_fQHH1o.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Rising Rates of Caesarean Deliveries",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2132_VpjAUF.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Road Accidents and Cashless Treatment",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1965_G9acJB.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Beneficiaries of Free Foodgrains",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1834_kMMiqY.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "CFCFRMS 2 0 Platform",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1443_87PW88.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Inclusivity and Outcomes of RESET Programme in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1198_zubNB0.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,287,0,2,7",
+        "allocated_cr": 14.79,
+        "expenditure_cr": 3.39,
+        "works_recommended": 281,
+        "works_sanctioned": 243,
+        "works_completed": 192,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/236160-10.6 Street lights",
+                "description": "Install 2 set of Street lights",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2025-2026\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/236142-10.6 Street lights",
+                "description": "Install 2 set of street light",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2025-2026\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/256631-10.6 Street lights",
+                "description": "Installation of street lights (2 set)",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2025-2026\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/236326-10.6 Street lights",
+                "description": "Install 2 set of solar street lights",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2025-2026\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2026-2027\/256589-10.6 Street lights",
+                "description": "Installation of Street Lights (2 set)",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2025-2026\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/236184-10.6 Street lights",
+                "description": "Install 2 set of Solar street light",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2025-2026\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/236218-10.6 Street lights",
+                "description": "Install 2 set of Solar street lights",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2025-2026\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/236219-10.6 Street lights",
+                "description": "Install 2 set of Street lights",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2025-2026\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/236275-10.6 Street lights",
+                "description": "Install 2 set of Street lights",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2025-2026\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/266938-10.6 Street lights",
+                "description": "Installation of Street light (2set)",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2025-2026\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/266929-10.6 Street lights",
+                "description": "Installation of Street light (2set)",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2025-2026\/47"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/236292-10.6 Street lights",
+                "description": "Install 2 set of solar street lights",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 1.7,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2025-2026\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2026-2027\/239355-13.6 Development of public parks",
+                "description": "Installation of Paver Block",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2025-2026\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/177131-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of boundary wall at existing public community building kathi rajgadi at vp kathi tal. akkalkuwa dist. nandurbar",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 9.93,
+                "date": "",
+                "letter_no": "LN\/MP18126\/2024-2025\/4"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/270175-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 10,
+                "date": "28-Mar-2026",
+                "letter_no": "LN\/MP18126\/2025-2026\/50"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2026-2027\/233122-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of wall compound",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 10,
+                "date": "03-Jul-2026",
+                "letter_no": "LN\/MP18126\/2025-2026\/22"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2026-2027\/230203-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Constrution of Pick up shed",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 5,
+                "date": "30-Oct-2026",
+                "letter_no": "LN\/MP18126\/2025-2026\/16"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/136436-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Ranala Bus stop shed",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 11.99,
+                "date": "21-Aug-2025",
+                "letter_no": "LN\/MP18126\/2024-2025\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2025-2026\/177130-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus Stop-Shed at Shejve tahsil dist. Nandurbar",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 10,
+                "date": "06-Jan-2026",
+                "letter_no": "LN\/MP18126\/2024-2025\/3"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18126\/2026-2027\/267180-10.3 Purchase of non-conventional energy system and devices for community use",
+                "description": "Installation of 63 KVA Transformer",
+                "agency": "NANDURBAR(DISTRICT COLLECTOR NANDURBAR_IDA)",
+                "amount_lakh": 7.5,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP18126\/2025-2026\/49"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Nandurbar_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Laxman Valvi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Tukaram Gavit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Tukaram Gavit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Surupsingh Hirya Naik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Surupsingh Hirya Naik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1981",
+                "member": "Manikrao Gavit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Manikrao Gavit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Manikrao Gavit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Manikrao Gavit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Manikrao Gavit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Manikrao Gavit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Manikrao Gavit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Manikrao Gavit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Manikrao Gavit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Heena Gavit",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Heena Gavit",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Gowaal Kagada Padavi",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Gowaal Kagada Padavi",
+                "winner_party": "INC",
+                "winner_votes": 745998,
+                "winner_pct": 53.48,
+                "runner_up": "Heena Gavit",
+                "runner_party": "BJP",
+                "runner_votes": 586878,
+                "runner_pct": 42.07,
+                "margin_votes": 159120,
+                "margin_pct": 11.41,
+                "nota_votes": 14123,
+                "nota_pct": 1.01,
+                "turnout_pct": 70.7
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Dr. Heena Vijaykumar Gavit",
+                "winner_party": "BJP",
+                "winner_votes": 639136,
+                "winner_pct": 49.86,
+                "runner_up": "Kagda. C. Padavi",
+                "runner_party": "INC",
+                "runner_votes": 543507,
+                "runner_pct": 42.4,
+                "margin_votes": 95629,
+                "margin_pct": 7.46,
+                "nota_votes": 21925,
+                "nota_pct": 1.71,
+                "turnout_pct": 68.65
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Dr. Heena Gavit",
+                "winner_party": "BJP",
+                "winner_votes": 579486,
+                "winner_pct": 51.89,
+                "runner_up": "Manikrao Gavit",
+                "runner_party": "INC",
+                "runner_votes": 472581,
+                "runner_pct": 42.32,
+                "margin_votes": 106905,
+                "margin_pct": 9.57,
+                "nota_votes": 21178,
+                "nota_pct": 1.89,
+                "turnout_pct": 66.77
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Manikrao Gavit",
+                "winner_party": "INC",
+                "winner_votes": 275936,
+                "winner_pct": 36.01,
+                "runner_up": "Sharad Gavit",
+                "runner_party": "SP",
+                "runner_votes": 235093,
+                "runner_pct": 30.68,
+                "margin_votes": 40843,
+                "margin_pct": 5.33,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.64
+            }
+        }
+    }
+}

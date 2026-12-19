@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 61
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 123,
+        "starred_count": 7,
+        "unstarred_count": 116,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Operationalisation Of Auctioned Mineral Blocks",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3923_XJtAvc.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Promotion of Steel usage in Rural Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3718_UPq4pz.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Implementation of the Rights of Persons with Disabilities Act, 2016",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3779_TNdaGt.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Production of Tasar Silk",
+                "type": "Starred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS230_brqNXt.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Status of Steel Scrap Recycling Policy",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2571_OJ0Gk2.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Reduction in Dependence on Imports of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2088_6H6hN3.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Enterprise Development and Livelihood Promotion",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1868_jE5O9P.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Strengthening and Expansion of EMRSs",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1930_iYF68y.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Record Coal Production in Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1816_YGs2rm.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Funds to DDRS",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1404_9KHyRu.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Investment under PLI Scheme for Specialty Steel",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1470_nFu895.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Progress of Target of Annual Crude Steel Production",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1557_BqgZYk.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Implementation of Mission Shakti",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU926_qncZYH.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU932_rqqLzM.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "25,306,0,2,7",
+        "allocated_cr": 14.72,
+        "expenditure_cr": 4.3,
+        "works_recommended": 343,
+        "works_sanctioned": 257,
+        "works_completed": 17,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/173457-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road from Rengalabeda ME School to Tala Sahi, Rengalabeda",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/173777-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of cc road from nayakote jogi sahi to Dauripradhan House, GP-Nayakote",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/173799-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road from Turanipani juanga sahi to PWD road, gp-Kudipasa",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/173776-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cc road from Jatra to Dhibar Sahi, GP-Jatra",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/172636-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cc road  from RWD road to Primary School, Tribindha",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18146\/2025-2026\/173485-1.5 Construction of community centers and community halls",
+                "description": "Development Kalyan Mandap at Gumra, Gumra GP",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/173490-1.5 Construction of community centers and community halls",
+                "description": "Community center near Laxmi Mandap, Kaunrikala, Dhipasahi, Tukudiha GP",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/165979-1.5 Construction of community centers and community halls",
+                "description": "Construction of CC road at-Banasahi, Narada, Gadabandhogoda GP, Ghasipura",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18146\/2025-2026\/173693-1.5 Construction of community centers and community halls",
+                "description": "Development of community center near Laxmi Mandap, kanjipani fabor block guard wall with filing at kanjipani",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18146\/2025-2026\/173484-1.5 Construction of community centers and community halls",
+                "description": "Development at Laxmi Mandap with faber block, ground wall and filling at Kanjipani, GP-Nahabeda",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/173778-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of cc road at sundara, gopal sahi, gp-kadakala",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/165671-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of concrete road from Panchupalli High school chhaka to river protection wall in Panchupalli GP, Anandapur, Keonjhar district",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/173694-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cc road from Rimilighat munda sahi to Budhia munda house, Talachampei GP",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/174002-1.5 Construction of community centers and community halls",
+                "description": "Construction of community center near Suakati Saraswati Sishu Mandir",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/94"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/165904-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Concrete Road at Taneipal Village,Kodapada G.P, Anandapur Block, Keonjhar District",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/173930-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of cc road from banu behera house to RD road, vill-Gahandia, GP-Talapada",
+                "agency": "MAYURBHANJ(DISTRICT COLLECTOR MAYURBHANJ_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/72"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/173934-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of cc road from Baidhar house to Basudev Naik, Digdhar Village, gp-Digdhar",
+                "agency": "MAYURBHANJ(DISTRICT COLLECTOR MAYURBHANJ_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18146\/2024-2025\/73"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/174007-1.5 Construction of community centers and community halls",
+                "description": "Community center near maa gurubari(thakurani sala)at Katrabeda",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 3,
+                "date": "21-May-2025",
+                "letter_no": "LN\/MP18146\/2024-2025\/99"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2026-2027\/174008-1.5 Construction of community centers and community halls",
+                "description": "Community center near Uttareswar Temple, Mugupur, GP-Panchugochhia",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 3,
+                "date": "10-Sep-2026",
+                "letter_no": "LN\/MP18146\/2024-2025\/100"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18146\/2025-2026\/174009-1.5 Construction of community centers and community halls",
+                "description": "Community center near Laxmi Mandap, Mahanta sahi, Sagadapada, GP-Balipokhari",
+                "agency": "Kendujhar(DISTRICT COLLECTOR KEONJHAR_IDA)",
+                "amount_lakh": 3,
+                "date": "21-May-2025",
+                "letter_no": "LN\/MP18146\/2024-2025\/101"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Keonjhar_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Laxmi Narayan Bhanja Deo",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Gurucharan Naik",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1971",
+                "member": "Kumar Majhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Govinda Munda",
+                "party": "Bharatiya Lok Dal"
+            },
+            {
+                "year": "1980",
+                "member": "Harihar Soren",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Harihar Soren",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Govind Chandra Munda",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Govind Chandra Munda",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1996",
+                "member": "Madhab Sardar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Upendra Nath Nayak",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Ananta Nayak",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Ananta Nayak",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Yashbant Narayan Singh Laguri",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2014",
+                "member": "Sakuntala Laguri",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2019",
+                "member": "Chandrani Murmu",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2024",
+                "member": "Ananta Nayak",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Ananta Nayak",
+                "winner_party": "BJP",
+                "winner_votes": 573923,
+                "winner_pct": 45.67,
+                "runner_up": "Dhanurjaya Sidu",
+                "runner_party": "BJD",
+                "runner_votes": 476881,
+                "runner_pct": 37.95,
+                "margin_votes": 97042,
+                "margin_pct": 7.72,
+                "nota_votes": 24763,
+                "nota_pct": 1.97,
+                "turnout_pct": 78.97
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Chandrani Murmu",
+                "winner_party": "BJD",
+                "winner_votes": 526359,
+                "winner_pct": 44.75,
+                "runner_up": "Ananta Nayak",
+                "runner_party": "BJP",
+                "runner_votes": 460156,
+                "runner_pct": 39.12,
+                "margin_votes": 66203,
+                "margin_pct": 5.62,
+                "nota_votes": 19207,
+                "nota_pct": 1.63,
+                "turnout_pct": 77.57
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Sakuntala Laguri",
+                "winner_party": "BJD",
+                "winner_votes": 434471,
+                "winner_pct": 40.09,
+                "runner_up": "Ananta Nayak",
+                "runner_party": "BJP",
+                "runner_votes": 277154,
+                "runner_pct": 25.54,
+                "margin_votes": 157317,
+                "margin_pct": 14.51,
+                "nota_votes": 26065,
+                "nota_pct": 2.4,
+                "turnout_pct": 80.54
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Yashbant Narayan Singh Laguri",
+                "winner_party": "BJD",
+                "winner_votes": 389104,
+                "winner_pct": 49.63,
+                "runner_up": "Dhanurjaya Sidu",
+                "runner_party": "INC",
+                "runner_votes": 262620,
+                "runner_pct": 29.45,
+                "margin_votes": 126484,
+                "margin_pct": 14.18,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.48
+            }
+        }
+    }
+}

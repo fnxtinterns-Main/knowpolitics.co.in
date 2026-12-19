@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 74
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 64,
+        "starred_count": 5,
+        "unstarred_count": 59,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Bharatmala Pariyojana Projects in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Strengthening of Food Processing Infrastructure in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of PMAY-U 2 0 in Tamil Nadu",
+                "type": "Starred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS262_GXTlV5.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expansion of Airport Infrastructure in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3054_U85p4W.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Hygiene and Catering Services in Long-distance Trains in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2865_B7j1af.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Implementation of RGM in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2577_f9yQ2X.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Central Schemes for Welfare of Farmers",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2740_qxTklh.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Preservation, Conservation and Promotion of Cultural Heritage in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2524_eYI5Wp.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Bank Mitra Network in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2317_rEACiI.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Coastal and Inland Water Transport in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2134_kn7yBO.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Monitoring of Essential Medicines in Hospitals",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2199_4Ldn13.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Expansion of Airport Infrastructure in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1909_MOu4PE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Scientific Solid Waste Management Practices in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1903_uWtEDJ.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Augmentation of Power Generation Capacity in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1940_8J716k.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Contribution of Tamil Nadu to Renewable Energy Capacity",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1840_chQxTI.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,368,0,2,7",
+        "allocated_cr": 15.39,
+        "expenditure_cr": 10.98,
+        "works_recommended": 144,
+        "works_sanctioned": 135,
+        "works_completed": 133,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2024-2025\/134222-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Flood protective wall in Periya Panayankulam weir in Nainaragaram Village of Kadayanallur Union.",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 24.86,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2024-2025\/134224-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of protective wall and skin wall  in Left side weir of Pattakulam in Sernthamangalam village of Melaneelithanallur Union.",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 24.81,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2024-2025\/134223-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of surplus weir Apron of Periya Panayankulam  in Nainaragaram Village of Kadayanallur Union.",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 24.93,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2024-2025\/134225-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of protective wall in Right side weir of Pattakulam in Sernthamangalam Village of Melaneelithanallur Union.",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 24.82,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2024-2025\/168993-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of Drainage at South Street in Indira colony at Keelaneelithanallur Village and panchayat in Melaneelithanallur Panchayat Union",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2024-2025\/168992-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of Drainage at South North Road west side of Avudaiyalpuram Road in Indira colony at Keelaneelithanallur Village and panchayat in Melaneelithanallur Panchayat Union",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 11.96,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/142751-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Conversion of Earthern to Black top Road at Mangammal Salai in Tenkasi Municipality",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 31,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/142750-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing cement congrete Road and construction of storm water drain at Ward No.6 in Malayan Street (Satya Nagar) in Tenkasi Municipality.",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 19,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/152307-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Block Topping Road and construction of Retaining wall at Taluk Office Road from Avudaiyalpuram main road to New Taluk Office in Thiruvengadam Town Panchayat",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/161265-10.6 Street lights",
+                "description": "Providing 1 No.of 12 mtrs High Mast LED Light at Poolankudiyiruppu Pallivasal in Pudur (S) Town Panchayat.",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 4.18,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/161264-10.6 Street lights",
+                "description": "Supply & Installation of 12 mtrs High Mast LED Light at Kannupulimettu Pillayar Kovil Street  in Pudur (S) Town Panchayat.",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 4.18,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/161266-10.6 Street lights",
+                "description": "Providing 1 No.of 12 mtrs High Mast LED Light at Poolankudiyiruppu Kathiravan Colony Corner in Pudur (S) Town Panchayat",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 4.18,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/161267-10.6 Street lights",
+                "description": "Providing 1 No.of 12 mtrs High Mast LED Light at Keelapudhur in Pudur (S) Town Panchayat",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 4.18,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/161268-10.6 Street lights",
+                "description": "Providing 1 No.of 12 mtrs High Mast LED Light at Mottai  in Pudur (S) Town Panchayat",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 4.18,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/161279-10.6 Street lights",
+                "description": "Providing 1 No of 12 Mtrs LED High Mast light at Govt PH Road Junction in Sundarapandiapuram Town Panchayat",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 4.14,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/161278-10.6 Street lights",
+                "description": "Providing 1 No of 12 mtrs LED High Mast light at infront of Old Town Panchayat Office in Sundarapandiyapuram Town Panchayat",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 4.14,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/168959-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Retaining wall near Ayyanarkovil to Vepankulam Link road in Therkku       Sankarankovil   village and panchayat of Sankarankovil Panchayat Union.",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 19.98,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/161280-10.6 Street lights",
+                "description": "Providing 1 No of 12 Mtrs LED High Mast Light at Ward NO.1 in Melagaram Town Panchayat",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 4.14,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/161281-10.6 Street lights",
+                "description": "Providing 1 No of 12 Mtrs LED High Mast Light at Ward No.9 in Melagaram Town Panchayat",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 4.14,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18182\/2025-2026\/168957-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Retaining wall at Vadikottai - Nainapuram Road in Vadikottai village and panchayat of Sankarankovil Panchayat Union.",
+                "agency": "TENKASI(DISTRICT COLLECTOR TENKASI_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP18182\/2024-2025\/8"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Tenkasi_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "M. P. Swamy",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "R. S. Arumugam",
+                "party": "INC"
+            },
+            {
+                "year": "1971",
+                "member": "A. M. C. Nellachami",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "M. Arunachalam",
+                "party": "INC"
+            },
+            {
+                "year": "1980",
+                "member": "M. Arunachalam",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "M. Arunachalam",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "M. Arunachalam",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "M. Arunachalam",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "M. Arunachalam",
+                "party": "TMC(M)"
+            },
+            {
+                "year": "1998",
+                "member": "S. Murugesan",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1999",
+                "member": "S. Murugesan",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2004",
+                "member": "M. Appadurai",
+                "party": "CPI"
+            },
+            {
+                "year": "2009",
+                "member": "P. Lingam",
+                "party": "CPI"
+            },
+            {
+                "year": "2014",
+                "member": "M. Vasanthi",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "Dhanush M. Kumar",
+                "party": "DMK"
+            },
+            {
+                "year": "2024",
+                "member": "Dr. Rani Srikumar",
+                "party": "DMK"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Rani Srikumar",
+                "winner_party": "DMK",
+                "winner_votes": 425679,
+                "winner_pct": 40.97,
+                "runner_up": "K. Krishnasamy",
+                "runner_party": "ADMK",
+                "runner_votes": 229480,
+                "runner_pct": 22.08,
+                "margin_votes": 196199,
+                "margin_pct": 18.89,
+                "nota_votes": 17165,
+                "nota_pct": 1.65,
+                "turnout_pct": 67.65
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Dhanush M. Kumar",
+                "winner_party": "DMK",
+                "winner_votes": 476156,
+                "winner_pct": 45.11,
+                "runner_up": "Dr. K. Krishnasamy",
+                "runner_party": "AIADMK",
+                "runner_votes": 355389,
+                "runner_pct": 33.67,
+                "margin_votes": 120767,
+                "margin_pct": 11.44,
+                "nota_votes": 14056,
+                "nota_pct": 1.33,
+                "turnout_pct": 71.43
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "M. Vasanthi",
+                "winner_party": "AIADMK",
+                "winner_votes": 424586,
+                "winner_pct": 42.31,
+                "runner_up": "Dr. K. Krishnasamy",
+                "runner_party": "PT",
+                "runner_votes": 262812,
+                "runner_pct": 26.19,
+                "margin_votes": 161774,
+                "margin_pct": 16.12,
+                "nota_votes": 14492,
+                "nota_pct": 1.44,
+                "turnout_pct": 73.76
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "P. Lingam",
+                "winner_party": "CPI",
+                "winner_votes": 281174,
+                "winner_pct": 37.8,
+                "runner_up": "G. Vellaipandi",
+                "runner_party": "INC",
+                "runner_votes": 246497,
+                "runner_pct": 33.14,
+                "margin_votes": 34677,
+                "margin_pct": 4.66,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.18
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "M. Appadurai",
+                "winner_party": "CPI",
+                "winner_votes": 348000,
+                "winner_pct": 48.87,
+                "runner_up": "S. Murugesan",
+                "runner_party": "AIADMK",
+                "runner_votes": 225824,
+                "runner_pct": 31.71,
+                "margin_votes": 122176,
+                "margin_pct": 17.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.68
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "S. Murugesan",
+                "winner_party": "AIADMK",
+                "winner_votes": 239241,
+                "winner_pct": 35.88,
+                "runner_up": "S. Arumugam",
+                "runner_party": "BJP",
+                "runner_votes": 238354,
+                "runner_pct": 35.74,
+                "margin_votes": 887,
+                "margin_pct": 0.13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.87
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "S. Murugesan",
+                "winner_party": "AIADMK",
+                "winner_votes": 270053,
+                "winner_pct": 41.84,
+                "runner_up": "M. Arunachalam",
+                "runner_party": "TMC(M)",
+                "runner_votes": 172786,
+                "runner_pct": 26.77,
+                "margin_votes": 97267,
+                "margin_pct": 15.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.29
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "M. Arunachalam",
+                "winner_party": "TMC(M)",
+                "winner_votes": 290663,
+                "winner_pct": 44.98,
+                "runner_up": "V. Selvaraj",
+                "runner_party": "INC",
+                "runner_votes": 194737,
+                "runner_pct": 30.14,
+                "margin_votes": 95926,
+                "margin_pct": 14.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.94
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "M. Arunachalam",
+                "winner_party": "INC",
+                "winner_votes": 381721,
+                "winner_pct": 63.56,
+                "runner_up": "Dr. T. Sadhan Tirumalaikumar",
+                "runner_party": "DMK",
+                "runner_votes": 199635,
+                "runner_pct": 33.24,
+                "margin_votes": 182086,
+                "margin_pct": 30.32,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.87
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "M. Arunachalam",
+                "winner_party": "INC",
+                "winner_votes": 393075,
+                "winner_pct": 62.5,
+                "runner_up": "R. Krishnan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 220368,
+                "runner_pct": 35.04,
+                "margin_votes": 172707,
+                "margin_pct": 27.46,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.45
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "M. Arunachalam",
+                "winner_party": "INC",
+                "winner_votes": 360517,
+                "winner_pct": 68.09,
+                "runner_up": "R. Krishnan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 168950,
+                "runner_pct": 31.91,
+                "margin_votes": 191567,
+                "margin_pct": 36.18,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.67
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "M. Arunachalam",
+                "winner_party": "INC(I)",
+                "winner_votes": 272260,
+                "winner_pct": 62.42,
+                "runner_up": "S. Rajagopalan",
+                "runner_party": "JP",
+                "runner_votes": 163944,
+                "runner_pct": 37.58,
+                "margin_votes": 108316,
+                "margin_pct": 24.83,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.92
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "M. Arunachalam",
+                "winner_party": "INC",
+                "winner_votes": 305069,
+                "winner_pct": 69.23,
+                "runner_up": "S. Rajagopalan",
+                "runner_party": "INC(O)",
+                "runner_votes": 118193,
+                "runner_pct": 26.82,
+                "margin_votes": 186876,
+                "margin_pct": 42.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.94
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "A. M. C. Nellachami",
+                "winner_party": "INC",
+                "winner_votes": 223182,
+                "winner_pct": 55.48,
+                "runner_up": "R. S. Arumugam",
+                "runner_party": "INC(O)",
+                "runner_votes": 154272,
+                "runner_pct": 38.35,
+                "margin_votes": 68910,
+                "margin_pct": 17.13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.92
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "R. S. Arumugam",
+                "winner_party": "INC",
+                "winner_votes": 166737,
+                "winner_pct": 41.52,
+                "runner_up": "Velu",
+                "runner_party": "SWA",
+                "runner_votes": 160991,
+                "runner_pct": 40.09,
+                "margin_votes": 5746,
+                "margin_pct": 1.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.5
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "M. P. Swamy",
+                "winner_party": "INC",
+                "winner_votes": 165169,
+                "winner_pct": 51.15,
+                "runner_up": "S. A. Muruganandam",
+                "runner_party": "CPI",
+                "runner_votes": 93729,
+                "runner_pct": 29.02,
+                "margin_votes": 71440,
+                "margin_pct": 22.12,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.55
+            }
+        }
+    }
+}

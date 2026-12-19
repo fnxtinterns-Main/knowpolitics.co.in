@@ -1,0 +1,733 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 70
+            }
+        ],
+        "total_questions": 106,
+        "starred_count": 8,
+        "unstarred_count": 98,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Projects sanctioned for Warangal under RDSS",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Expansion Of 4G\/5G Mobile Connectivity In Warangal",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4086_KDf3bY.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Status of Implementation of PM MITRA Mega Textile Park in Warangal",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3807_fSoAMC.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Financial Inclusion in Warangal under PMJDY",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3478_ZBmTw9.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Assessment of Shortage of Medical Personnel",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3362_f3GMHs.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "LPG Connections under PMUY in Warangal",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3192_vxvH5M.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "ROBs, RUBs and Level Crossing in Warangal District",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2916_EIyFO5.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "PM Gati Shakti National Master Plan",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2532_03GKBA.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Promotion of Kakatiya Heritage in Warangal",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2497_TLjRFj.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Strengthening of Judicial Infrastructure in Warangal",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2228_6wZFBW.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Identification and Rectification of Black Spots",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1878_LLd9tJ.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Rejuvenation, Restoration and Conservation of Water Sources",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1921_Vt1DCx.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Media Outreach Programmes in Warangal",
+                "type": "Unstarred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1625_2Rrdcy.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Promoting Exports from Warangal District",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1473_bMBX03.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Central Assistance under Samagra Shiksha Scheme",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1155_FMZk7t.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "129,408,0,2,7",
+        "allocated_cr": 15.08,
+        "expenditure_cr": 4.34,
+        "works_recommended": 245,
+        "works_sanctioned": 193,
+        "works_completed": 92,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2024-2025\/166939-8.6 Purchase of other aids \/ devices required for P \/M \/V \/H impaired for differently abled persons",
+                "description": "Providing Artificial limb, Instalimb Socket with required equipment to Sri. Sambari Srinivas son of Ailaiah resident of Ghanpur Stn. Village and Mandal, Jangaon District.",
+                "agency": "JANGOAN(DISTRICT COLLECTOR JANGAON_IDA)",
+                "amount_lakh": 1.86,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2025-2026\/181428-9.3 Installing community drinking water plants",
+                "description": "SUPPLY AND INSTALLATION OF 1000LPH RO PLANT TO KGBV SCHOOL BUILDING AT ZAFFERGADH VILLAGE AND MANDAL, JANGAON DISTRICT.",
+                "agency": "JANGOAN(DISTRICT COLLECTOR JANGAON_IDA)",
+                "amount_lakh": 2.9,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2024-2025\/166889-10.2 Lighting of public spaces",
+                "description": "Providing of (2) High Mast Lights at KGBV School, Mupparam Village of Dharmasagar Mandal, Hanumakonda District.",
+                "agency": "HANUMAKONDA(DISTRICT COLLECTOR HANUMAKONDA_IDA)",
+                "amount_lakh": 3.14,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2025-2026\/166887-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Releasing of street light service cat VI with  load 3 kw duly erection at KGBV School Mupparam (V), Dharmasagar (M)",
+                "agency": "HANUMAKONDA(DISTRICT COLLECTOR HANUMAKONDA_IDA)",
+                "amount_lakh": 2.2,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2025-2026\/161152-10.6 Street lights",
+                "description": "Providing (02) High mast lights at TSWRS\/JC, Chityal Village and Mandal",
+                "agency": "JAYASHANKAR BHUPALAPALLY(DISTRICT COLLECTOR JAYASHANKAR BHUPALPALLY_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18389\/2024-2025\/166978-1.5 Construction of community centers and community halls",
+                "description": "Repairs and Electrification to Community hall at imperial colony, Division. 47, Kazipet Mandal, Hanamkonda District.",
+                "agency": "HANUMAKONDA(DISTRICT COLLECTOR HANUMAKONDA_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2025-2026\/161151-9.3 Installing community drinking water plants",
+                "description": "Installation of RO Water plant at TSWRS\/JC, Chityal Village and Mandal",
+                "agency": "JAYASHANKAR BHUPALAPALLY(DISTRICT COLLECTOR JAYASHANKAR BHUPALPALLY_IDA)",
+                "amount_lakh": 4.54,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18389\/2025-2026\/166940-1.5 Construction of community centers and community halls",
+                "description": "Special Repairs to DWCRA Mahila Bhavan, Ibrahimpur Village of Raghunathpalli Mandal, Jangaon District.",
+                "agency": "JANGOAN(DISTRICT COLLECTOR JANGAON_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2025-2026\/185706-6.4 Development of playground",
+                "description": "LEVELING OF PLAY GROUND AT GOVT BOYS PRIMARY SCHOOL, DHARMASAGAR",
+                "agency": "HANUMAKONDA(DISTRICT COLLECTOR HANUMAKONDA_IDA)",
+                "amount_lakh": 0.97,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18389\/2025-2026\/185196-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "IMPROVEMENTS OF ROAD AND CD WORKS FROM POCHARAM TO WADDEKOTHAPALLY VIA MUTYALAMMA THEMPLE TO POCHARAM VILLAGE",
+                "agency": "MAHABUBABAD(DISTRICT COLLECTOR MAHABUBABAD_IDA)",
+                "amount_lakh": 4.9,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2025-2026\/181159-9.9 Providing supply pipelines for drinking water",
+                "description": "PROVIDING OPEN WELL SUBMERSIBLE PUMP SET AND ACCESSORIES AT SIDDAPUR.",
+                "agency": "HANUMAKONDA(DISTRICT COLLECTOR HANUMAKONDA_IDA)",
+                "amount_lakh": 1.49,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2025-2026\/186868-1.5 Construction of community centers and community halls",
+                "description": "CONSTRUCTION OF COMMUNITY HALL AT BHEEMARAM, DIVISION NO. 55 GWMC, HASANPARTHY MANDAL",
+                "agency": "HANUMAKONDA(DISTRICT COLLECTOR HANUMAKONDA_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2024-2025\/166890-9.5 Installing tube-wells and borewells",
+                "description": "Installation of (2) Bore well Pump sets and laying of pipe line at Narayanagiri Village of Dharmasagar Mandal, Hanumakonda District.",
+                "agency": "HANUMAKONDA(DISTRICT COLLECTOR HANUMAKONDA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2025-2026\/207968-10.2 Lighting of public spaces",
+                "description": "PROVIDING HIGH MAST LIGHTS AT RAMARAYANI BUNGLOW VILLAGE OF RAGHUNATHPALLY MANDAL",
+                "agency": "JANGOAN(DISTRICT COLLECTOR JANGAON_IDA)",
+                "amount_lakh": 1.19,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2024-2025\/156765-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from Crematorium to Dargha at Musthyalapally (V), Nadikuda (M) Hanumakonda District",
+                "agency": "HANUMAKONDA(DISTRICT COLLECTOR HANUMAKONDA_IDA)",
+                "amount_lakh": 5.94,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2025-2026\/163821-9.5 Installing tube-wells and borewells",
+                "description": "DRILLING OF BORE WELL AND PUMP SET AT KUNDURUPALLI VILLAGE OF GHANPUR MANDAL, BHUPALPALLY DISTRICT",
+                "agency": "JAYASHANKAR BHUPALAPALLY(DISTRICT COLLECTOR JAYASHANKAR BHUPALPALLY_IDA)",
+                "amount_lakh": 1.97,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2024-2025\/158917-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of Internal CC Road from H.No. 24-1-388\/2 to Block A Mat No A39,40 in Indiramma Colony in Division No.49 in GWMC limits in Hanumakonda District.",
+                "agency": "HANUMAKONDA(DISTRICT COLLECTOR HANUMAKONDA_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2024-2025\/158923-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of Internal CC Road from EBC Church to H.No 15-2-29 1\/1 in Division No. 11 in GWMC limits in Hanumakonda District.",
+                "agency": "HANUMAKONDA(DISTRICT COLLECTOR HANUMAKONDA_IDA)",
+                "amount_lakh": 4.88,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2024-2025\/158922-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of Internal CC Road from H.No 15-2-441-441\/1 to EBC Church in Division No. 11 in GWMC limits in Hanumakonda District.",
+                "agency": "HANUMAKONDA(DISTRICT COLLECTOR HANUMAKONDA_IDA)",
+                "amount_lakh": 4.88,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18389\/2024-2025\/158921-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of Internal CC Road from Shalimar Hotel to H.No 15-2-441-441\/1 in Division No. 11 in GWMC 1imits in Hanumakonda District.",
+                "agency": "HANUMAKONDA(DISTRICT COLLECTOR HANUMAKONDA_IDA)",
+                "amount_lakh": 4.88,
+                "date": "",
+                "letter_no": "LN\/MP18389\/2024-2025\/5"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Warangal_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Bakar Ali Mirza",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Surendra Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "S. B. Giri",
+                "party": "Telangana Praja Samithi"
+            },
+            {
+                "year": "1977",
+                "member": "G. Mallikarjuna Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Kamaluddin Ahmed",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "T. Kalpana Devi",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "Surendra Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Surendra Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Azmeera Chandulal",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1998",
+                "member": "Azmeera Chandulal",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1999",
+                "member": "Bodakunti Venkateshwarlu",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2004",
+                "member": "Dharavath Ravinder Naik",
+                "party": "Telangana Rashtra Samithi"
+            },
+            {
+                "year": "2008",
+                "member": "Errabelli Dayakararao",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2009",
+                "member": "Siricilla Rajaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Kadiyam Srihari",
+                "party": "Telangana Rashtra Samithi"
+            },
+            {
+                "year": "2015",
+                "member": "Pasunuri Dayakar",
+                "party": "Telangana Rashtra Samithi"
+            },
+            {
+                "year": "2019",
+                "member": "Pasunuri Dayakar",
+                "party": "Telangana Rashtra Samithi"
+            },
+            {
+                "year": "2024",
+                "member": "Kadiyam Kavya",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Kadiyam Kavya",
+                "winner_party": "INC",
+                "winner_votes": 581294,
+                "winner_pct": 45.85,
+                "runner_up": "Aroori Ramesh",
+                "runner_party": "BJP",
+                "runner_votes": 360955,
+                "runner_pct": 28.47,
+                "margin_votes": 220339,
+                "margin_pct": 17.38,
+                "nota_votes": 8380,
+                "nota_pct": 0.66,
+                "turnout_pct": 68.86
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Pasunoori Dayakar",
+                "winner_party": "TRS",
+                "winner_votes": 612498,
+                "winner_pct": 57.69,
+                "runner_up": "Dommati Sambaiah",
+                "runner_party": "INC",
+                "runner_votes": 262200,
+                "runner_pct": 24.7,
+                "margin_votes": 350298,
+                "margin_pct": 32.99,
+                "nota_votes": 18801,
+                "nota_pct": 1.77,
+                "turnout_pct": 63.7
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Kadiyam Srihari",
+                "winner_party": "TRS",
+                "winner_votes": 661639,
+                "winner_pct": 56.33,
+                "runner_up": "Rajaiah Siricilla",
+                "runner_party": "INC",
+                "runner_votes": 269065,
+                "runner_pct": 22.91,
+                "margin_votes": 392574,
+                "margin_pct": 33.42,
+                "nota_votes": 14034,
+                "nota_pct": 1.19,
+                "turnout_pct": 76.52
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Siricilla Rajaiah",
+                "winner_party": "INC",
+                "winner_votes": 396568,
+                "winner_pct": 38.48,
+                "runner_up": "Ramagalla Parameshwar",
+                "runner_party": "TRS",
+                "runner_votes": 271907,
+                "runner_pct": 26.39,
+                "margin_votes": 124661,
+                "margin_pct": 12.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.32
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Dharavath Ravinder Naik",
+                "winner_party": "TRS",
+                "winner_votes": 427601,
+                "winner_pct": 46.38,
+                "runner_up": "Bodakunti Venkateshwarlu",
+                "runner_party": "TDP",
+                "runner_votes": 408339,
+                "runner_pct": 44.29,
+                "margin_votes": 19262,
+                "margin_pct": 2.09,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.9
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Bodakunti Venkateshwarlu",
+                "winner_party": "TDP",
+                "winner_votes": 385593,
+                "winner_pct": 45.1,
+                "runner_up": "T. Kalpanadevi",
+                "runner_party": "INC",
+                "runner_votes": 372227,
+                "runner_pct": 43.5,
+                "margin_votes": 13366,
+                "margin_pct": 1.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.5
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Azmeera Chandulal",
+                "winner_party": "TDP",
+                "winner_votes": 323093,
+                "winner_pct": 40.7,
+                "runner_up": "T. Kalpana Devi",
+                "runner_party": "INC",
+                "runner_votes": 298292,
+                "runner_pct": 37.6,
+                "margin_votes": 24801,
+                "margin_pct": 3.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.4
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Azmeera Chandulal",
+                "winner_party": "TDP",
+                "winner_votes": 292887,
+                "winner_pct": 38.7,
+                "runner_up": "Surander Reddy Rama",
+                "runner_party": "INC",
+                "runner_votes": 275447,
+                "runner_pct": 36.4,
+                "margin_votes": 17440,
+                "margin_pct": 2.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.6
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Surendra Reddy",
+                "winner_party": "INC",
+                "winner_votes": 258733,
+                "winner_pct": 44.92,
+                "runner_up": "N. Yethiraja Rao",
+                "runner_party": "TDP",
+                "runner_votes": 206860,
+                "runner_pct": 35.91,
+                "margin_votes": 51873,
+                "margin_pct": 9.01,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.86
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Surender Reddy Ramasahayam",
+                "winner_party": "INC",
+                "winner_votes": 311810,
+                "winner_pct": 45.81,
+                "runner_up": "Kalpana Devi Tourtreddy",
+                "runner_party": "TDP",
+                "runner_votes": 257689,
+                "runner_pct": 37.86,
+                "margin_votes": 54121,
+                "margin_pct": 7.95,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.5
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "T. Kalpana Devi",
+                "winner_party": "TDP",
+                "winner_votes": 232088,
+                "winner_pct": 43.56,
+                "runner_up": "Kamaluddin Ahmed",
+                "runner_party": "INC",
+                "runner_votes": 223632,
+                "runner_pct": 41.98,
+                "margin_votes": 8456,
+                "margin_pct": 1.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.69
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Md. Kamaloddin Ahmed",
+                "winner_party": "INC(I)",
+                "winner_votes": 265042,
+                "winner_pct": 59.56,
+                "runner_up": "T. Purshotham Rao",
+                "runner_party": "INC(U)",
+                "runner_votes": 143000,
+                "runner_pct": 32.14,
+                "margin_votes": 122042,
+                "margin_pct": 27.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.89
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "S. B. Giri",
+                "winner_party": "INC",
+                "winner_votes": 251211,
+                "winner_pct": 65.49,
+                "runner_up": "Jangareddy Chandabatla",
+                "runner_party": "JP",
+                "runner_votes": 128589,
+                "runner_pct": 33.52,
+                "margin_votes": 122622,
+                "margin_pct": 31.97,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.18
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "S. B. Giri",
+                "winner_party": "TPS",
+                "winner_votes": 182258,
+                "winner_pct": 55.62,
+                "runner_up": "K. Sudarsana Reddy",
+                "runner_party": "INC",
+                "runner_votes": 88618,
+                "runner_pct": 27.04,
+                "margin_votes": 93640,
+                "margin_pct": 28.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.99
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "R. S. Reddy",
+                "winner_party": "INC",
+                "winner_votes": 146715,
+                "winner_pct": 42.67,
+                "runner_up": "L. S. Raju",
+                "runner_party": "ABJS",
+                "runner_votes": 76770,
+                "runner_pct": 22.33,
+                "margin_votes": 69945,
+                "margin_pct": 20.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.21
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Bakar Ali Mirza",
+                "winner_party": "INC",
+                "winner_votes": 113308,
+                "winner_pct": 46.54,
+                "runner_up": "S. Ramanatham",
+                "runner_party": "CPI",
+                "runner_votes": 112572,
+                "runner_pct": 46.24,
+                "margin_votes": 736,
+                "margin_pct": 0.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.82
+            }
+        }
+    }
+}

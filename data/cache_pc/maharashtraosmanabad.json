@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 94
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 200,
+        "starred_count": 20,
+        "unstarred_count": 180,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Pandharpur�Shegaon New Railway Line",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4110_6asJ06.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Eligibility for PM-KISAN",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3896_pXtZUQ.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Increase in Direct and Indirect Tax Collections",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3502_3BXI8a.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Approval of Loan Proposals",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3646_DkQmve.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Financial assistance for Rare Diseases",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3407_EaVPec.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Haemophilia among Divyangjans",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2735_hVCzT5.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Sub-post Office in Dharashiv",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1825_scd0mq.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Model Women-Friendly Gram Panchayat Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1566_ODrgWR.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Establishment of New Kendriya Vidyalayas and PM-SHRI Schools in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1361_kxluRv.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "POPSKs at Barshi, Maharashtra",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1104_NGkXc8.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Difficulties in Construction and Housing Schemes",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU909_facgys.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "National Soybean Research Centre",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU423_2tyeAZ.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Dilapidated and Unsafe Classrooms of Government Schools",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU185_aDn7nB.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Appointment\/Engagement of Contractual Engineers",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6414_rOxNqb.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Shortage of Postal Services",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6163_WQdke5.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,279,0,2,7",
+        "allocated_cr": 18.58,
+        "expenditure_cr": 3.98,
+        "works_recommended": 219,
+        "works_sanctioned": 61,
+        "works_completed": 45,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2024-2025\/139034-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus shed opposite Janseva School.",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP673\/2024-2025\/316"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/143160-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road in public space from Canal Road to Barate Vasti",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP673\/2024-2025\/322"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2024-2025\/139059-9.5 Installing tube-wells and borewells",
+                "description": "Installing tube-wells and borewells",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP673\/2024-2025\/317"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/176955-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from Kachru Sheikh house to Anwar Sheikhs house here. at irla ta. Dharashiv dist. Dharashiv",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 6.97,
+                "date": "",
+                "letter_no": "LN\/MP673\/2024-2025\/355"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/193049-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cement road from Akshay Jogdand house to Nitin Gaikwad house on public space at Warewadgaon block Bhum Dist. Dharashiv. (SC)",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP673\/2025-2026\/369"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/147093-1.5 Construction of community centers and community halls",
+                "description": "Construction of community halls Surdi ta. barshi",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 6.99,
+                "date": "",
+                "letter_no": "LN\/MP673\/2024-2025\/338"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/199064-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cement road from premnath gawali house to ramraje patil house in  Tambari area at Dharashiv block and dist. Dharashiv",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 6.97,
+                "date": "",
+                "letter_no": "LN\/MP673\/2025-2026\/380"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/145399-9.5 Installing tube-wells and borewells",
+                "description": "Installing tube-wells and borewells Jewali ta. Lohara",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP673\/2024-2025\/331"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/176580-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of roads jawli ta. ausa",
+                "agency": "LATUR(DISTRICT COLLECTOR LATUR_IDA)",
+                "amount_lakh": 6.98,
+                "date": "",
+                "letter_no": "LN\/MP673\/2024-2025\/352"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/176951-2.1 Construction of bus-sheds or bus-stops",
+                "description": "02.004 - Construction of bus-sheds Irachiwadi ta. Bhum",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP673\/2024-2025\/353"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/199029-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cement road from govardhan mote house to upto canal on public space at Girwali block bhum Dist. Dharashiv",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 6.94,
+                "date": "",
+                "letter_no": "LN\/MP673\/2025-2026\/376"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/202437-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cement road on public space from  amol doke to baban gaykwad at shekhapur block bhum dist. Dharashiv.",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP673\/2025-2026\/387"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/181028-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road on public space from national highway to shiralkar s farm adbandh at Pargaon block Washi Dist Dharashiv",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP673\/2024-2025\/362"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/172566-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-sheds or bus-stops Undegaon ta. Barshi",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 2.92,
+                "date": "",
+                "letter_no": "LN\/MP673\/2024-2025\/348"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/214098-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road ravidra ggangavane houseto umakant garad houson public space at Sawargaon (Devangra) block bhum dist Dharashiv.",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP673\/2025-2026\/413"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/167817-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Making video conference sets and related materials available at District and Sessions Court Dharashiv.",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 25,
+                "date": "",
+                "letter_no": "LN\/MP673\/2024-2025\/343"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/201929-1.5 Construction of community centers and community halls",
+                "description": "1. Construction of community centre on GP own open land (property no.610) at Pimpla (kh) block Tuljapur dist Dharashiv.",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 6.96,
+                "date": "",
+                "letter_no": "LN\/MP673\/2025-2026\/385"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/218083-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Here, a cement road should be constructed in public space from the main road to the cemetery Pandhari blok barshi",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP673\/2025-2026\/421"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/199040-1.5 Construction of community centers and community halls",
+                "description": "Construction of community centre on grampanchayat open space at Dindegaon block Tuljapur dist. Dharashiv",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 6.97,
+                "date": "",
+                "letter_no": "LN\/MP673\/2025-2026\/378"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP673\/2025-2026\/200173-1.5 Construction of community centers and community halls",
+                "description": "Construction of community centre on GP own open space (property no. 208) at Anandwadi block Bhum Dist. Dharashiv.",
+                "agency": "Dharashiv(DISTRICT COLLECTOR OSMANABAD_IDA)",
+                "amount_lakh": 6.74,
+                "date": "",
+                "letter_no": "LN\/MP673\/2025-2026\/384"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Osmanabad_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Tulsiram Patil",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Tulsiram Patil",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Tulsiram Patil",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Tukaram Shrangare",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Trimbak Marotrao Sawant",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Arvind Kamble",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Arvind Kamble",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Arvind Kamble",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Shivaji Kamble",
+                "party": "Shiv Sena"
+            },
+            {
+                "year": "1998",
+                "member": "Arvind Kamble",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Shivaji Kamble",
+                "party": "Shiv Sena"
+            },
+            {
+                "year": "2004",
+                "member": "Kalpana Narhire",
+                "party": "Shiv Sena"
+            },
+            {
+                "year": "2009",
+                "member": "Padamsinha Bajirao Patil",
+                "party": "Nationalist Congress Party"
+            },
+            {
+                "year": "2014",
+                "member": "Ravindra Gaikwad",
+                "party": "Shiv Sena"
+            },
+            {
+                "year": "2019",
+                "member": "Omprakash Raje Nimbalkar",
+                "party": "Shiv Sena"
+            },
+            {
+                "year": "2024",
+                "member": "Omprakash Raje Nimbalkar",
+                "party": "Shiv Sena (UBT)"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Omprakash Rajenimbalkar",
+                "winner_party": "SHS",
+                "winner_votes": 748752,
+                "winner_pct": 58.38,
+                "runner_up": "Ranajagjitsinha Patil",
+                "runner_party": "NCP",
+                "runner_votes": 418906,
+                "runner_pct": 32.66,
+                "margin_votes": 329846,
+                "margin_pct": 25.72,
+                "nota_votes": 4298,
+                "nota_pct": 0.34,
+                "turnout_pct": 64.17
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Omprakash Nimbalkar",
+                "winner_party": "SS",
+                "winner_votes": 596640,
+                "winner_pct": 49.52,
+                "runner_up": "Ranajagjitsinha Patil",
+                "runner_party": "NCP",
+                "runner_votes": 469074,
+                "runner_pct": 38.94,
+                "margin_votes": 127566,
+                "margin_pct": 10.58,
+                "nota_votes": 10024,
+                "nota_pct": 0.83,
+                "turnout_pct": 63.75
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ravindra Gaikwad",
+                "winner_party": "SS",
+                "winner_votes": 607699,
+                "winner_pct": 54.35,
+                "runner_up": "Padamsinh Patil",
+                "runner_party": "NCP",
+                "runner_votes": 373374,
+                "runner_pct": 33.39,
+                "margin_votes": 234325,
+                "margin_pct": 20.96,
+                "nota_votes": 4613,
+                "nota_pct": 0.41,
+                "turnout_pct": 63.56
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Padamsinh Patil",
+                "winner_party": "NCP",
+                "winner_votes": 408840,
+                "winner_pct": 44.22,
+                "runner_up": "Ravindra Gaikwad",
+                "runner_party": "SS",
+                "runner_votes": 402053,
+                "runner_pct": 43.49,
+                "margin_votes": 6787,
+                "margin_pct": 0.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.47
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Kalpana Narhire",
+                "winner_party": "SS",
+                "winner_votes": 294436,
+                "winner_pct": 46.15,
+                "runner_up": "Laxman Kondiba Dhobale",
+                "runner_party": "NCP",
+                "runner_votes": 292787,
+                "runner_pct": 45.9,
+                "margin_votes": 1649,
+                "margin_pct": 0.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 6
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Shivaji Kamble",
+                "winner_party": "SS",
+                "winner_votes": 252135,
+                "winner_pct": 39.82,
+                "runner_up": "Deokule Kanifnath",
+                "runner_party": "NCP",
+                "runner_votes": 193062,
+                "runner_pct": 30.49,
+                "margin_votes": 59073,
+                "margin_pct": 9.33,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.24
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Arvind Kamble",
+                "winner_party": "INC",
+                "winner_votes": 280592,
+                "winner_pct": 52.81,
+                "runner_up": "Shivaji Kamble",
+                "runner_party": "SS",
+                "runner_votes": 233574,
+                "runner_pct": 43.96,
+                "margin_votes": 47018,
+                "margin_pct": 8.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.92
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Shivaji Kamble",
+                "winner_party": "SS",
+                "winner_votes": 198521,
+                "winner_pct": 42.06,
+                "runner_up": "Arvind Kamble",
+                "runner_party": "INC",
+                "runner_votes": 182602,
+                "runner_pct": 38.69,
+                "margin_votes": 15919,
+                "margin_pct": 3.37,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.18
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Arvind Kamble",
+                "winner_party": "INC",
+                "winner_votes": 236627,
+                "winner_pct": 52.13,
+                "runner_up": "Vimal Mundada",
+                "runner_party": "BJP",
+                "runner_votes": 153572,
+                "runner_pct": 33.83,
+                "margin_votes": 83055,
+                "margin_pct": 18.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.42
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Arvind Kamble",
+                "winner_party": "INC",
+                "winner_votes": 252841,
+                "winner_pct": 56.03,
+                "runner_up": "Eknath Ghodke",
+                "runner_party": "PWPI",
+                "runner_votes": 102749,
+                "runner_pct": 22.77,
+                "margin_votes": 150092,
+                "margin_pct": 33.26,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.68
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Arvind Kamble",
+                "winner_party": "INC",
+                "winner_votes": 210727,
+                "winner_pct": 53.13,
+                "runner_up": "Tukaram Shrangare",
+                "runner_party": "IC(S)",
+                "runner_votes": 153599,
+                "runner_pct": 38.72,
+                "margin_votes": 57128,
+                "margin_pct": 14.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.17
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Sawant Trimbak",
+                "winner_party": "INC(I)",
+                "winner_votes": 172493,
+                "winner_pct": 52.7,
+                "runner_up": "Tukaram Shrangare",
+                "runner_party": "INC(U)",
+                "runner_votes": 79510,
+                "runner_pct": 24.29,
+                "margin_votes": 92983,
+                "margin_pct": 28.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.57
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Tukaram Shrangare",
+                "winner_party": "INC",
+                "winner_votes": 162934,
+                "winner_pct": 59.6,
+                "runner_up": "Kamlakarrao Rukmaji",
+                "runner_party": "JP",
+                "runner_votes": 101390,
+                "runner_pct": 37.09,
+                "margin_votes": 61544,
+                "margin_pct": 22.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.71
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Tulsiram Patil",
+                "winner_party": "INC",
+                "winner_votes": 178391,
+                "winner_pct": 57.66,
+                "runner_up": "B. N. Deshmukh",
+                "runner_party": "PWPI",
+                "runner_votes": 121246,
+                "runner_pct": 39.19,
+                "margin_votes": 57145,
+                "margin_pct": 18.47,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.39
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Tulsiram Patil",
+                "winner_party": "INC",
+                "winner_votes": 162146,
+                "winner_pct": 50.28,
+                "runner_up": "H. N. Sonule",
+                "runner_party": "RPI",
+                "runner_votes": 136955,
+                "runner_pct": 42.47,
+                "margin_votes": 25191,
+                "margin_pct": 7.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.96
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Tulsiram Patil",
+                "winner_party": "INC",
+                "winner_votes": 117060,
+                "winner_pct": 49.56,
+                "runner_up": "Udharerao Saheb Rao",
+                "runner_party": "PWPI",
+                "runner_votes": 104686,
+                "runner_pct": 44.32,
+                "margin_votes": 12374,
+                "margin_pct": 5.24,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.58
+            }
+        }
+    }
+}

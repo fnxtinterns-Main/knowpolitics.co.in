@@ -1,0 +1,476 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 151,
+        "starred_count": 12,
+        "unstarred_count": 139,
+        "recent_questions": [
+            {
+                "date": "11.08.2026",
+                "title": "Implementation of VB-G RAM-G in Punjab",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3682_siYXtM.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Illegal Tree Felling and Forest Conservation",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3560_C4IBFl.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Ex Parte Civil and Family Court Cases",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3344_uJJFzJ.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Promotion of MSMEs in Fatehgarh Sahib, Punjab",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3183_oWzm8s.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Revision of NCRB Data",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2536_IwRV5r.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Retention Rates in School Education",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2390_b2433r.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Fertiliser availability in Fatehgarh Sahib",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2278_zWN4Nw.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Impact of Rising Electricity Demand in Punjab",
+                "type": "Starred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS171_DgBFcU.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Inclusive Development of Artificial Intelligence",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1770_z2cVPm.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Evacuation of Indians National Abroad",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1023_YScfqh.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "International Air Cargo Facilities in Punjab",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU715_qSjhML.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Impact of Ethanol-Blended Petrol on Vehicle Performance",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU776_Hq45XQ.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Pending Railway Infrastructure Projects in Fatehgarh Sahib District",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU616_2V2DjP.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Financial Assistance to Farmer Producer Organizations in Punjab",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU253_Y90Olr.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Teacher Vacancies in Government Schools",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU87_vaLz3m.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "1,326,0,2,7",
+        "allocated_cr": 15.04,
+        "expenditure_cr": 5.42,
+        "works_recommended": 447,
+        "works_sanctioned": 371,
+        "works_completed": 84,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2024-2025\/165436-2.7 Providing CCTV camera system for security of public areas",
+                "description": "FOR PROVIDING FIXATION AND INSTALLATION OF 34 NEW CCTV CAMERA (30CCTV CAMERA AND 04ANPR CAMERA)AT 09 VARIOUS LOCATION OF DIFFERENT WARDS IN THE CITY OF AHMEDGARH",
+                "agency": "MALERKOTLA(Deputy Commissioner Malerkotla_IDA)",
+                "amount_lakh": 19.96,
+                "date": "",
+                "letter_no": "LN\/MP380\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/193123-9.6 Providing drains and gutters for public drainage",
+                "description": "FOR SEWERAGE",
+                "agency": "FATEHGARH SAHIB(DEPUTY COMMISSIONER FATEHGARH SAHIB_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/64"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/193121-13.6 Development of public parks",
+                "description": "FOR CONSTRUCTION OF PARK",
+                "agency": "FATEHGARH SAHIB(DEPUTY COMMISSIONER FATEHGARH SAHIB_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/64"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/193122-9.12 Purchase of mobile water tankers",
+                "description": "FOR MOBILE WATER TANKER",
+                "agency": "FATEHGARH SAHIB(DEPUTY COMMISSIONER FATEHGARH SAHIB_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/64"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/193119-1.5 Construction of community centers and community halls",
+                "description": "FOR CONSTRUCTION OF DHARAMSHALA",
+                "agency": "FATEHGARH SAHIB(DEPUTY COMMISSIONER FATEHGARH SAHIB_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/64"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/196705-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "FOR CONSTRUCTION OF BOUNDARY WALL OF GOVT DISPENSARY",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/66"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/199114-13.6 Development of public parks",
+                "description": "FOR FIXED CEMENTED BENCHES",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/68"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/192906-6.2 Construction of rooms and halls in school and colleges",
+                "description": "FOR ROOM AT KHALSA SEN.SEC.SCHOOL MADPUR",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/192932-1.5 Construction of community centers and community halls",
+                "description": "FOR CONSTRUCTION OF SC DHARAMSHALA",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/220672-2.7 Providing CCTV camera system for security of public areas",
+                "description": "FOR PROVIDING FIXATION AND INSTALLATION OF 14 NEW ANRP CCTV CAMERA AT 04 VARIOUS LOCATION",
+                "agency": "FATEHGARH SAHIB(DEPUTY COMMISSIONER FATEHGARH SAHIB_IDA)",
+                "amount_lakh": 19.25,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/82"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/192920-13.5 Development of playfields and sports grounds",
+                "description": "FOR STADIUM LIGHTS",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/209165-13.7 Installation of fixed garden gym equipment",
+                "description": "FOR OPEN GYM IN PARK",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 2.97,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/200964-6.2 Construction of rooms and halls in school and colleges",
+                "description": "FOR CONSTRUCTION OF OUTDOOR STAGE WITH ROOF SYSTEM AT SAHIBZADA ZORAWAR SINGH GOVT.COLLEGE",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/71"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/194310-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "FOR 400 CHAIRS AND CENTER TABLES FOR EDUCATIONAL PURPOSES AT SAHIB ZADA ZORAWAR SINGH GOVT.COLLEGE",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 4.1,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/65"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/216859-13.7 Installation of fixed garden gym equipment",
+                "description": "FOR FIXED OPEN GYM",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/79"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/192889-10.6 Street lights",
+                "description": "FOR STREET LIGHTS",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 2.93,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/211727-13.7 Installation of fixed garden gym equipment",
+                "description": "FOR OPEN GYM",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 2.97,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/76"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/192936-6.2 Construction of rooms and halls in school and colleges",
+                "description": "FOR CONSTRUCTION OF ROOM AT GOVT.HIGH.SCHOOL AT RAMGARH SARDARA",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/209174-13.11 Purchase of immovable sports equipment",
+                "description": "FOR GYM EQUIPMENTS",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP380\/2025-2026\/200958-13.8 Installation of multi-gym equipment",
+                "description": "FOR FIXED GYM EQUIPMENTS",
+                "agency": "LUDHIANA(DEPUTY COMMISSIONER LUDHIANA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP380\/2025-2026\/71"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Fatehgarh_Sahib_Lok_Sabha_constituency",
+        "swing_count": 3,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "2008",
+                "member": "Till 2008 : Constituency did not exist",
+                "party": "Till 2008 : Constituency did not exist"
+            },
+            {
+                "year": "2009",
+                "member": "Sukhdev Singh Libra",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Harinder Singh Khalsa",
+                "party": "Shiromani Akali Dal"
+            },
+            {
+                "year": "2019",
+                "member": "Amar Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2024",
+                "member": "Amar Singh",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Amar Singh",
+                "winner_party": "INC",
+                "winner_votes": 332591,
+                "winner_pct": 34.13,
+                "runner_up": "Gurpreet Singh GP",
+                "runner_party": "AAP",
+                "runner_votes": 298389,
+                "runner_pct": 30.62,
+                "margin_votes": 34202,
+                "margin_pct": 3.51,
+                "nota_votes": 9188,
+                "nota_pct": 0.94,
+                "turnout_pct": 62.58
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Dr. Amar Singh",
+                "winner_party": "INC",
+                "winner_votes": 411651,
+                "winner_pct": 41.75,
+                "runner_up": "Darbara Singh Guru",
+                "runner_party": "SAD",
+                "runner_votes": 318161,
+                "runner_pct": 32.23,
+                "margin_votes": 93490,
+                "margin_pct": 9.52,
+                "nota_votes": 13045,
+                "nota_pct": 1.32,
+                "turnout_pct": 65.69
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Harinder Singh Khalsa",
+                "winner_party": "AAP",
+                "winner_votes": 367237,
+                "winner_pct": 35.62,
+                "runner_up": "Sadhu Singh",
+                "runner_party": "INC",
+                "runner_votes": 313149,
+                "runner_pct": 30.37,
+                "margin_votes": 54088,
+                "margin_pct": 5.25,
+                "nota_votes": 4005,
+                "nota_pct": 0.38,
+                "turnout_pct": 73.81
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Sukhdev Singh Libra",
+                "winner_party": "INC",
+                "winner_votes": 393557,
+                "winner_pct": 46.96,
+                "runner_up": "Charanjit Singh Atwal",
+                "runner_party": "SAD",
+                "runner_votes": 359258,
+                "runner_pct": 42.86,
+                "margin_votes": 34299,
+                "margin_pct": 4.09,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.41
+            }
+        }
+    }
+}

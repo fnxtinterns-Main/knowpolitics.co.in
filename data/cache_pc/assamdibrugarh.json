@@ -1,0 +1,437 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "5,33,0,2,7",
+        "allocated_cr": 15.2,
+        "expenditure_cr": 3.26,
+        "works_recommended": 87,
+        "works_sanctioned": 71,
+        "works_completed": 3,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2025-2026\/171030-1.5 Construction of community centers and community halls",
+                "description": "Construction of Cultural Centre Nalani Tea Estate, Nalani TE",
+                "agency": "TINSUKIA(DC Tinsukia)",
+                "amount_lakh": 9.51,
+                "date": "",
+                "letter_no": "LN\/MP18022\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2025-2026\/171033-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Loonpuria Bongali Gaon Hatiduba Ground Field, Ukanimoria, Hatiduba Line",
+                "agency": "TINSUKIA(DC Tinsukia)",
+                "amount_lakh": 9.51,
+                "date": "",
+                "letter_no": "LN\/MP18022\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2025-2026\/171032-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Gellapukhuri Tea Estate 14 no. Line, Gellapukhuri Gaon",
+                "agency": "TINSUKIA(DC Tinsukia)",
+                "amount_lakh": 9.4,
+                "date": "",
+                "letter_no": "LN\/MP18022\/2024-2025\/5"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2025-2026\/171188-1.5 Construction of community centers and community halls",
+                "description": "Infrastructure development of Romai Tipuline Community Hall at 5 no. Tipuline",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "10-Jul-2025",
+                "letter_no": "LN\/MP18022\/2024-2025\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2025-2026\/171190-1.5 Construction of community centers and community halls",
+                "description": "Construction of Silsili Missing Gaon Auditorium",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 5,
+                "date": "02-Aug-2025",
+                "letter_no": "LN\/MP18022\/2024-2025\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2026-2027\/171194-1.5 Construction of community centers and community halls",
+                "description": "Construction of Infrastructure and Development of Ramakrishna Mission Dibrugarh  Ward no.13, P.N. Road, Dibrugarh-786001",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "27-Jul-2026",
+                "letter_no": "LN\/MP18022\/2024-2025\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2025-2026\/171195-1.5 Construction of community centers and community halls",
+                "description": "Construction of Infrastructure and Development of office of Greater Dibrugarh Press Club at Phool Bagan, Ward no.16, Dibrugarh",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "30-Jul-2025",
+                "letter_no": "LN\/MP18022\/2024-2025\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2025-2026\/171196-1.5 Construction of community centers and community halls",
+                "description": "Construction of infrastructure and development of community centre near Durga Mandir at Greenwood TE",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "08-Jul-2025",
+                "letter_no": "LN\/MP18022\/2024-2025\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2025-2026\/247845-1.5 Construction of community centers and community halls",
+                "description": "CONSTRUCTION OF BANHBARI GAON PUBLIC AUDITORIUM VILLAGE BANHBARIGAON UNDER KHOWANG BDO",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 5,
+                "date": "05-Feb-2026",
+                "letter_no": "LN\/MP18022\/2025-2026\/10"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2026-2027\/265531-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Tingrai Chariali",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 15,
+                "date": "16-Jun-2026",
+                "letter_no": "LN\/MP18022\/2025-2026\/11"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2026-2027\/265533-1.5 Construction of community centers and community halls",
+                "description": "Construction of Office Building of Chabua Press Club",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "08-Jul-2026",
+                "letter_no": "LN\/MP18022\/2025-2026\/11"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2026-2027\/265535-1.5 Construction of community centers and community halls",
+                "description": "Construction of Jananeta Bhimbor Deori Community Hall",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 20,
+                "date": "17-Jun-2026",
+                "letter_no": "LN\/MP18022\/2025-2026\/11"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2026-2027\/265538-1.5 Construction of community centers and community halls",
+                "description": "Construction of the office of Dibrugarh District ME Teachers Association",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 15,
+                "date": "29-Oct-2026",
+                "letter_no": "LN\/MP18022\/2025-2026\/11"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2026-2027\/265539-1.5 Construction of community centers and community halls",
+                "description": "Construction of Auditorium at Tulsi Gaon",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 15,
+                "date": "28-Jul-2026",
+                "letter_no": "LN\/MP18022\/2025-2026\/11"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2026-2027\/265540-1.5 Construction of community centers and community halls",
+                "description": "Construction of Office building of Dibrugarh Senior Citizens",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "29-Oct-2026",
+                "letter_no": "LN\/MP18022\/2025-2026\/11"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2026-2027\/265546-1.5 Construction of community centers and community halls",
+                "description": "Construction of Boiragimath Kacharibari Cultural Centre, Dibrugarh",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 5,
+                "date": "28-Jul-2026",
+                "letter_no": "LN\/MP18022\/2025-2026\/11"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2026-2027\/268341-1.5 Construction of community centers and community halls",
+                "description": "Infrastructure Development of Bagoritolia Satra",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "08-Jul-2026",
+                "letter_no": "LN\/MP18022\/2025-2026\/14"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2026-2027\/272617-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Centre at Asomia Gaon",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 15,
+                "date": "26-Nov-2026",
+                "letter_no": "LN\/MP18022\/2025-2026\/15"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2026-2027\/268343-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of boundary wall at Cultural Kala-Kendra",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "24-Jun-2026",
+                "letter_no": "LN\/MP18022\/2025-2026\/14"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18022\/2026-2027\/265547-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of Mancotta Tea Estate Cultural Centre",
+                "agency": "DIBRUGARH(DEPUTY COMMISSIONER DIBRUGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "28-Jul-2026",
+                "letter_no": "LN\/MP18022\/2025-2026\/11"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Dibrugarh_Lok_Sabha_constituency",
+        "swing_count": 3,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1991",
+                "member": "Paban Singh Ghatowar",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "Paban Singh Ghatowar",
+                "party": "INC"
+            },
+            {
+                "year": "1998",
+                "member": "Paban Singh Ghatowar",
+                "party": "INC"
+            },
+            {
+                "year": "1999",
+                "member": "Paban Singh Ghatowar",
+                "party": "INC"
+            },
+            {
+                "year": "2004",
+                "member": "Sarbananda Sonowal",
+                "party": "AGP"
+            },
+            {
+                "year": "2009",
+                "member": "Paban Singh Ghatowar",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Rameswar Teli",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Rameswar Teli",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Sarbananda Sonowal",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Sarbananda Sonowal",
+                "winner_party": "BJP",
+                "winner_votes": 693762,
+                "winner_pct": 55.68,
+                "runner_up": "Lurinjyoti Gogoi",
+                "runner_party": "AJP",
+                "runner_votes": 414441,
+                "runner_pct": 33.26,
+                "margin_votes": 279321,
+                "margin_pct": 22.42,
+                "nota_votes": 32255,
+                "nota_pct": 2.52,
+                "turnout_pct": 76.92
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Rameswar Teli",
+                "winner_party": "BJP",
+                "winner_votes": 659583,
+                "winner_pct": 64.94,
+                "runner_up": "Paban Singh Ghatowar",
+                "runner_party": "INC",
+                "runner_votes": 295017,
+                "runner_pct": 29.04,
+                "margin_votes": 364566,
+                "margin_pct": 35.9,
+                "nota_votes": 21288,
+                "nota_pct": 2.1,
+                "turnout_pct": 77.3
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Rameswar Teli",
+                "winner_party": "BJP",
+                "winner_votes": 494364,
+                "winner_pct": 55.48,
+                "runner_up": "Paban Singh Ghatowar",
+                "runner_party": "INC",
+                "runner_votes": 309017,
+                "runner_pct": 34.68,
+                "margin_votes": 185347,
+                "margin_pct": 20.81,
+                "nota_votes": 16809,
+                "nota_pct": 1.09,
+                "turnout_pct": 79.26
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Paban Singh Ghatowar",
+                "winner_party": "INC",
+                "winner_votes": 359163,
+                "winner_pct": 47.87,
+                "runner_up": "Sarbananda Sonowal",
+                "runner_party": "AGP",
+                "runner_votes": 324020,
+                "runner_pct": 43.19,
+                "margin_votes": 35143,
+                "margin_pct": 4.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.29
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Sarbananda Sonowal",
+                "winner_party": "AGP",
+                "winner_votes": 220944,
+                "winner_pct": 35,
+                "runner_up": "Kamakhya Prasad Tasa",
+                "runner_party": "BJP",
+                "runner_votes": 202390,
+                "runner_pct": 32.1,
+                "margin_votes": 18554,
+                "margin_pct": 2.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.1
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Paban Singh Ghatowar",
+                "winner_party": "INC",
+                "winner_votes": 270863,
+                "winner_pct": 48.6,
+                "runner_up": "Ajit Chaliha",
+                "runner_party": "BJP",
+                "runner_votes": 203747,
+                "runner_pct": 35.2,
+                "margin_votes": 67116,
+                "margin_pct": 12.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.2
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Paban Singh Ghatowar",
+                "winner_party": "INC",
+                "winner_votes": 234195,
+                "winner_pct": 64.4,
+                "runner_up": "Ajit Chaliha",
+                "runner_party": "BJP",
+                "runner_votes": 93073,
+                "runner_pct": 25.6,
+                "margin_votes": 141122,
+                "margin_pct": 38.8,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 40.3
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Paban Singh Ghatowar",
+                "winner_party": "INC",
+                "winner_votes": 281253,
+                "winner_pct": 50.7,
+                "runner_up": "Israil Nanda",
+                "runner_party": "AGP",
+                "runner_votes": 173898,
+                "runner_pct": 31.3,
+                "margin_votes": 107355,
+                "margin_pct": 19.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.3
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Paban Singh Ghatowar",
+                "winner_party": "INC",
+                "winner_votes": 243937,
+                "winner_pct": 50.5,
+                "runner_up": "Dipen Tanti",
+                "runner_party": "AGP",
+                "runner_votes": 106017,
+                "runner_pct": 22,
+                "margin_votes": 137920,
+                "margin_pct": 28.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.1
+            }
+        }
+    }
+}

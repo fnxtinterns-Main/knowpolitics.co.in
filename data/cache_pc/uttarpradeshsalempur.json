@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 82,
+        "starred_count": 3,
+        "unstarred_count": 79,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Road Development Projects in Purvanchal Region",
+                "type": "Starred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Sustainable Development Goal",
+                "type": "Unstarred",
+                "ministry": "Planning",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4098_HSdUw1.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Preparedness for El Nino and PMFBY",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3907_IQYKNC.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Promotion of Religious Tourism in Eastern Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3673_Qk83Se.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Vacant Posts of Medical Officers and Doctors",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3444_V3lU9W.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "LPG Supply under PMUY in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3205_BJ0J38.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Post-Matric and Pre-Matric Scholarship Schemes",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2559_xzTUBS.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Black Marketing of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2263_50c6Hm.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Inclusion of Bhojpuri Language in Eighth Schedule",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1584_zVgL9g.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Benefits of Social Security Schemes in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1362_RRhBwd.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Strengthening of AWCs through CSR",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1143_tHjChp.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Policy of Land Acquisition for Road Projects",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6396_bIS4DU.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "Facilities for Senior Citizens",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5497_PHAdUH.pdf?source=pqals"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5033_PpBr7s.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "Ward Sanitation in Government Hospitals",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4798_3mYDhw.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,448,0,2,7",
+        "allocated_cr": 16.16,
+        "expenditure_cr": 8.31,
+        "works_recommended": 334,
+        "works_sanctioned": 227,
+        "works_completed": 97,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/141067-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Manager Principal,Swami Paramhans Secondary School, Sajaw, Deoria, construction of one toilet with shed",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/142011-10.6 Street lights",
+                "description": "One 9 meter high mast LED light in gram bharsar chauraha, development block-Bankata",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 3.13,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/142154-10.6 Street lights",
+                "description": "One 9 meter high mast LED light on Musaila buzurg chauraha Development Block-Salempur",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 3.13,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/142156-10.6 Street lights",
+                "description": "One 9 meter high mast LED light on Pindi chauraha Development Block-Lar",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 3.13,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/142016-10.6 Street lights",
+                "description": "One 9 meter high mast LED light on dhanouti chauraha",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 3.13,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/142158-10.6 Street lights",
+                "description": "One 9 meter high mast LED light on number 3 chauraha of Majhawalia Development block-Lar",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 3.13,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/142157-10.6 Street lights",
+                "description": "One 9 meter high mast LED light on Meharouna Bajar chauraha, Development Block-Lar",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 3.13,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/142155-10.6 Street lights",
+                "description": "One 9 meter high mast LED light on Sahjour chauraha, Development block-Lar",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 3.13,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/142012-10.6 Street lights",
+                "description": "One 9 meter high mast LED light on balwa afgan bajar chauraha, development block bhatni",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 3.13,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/142151-10.6 Street lights",
+                "description": "One 9 meter high mast LED light on Sohanag dham chauraha, Development Block-Salempur",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 3.13,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/142152-10.6 Street lights",
+                "description": "One 9 meter high mast LED light on Sri nagar chauraha, Development Block-Salempur",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 3.13,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/142153-10.6 Street lights",
+                "description": "One 9 meter high mast LED light on Police booth of Navalpur chauraha, Development Block-Salempur",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 3.13,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/142017-10.6 Street lights",
+                "description": "One 9 meter high mast LED light on ratsiya mod chauraha, town area bhatpar rani",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 3.13,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/152812-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of one room in (Manager\/Principal) Diwakar Singh Junior high school, Sarya Bhatpar Rani",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/141063-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Manager Principal,Shakti Niketan Intermediate College Urdouli Varanda Construction",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/141032-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "RCC road work from pitch road to Ashok Singh's house in development block Lar Gram Sabha Bankata Amethia",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/141030-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development Block Bankata Gram Sabha-Baulia Pandey, RCC road from the house of Primary School Pooja Rajbhar to the house of Indrajit Pradhan",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 5.99,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/141031-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road work from pitch road to Deepak Gaud's house in Tola Babhanauli of development block Bankata Gram Sabha Balua",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 5.99,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/141057-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of RCC road from Gram Sonbarsa Pitch marg to Shambhu Tiwari's house, Development Bock Salempur",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18238\/2024-2025\/141058-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Development Block Lar,constriction of RCC road from Gram Parasia Chak Lal pitch marg to Gorakh yadav's house",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18238\/2024-2025\/3"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Salempur_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Vishwanath Pandey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Vishwanath Pandey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Tarkeshwar Pandey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Ram Naresh Kushwaha",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Ram Nagina Mishra",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Ram Nagina Mishra",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Hari Kewal Prasad",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Hari Kewal Prasad",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1996",
+                "member": "Harivansh Sahay",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "1998",
+                "member": "Hari Kewal Prasad",
+                "party": "Samata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Babban Rajbhar",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2004",
+                "member": "Hari Kewal Prasad",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "Ramashankar Rajbhar",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2014",
+                "member": "Ravindra Kushwaha",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Ravindra Kushwaha",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Ramashankar Rajbhar",
+                "party": "Samajwadi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Ramashankar Rajbhar",
+                "winner_party": "SP",
+                "winner_votes": 405472,
+                "winner_pct": 44.2,
+                "runner_up": "Ravindra Kushawaha",
+                "runner_party": "BJP",
+                "runner_votes": 401899,
+                "runner_pct": 43.81,
+                "margin_votes": 3573,
+                "margin_pct": 0.39,
+                "nota_votes": 7549,
+                "nota_pct": 0.82,
+                "turnout_pct": 51.38
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ravindra Kushwaha",
+                "winner_party": "BJP",
+                "winner_votes": 467940,
+                "winner_pct": 50.72,
+                "runner_up": "R. S. Kushwaha",
+                "runner_party": "BSP",
+                "runner_votes": 355325,
+                "runner_pct": 38.52,
+                "margin_votes": 112615,
+                "margin_pct": 12.2,
+                "nota_votes": 7809,
+                "nota_pct": 0.85,
+                "turnout_pct": 55.43
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ravindra Kushwaha",
+                "winner_party": "BJP",
+                "winner_votes": 392213,
+                "winner_pct": 45.89,
+                "runner_up": "Ravi Shanker Singh (Pappu)",
+                "runner_party": "BSP",
+                "runner_votes": 159871,
+                "runner_pct": 18.7,
+                "margin_votes": 232342,
+                "margin_pct": 27.19,
+                "nota_votes": 8322,
+                "nota_pct": 0.97,
+                "turnout_pct": 51.5
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Ramashankar Rajbhar",
+                "winner_party": "BSP",
+                "winner_votes": 175088,
+                "winner_pct": 27.6,
+                "runner_up": "Dr. Bhola Pandey",
+                "runner_party": "INC",
+                "runner_votes": 156783,
+                "runner_pct": 24.7,
+                "margin_votes": 18305,
+                "margin_pct": 2.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 39.2
+            }
+        }
+    }
+}

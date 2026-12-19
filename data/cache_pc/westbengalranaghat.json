@@ -1,0 +1,476 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 68
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 58
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 106,
+        "starred_count": 4,
+        "unstarred_count": 102,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Centrally-Supported Driver Training Facility",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Occupancy Rates Of Vande Bharat Express Trains In West Bengal",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4076_q8y5WY.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Rationalisation of Mandatory Publication of Financial Results in Newspaper",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3586_gSsqn9.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Establishment of Medical College at Port",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3301_HOi760.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Underwater Road Tunnel under Hooghly River",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3086_JwEywj.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Stoppage for Sairang Express at Ranaghat Station",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2935_eWcTZw.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "PMMSY in West Bengal",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2668_RmrxHC.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Relocation of Listed Companies to West Bengal",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2448_4rAfvc.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Non-operational Community Health Centre",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2162_6traZv.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Expansion of EMRS in West Bengal",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1906_L6PUC7.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Impact of Private Loco Manufacturing Units on CLW",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1749_C3Dr8t.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Non-Registration of West Bengal Cooperatives",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1567_0MZjTT.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Vacancies at AIIMS Kalyani, West Bengal",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU937_cnvBCi.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Bank Erosion in Malda, Murshidabad and Nadia Districts",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6246_QW6Dko.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Infrastructure and Structural Deterioration at Asiatic Society",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5865_ltknZP.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "34,510,0,2,7",
+        "allocated_cr": 15.47,
+        "expenditure_cr": 5.13,
+        "works_recommended": 245,
+        "works_sanctioned": 184,
+        "works_completed": 99,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150670-10.6 Street lights",
+                "description": "09 nos. Solar Light 6m near: 1)H\/O Subodh Biswas 2) H\/O Subhash Dhali 3) H\/O Ripan Hazra 4) H\/O Kumaresh Paul 5) H\/O Santosh Roy 6) H\/O Bhabotosh Biswas 7) H\/O Satya Mandal 8) H\/O Akhil Senapati  9) H\/O Samir Biswas  und",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.82,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/193"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150672-10.6 Street lights",
+                "description": "09 nos. Solar Light 6m near : 1) H\/O Biswajit Biswas 2) H\/O Ashok Pare 3) H\/O Ajit Ranga 4) H\/O Pravash Biswas 5) H\/O Ganesh Biswas 6) H\/O Shila Biswas 7) H\/O Goutam Sarkar 8) Nabarun Sangha 9) Purbapara Tarun Sangha und",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.82,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/194"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150673-10.6 Street lights",
+                "description": "09 nos. Solar Light 6m near : 1) H\/O Jharna Biswas 2)  H\/O Basudeb Saha 3) H\/O Naresh Biswas 4)  H\/O Mihir Das 5) Roypara Kali Mandir 6)H\/O Sudhanshu Sarkar 7) H\/O Nirmal Roy 8) H\/O Debu Biswas 9) H\/O Sunil Golder  under",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.82,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/195"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150674-10.6 Street lights",
+                "description": "09 nos. Solar Light 6m near: 1) H\/O Dulal Das 2) H\/O Jiten Roy 3) H\/O Hridoy Roy 4) H\/O Pradip Tikadar 5) H\/O Babu Biswas  6) H\/O Chhita Roy 7)  H\/O Bhedu \nBiswas 8) H\/O Asim Biswas 9) H\/O Kuti Biswas under Kamalpur GP, ",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.82,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/196"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150663-10.6 Street lights",
+                "description": "09 nos. Solar Light 6m near:1)H\/O Ashalata Sarkar 2)H\/O Ananda Biswas 3)H\/O Suman Baidya 4)H\/O Dilip Tikadar 5)H\/O Manindra Biswas 6)H\/O Amulya Sarkar 7)H\/O Prankrishna Sarkar 8)H\/O Dhiren Majumder 9) H\/O Lankeshwar Bisw",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.82,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/187"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150665-10.6 Street lights",
+                "description": "09 nos. Solar light 6m near:1) H\/O Pariman Mandal 2) H\/O Amiya Ranga 3)H\/O Hemanta Biswas 4)H\/O Tapan Biswas 5)H\/O Makhan Biswas 6)H\/O Haradhan Das 7)H\/O Ranjit Barui 8) H\/O Subrata Biswas 9) Sankarpur Junior High School",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.82,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/188"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150666-10.6 Street lights",
+                "description": "09 nos. solar street Light 6m near :1)Sukanta Smriti Vidyalay 2)Biplabi Club 3)H\/O Harendranath Biswas 4)H\/O Suvadh Biswas 5)H\/O Haradhan Biswas 6)H\/O Narayan biswas 7)H\/O Laxman Biswas 8)H\/O Ganesh Sikder 9) Shamali Mun",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.82,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/189"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150667-10.6 Street lights",
+                "description": "09 nos Solar Light 6m near :1) Daspara Kalimandir 2)H\/O Rohit Das 3)H\/O Ajit Sadhukhan  4) H\/O Ranjit biswas 5) H\/O Khokan Adhikari 6) H\/O Ujjal Mridha 7) H\/O Alok Mandal 8) H\/O Parimal Mallick 9) H\/O Amar Biswas under K",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.82,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/190"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150668-10.6 Street lights",
+                "description": "09 nos. Solar Light 6m near:1) H\/O Manitosh Ray 2) H\/O Gobinda Karmakar 3) H\/O Barin Biswas 4) H\/O Biplab Ray 5) H\/O Rinku Barui 6)H\/O Ashok Sadhukhan 7) H\/O Naresh Biswas 8) H\/O Gour Saha 9) H\/O Krishnapada Roy under Ka",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.82,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/191"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150669-10.6 Street lights",
+                "description": "09 nos. Solar Light 6m near: 1)H\/O Lalmohan Sarkar 2) H\/O Jiban Sarkar 3) H\/O Samaresh Debnath 4) H\/O Mihir Halder 5) H\/O Tushar Biswas 6) H\/O Bablu Mandal 7) H\/O Prankrishna Sarkar 8) H\/O Jaydeb Sarkar 9) H\/O Madhab Sar",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.82,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/192"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150702-10.6 Street lights",
+                "description": "06 nos. Solar Light 7m near : 1)Tapan Shop 2) Udayan K.G. School 3) Mini playground 4) H\/O Satyam 5) beside Masjid 6) Suriya Khamariya  house  under Raghunathpur Hijuli No-II GP, Ranaghat -II Block Development",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 8.09,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/198"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150701-10.6 Street lights",
+                "description": "07 nos. Solar Light 7m near : 1) Mudhuthakur Field 2) School Field 3) Saradabihar Ashram 4) Paly ground 5) Nimtala 6) Mati's Pump Second More 7) H\/O Narayan under Raghunathpur Hijuli No-II GP, Ranaghat -II Block Developm",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 9.44,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/197"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/149724-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Jhama Bhatch with Blacktop Road from the 12 no National Hayway towards Mithu Roja House.Sansad no-15 Part no26 at Baidyapur -ii GP,Ranghat -II Dev. Block",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 19.97,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/168"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/149730-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction Of CC Road from the H\/O Sushanta Biswas towards the H\/O Shibu Haldar. Booth no-17 at Matiari Banpur GP.Krishnagang Dev. Block",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 3.98,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/173"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150289-10.6 Street lights",
+                "description": "01 nos. Solar Street Light(9m) with 6 nos. LED Nearby: 1)Panchanantala,Booth-15 Under Arbandi -II, Santipur Block Development",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.96,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/186"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150274-10.6 Street lights",
+                "description": "12 nos. Solar Light 6m near: 1)H\/O Amulya Debnath 2)H\/O Subrata Debnath 3)H\/o Subal Debnath 4)majdia School Math Battala 5)Purba Colonipara Shoni Mandir 6)H\/O Madhay Biswas 7)Paschim Gouranga Kalitala 8)Mathpara more 9)H",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 3.76,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/176"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150275-10.6 Street lights",
+                "description": "14 nos. Solar Light 6m near:1)H\/O Nikhil Chakraborty 2)H\/O Sanjib Debnath 3)H\/O Sankar Debnath 4)Burima Tala 5)H\/O Niranjan Debnath 6)H\/O Samir Debnath 7) H\/O Bishu Debnath 8)H\/O Pabitra Das 9)H\/O Niva Debnath 10)H\/O Swa",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 4.39,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/177"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150281-10.6 Street lights",
+                "description": "08 nos. Solar Light 6m near: 1)H\/O Niranjan Biswas 2)H\/O Ranjan Biswas 3)H\/O Narayan Sarkar 4)H\/O Prancharan  Sarkar 5)H\/O Shyamsundar Das 6)Namasudrapara near KaliMandir 7) Nadirdhar Para 8)Sarderpara Tinmathamore under",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/179"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150282-10.6 Street lights",
+                "description": "08 nos. Solar Light 6m near : 1)Sathpota beside Kali Mandir 2)H\/O Sujit Das 3)Chototomuragacha near Delear House 4)Muragacha beside Kalapukur 5)Muragacha near Kalitola 6)Muragacha near deep-tubeweel 7)Gayes beside Bathin",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/180"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP828\/2024-2025\/150283-10.6 Street lights",
+                "description": "08 nos. Solar Light 6m near:1)Baganpara Kalitala 2)Jagadhattri more 3)Gayes Jamtala 4)H\/O Balay Adhikari 5)H\/O Gopin Biswas 6)H\/O Ganesh Mandal 7)Haldipara Samsanpara 8)Hatisala west para under Mamjoan GP, Hanskhali Bloc",
+                "agency": "NADIA(DISTRICT MAGISTRATE NADIA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP828\/2024-2025\/181"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Ranaghat_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "Trinamool Congress",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Before 2009 : See Nabadwip Lok Sabha constituency",
+                "party": "Before 2009 : See Nabadwip Lok Sabha constituency"
+            },
+            {
+                "year": "2009",
+                "member": "Sucharu Ranjan Haldar",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Tapas Mandal",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Jagannath Sarkar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Jagannath Sarkar",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Jagannath Sarkar",
+                "winner_party": "BJP",
+                "winner_votes": 782396,
+                "winner_pct": 50.78,
+                "runner_up": "Mukut Mani Adhikari",
+                "runner_party": "AITC",
+                "runner_votes": 595497,
+                "runner_pct": 38.65,
+                "margin_votes": 186899,
+                "margin_pct": 12.13,
+                "nota_votes": 9893,
+                "nota_pct": 0.64,
+                "turnout_pct": 81.87
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Jagannath Sarkar",
+                "winner_party": "BJP",
+                "winner_votes": 783254,
+                "winner_pct": 52.78,
+                "runner_up": "Rupali Biswas",
+                "runner_party": "AITC",
+                "runner_votes": 549825,
+                "runner_pct": 37.05,
+                "margin_votes": 233428,
+                "margin_pct": 15.71,
+                "nota_votes": 9137,
+                "nota_pct": 0.62,
+                "turnout_pct": 84.26
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Tapas Mandal",
+                "winner_party": "AITC",
+                "winner_votes": 590451,
+                "winner_pct": 43.63,
+                "runner_up": "Archana Biswas",
+                "runner_party": "CPI(M)",
+                "runner_votes": 388684,
+                "runner_pct": 28.72,
+                "margin_votes": 201767,
+                "margin_pct": 14.91,
+                "nota_votes": 14626,
+                "nota_pct": 1.08,
+                "turnout_pct": 84.42
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Sucharu Ranjan Haldar",
+                "winner_party": "AITC",
+                "winner_votes": 575058,
+                "winner_pct": 50.12,
+                "runner_up": "Basudeb Barman",
+                "runner_party": "CPI(M)",
+                "runner_votes": 473235,
+                "runner_pct": 41.24,
+                "margin_votes": 101823,
+                "margin_pct": 8.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 86.3
+            }
+        }
+    }
+}

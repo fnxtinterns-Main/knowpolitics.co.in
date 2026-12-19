@@ -1,0 +1,660 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 5
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 178,
+        "starred_count": 13,
+        "unstarred_count": 165,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Toll Collection on Incomplete NHs",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Mine Accidents and Loss of Lives",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4081_cehUGv.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Special Economic Zones",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3810_j9B8QC.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Removal of Invasive Foreign Species in Reserved Forests",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3594_Ypk1Gh.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Employment Generation and Unemployment Trends",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3676_RhElXy.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Sanctioned Strength of Judges in High Courts",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3307_pOe1aP.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Impact of Climate Change on Hydropower Generation",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3147_h5O0ux.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Recruitment of PwD at Indian Statistical Institute",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2803_WXjT3c.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Import Restrictions on Goods Produced using Forced Labour",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2603_cqHmpr.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Rise in Premature Surrender of Life Insurance Policies",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2526_P4PSrG.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Sale of unsafe Food Products through Online Delivery Platforms",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2074_Kkic0n.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Inter-AIIMS Transfer Policy",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2284_hNIJ77.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Delay in Implementation of River Linking Projects",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1907_71x5YK.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Unauthorized Constructions on Public Land",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2013_09cnXA.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Renewable Energy Capacity",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1668_etN8vp.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "34,538,0,2,7",
+        "allocated_cr": 14.77,
+        "expenditure_cr": 1.76,
+        "works_recommended": 75,
+        "works_sanctioned": 36,
+        "works_completed": 16,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/165920-8.3 Purchase of ambulances (Four, Three and Two wheelers)",
+                "description": "Purchase of Ambulance at Patulia Gram Panchayat",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 8.09,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/157773-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from \n H\/o Safik Ali towards pond of Abdul Sahid at Bhatpara, Sansad no IV, JL no 23 at Bilkanda I GP under Barrackpore II PS",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.19,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/157771-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road with pucca drain from Bidhanpally play ground towards h\/o Laxman kumar at Jamidarpara Sansad no XII JL no 25, Bilkanda I GP under Barrackpore II PS",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 6.23,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/157770-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from H\/o Tarun Naskar towards H\/o Shantipada mondal at Jugberia Sansad no XV, JL no 29,  Bilkanda I GP under Barrackpore II PS",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 3.31,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/157769-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from Amal Debnath towards H\/o Sumit Debnath via H\/o Laltu Debnath at Saharpur, Talbanda, JL no 28, Bilkanda I GP under Barrackpore II PS",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.66,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/161202-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road with cover drain from H\/o Subrata Roy towrads H\/o Ananda Das at Apurbanagar, Sansad XIII, Mouza Bilkanda, JL no 25, Bilkanda I Gram Panchayat, under Barrackpore II Panchayat Samity",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.95,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/176713-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Renovation of School Building at Babulal Rajgaria School, Nilgunj Road, Agarpara, Kol-109",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 3.91,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/183501-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of cover drain and slab at Nadikul bye lane and east alipur under NDDM ward no 27",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 11.85,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/157772-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road with cover drain from H\/o Jaharlal mistri to H\/o Bhijli Sing via H\/o Manab Biswas and H\/o Dibas mullick to H\/o abani sarkar and H\/o Narayan Halder to H\/o Ashim Bala at Bodai, sansad no 1, JL no 27",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 4.35,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/173882-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Development of college at Dum Dum Motijheel Rabindra Mahavidyalaya, Dum Dum Road",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/165919-10.2 Lighting of public spaces",
+                "description": "Installation of high mast light under Patulia Gram Panchayat",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 3.54,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/165921-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of damaged old building at Kamarhati Sagore Dutt Free High School, Kolkata 58",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 8.02,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/150786-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Reconstruction of concrete road from 60 1E to 21, Ram Chandra bagchi lane in ward no 5",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2025-2026\/259157-8.5 Purchase of hospital equipment",
+                "description": "Purchase of Dialysis machine for Dr B C Roy General Hospital and Maternity Home under New Barrackpore Municipality",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 0,
+                "date": "",
+                "letter_no": "LN\/MP251\/2025-2026\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2026-2027\/157768-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from Amiron Bibi house to Abdul Gaffar house via Monu Munshi via Jabir Ali house via Sk Sahajada house via Taslima Bibi house via Rustam house under Doperia, Bandipur, Barrackpore II PS",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 15.35,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2026-2027\/145232-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "RE-WORKING OF DAMAGED ROAD-LANE WITHIN BARANAGAR MUNICIPALITY. WARD NO 23",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 7.76,
+                "date": "",
+                "letter_no": "LN\/MP251\/2024-2025\/11"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2026-2027\/204097-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Jalchatra at Modhur Math near Bose para under Khardah Municipality Ward no 14",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 4,
+                "date": "03-Sep-2026",
+                "letter_no": "LN\/MP251\/2025-2026\/20"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2026-2027\/202791-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Renovation of hall, library and rooms of ground floor at Baranagar Rajkumari Memorial Girls High School, Sashipada Institute Lane, Kolkata 36",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 9.97,
+                "date": "30-Nov-2026",
+                "letter_no": "LN\/MP251\/2025-2026\/19"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2026-2027\/183499-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of roof shed at Belgharia Jatiya Vidyaniketan for Girls, Mahusudan Banerjee Rd, Kol 83 under Kamarhati Muni",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 5,
+                "date": "23-Jun-2026",
+                "letter_no": "LN\/MP251\/2024-2025\/17"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP251\/2026-2027\/183500-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of building at Kalyan Nagar Vidyapith for Girls, Panshila, Kol - 112 under Khardah Muni",
+                "agency": "North 24 Parganas(DISTRICT MAGISTRATE NORTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 6.98,
+                "date": "03-Sep-2026",
+                "letter_no": "LN\/MP251\/2024-2025\/17"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Dum_Dum_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "Communist Party of India (Marxist)",
+        "timeline": [
+            {
+                "year": "1977",
+                "member": "Ashok Krishna Dutt",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Niren Ghosh",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1984",
+                "member": "Asutosh Laha",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Nirmal Kanti Chatterjee",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1991",
+                "member": "Nirmal Kanti Chatterjee",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1996",
+                "member": "Nirmal Kanti Chatterjee",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1998",
+                "member": "Tapan Sikdar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Tapan Sikdar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Amitava Nandy",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2009",
+                "member": "Saugata Roy",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Saugata Roy",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Saugata Roy",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2024",
+                "member": "Saugata Roy",
+                "party": "Trinamool Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Saugata Roy",
+                "winner_party": "AITC",
+                "winner_votes": 528579,
+                "winner_pct": 41.95,
+                "runner_up": "Shilbhadra Dutta",
+                "runner_party": "BJP",
+                "runner_votes": 457919,
+                "runner_pct": 36.34,
+                "margin_votes": 70660,
+                "margin_pct": 5.61,
+                "nota_votes": 11334,
+                "nota_pct": 0.9,
+                "turnout_pct": 73.81
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sougata Roy",
+                "winner_party": "AITC",
+                "winner_votes": 512062,
+                "winner_pct": 42.51,
+                "runner_up": "Samik Bhattacharya",
+                "runner_party": "BJP",
+                "runner_votes": 459063,
+                "runner_pct": 38.11,
+                "margin_votes": 53002,
+                "margin_pct": 4.4,
+                "nota_votes": 14491,
+                "nota_pct": 1.2,
+                "turnout_pct": 76.92
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Sougata Roy",
+                "winner_party": "AITC",
+                "winner_votes": 483244,
+                "winner_pct": 42.67,
+                "runner_up": "Dr. Asim Dasgupta",
+                "runner_party": "CPI(M)",
+                "runner_votes": 328310,
+                "runner_pct": 28.99,
+                "margin_votes": 154934,
+                "margin_pct": 13.68,
+                "nota_votes": 16837,
+                "nota_pct": 1.49,
+                "turnout_pct": 80.56
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Sougata Roy",
+                "winner_party": "AITC",
+                "winner_votes": 458988,
+                "winner_pct": 47.04,
+                "runner_up": "Amitava Nandy",
+                "runner_party": "CPI(M)",
+                "runner_votes": 438510,
+                "runner_pct": 44.94,
+                "margin_votes": 20478,
+                "margin_pct": 2.09,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.49
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Amitava Nandy",
+                "winner_party": "CPI(M)",
+                "winner_votes": 619325,
+                "winner_pct": 49.7,
+                "runner_up": "Tapan Sikdar",
+                "runner_party": "BJP",
+                "runner_votes": 521073,
+                "runner_pct": 41.9,
+                "margin_votes": 98252,
+                "margin_pct": 7.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.7
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Tapan Sikdar",
+                "winner_party": "BJP",
+                "winner_votes": 614471,
+                "winner_pct": 51.59,
+                "runner_up": "Anil Bhattacharya",
+                "runner_party": "CPI(M)",
+                "runner_votes": 479910,
+                "runner_pct": 40.29,
+                "margin_votes": 134561,
+                "margin_pct": 11.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.7
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Tapan Sikdar",
+                "winner_party": "BJP",
+                "winner_votes": 631383,
+                "winner_pct": 50.7,
+                "runner_up": "Nirmal Kanti Chatterjee",
+                "runner_party": "CPI(M)",
+                "runner_votes": 493978,
+                "runner_pct": 39.7,
+                "margin_votes": 137405,
+                "margin_pct": 10.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.9
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Nirmal Kanti Chatterjee",
+                "winner_party": "CPI(M)",
+                "winner_votes": 580455,
+                "winner_pct": 47.4,
+                "runner_up": "Asutosh Laha",
+                "runner_party": "INC",
+                "runner_votes": 522164,
+                "runner_pct": 42.7,
+                "margin_votes": 58291,
+                "margin_pct": 4.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.1
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Nirmal Kanti Chatterjee",
+                "winner_party": "CPI(M)",
+                "winner_votes": 446564,
+                "winner_pct": 46.1,
+                "runner_up": "Lal Bahadur Singh",
+                "runner_party": "INC",
+                "runner_votes": 341699,
+                "runner_pct": 35.03,
+                "margin_votes": 104865,
+                "margin_pct": 10.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.8
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Nirmal Kanti Chatterjee",
+                "winner_party": "CPI(M)",
+                "winner_votes": 556139,
+                "winner_pct": 55.2,
+                "runner_up": "Asutosh Laha",
+                "runner_party": "INC",
+                "runner_votes": 439135,
+                "runner_pct": 43.6,
+                "margin_votes": 117004,
+                "margin_pct": 11.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 79.2
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Asutosh Laha",
+                "winner_party": "INC",
+                "winner_votes": 381984,
+                "winner_pct": 49,
+                "runner_up": "Niren Ghosh",
+                "runner_party": "CPI(M)",
+                "runner_votes": 379281,
+                "runner_pct": 48.7,
+                "margin_votes": 2703,
+                "margin_pct": 0.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.4
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Niren Ghosh",
+                "winner_party": "CPI(M)",
+                "winner_votes": 368214,
+                "winner_pct": 61.07,
+                "runner_up": "Barid Baran Das",
+                "runner_party": "INC(I)",
+                "runner_votes": 202542,
+                "runner_pct": 33.59,
+                "margin_votes": 165672,
+                "margin_pct": 15.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.3
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Ashok Krishna Dutt",
+                "winner_party": "BLD",
+                "winner_votes": 215766,
+                "winner_pct": 51.13,
+                "runner_up": "Indrajit Gupta",
+                "runner_party": "CPI",
+                "runner_votes": 193986,
+                "runner_pct": 45.97,
+                "margin_votes": 21780,
+                "margin_pct": 5.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.73
+            }
+        }
+    }
+}

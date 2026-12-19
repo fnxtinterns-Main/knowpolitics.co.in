@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 168,
+        "starred_count": 14,
+        "unstarred_count": 154,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Deployment of Security Guards in Housing Societies",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Fair Price Shops Under Pds In Bihar",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4010_m1EVEQ.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Verification under PM-KISAN",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3763_s8CSiz.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Special Financial Scheme for Easy Loan in Bihar",
+                "type": "Starred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS305_Y2D5xQ.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "UG and PG Seats in Medical College",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3394_dNH5hS.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Socio-Economic Upliftment of Divyangjans",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2547_ZmRiC2.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Unified Pension Scheme",
+                "type": "Starred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS207_qQjySF.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Empowerment of Women and Children",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2213_CWyXD0.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Impact of Rising Fuel Prices",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1917_DdMutH.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "New Post Offices in Bihar",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1766_ZG3eIT.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Revision of Rural Development Policy",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1559_odXWxL.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Assessment of Quality of Education Imparted in Schools",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1208_M1jPEW.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Promotion of AYUSH Systems of Medicine",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU946_RRnUfT.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Emergency Services on NHs",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU834_v1CvpK.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Domestic Production of Crude Oil and Natural Gas",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU894_0YtgVt.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "6,76,0,2,7",
+        "allocated_cr": 15.57,
+        "expenditure_cr": 5.66,
+        "works_recommended": 81,
+        "works_sanctioned": 75,
+        "works_completed": 45,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2024-2025\/172412-6.5 Purchase of books and periodicals for libraries \/ digitization of library books",
+                "description": "Baniyapur Prakhand ke 20 High School, College me Pustak ki aapurti",
+                "agency": "SARAN(DISTRICT PLANNING OFFICE SARAN CHAPRA_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP316\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2024-2025\/172413-6.5 Purchase of books and periodicals for libraries \/ digitization of library books",
+                "description": "Lahladpur Prakhand ke 20 High School, College me Pustak ki aapurti",
+                "agency": "SARAN(DISTRICT PLANNING OFFICE SARAN CHAPRA_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP316\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2024-2025\/172408-6.5 Purchase of books and periodicals for libraries \/ digitization of library books",
+                "description": "Jalalpur Prakhand ke 20 High School, College me Pustak ki aapurti",
+                "agency": "SARAN(DISTRICT PLANNING OFFICE SARAN CHAPRA_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP316\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2024-2025\/172411-6.5 Purchase of books and periodicals for libraries \/ digitization of library books",
+                "description": "Masrakh Prakhand ke 20 High School, College me Pustak ki aapurti",
+                "agency": "SARAN(DISTRICT PLANNING OFFICE SARAN CHAPRA_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP316\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2024-2025\/172409-6.5 Purchase of books and periodicals for libraries \/ digitization of library books",
+                "description": "Isuwapur Prakhand ke 20 High School, College me Pustak ki aapurti",
+                "agency": "SARAN(DISTRICT PLANNING OFFICE SARAN CHAPRA_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP316\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2024-2025\/172410-6.5 Purchase of books and periodicals for libraries \/ digitization of library books",
+                "description": "Panapur Prakhand ke 20 High School, College me Pustak ki aapurti",
+                "agency": "SARAN(DISTRICT PLANNING OFFICE SARAN CHAPRA_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP316\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/212912-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Maharajganj Nagar Panchayat Antargat Gorakh Singh Mahavidyalaya Campus me Prashasnik Bhawan ke Samne Wali Sadak ka PCC Nirman",
+                "agency": "SIWAN(DISTRICT PLANNING OFFICER SIWAN_IDA)",
+                "amount_lakh": 6.36,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/212913-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Maharajganj Nagar Panchayat Antargat Gorakh Singh Mahavidyalaya ke Prangan me Chabutra ka Nirman Karya",
+                "agency": "SIWAN(DISTRICT PLANNING OFFICER SIWAN_IDA)",
+                "amount_lakh": 1.89,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/221399-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Goraiyakothi Prakhand ke Panchayat Barhoga Purushotam Antargat Gram Barhoga Yadu me Panchayt Bhawan and Anganwari Kendra ka Chahardiwari Nirman Karya",
+                "agency": "SIWAN(DISTRICT PLANNING OFFICER SIWAN_IDA)",
+                "amount_lakh": 5.34,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/221404-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Prakhand Goraiyakothi ke Panchayat Hariharpur Kala Antargat Gram Hariharpur Kala me Nahar Pul ke Najdeek Ghat ka NIrman Karya",
+                "agency": "SIWAN(DISTRICT PLANNING OFFICER SIWAN_IDA)",
+                "amount_lakh": 7.97,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/212914-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Maharajganj Prakhand ke Gram Mahuari Bazar par Swantantra Senani Late Chandrama Prasad ke Murti ke Pas Chabutra ka Nirman Karya",
+                "agency": "SIWAN(DISTRICT PLANNING OFFICER SIWAN_IDA)",
+                "amount_lakh": 4.43,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/221400-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Goraiyakothi Prakahnd ke Panchayt Mahammadpur Antargat Gram Mahammadpur me Nadi ke Kinare Ghat ka Nirman Karya",
+                "agency": "SIWAN(DISTRICT PLANNING OFFICER SIWAN_IDA)",
+                "amount_lakh": 7.97,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/206111-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Baniyapur Prakhand ke Gram Bhagwanpur me khata no. 611, Sarve No. 583 Par Ghat ka Nirman Karya",
+                "agency": "SARAN(DISTRICT PLANNING OFFICE SARAN CHAPRA_IDA)",
+                "amount_lakh": 11.2,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/206110-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Baniyapur Prakhand ke Gram Kolhua me Khata no.238, Sarve No.1746 Par Ghat ka Nirman Karya.",
+                "agency": "SARAN(DISTRICT PLANNING OFFICE SARAN CHAPRA_IDA)",
+                "amount_lakh": 11.2,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/227534-1.3 Construction of buildings for community cultural activities",
+                "description": "Manjhi Prakhand ke Gram Manjhi me Hardev Yadav Kanya High School ke Pragan me Khata No. 1445, Sarve No. 4595 Par KalaManch ka Nirman.",
+                "agency": "SARAN(DISTRICT PLANNING OFFICE SARAN CHAPRA_IDA)",
+                "amount_lakh": 8.4,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/221402-1.5 Construction of community centers and community halls",
+                "description": "Goraiyakoth Panchayat Antarat Goraiyakothi Narayan Karmyogi Uchch Vidalaya ke Prangan me Shabadi Bhawan ka Nirman Karya",
+                "agency": "SIWAN(DISTRICT PLANNING OFFICER SIWAN_IDA)",
+                "amount_lakh": 14.83,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/227533-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Manjhi Prakhand ke Gram Madansath me Shiv Mandir ke pas Khata No. 03, Sarve No. 2040 Par Ghat ka Nirman",
+                "agency": "SARAN(DISTRICT PLANNING OFFICE SARAN CHAPRA_IDA)",
+                "amount_lakh": 9.16,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/238106-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Gram Gurdaha kala me khata no.111, sarve no. 315 par ghat ka nirman.",
+                "agency": "SARAN(DISTRICT PLANNING OFFICE SARAN CHAPRA_IDA)",
+                "amount_lakh": 10.2,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/237837-11.6 Construction of public staircase \/ stair ghat for public convenience",
+                "description": "Gram Siswa Khurd me Ndi Par Ghat ka Nirman.",
+                "agency": "SARAN(DISTRICT PLANNING OFFICE SARAN CHAPRA_IDA)",
+                "amount_lakh": 10.21,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP316\/2025-2026\/237835-1.5 Construction of community centers and community halls",
+                "description": "Gram Basdila me Kamal Rishi Kripalu Braham Sthan ke Samip Khata no. 516, Sarve no. 45 par Samudayik Bhawan ka Nirman.",
+                "agency": "SARAN(DISTRICT PLANNING OFFICE SARAN CHAPRA_IDA)",
+                "amount_lakh": 14.76,
+                "date": "",
+                "letter_no": "LN\/MP316\/2025-2026\/37"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Maharajganj,_Bihar_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2013",
+                "member": "Prabhunath Singh",
+                "party": "RJD"
+            },
+            {
+                "year": "2014",
+                "member": "Janardan Singh Sigriwal",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Janardan Singh Sigriwal",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Janardan Singh Sigriwal",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री जनार्दन सिंह सिग्रीवाल (Janardan Singh Sigriwal)",
+                "winner_party": "BJP",
+                "winner_votes": 529533,
+                "winner_pct": 52.22,
+                "runner_up": "Aakash Kumar Singh",
+                "runner_party": "INC",
+                "runner_votes": 426882,
+                "runner_pct": 42.09,
+                "margin_votes": 102651,
+                "margin_pct": 10.13,
+                "nota_votes": 21687,
+                "nota_pct": 2.14,
+                "turnout_pct": 52.27
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Janardan Singh Sigriwal",
+                "winner_party": "BJP",
+                "winner_votes": 546352,
+                "winner_pct": 56.17,
+                "runner_up": "Randhir Singh",
+                "runner_party": "RJD",
+                "runner_votes": 315580,
+                "runner_pct": 32.44,
+                "margin_votes": 230772,
+                "margin_pct": 23.73,
+                "nota_votes": 22168,
+                "nota_pct": 2.28,
+                "turnout_pct": 53.82
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Janardan Singh Sigriwal",
+                "winner_party": "BJP",
+                "winner_votes": 320753,
+                "winner_pct": 37.88,
+                "runner_up": "Prabhunath Singh",
+                "runner_party": "RJD",
+                "runner_votes": 282338,
+                "runner_pct": 33.34,
+                "margin_votes": 38415,
+                "margin_pct": 4.54,
+                "nota_votes": 23404,
+                "nota_pct": 2.76,
+                "turnout_pct": 51.56
+            },
+            "2013": {
+                "year": 2013,
+                "winner": "Prabhunath Singh",
+                "winner_party": "RJD",
+                "winner_votes": 233452,
+                "winner_pct": 50.2,
+                "runner_up": "Prashant Kumar Shahi",
+                "runner_party": "JD(U)",
+                "runner_votes": 156890,
+                "runner_pct": 33.6,
+                "margin_votes": 76562,
+                "margin_pct": 26.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 31.05
+            }
+        }
+    }
+}

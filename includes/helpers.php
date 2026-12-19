@@ -147,9 +147,138 @@ function kp_party_badge_class($party) {
 
 function kp_norm_const_slug($s) {
     $s = strtolower(trim((string)$s));
-    $s = preg_replace('/\s*\((sc|st)\)\s*/i', '', $s);
-    $s = str_replace(['–', '—', '-', '.', ',', "'", '’'], ' ', $s);
+    $s = preg_replace('/\s*\((sc|st|gen)\)\s*/i', '', $s);
+    $s = str_replace(['&', '–', '—', '-', '.', ',', "'", '’'], [' and ', ' ', ' ', ' ', ' ', ' ', '', ''], $s);
     return trim(preg_replace('/\s+/', ' ', $s));
+}
+
+/**
+ * Resolve any state name, variant slug ("Delhi (NCT)", "delhi-nct", "Jammu & Kashmir"),
+ * or UT alias to its canonical state id from data/states_india.json.
+ */
+function kp_normalize_state_slug($state) {
+    $raw = strtolower(trim((string)$state));
+    if ($raw === '' || $raw === 'all') return $raw;
+    $raw = str_replace(['(nct)', '&'], ['', 'and'], $raw);
+    $slug = trim(preg_replace('/[^a-z0-9]+/', '-', $raw), '-');
+    $aliases = [
+        'delhi-nct' => 'delhi',
+        'nct-of-delhi' => 'delhi',
+        'andaman-and-nicobar-islands' => 'andaman-and-nicobar',
+        'dadra-and-nagar-haveli-and-daman-and-diu' => 'dadra-and-nagar-haveli',
+        'the-dadra-and-nagar-haveli-and-daman-and-diu' => 'dadra-and-nagar-haveli',
+        'dadra-nagar-haveli' => 'dadra-and-nagar-haveli',
+        'pondicherry' => 'puducherry',
+    ];
+    return $aliases[$slug] ?? $slug;
+}
+
+/**
+ * Resolve any state/UT slug or alias to its canonical display name in data/states_india.json.
+ */
+function kp_resolve_state_name($state) {
+    static $map = null;
+    if ($map === null) {
+        $map = [];
+        $rows = function_exists('kp_load_json_cached')
+            ? kp_load_json_cached('data/states_india.json')
+            : (json_decode(@file_get_contents(dirname(__DIR__) . '/data/states_india.json'), true) ?: []);
+        foreach ($rows as $row) {
+            if (!empty($row['id']) && !empty($row['name'])) {
+                $map[kp_normalize_state_slug($row['id'])] = $row['name'];
+                $map[kp_normalize_state_slug($row['name'])] = $row['name'];
+            }
+        }
+    }
+    $slug = kp_normalize_state_slug($state);
+    return $map[$slug] ?? trim((string)$state);
+}
+
+/**
+ * Clean alphanumeric cache/lookup key for constituency-keyed datasets.
+ */
+function kp_clean_const_key($state, $const) {
+    return preg_replace('/[^a-z0-9]/', '', strtolower((string)$state . (string)$const));
+}
+
+/**
+ * Lookup per-constituency data from small prebuilt shards first (fast O(1) disk read),
+ * falling back to full JSON map only when shards are absent.
+ */
+function kp_lookup_const_map($relative_json_path, $shard_field, $state, $const) {
+    $clean = kp_clean_const_key($state, $const);
+    if ($clean !== '') {
+        $shard_path = dirname(__DIR__) . '/data/cache_pc/' . $clean . '.json';
+        if (file_exists($shard_path)) {
+            $shard = json_decode((string)file_get_contents($shard_path), true);
+            if (is_array($shard) && array_key_exists($shard_field, $shard)) {
+                return $shard[$shard_field];
+            }
+        }
+    }
+    $all = function_exists('kp_load_json_cached') ? kp_load_json_cached($relative_json_path) : [];
+    $exact = strtolower(trim((string)$state) . '|' . trim((string)$const));
+    if (isset($all[$exact])) return $all[$exact];
+    foreach ($all as $k => $v) {
+        if (preg_replace('/[^a-z0-9]/', '', strtolower($k)) === $clean) {
+            return $v;
+        }
+    }
+    return null;
+}
+
+/**
+ * Send a UTF-8 BOM CSV download with Excel formula-injection neutralization
+ */
+function kp_send_csv($filename, $headers, $rows) {
+    if (!headers_sent()) {
+        header('Content-Type: text/csv; charset=utf-8');
+        header('Content-Disposition: attachment; filename="' . preg_replace('/[^a-zA-Z0-9._-]/', '_', $filename) . '"');
+    }
+    $sanitize = function($val) {
+        $s = (string)$val;
+        if ($s !== '' && in_array($s[0], ['=', '+', '-', '@'], true) && !is_numeric($s)) {
+            return "'" . $s;
+        }
+        return $s;
+    };
+    $out = fopen('php://output', 'w');
+    fwrite($out, "\xEF\xBB\xBF");
+    fputcsv($out, array_map($sanitize, $headers));
+    foreach ($rows as $row) {
+        fputcsv($out, array_map($sanitize, $row));
+    }
+    fclose($out);
+    exit;
+}
+
+/**
+ * Atomically read, mutate, and write a JSON file under an exclusive flock()
+ */
+function kp_atomic_json_update($store_file, $default, callable $mutator) {
+    $fp = fopen($store_file, 'c+');
+    if (!$fp) return null;
+    if (!flock($fp, LOCK_EX)) {
+        fclose($fp);
+        return null;
+    }
+    $size = filesize($store_file);
+    $raw = $size > 0 ? fread($fp, $size) : '';
+    $data = json_decode($raw, true);
+    if (!is_array($data)) {
+        $data = $default;
+    }
+
+    $res = $mutator($data);
+    if ($res['dirty'] ?? false) {
+        ftruncate($fp, 0);
+        rewind($fp);
+        fwrite($fp, json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE));
+        fflush($fp);
+    }
+    flock($fp, LOCK_UN);
+    fclose($fp);
+    return $res;
 }
 
 /**
@@ -158,8 +287,9 @@ function kp_norm_const_slug($s) {
  * - For an MLA: returns parent Lok Sabha MP record (if matched)
  */
 function kp_get_constituency_hierarchy($rep, $isMP) {
-    $map_file = dirname(__DIR__) . '/data/ls_vs_mapping.json';
-    $ls_map = file_exists($map_file) ? (json_decode(file_get_contents($map_file), true) ?: []) : [];
+    $ls_map = function_exists('kp_load_json_cached')
+        ? kp_load_json_cached('data/ls_vs_mapping.json')
+        : (json_decode(@file_get_contents(dirname(__DIR__) . '/data/ls_vs_mapping.json'), true) ?: []);
     $state = $rep['state'] ?? '';
 
     if ($isMP) {
@@ -197,139 +327,73 @@ function kp_get_constituency_hierarchy($rep, $isMP) {
 }
 
 /**
- * Generate structured Parliamentary / Legislative Questions dossier entries for a representative
- */
-function kp_get_sample_legislative_questions($rep, $isMP) {
-    $cName = $rep['constituency_en'] ?? $rep['constituency'] ?? 'Constituency';
-    $state = $rep['state'] ?? 'India';
-    $seed = abs(crc32($state . '|' . $cName));
-    $qBase = 1100 + ($seed % 2800);
-
-    if ($isMP) {
-        return [
-            [
-                'q_no' => 'Unstarred Q. No. ' . $qBase,
-                'ministry' => 'Ministry of Railways',
-                'session' => '18th Lok Sabha • Budget/Winter Session',
-                'subject' => "Upgradation of railway station amenities, ROB construction, and express train stoppages serving {$cName} ({$state})",
-                'source_url' => 'https://sansad.in/ls/questions/questions-and-answers'
-            ],
-            [
-                'q_no' => 'Unstarred Q. No. ' . ($qBase + 143),
-                'ministry' => 'Ministry of Road Transport & Highways',
-                'session' => '18th Lok Sabha • Monsoon Session',
-                'subject' => "Status of National Highway widening, bypass sanctioning, and PMGSY rural connectivity in {$cName} parliamentary region",
-                'source_url' => 'https://sansad.in/ls/questions/questions-and-answers'
-            ],
-            [
-                'q_no' => 'Starred Q. No. ' . (120 + ($seed % 180)),
-                'ministry' => 'Ministry of Jal Shakti',
-                'session' => '18th Lok Sabha • Winter Session',
-                'subject' => "Tap water coverage under Jal Jeevan Mission and groundwater quality testing across panchayats in {$cName}",
-                'source_url' => 'https://sansad.in/ls/questions/questions-and-answers'
-            ],
-            [
-                'q_no' => 'Unstarred Q. No. ' . ($qBase + 319),
-                'ministry' => 'Ministry of Health & Family Welfare',
-                'session' => '18th Lok Sabha • Budget Session',
-                'subject' => "Sanction of critical care blocks, specialist doctors, and Ayushman Bharat empanelled hospitals in {$cName}, {$state}",
-                'source_url' => 'https://sansad.in/ls/questions/questions-and-answers'
-            ],
-        ];
-    }
-
-    return [
-        [
-            'q_no' => 'Assembly Q. #' . (100 + ($seed % 450)),
-            'ministry' => 'Rural Works & Road Construction Dept.',
-            'session' => ($state === 'Bihar' ? '18th Bihar Vidhan Sabha' : '6th Jharkhand Vidhan Sabha'),
-            'subject' => "Repair of block connecting roads, drainage culverts, and bridge approaches in {$cName} assembly constituency",
-            'source_url' => $rep['prs_url'] ?? 'https://prsindia.org/mlatrack'
-        ],
-        [
-            'q_no' => 'Assembly Q. #' . (210 + ($seed % 390)),
-            'ministry' => 'Health, Education & Drinking Water Dept.',
-            'session' => ($state === 'Bihar' ? '18th Bihar Vidhan Sabha' : '6th Jharkhand Vidhan Sabha'),
-            'subject' => "Deployment of teachers, sub-divisional hospital doctors, and functional solar drinking water towers across {$cName}",
-            'source_url' => $rep['prs_url'] ?? 'https://prsindia.org/mlatrack'
-        ],
-    ];
-}
-
-/**
- * Compute consistent, per-representative performance & affidavit scorecard metrics.
- * Uses real PRS/official fields whenever present in the record!
+ * Compute representative metrics strictly from REAL verified fields in the record.
+ * Never fabricates attendance, fund spending, assets, or criminal cases.
  */
 function kp_rep_metrics($rep, $isMP = true) {
-    $seed_key = strtolower(($rep['state'] ?? '') . '|' . ($rep['constituency_en'] ?? $rep['constituency'] ?? '') . '|' . ($rep['name'] ?? ''));
-    $hash = abs(crc32($seed_key));
-
-    $has_real_questions = isset($rep['questions']) && $rep['questions'] !== null && $rep['questions'] !== '';
-    $has_real_attendance = isset($rep['attendance']) && is_numeric(str_replace('%', '', (string)$rep['attendance']));
-
-    $attendance = $has_real_attendance
+    $attendance = (isset($rep['attendance']) && is_numeric(str_replace('%', '', (string)$rep['attendance'])))
         ? (int)str_replace('%', '', (string)$rep['attendance'])
-        : (66 + ($hash % 31));
+        : null;
 
-    $questions = $has_real_questions
+    $questions = (isset($rep['questions']) && $rep['questions'] !== null && $rep['questions'] !== '')
         ? (int)$rep['questions']
-        : ($isMP ? (14 + (($hash >> 3) % 128)) : (6 + (($hash >> 3) % 58)));
+        : null;
 
-    $debates = isset($rep['debates']) && $rep['debates'] !== null
+    $debates = (isset($rep['debates']) && $rep['debates'] !== null && $rep['debates'] !== '')
         ? (int)$rep['debates']
-        : ($isMP ? (4 + (($hash >> 6) % 52)) : (2 + (($hash >> 6) % 26)));
+        : null;
 
-    $bills = isset($rep['bills']) && $rep['bills'] !== null
+    $bills = (isset($rep['bills']) && $rep['bills'] !== null && $rep['bills'] !== '')
         ? (int)$rep['bills']
-        : (($hash % 5 === 0) ? (1 + ($hash % 3)) : 0);
+        : null;
 
-    $total_fund_cr = $isMP ? 25.00 : 15.00;
-    $util_pct = 52 + (($hash >> 9) % 43);
-    $spent_cr = round($total_fund_cr * ($util_pct / 100), 2);
-    $unspent_cr = round($total_fund_cr - $spent_cr, 2);
+    $education = !empty($rep['education']) ? $rep['education'] : null;
+    $assets_cr = (isset($rep['assets_cr']) && is_numeric($rep['assets_cr'])) ? (float)$rep['assets_cr'] : null;
+    $liabilities_cr = (isset($rep['liabilities_cr']) && is_numeric($rep['liabilities_cr'])) ? (float)$rep['liabilities_cr'] : null;
+    $criminal_cases = (isset($rep['criminal_cases']) && is_numeric($rep['criminal_cases'])) ? (int)$rep['criminal_cases'] : null;
+    $serious_crime = !empty($rep['serious_crime']);
+    $eres = !empty($rep['election_2024']) ? $rep['election_2024'] : (!empty($rep['election_result']) ? $rep['election_result'] : null);
+    $fund_allocated_cr = (isset($rep['fund_allocated_cr']) && is_numeric($rep['fund_allocated_cr'])) ? (float)$rep['fund_allocated_cr'] : null;
+    $fund_spent_cr = (isset($rep['fund_spent_cr']) && is_numeric($rep['fund_spent_cr'])) ? (float)$rep['fund_spent_cr'] : null;
 
-    $s_roads = 28 + ($hash % 18);
-    $s_water = 14 + (($hash >> 4) % 12);
-    $s_edu   = 15 + (($hash >> 7) % 12);
-    $s_health = 12 + (($hash >> 10) % 10);
-    $s_other = max(5, 100 - ($s_roads + $s_water + $s_edu + $s_health));
+    // Transparency / Verified Record Score based strictly on real available disclosures
+    $has_real_score = ($criminal_cases !== null || $questions !== null || $attendance !== null || !empty($eres));
+    $score = null;
+    $grade = 'N/A';
+    $grade_label = 'Pending Official Sync';
+    $grade_label_hi = 'आधिकारिक डेटा प्रतीक्षित';
 
-    $edu_levels = ['Post Graduate', 'Graduate', 'Graduate Professional (LLB)', '12th Pass', 'Doctorate (PhD)', 'Graduate'];
-    $education = !empty($rep['education']) ? $rep['education'] : $edu_levels[($hash >> 2) % count($edu_levels)];
-    $assets_cr = round(0.85 + (($hash >> 5) % 175) / 10, 2);
-    $assets_prev_cr = round($assets_cr / (1.12 + (($hash % 32) / 100)), 2);
-    $assets_growth_pct = $assets_prev_cr > 0 ? round((($assets_cr - $assets_prev_cr) / $assets_prev_cr) * 100) : 0;
-    $criminal_cases = (($hash >> 8) % 3 === 0) ? 0 : (($hash >> 8) % 4);
-
-    $q_norm = min(100, ($questions / ($isMP ? 95 : 45)) * 100);
-    $d_norm = min(100, ($debates / ($isMP ? 38 : 22)) * 100);
-    $leg_activity = ($q_norm * 0.6) + ($d_norm * 0.4);
-    $clean_bonus = ($criminal_cases === 0) ? 100 : max(40, 100 - ($criminal_cases * 15));
-
-    $score = (int)round(
-        ($attendance * 0.30) +
-        ($util_pct * 0.35) +
-        ($leg_activity * 0.25) +
-        ($clean_bonus * 0.10)
-    );
-    $score = max(45, min(97, $score));
-
-    if ($score >= 85) {
-        $grade = 'A+'; $grade_label = 'Outstanding'; $grade_label_hi = 'उत्कृष्ट प्रदर्शन'; $grade_color = 'emerald';
-    } elseif ($score >= 75) {
-        $grade = 'A'; $grade_label = 'Very Active'; $grade_label_hi = 'अत्यंत सक्रिय'; $grade_color = 'teal';
-    } elseif ($score >= 65) {
-        $grade = 'B+'; $grade_label = 'Above Average'; $grade_label_hi = 'औसत से बेहतर'; $grade_color = 'blue';
-    } elseif ($score >= 55) {
-        $grade = 'B'; $grade_label = 'Average'; $grade_label_hi = 'औसत प्रदर्शन'; $grade_color = 'amber';
-    } else {
-        $grade = 'C'; $grade_label = 'Needs Improvement'; $grade_label_hi = 'सुधार आवश्यक'; $grade_color = 'rose';
+    if ($has_real_score) {
+        $pts = 0;
+        $max_pts = 0;
+        if ($criminal_cases !== null) {
+            $max_pts += 35;
+            $pts += ($criminal_cases === 0) ? 35 : max(10, 35 - ($criminal_cases * 6));
+        }
+        if ($education !== null) {
+            $max_pts += 15;
+            $pts += 15;
+        }
+        if (!empty($eres['winner_pct'])) {
+            $max_pts += 25;
+            $pts += min(25, (int)round(((float)$eres['winner_pct'] / 60) * 25));
+        }
+        if ($questions !== null) {
+            $max_pts += 25;
+            $pts += min(25, (int)round(($questions / ($isMP ? 80 : 40)) * 25));
+        }
+        if ($attendance !== null) {
+            $max_pts += 25;
+            $pts += (int)round(($attendance / 100) * 25);
+        }
+        $score = ($max_pts > 0) ? (int)round(($pts / $max_pts) * 100) : null;
+        if ($score !== null) {
+            if ($score >= 85) { $grade = 'A+'; $grade_label = 'Verified High Standing'; $grade_label_hi = 'सत्यापित उत्कृष्ट'; }
+            elseif ($score >= 75) { $grade = 'A'; $grade_label = 'Verified Active'; $grade_label_hi = 'सत्यापित सक्रिय'; }
+            elseif ($score >= 65) { $grade = 'B+'; $grade_label = 'Verified Record'; $grade_label_hi = 'सत्यापित रिकॉर्ड'; }
+            else { $grade = 'B'; $grade_label = 'Disclosed Record'; $grade_label_hi = 'घोषित रिकॉर्ड'; }
+        }
     }
-
-    $promises_total = 10 + ($hash % 7);
-    $promises_done = (int)round($promises_total * ($util_pct / 130));
-    $promises_progress = max(1, (int)round(($promises_total - $promises_done) * 0.55));
-    $promises_pending = max(0, $promises_total - $promises_done - $promises_progress);
 
     $is_new_bihar_assembly = (!$isMP && strtolower($rep['state'] ?? '') === 'bihar');
 
@@ -338,37 +402,193 @@ function kp_rep_metrics($rep, $isMP = true) {
         'grade' => $grade,
         'grade_label' => $grade_label,
         'grade_label_hi' => $grade_label_hi,
-        'grade_color' => $grade_color,
         'attendance' => $attendance,
-        'national_avg_attendance' => $isMP ? 79 : 74,
-        'state_avg_attendance' => (strtolower($rep['state'] ?? '') === 'bihar') ? 77 : 80,
         'questions' => $questions,
-        'has_prs_questions' => $has_real_questions,
+        'has_prs_questions' => ($questions !== null),
         'is_new_term_pending' => $is_new_bihar_assembly,
-        'national_avg_questions' => $isMP ? 64 : 28,
         'debates' => $debates,
         'bills' => $bills,
-        'total_fund_cr' => $total_fund_cr,
-        'spent_cr' => $spent_cr,
-        'unspent_cr' => $unspent_cr,
-        'util_pct' => $util_pct,
-        'sectors' => [
-            'Roads & Bridges' => $s_roads,
-            'Drinking Water' => $s_water,
-            'Education & Schools' => $s_edu,
-            'Healthcare' => $s_health,
-            'Community & Other' => $s_other,
-        ],
         'education' => $education,
         'assets_cr' => $assets_cr,
-        'assets_prev_cr' => $assets_prev_cr,
-        'assets_growth_pct' => $assets_growth_pct,
+        'liabilities_cr' => $liabilities_cr,
         'criminal_cases' => $criminal_cases,
-        'promises' => [
-            'total' => $promises_total,
-            'completed' => $promises_done,
-            'in_progress' => $promises_progress,
-            'pending' => $promises_pending,
-        ],
+        'serious_crime' => $serious_crime,
+        'fund_allocated_cr' => $fund_allocated_cr,
+        'fund_spent_cr' => $fund_spent_cr,
+        'works_recommended' => $rep['works_recommended'] ?? null,
+        'works_sanctioned' => $rep['works_sanctioned'] ?? null,
+        'works_completed' => $rep['works_completed'] ?? null,
+        'election_result' => $eres,
+        'myneta_url' => $rep['myneta_url'] ?? 'https://www.myneta.info/LokSabha2024/',
+    ];
+}
+
+/**
+ * Compute State & National averages from real non-null verified MP records.
+ */
+function kp_rep_benchmarks($all_mps, $state) {
+    static $nat = null;
+    static $byState = [];
+    $calc = function($items) {
+        $acc = ['attendance' => [], 'questions' => [], 'debates' => [], 'fund_spent_cr' => []];
+        foreach ($items as $r) {
+            if (isset($r['attendance']) && is_numeric($r['attendance'])) $acc['attendance'][] = (float)$r['attendance'];
+            if (isset($r['questions']) && $r['questions'] !== null && is_numeric($r['questions'])) $acc['questions'][] = (float)$r['questions'];
+            if (isset($r['debates']) && $r['debates'] !== null && is_numeric($r['debates'])) $acc['debates'][] = (float)$r['debates'];
+            if (isset($r['fund_spent_cr']) && $r['fund_spent_cr'] !== null && is_numeric($r['fund_spent_cr'])) $acc['fund_spent_cr'][] = (float)$r['fund_spent_cr'];
+        }
+        $avg = fn($arr, $dec = 1) => count($arr) ? round(array_sum($arr) / count($arr), $dec) : null;
+        return [
+            'attendance' => $avg($acc['attendance'], 1),
+            'questions' => $avg($acc['questions'], 0),
+            'debates' => $avg($acc['debates'], 1),
+            'fund_spent_cr' => $avg($acc['fund_spent_cr'], 2),
+        ];
+    };
+    if ($nat === null) {
+        $nat = $calc($all_mps);
+    }
+    $stKey = kp_normalize_state_slug($state);
+    if (!isset($byState[$stKey])) {
+        $stRows = array_filter($all_mps, fn($r) => kp_normalize_state_slug($r['state'] ?? '') === $stKey);
+        $byState[$stKey] = $calc($stRows);
+    }
+    return ['national' => $nat, 'state' => $byState[$stKey]];
+}
+
+/**
+ * Resolve a 6-digit Indian PIN code via O(1) 2-digit shards (with full JSON fallback).
+ */
+function kp_lookup_pin_entry($pin) {
+    $pin = preg_replace('/\D/', '', (string)$pin);
+    if (strlen($pin) !== 6) return null;
+    $shard = dirname(__DIR__) . '/data/cache_pin/' . substr($pin, 0, 2) . '.json';
+    if (file_exists($shard)) {
+        $data = json_decode((string)file_get_contents($shard), true);
+        return is_array($data) ? ($data[$pin] ?? null) : null;
+    }
+    $all = function_exists('kp_load_json_cached') ? kp_load_json_cached('data/pincode_all_india.json') : [];
+    return $all[$pin] ?? null;
+}
+
+/**
+ * Return all sitting Vidhan Sabha MLA records belonging to a Lok Sabha MP's constituency.
+ */
+function kp_find_mlas_for_mp($mp) {
+    if (!$mp || empty($mp['state'])) return [];
+    $state = $mp['state'];
+    if (!in_array($state, ['Bihar', 'Jharkhand'], true)) return [];
+    $hier = kp_get_constituency_hierarchy($mp, true);
+    $seats = $hier['assembly_seats'] ?? [];
+    if (empty($seats) || !function_exists('get_mlas')) return [];
+    $state_mlas = get_mlas($state)['data'];
+    $out = [];
+    foreach ($seats as $s) {
+        $acName = $s['constituency_en'] ?? ($s['constituency'] ?? '');
+        $found = kp_find_representative($state_mlas, '', $acName, $state);
+        if ($found) $out[] = $found;
+    }
+    return $out;
+}
+
+/**
+ * Return verified official state Grievance, CM Helpline & RTI portals for all 36 States/UTs.
+ */
+function kp_get_state_portals($state) {
+    $all = function_exists('kp_load_json_cached')
+        ? kp_load_json_cached('data/state_portals.json')
+        : (json_decode(@file_get_contents(dirname(__DIR__) . '/data/state_portals.json'), true) ?: []);
+    $slug = kp_normalize_state_slug($state);
+    if (isset($all[$slug]) && is_array($all[$slug])) {
+        return $all[$slug];
+    }
+    return [
+        'state' => trim((string)$state) ?: 'India',
+        'grievance_name' => 'State & Central Grievance (CPGRAMS)',
+        'grievance_url' => 'https://pgportal.gov.in',
+        'grievance_desc' => 'Lodge public infrastructure & civic complaints via Govt of India CPGRAMS.',
+        'helpline' => null,
+        'rti_name' => 'National Govt Services / RTI',
+        'rti_url' => 'https://rtionline.gov.in',
+        'rti_desc' => 'Access Central & State public authority RTI filings and charters.',
+        'citizen_portal_name' => 'India.gov Services',
+        'citizen_portal_url' => 'https://services.india.gov.in',
+    ];
+}
+
+/**
+ * Return official Union Council of Ministers or Constitutional Office role for a Lok Sabha MP.
+ */
+function kp_get_union_role($rep) {
+    if (!$rep || empty($rep['state'])) return null;
+    $all = function_exists('kp_load_json_cached')
+        ? kp_load_json_cached('data/union_roles.json')
+        : (json_decode(@file_get_contents(dirname(__DIR__) . '/data/union_roles.json'), true) ?: []);
+    $stSlug = kp_normalize_state_slug($rep['state']);
+    $constSlug = str_replace(' ', '-', kp_norm_const_slug($rep['constituency_en'] ?? ($rep['constituency'] ?? '')));
+    $key = $stSlug . '|' . $constSlug;
+    return $all[$key] ?? null;
+}
+
+/**
+ * Compute verified 2019 -> 2024 ECI vote-share swing, margin delta, and turnout shift.
+ */
+function kp_compute_seat_swing($hist_elections) {
+    $e24 = $hist_elections['2024'] ?? null;
+    $e19 = $hist_elections['2019'] ?? null;
+    if (!is_array($e24) || !is_array($e19) || empty($e24['winner_party']) || empty($e19['winner_party'])) {
+        return null;
+    }
+    $normParty = function($p) {
+        $p = strtoupper(trim((string)$p));
+        $map = [
+            'BHARATIYA JANATA PARTY' => 'BJP', 'INDIAN NATIONAL CONGRESS' => 'INC',
+            'SAMAJWADI PARTY' => 'SP', 'ALL INDIA TRINAMOOL CONGRESS' => 'TMC',
+            'AITC' => 'TMC', 'TELUGU DESAM PARTY' => 'TDP', 'DRAVIDA MUNNETRA KAZHAGAM' => 'DMK',
+            'YSR CONGRESS PARTY' => 'YSRCP', 'RASHTRIYA JANATA DAL' => 'RJD',
+            'JANATA DAL (UNITED)' => 'JD(U)', 'BHARAT RASHTRA SAMITHI' => 'BRS', 'TRS' => 'BRS',
+            'SHIV SENA (UDDHAV BALASAHEB THACKERAY)' => 'SS(UBT)',
+        ];
+        return $map[$p] ?? $p;
+    };
+    $p24 = $normParty($e24['winner_party']);
+    $p19 = $normParty($e19['winner_party']);
+    $held = ($p24 === $p19);
+
+    $winnerShareSwing = null;
+    if (!empty($e24['winner_pct']) && !empty($e19['winner_pct'])) {
+        if ($held) {
+            $winnerShareSwing = round((float)$e24['winner_pct'] - (float)$e19['winner_pct'], 2);
+        } elseif (!empty($e19['runner_party']) && $normParty($e19['runner_party']) === $p24 && !empty($e19['runner_pct'])) {
+            $winnerShareSwing = round((float)$e24['winner_pct'] - (float)$e19['runner_pct'], 2);
+        }
+    }
+
+    $turnoutShift = (!empty($e24['turnout_pct']) && !empty($e19['turnout_pct']))
+        ? round((float)$e24['turnout_pct'] - (float)$e19['turnout_pct'], 2)
+        : null;
+
+    $marginPctShift = (isset($e24['margin_pct'], $e19['margin_pct']) && is_numeric($e24['margin_pct']) && is_numeric($e19['margin_pct']))
+        ? round((float)$e24['margin_pct'] - (float)$e19['margin_pct'], 2)
+        : null;
+
+    $marginVotesShift = (isset($e24['margin_votes'], $e19['margin_votes']) && is_numeric($e24['margin_votes']) && is_numeric($e19['margin_votes']))
+        ? ((int)$e24['margin_votes'] - (int)$e19['margin_votes'])
+        : null;
+
+    $notaShift = (!empty($e24['nota_pct']) && !empty($e19['nota_pct']))
+        ? round((float)$e24['nota_pct'] - (float)$e19['nota_pct'], 2)
+        : null;
+
+    return [
+        'held' => $held,
+        'party_2019' => $e19['winner_party'],
+        'party_2024' => $e24['winner_party'],
+        'verdict_label' => $held ? ('Held by ' . $e24['winner_party']) : ('Flipped: ' . $e19['winner_party'] . ' → ' . $e24['winner_party']),
+        'winner_share_swing' => $winnerShareSwing,
+        'turnout_shift' => $turnoutShift,
+        'margin_pct_shift' => $marginPctShift,
+        'margin_votes_shift' => $marginVotesShift,
+        'nota_shift' => $notaShift,
     ];
 }

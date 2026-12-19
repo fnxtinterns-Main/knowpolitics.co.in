@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 68
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 45
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 60
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 71
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 60
+            }
+        ],
+        "total_questions": 67,
+        "starred_count": 4,
+        "unstarred_count": 63,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Implementation of Urban Development Schemes in Telangana",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Ai-Based Early Warning System",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4001_5ShyRc.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Funding of Residential Schools and Hostels for SC, ST and OBC Students",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3783_Ag8Pog.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Malpractices by Institutions Seeking University Recognition",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3596_Roehah.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Waiting List of Organ Transplant",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3272_jzvizr.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of CRIF Setu Bandhan Scheme",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3093_NPuAYr.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Punctuality of Trains",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2901_TJxyv1.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Review of the Implementation of Transgender Persons (Protection of Rights) Act, 2019",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2588_ntvJ8R.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Student Dropouts during Transition Stages",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2465_RLFCeh.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Promotion of Traditional Systems of Medicine",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2174_xBqdrg.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Delay in approval of JJM 2 0",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1845_2UlyxW.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Employment Outcomes under PM VIKAS Scheme",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1672_mPicwE.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "MIS Dashboard",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1517_GfLSQE.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Sanction of Jawahar Navodaya Vidyalayas in uncovered Districts of Telangana",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1292_rF0Ytn.pdf?source=lsapps"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Protection of Historical Monuments in Nalgonda, Telangana",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5918_VBbjYp.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "129,414,0,2,7",
+        "allocated_cr": 16.3,
+        "expenditure_cr": 0.98,
+        "works_recommended": 40,
+        "works_sanctioned": 36,
+        "works_completed": 6,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP18386\/2024-2025\/160114-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "Procurement and Supply of Phaco Machine to TKV Rangacharyulu & Ranganayakamma Lions Eye Hospital, Miryalaguda",
+                "agency": "NALGONDA(DISTRICT COLLECTOR NALGONDA)",
+                "amount_lakh": 38.7,
+                "date": "",
+                "letter_no": "LN\/MP18386\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2025-2026\/210954-5.4 Establishing public ground water recharging facilities",
+                "description": "Laying of Underground Drainage at Lattupalli Srinivas Reddy to  Kumbam Laxmaiah House",
+                "agency": "NALGONDA(DISTRICT COLLECTOR NALGONDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18386\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2025-2026\/210955-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road at  Lattupalli Srinivas Reddy to  Kumbam Laxmaiah House",
+                "agency": "NALGONDA(DISTRICT COLLECTOR NALGONDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18386\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18386\/2025-2026\/220050-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "Renovation and repair of R B Guest House  at Prakasham Bazar Nalgonda",
+                "agency": "NALGONDA(DISTRICT COLLECTOR NALGONDA)",
+                "amount_lakh": 3.98,
+                "date": "",
+                "letter_no": "LN\/MP18386\/2025-2026\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2025-2026\/234902-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road work infront of Dinning hall",
+                "agency": "SURYAPET(DISTRICT COLLECTOR SURYAPET)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18386\/2025-2026\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2025-2026\/234901-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Balance construction work of Dinning Hall",
+                "agency": "SURYAPET(DISTRICT COLLECTOR SURYAPET)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18386\/2025-2026\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2026-2027\/296120-9.5 Installing tube-wells and borewells",
+                "description": "Drilling Water Borewell, Installation of Borewell motor",
+                "agency": "SURYAPET(DISTRICT COLLECTOR SURYAPET)",
+                "amount_lakh": 3,
+                "date": "24-Aug-2026",
+                "letter_no": "LN\/MP18386\/2026-2027\/21"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18386\/2026-2027\/250595-1.5 Construction of community centers and community halls",
+                "description": "Construction of community hall",
+                "agency": "SURYAPET(DISTRICT COLLECTOR SURYAPET)",
+                "amount_lakh": 5,
+                "date": "16-May-2026",
+                "letter_no": "LN\/MP18386\/2025-2026\/9"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2026-2027\/324186-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from N.H.65 to Kakatiya Seva Samithi Building at Kodad Town of Kodad Mandal.",
+                "agency": "SURYAPET(DISTRICT COLLECTOR SURYAPET)",
+                "amount_lakh": 10,
+                "date": "11-Nov-2026",
+                "letter_no": "LN\/MP18386\/2026-2027\/29"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18386\/2026-2027\/324187-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from 2nd Gate to Kakatiya Seva Samithi Building at Kodad Town of Kodad Mandal.",
+                "agency": "SURYAPET(DISTRICT COLLECTOR SURYAPET)",
+                "amount_lakh": 10,
+                "date": "11-Nov-2026",
+                "letter_no": "LN\/MP18386\/2026-2027\/29"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2026-2027\/291064-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from P Laxma Reddy to 60 feet road  in ward no 34",
+                "agency": "SURYAPET(DISTRICT COLLECTOR SURYAPET)",
+                "amount_lakh": 10,
+                "date": "24-Aug-2026",
+                "letter_no": "LN\/MP18386\/2026-2027\/20"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2026-2027\/280915-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying CC Road From P.Laxma Reddy house to sixty feet road",
+                "agency": "SURYAPET(DISTRICT COLLECTOR SURYAPET)",
+                "amount_lakh": 10,
+                "date": "14-Jul-2026",
+                "letter_no": "LN\/MP18386\/2026-2027\/14"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2026-2027\/271220-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from Mustipally Saidulu (H) to Kuncham Srikanth (H) and from Mustipally Janaiah (H) to Kuncham Anjaneyulu (H)",
+                "agency": "NALGONDA(DISTRICT COLLECTOR NALGONDA)",
+                "amount_lakh": 5,
+                "date": "01-Apr-2026",
+                "letter_no": "LN\/MP18386\/2025-2026\/10"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2026-2027\/271221-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of CC Road from Valishetti Padma (H) to Smashanavatika at Marrigudem",
+                "agency": "NALGONDA(DISTRICT COLLECTOR NALGONDA)",
+                "amount_lakh": 5,
+                "date": "01-Apr-2026",
+                "letter_no": "LN\/MP18386\/2025-2026\/10"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2026-2027\/278914-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road in Yadgarpalli village",
+                "agency": "NALGONDA(DISTRICT COLLECTOR NALGONDA)",
+                "amount_lakh": 5,
+                "date": "29-May-2026",
+                "letter_no": "LN\/MP18386\/2026-2027\/13"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2026-2027\/278915-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Balance road of cc road along errakaluva in yadgarpalli village",
+                "agency": "NALGONDA(DISTRICT COLLECTOR NALGONDA)",
+                "amount_lakh": 5,
+                "date": "29-May-2026",
+                "letter_no": "LN\/MP18386\/2026-2027\/13"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2026-2027\/296122-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road from Haliya NSP road to Banjara Bhavan",
+                "agency": "NALGONDA(DISTRICT COLLECTOR NALGONDA)",
+                "amount_lakh": 5,
+                "date": "05-Aug-2026",
+                "letter_no": "LN\/MP18386\/2026-2027\/22"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18386\/2026-2027\/319570-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of internal CC Road  Bit-III at poreddygudem",
+                "agency": "NALGONDA(DISTRICT COLLECTOR NALGONDA)",
+                "amount_lakh": 5,
+                "date": "09-Nov-2026",
+                "letter_no": "LN\/MP18386\/2026-2027\/25"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18386\/2026-2027\/271224-1.5 Construction of community centers and community halls",
+                "description": "Community Hall Development at Indiramma Colony, Ward No. 3",
+                "agency": "NALGONDA(DISTRICT COLLECTOR NALGONDA)",
+                "amount_lakh": 5,
+                "date": "14-Jul-2026",
+                "letter_no": "LN\/MP18386\/2025-2026\/11"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18386\/2026-2027\/275287-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Development of Burial Ground Graveyard at Peddavoora Village Peddavoora Mandal",
+                "agency": "NALGONDA(DISTRICT COLLECTOR NALGONDA)",
+                "amount_lakh": 15,
+                "date": "15-Sep-2026",
+                "letter_no": "LN\/MP18386\/2025-2026\/12"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Nalgonda_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Ravi Narayana Reddy",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1967",
+                "member": "Mohammad Yunus Saleem",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "K. Ramkrishna Reddy",
+                "party": "Telangana Praja Samithi"
+            },
+            {
+                "year": "1977",
+                "member": "Abdul Lateef",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "T. Damodar Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "M. Raghuma Reddy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "Chakilam Srinivasa Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Dharma Bhiksham",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1996",
+                "member": "Dharma Bhiksham",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1998",
+                "member": "Suravaram Sudhakar Reddy",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1999",
+                "member": "Gutha Sukender Reddy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2004",
+                "member": "Suravaram Sudhakar Reddy",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "2009",
+                "member": "Gutha Sukender Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Gutha Sukender Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2019",
+                "member": "N. Uttam Kumar Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2024",
+                "member": "Raghuveer Reddy Kunduru",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Raghuveer Reddy Kunduru",
+                "winner_party": "INC",
+                "winner_votes": 784337,
+                "winner_pct": 60.5,
+                "runner_up": "Shanampudi Saidireddy",
+                "runner_party": "BJP",
+                "runner_votes": 224432,
+                "runner_pct": 17.31,
+                "margin_votes": 559905,
+                "margin_pct": 43.19,
+                "nota_votes": 6086,
+                "nota_pct": 0.47,
+                "turnout_pct": 74.02
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Nalamada Uttam Kumar Reddy",
+                "winner_party": "INC",
+                "winner_votes": 526028,
+                "winner_pct": 44.74,
+                "runner_up": "Vemireddy Narasimha Reddy",
+                "runner_party": "TRS",
+                "runner_votes": 500346,
+                "runner_pct": 42.56,
+                "margin_votes": 25682,
+                "margin_pct": 2.18,
+                "nota_votes": 5560,
+                "nota_pct": 0.47,
+                "turnout_pct": 74.15
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Gutha Sukender Reddy",
+                "winner_party": "INC",
+                "winner_votes": 472093,
+                "winner_pct": 39.69,
+                "runner_up": "Tera Chinnapa Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 278937,
+                "runner_pct": 23.45,
+                "margin_votes": 193156,
+                "margin_pct": 16.24,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.42
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Gutha Sukender Reddy",
+                "winner_party": "INC",
+                "winner_votes": 493849,
+                "winner_pct": 45.78,
+                "runner_up": "Suravaram Sudhakar Reddy",
+                "runner_party": "CPI",
+                "runner_votes": 340867,
+                "runner_pct": 31.6,
+                "margin_votes": 152983,
+                "margin_pct": 14.18,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.14
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Suravaram Sudhakar Reddy",
+                "winner_party": "CPI",
+                "winner_votes": 479511,
+                "winner_pct": 45.76,
+                "runner_up": "Indrasena Reddy",
+                "runner_party": "BJP",
+                "runner_votes": 423360,
+                "runner_pct": 40.4,
+                "margin_votes": 56151,
+                "margin_pct": 5.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.3
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Gutha Sukender Reddy",
+                "winner_party": "TDP",
+                "winner_votes": 427505,
+                "winner_pct": 43.6,
+                "runner_up": "Kanukula Janardhan Reddy",
+                "runner_party": "INC",
+                "runner_votes": 347770,
+                "runner_pct": 35.5,
+                "margin_votes": 79735,
+                "margin_pct": 8.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.2
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Suravaram Sudhakar Reddy",
+                "winner_party": "CPI",
+                "winner_votes": 314983,
+                "winner_pct": 34.6,
+                "runner_up": "V. Hanumantha Rao",
+                "runner_party": "INC",
+                "runner_votes": 290528,
+                "runner_pct": 31.9,
+                "margin_votes": 24455,
+                "margin_pct": 2.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.3
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Dharma Bhiksham",
+                "winner_party": "CPI",
+                "winner_votes": 277336,
+                "winner_pct": 32.6,
+                "runner_up": "Indrasena Reddy",
+                "runner_party": "BJP",
+                "runner_votes": 205579,
+                "runner_pct": 24.2,
+                "margin_votes": 71757,
+                "margin_pct": 8.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.6
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Dharma Bhiksham",
+                "winner_party": "CPI",
+                "winner_votes": 282904,
+                "winner_pct": 41.1,
+                "runner_up": "Chakilam Srinivasa Rao",
+                "runner_party": "INC",
+                "runner_votes": 214327,
+                "runner_pct": 31.1,
+                "margin_votes": 68577,
+                "margin_pct": 10,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.6
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Chalilam Srinivasa Rao",
+                "winner_party": "INC",
+                "winner_votes": 357733,
+                "winner_pct": 47.99,
+                "runner_up": "Rama Sharma Bodddupally",
+                "runner_party": "CPI",
+                "runner_votes": 315883,
+                "runner_pct": 42.37,
+                "margin_votes": 41850,
+                "margin_pct": 5.62,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.56
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Mallareddy Raguma Reddy",
+                "winner_party": "TDP",
+                "winner_votes": 324973,
+                "winner_pct": 59.21,
+                "runner_up": "Damodar Reddy Tummalpally",
+                "runner_party": "INC",
+                "runner_votes": 210563,
+                "runner_pct": 38.37,
+                "margin_votes": 114410,
+                "margin_pct": 20.84,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.4
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "T. Damodar Reddy",
+                "winner_party": "INC(I)",
+                "winner_votes": 220952,
+                "winner_pct": 47.99,
+                "runner_up": "B. Dharma Bhiksham",
+                "runner_party": "CPI",
+                "runner_votes": 167283,
+                "runner_pct": 36.33,
+                "margin_votes": 53669,
+                "margin_pct": 11.66,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.2
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Mohd. Abdul Lateef",
+                "winner_party": "INC",
+                "winner_votes": 208892,
+                "winner_pct": 53.37,
+                "runner_up": "Marepalli Jagan Mohan Reddy",
+                "runner_party": "JP",
+                "runner_votes": 101858,
+                "runner_pct": 26.03,
+                "margin_votes": 107034,
+                "margin_pct": 27.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.98
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Kancherla Ram Krishna Reddy",
+                "winner_party": "TPS",
+                "winner_votes": 111704,
+                "winner_pct": 35.53,
+                "runner_up": "Vedire Narsimha Reddy",
+                "runner_party": "INC",
+                "runner_votes": 106306,
+                "runner_pct": 33.81,
+                "margin_votes": 5398,
+                "margin_pct": 1.72,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.36
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "M. Y. Salim",
+                "winner_party": "INC",
+                "winner_votes": 169953,
+                "winner_pct": 54.44,
+                "runner_up": "B. Dharma Bhiksham",
+                "runner_party": "CPI",
+                "runner_votes": 77675,
+                "runner_pct": 24.88,
+                "margin_votes": 92278,
+                "margin_pct": 29.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.04
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Ravi Narayana Reddy",
+                "winner_party": "CPI",
+                "winner_votes": 159145,
+                "winner_pct": 55.86,
+                "runner_up": "Kanchinepalli Pedda Venkatarama Rao",
+                "runner_party": "INC",
+                "runner_votes": 125749,
+                "runner_pct": 44.14,
+                "margin_votes": 33396,
+                "margin_pct": 11.72,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.81
+            }
+        }
+    }
+}

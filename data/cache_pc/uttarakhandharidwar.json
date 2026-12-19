@@ -1,0 +1,665 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 149,
+        "starred_count": 4,
+        "unstarred_count": 145,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Application Of Radiation Technologies For Agriculture And Food Security",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3919_jfNIAh.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Millet Procurement And Distribution Under The Public Distribution System",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3926_z9wZw4.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Assistance to SHGs in Uttarakhand",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3689_E2ezN9.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Emergency Credit Line Guarantee Scheme 5 0",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3454_l9Xo6M.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Capturing of Violent Wild Animals",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3505_ddPg35.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "One Nation One Fertilizer Initiative",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3259_lEmcMq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "National Aquifer Mapping and Management Programme",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3008_Wk3UzV.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Incentives to ULBs",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3102_duPtsz.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Parvatmala Pariyojana and Ropeway Projects",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3133_R3YvRP.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Star Rating Policy for Coal and Lignite Mines",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2789_uqRRgb.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "CPGRAMS & Digital Pension Reforms",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2872_VEeX1H.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Atal Bihari Vajpayee National Institute for Sports Training of Divyangjans",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2563_JSrk1j.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Fisheries Cooperatives",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2598_wx05z4.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Implementation of AYUSH Quality Mark",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2078_U0V4DS.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Establishment of Bio-Fertilizers Units",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2261_nOp93m.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "32,500,0,2,7",
+        "allocated_cr": 14.71,
+        "expenditure_cr": 1.34,
+        "works_recommended": 57,
+        "works_sanctioned": 35,
+        "works_completed": 3,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2025-2026\/215033-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Shri Guru Ram Rai Inter College Mothrowala Dehradun Me 200 Kusri or table Deni hai IA BDO Raipur",
+                "agency": "DEHRADUN(DISTRICT MAGISTRATE DEHRADUN_IDA)",
+                "amount_lakh": 4.15,
+                "date": "",
+                "letter_no": "LN\/MP18415\/2025-2026\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2025-2026\/215041-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Shahid Durgamall govt. Degree College Doiwala mein Ek Generator Lagwaya Jana Hai (IA BDO Doiwala)",
+                "agency": "DEHRADUN(DISTRICT MAGISTRATE DEHRADUN_IDA)",
+                "amount_lakh": 7.82,
+                "date": "",
+                "letter_no": "LN\/MP18415\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2025-2026\/206267-9.3 Installing community drinking water plants",
+                "description": "Velllage  Dhanpura Chowk par Ek Water Cooler Installing hona Hai.  (IA BDO Bahadrabad)",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18415\/2025-2026\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18415\/2026-2027\/269632-1.5 Construction of community centers and community halls",
+                "description": "garhwal sabha bhawan, Roorkee haridwar ka Repair and Renovation (IA RWD Haridwar)",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 15,
+                "date": "24-Jun-2026",
+                "letter_no": "LN\/MP18415\/2025-2026\/29"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2026-2027\/292884-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "haridwar ke gram Niranjanpur me samuhik Barat Ghar me Room Ka Nirman. (IA RWD Haridwar)",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 5,
+                "date": "16-Sep-2026",
+                "letter_no": "LN\/MP18415\/2026-2027\/43"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2026-2027\/289729-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Captain Ganga Singh Rawat Inter College Laldhang me Prayogshala Room Work. (IA RWD Haridwar)",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 10,
+                "date": "02-Nov-2026",
+                "letter_no": "LN\/MP18415\/2026-2027\/40"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2026-2027\/281995-9.1 Construction of public toilets and bathrooms",
+                "description": "District Bar Association Haridwar ke liye Toilets Nirmaan. IA EE RWD Haridwar",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 5,
+                "date": "01-Jul-2026",
+                "letter_no": "LN\/MP18415\/2026-2027\/38"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2026-2027\/281989-9.7 Providing garbage collection and disposal systems",
+                "description": "Nagar Panchayat Dhandera ke liye Garbage collection hetu TATA INTRA V30 GOLD Vahaan. (IA EO Nagar PAnchayat Dhandera)",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 10.24,
+                "date": "14-Aug-2026",
+                "letter_no": "LN\/MP18415\/2026-2027\/37"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2025-2026\/199861-4.6 Purchase of ambulance to transport sick and injured animals",
+                "description": "Vehicle is given to Animal Husbandry Department, Haridwar.",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 11.13,
+                "date": "11-Nov-2025",
+                "letter_no": "LN\/MP18415\/2025-2026\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2025-2026\/262467-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Gram Narsan Kalan me High Voltage 11KV Line Shifting.",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 2.3,
+                "date": "25-Feb-2026",
+                "letter_no": "LN\/MP18415\/2025-2026\/22"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2026-2027\/262472-10.1 Improvement of electricity distribution infrastructure",
+                "description": "ward No. 6 Adarsh Colony near Arya Samaj Mandir Laksar 500KV power Line Shifting.",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "15-May-2026",
+                "letter_no": "LN\/MP18415\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2025-2026\/199872-10.1 Improvement of electricity distribution infrastructure",
+                "description": "The 11kV power line passing through the premises of Rajkis Higher Secondary School, Landaura Block Narsan, Haridwar is to be shifted.",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 1.47,
+                "date": "04-Nov-2025",
+                "letter_no": "LN\/MP18415\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2026-2027\/277330-10.5 Setting up public non-conventional energy plants",
+                "description": "saraswati vidya mandir inter college sector 2 BHEL ranipur haridwar me solar panel work. IA Block Bahadarabad",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 7.3,
+                "date": "06-Aug-2026",
+                "letter_no": "LN\/MP18415\/2026-2027\/32"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2026-2027\/277331-10.5 Setting up public non-conventional energy plants",
+                "description": "saraswati vidya mandir junior high school sector 2 BHEL ranipur haridwar. IA block bahadarabad",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 7.3,
+                "date": "06-Aug-2026",
+                "letter_no": "LN\/MP18415\/2026-2027\/33"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18415\/2026-2027\/269591-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Gram Hadipur Grant ke Gram Ke Center se 11KV  LIne Shifting (IA EE UPCL Roorkee)",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 8.81,
+                "date": "27-Jun-2026",
+                "letter_no": "LN\/MP18415\/2025-2026\/28"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2025-2026\/205428-10.3 Purchase of non-conventional energy system and devices for community use",
+                "description": "20 kilowatt solar power panel is to be installed at Yogi Mangalnath Saraswati Vidya Mandir Inter College, Dehradun Road Malviya Chowk Roorkee, District Haridwar (IA BDO Roorki )",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 11.04,
+                "date": "28-Jul-2025",
+                "letter_no": "LN\/MP18415\/2025-2026\/5"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2025-2026\/205433-10.3 Purchase of non-conventional energy system and devices for community use",
+                "description": "15 kilowatt solar power panel is to be installed at Vasudev Lal Maithil Saraswati Vidya Mandir Haridwar Marg Brahmapur Roorkee, Haridwar (IA BDO Roorkee)",
+                "agency": "HARIDWAR(DISTRICT MAGISTRATE HARIDWAR_IDA)",
+                "amount_lakh": 9.89,
+                "date": "28-Jul-2025",
+                "letter_no": "LN\/MP18415\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Time Estimation",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2026-2027\/270197-2.10 Security gates in streets \/ public place for safety purpose",
+                "description": "Vivekanand gram face 2 lane no 1 me Nali ke Uper Jali lgane ka karya (IA BDO Raipur)",
+                "agency": "DEHRADUN(DISTRICT MAGISTRATE DEHRADUN_IDA)",
+                "amount_lakh": 5.47,
+                "date": "13-Apr-2026",
+                "letter_no": "LN\/MP18415\/2025-2026\/30"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2026-2027\/277332-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Banjarawala mein High tension line ko shift karna hai. IA EE Upcl, dehradun",
+                "agency": "DEHRADUN(DISTRICT MAGISTRATE DEHRADUN_IDA)",
+                "amount_lakh": 4.02,
+                "date": "02-Nov-2026",
+                "letter_no": "LN\/MP18415\/2026-2027\/34"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18415\/2026-2027\/262461-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Gram Jeevan Wala Athurwala Block Doiwala me high Voltage 11KV Power Line Shifting.",
+                "agency": "DEHRADUN(DISTRICT MAGISTRATE DEHRADUN_IDA)",
+                "amount_lakh": 1.64,
+                "date": "20-Apr-2026",
+                "letter_no": "LN\/MP18415\/2025-2026\/21"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Haridwar_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1977",
+                "member": "Bhagwan Das Rathod",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Jag Pal Singh",
+                "party": "Janata Party (Secular)"
+            },
+            {
+                "year": "1984",
+                "member": "Sunder Lal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1987",
+                "member": "Ram Singh Mandebas",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Jag Pal Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Ram Singh Mandebas",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Harpal Singh Sathi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Harpal Singh Sathi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Harpal Singh Sathi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Rajendra Kumar Badi",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "Harish Rawat",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Ramesh Pokhriyal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Ramesh Pokhriyal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Trivendra Singh Rawat",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Trivendra Singh Rawat",
+                "winner_party": "BJP",
+                "winner_votes": 60936,
+                "winner_pct": 70.96,
+                "runner_up": "Virendra Rawat",
+                "runner_party": "INC",
+                "runner_votes": 18988,
+                "runner_pct": 22.11,
+                "margin_votes": 41948,
+                "margin_pct": 48.85,
+                "nota_votes": 6826,
+                "nota_pct": 0.52,
+                "turnout_pct": 63.9
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ramesh Pokhriyal",
+                "winner_party": "BJP",
+                "winner_votes": 665674,
+                "winner_pct": 52.37,
+                "runner_up": "Ambrish Kumar",
+                "runner_party": "INC",
+                "runner_votes": 406945,
+                "runner_pct": 32.02,
+                "margin_votes": 258729,
+                "margin_pct": 20.35,
+                "nota_votes": 6281,
+                "nota_pct": 0.49,
+                "turnout_pct": 69.25
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ramesh Pokhriyal",
+                "winner_party": "BJP",
+                "winner_votes": 592320,
+                "winner_pct": 50.38,
+                "runner_up": "Renuka Rawat",
+                "runner_party": "INC",
+                "runner_votes": 414498,
+                "runner_pct": 35.25,
+                "margin_votes": 177822,
+                "margin_pct": 15.13,
+                "nota_votes": 3049,
+                "nota_pct": 0.26,
+                "turnout_pct": 71.56
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Harish Rawat",
+                "winner_party": "INC",
+                "winner_votes": 332235,
+                "winner_pct": 42.14,
+                "runner_up": "Yatindranand Giri",
+                "runner_party": "BJP",
+                "runner_votes": 204823,
+                "runner_pct": 25.98,
+                "margin_votes": 127412,
+                "margin_pct": 16.17,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.89
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Rajendra Kumar",
+                "winner_party": "SP",
+                "winner_votes": 157331,
+                "winner_pct": 32.4,
+                "runner_up": "Dr. Bhagwandass",
+                "runner_party": "BSP",
+                "runner_votes": 119672,
+                "runner_pct": 24.61,
+                "margin_votes": 37659,
+                "margin_pct": 7.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 486
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Harpal Singh Sathi",
+                "winner_party": "BJP",
+                "winner_votes": 236844,
+                "winner_pct": 35.52,
+                "runner_up": "Ramesh Kumar Burman",
+                "runner_party": "BSP",
+                "runner_votes": 203997,
+                "runner_pct": 30.59,
+                "margin_votes": 32847,
+                "margin_pct": 4.93,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.9
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Harpal Singh Sathi",
+                "winner_party": "BJP",
+                "winner_votes": 320229,
+                "winner_pct": 44.74,
+                "runner_up": "Jag Pal Singh",
+                "runner_party": "SP",
+                "runner_votes": 190356,
+                "runner_pct": 26.59,
+                "margin_votes": 129873,
+                "margin_pct": 18.15,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.57
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Harpal Sathi",
+                "winner_party": "BJP",
+                "winner_votes": 227675,
+                "winner_pct": 37.42,
+                "runner_up": "Jag Pal Singh",
+                "runner_party": "SP",
+                "runner_votes": 161575,
+                "runner_pct": 26.56,
+                "margin_votes": 66100,
+                "margin_pct": 10.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.24
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Ram Singh",
+                "winner_party": "BJP",
+                "winner_votes": 205182,
+                "winner_pct": 39.21,
+                "runner_up": "Dharam Singh",
+                "runner_party": "JD",
+                "runner_votes": 197985,
+                "runner_pct": 37.84,
+                "margin_votes": 7197,
+                "margin_pct": 1.38,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.04
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Jagpal Singh",
+                "winner_party": "INC",
+                "winner_votes": 187990,
+                "winner_pct": 38.27,
+                "runner_up": "Dharam Singh",
+                "runner_party": "JD",
+                "runner_votes": 185527,
+                "runner_pct": 37.77,
+                "margin_votes": 2463,
+                "margin_pct": 0.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.74
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Sunder Lal",
+                "winner_party": "INC",
+                "winner_votes": 253892,
+                "winner_pct": 57.35,
+                "runner_up": "Jagpal Singh",
+                "runner_party": "LKD",
+                "runner_votes": 118704,
+                "runner_pct": 26.81,
+                "margin_votes": 135188,
+                "margin_pct": 30.54,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.79
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Jagpal Singh",
+                "winner_party": "JP(S)",
+                "winner_votes": 151530,
+                "winner_pct": 37.07,
+                "runner_up": "Bhagwan Dass",
+                "runner_party": "JP",
+                "runner_votes": 125086,
+                "runner_pct": 30.6,
+                "margin_votes": 26444,
+                "margin_pct": 6.47,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.08
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Bhagwan Dass",
+                "winner_party": "JP",
+                "winner_votes": 255091,
+                "winner_pct": 71.26,
+                "runner_up": "Sunder Lal",
+                "runner_party": "INC",
+                "runner_votes": 77888,
+                "runner_pct": 21.76,
+                "margin_votes": 177203,
+                "margin_pct": 49.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.56
+            }
+        }
+    }
+}

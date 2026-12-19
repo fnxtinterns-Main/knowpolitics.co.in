@@ -1,0 +1,492 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 115,
+        "starred_count": 8,
+        "unstarred_count": 107,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Development of Darbhanga Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Establishment of National Makhana Board",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3701_tqVSx0.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Financial Assistance to Lalit Narayan Mithila University",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3587_BCJXwu.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "AYUSH Medicines in Bihar",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3368_lky8qX.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Projects under AMRUT 2 0 in Bihar",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3053_F8E6R2.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "5G Network in Darbhanga, Bihar",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2943_i0b5Dg.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Economic Development in UT",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2683_626J4q.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Gyan Bharatam Mission and Preservation of Manuscript Heritage",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2307_AmrxnK.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo Bharat Niti and Grassroots Sports Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2336_tQOJ0B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Digital Transformation of Museums and Cultural Institutions",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2351_nr3jZW.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Survey on Imbalance Sex Ratio",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2185_5AmoB8.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Marketing of Makhana in Mithila Region",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1929_zvnXvN.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Production Linked Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1657_GMXYiX.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Integrated AYUSH Hospital in Bihar",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1042_4Dr2ZQ.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "6,74,0,2,7",
+        "allocated_cr": 14.76,
+        "expenditure_cr": 7.58,
+        "works_recommended": 179,
+        "works_sanctioned": 173,
+        "works_completed": 59,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2024-2025\/176737-9.5 Installing tube-wells and borewells",
+                "description": "tardih prakhand antargat lagma panchayat ke lagma me sri jagdish narayan brahmcharya ashram ke nikat sarvajanik sthal par 6 chapakal ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 2.19,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/344"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/158248-10.6 Street lights",
+                "description": "bahadurpur prakhand antargat bajitpur panchayat ke radhepura chowk ke nikat sarvajanik sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/319"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/158249-10.6 Street lights",
+                "description": "bahadurpur prakhand antargat darhar panchayat ke ward no 12 ramjanki mandir thakurbari (kali mandir) ke nikat sarvjanik sthal par mini hight mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/320"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/158250-10.6 Street lights",
+                "description": "bahadrupr prakhand antargat kharajpur panchayat ke kharajpur durga mandir ke nikat sarvajanik sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/321"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/155450-10.6 Street lights",
+                "description": "hanumannagar prakhand antargat sinuar panchayat ke sinuar durga mandir ke nikat sarvajanik sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/297"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/155451-10.6 Street lights",
+                "description": "hanumannagar prakhand antargat araila panchayat ke budhni chowk araila ke nikat sarvajani sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/298"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/155452-10.6 Street lights",
+                "description": "hanumannagar prakhand antargat godhaila panchayat ke godhaila basant haat ke nikat sarvjanik sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/299"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/155453-10.6 Street lights",
+                "description": "hanumannagar prakhand antargat rupauli panchayat ke rupauli mahadev mandir ke nikat sarvajanik sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/300"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/155454-10.6 Street lights",
+                "description": "hanumannagar prakhand antargat patori panchayat ke patori gawn me durga sthan ke nikat sarvajanik sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/301"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/158279-10.6 Street lights",
+                "description": "bahadurpur prakhand antargat khaira panchayat ke kujji durga mandir parisar ke nikat sarvajanik sthal par mini high mast electric light ka adhisthpan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/333"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/158283-10.6 Street lights",
+                "description": "bahadurpur prakhand antargat basatpur panchayat madanpur chowk ke nikat sarvajanik sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/335"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/158284-10.6 Street lights",
+                "description": "bahadurpur prakhand antargat baruara panchayat ke durga mandir parisar ke nikat sarvajanik sthal par mini high mast elctric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/336"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/158257-10.6 Street lights",
+                "description": "bahadurpur prakhand antargat kusothar panchayat ke kusothar durga mandir parisar ke nikat sarvajanik sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/325"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/158264-10.6 Street lights",
+                "description": "bahadurpur prakhand antargat haripatti panchayat ke salha kali mandir ke nikat sarvajanik sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/327"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/195461-12.5 Renovation of ponds and lakes",
+                "description": "hanumannagar prakhand antargat rampurdih panchayat (ward no 10) ram janki mandir dih pokhar me pakki ghat ka nirman karya (75 feet)",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 7.9,
+                "date": "",
+                "letter_no": "LN\/MP544\/2025-2026\/348"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/195462-12.5 Renovation of ponds and lakes",
+                "description": "hanumannagar prakhand antargat panchhobh panchayat (ward no 10) mahnauli pokhar me pakki ghat ka nirman karya  (75 feet)",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 7.91,
+                "date": "",
+                "letter_no": "LN\/MP544\/2025-2026\/348"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/155493-10.6 Street lights",
+                "description": "gaura bauram prakhand antargat kasraur belwara panchayat ke nisihara chowk ke nikat tinbatia par sarvajanik sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/315"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/155490-10.6 Street lights",
+                "description": "gaura bauram prakhand antargat karkauli panchayat ke karkauli main chowk ke nikat sarvajanik sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/314"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/155496-10.6 Street lights",
+                "description": "kiratpur prakhand antargat jamalpur panchayat ke kabir kuti (durga sthan) ke nikat sarvajanik sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/316"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP544\/2025-2026\/155497-10.6 Street lights",
+                "description": "kiratpur prakhand antargat jhagarua panchayat ke jhagarua mahadev mandir ke nikat sarvajanik sthal par mini high mast electric light ka adhisthapan karya",
+                "agency": "DARBHANGA(DISTRICT PLANNING OFFICER DARBANGA_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP544\/2024-2025\/317"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Darbhanga_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2004",
+                "member": "Mohammad Ali Ashraf Fatmi",
+                "party": "RJD"
+            },
+            {
+                "year": "2009",
+                "member": "Kirti Azad",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Kirti Azad",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Gopal Jee Thakur",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Gopal Jee Thakur",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री गोपाल जी ठाकुर (Gopal Jee Thakur)",
+                "winner_party": "BJP",
+                "winner_votes": 566630,
+                "winner_pct": 55.33,
+                "runner_up": "Lalit Kumar Yadav",
+                "runner_party": "RJD",
+                "runner_votes": 388474,
+                "runner_pct": 37.93,
+                "margin_votes": 178156,
+                "margin_pct": 17.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.37
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Gopal Jee Thakur",
+                "winner_party": "BJP",
+                "winner_votes": 586668,
+                "winner_pct": 60.79,
+                "runner_up": "Abdul Bari Siddiqui",
+                "runner_party": "RJD",
+                "runner_votes": 318689,
+                "runner_pct": 33.02,
+                "margin_votes": 267979,
+                "margin_pct": 27.77,
+                "nota_votes": 20468,
+                "nota_pct": 2.12,
+                "turnout_pct": 58.35
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Kirti Azad",
+                "winner_party": "BJP",
+                "winner_votes": 314949,
+                "winner_pct": 37.98,
+                "runner_up": "Mohammad Ali Ashraf Fatmi",
+                "runner_party": "RJD",
+                "runner_votes": 279906,
+                "runner_pct": 33.75,
+                "margin_votes": 35043,
+                "margin_pct": 4.23,
+                "nota_votes": 21103,
+                "nota_pct": 2.54,
+                "turnout_pct": 55.45
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Kirti Azad",
+                "winner_party": "BJP",
+                "winner_votes": 239268,
+                "winner_pct": 43.85,
+                "runner_up": "Mohammad Ali Ashraf Fatmi",
+                "runner_party": "RJD",
+                "runner_votes": 192815,
+                "runner_pct": 35.33,
+                "margin_votes": 46453,
+                "margin_pct": 8.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.75
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Mohammad Ali Ashraf Fatmi",
+                "winner_party": "RJD",
+                "winner_votes": 427672,
+                "winner_pct": 56.07,
+                "runner_up": "Kirti Azad",
+                "runner_party": "BJP",
+                "runner_votes": 284209,
+                "runner_pct": 37.27,
+                "margin_votes": 143463,
+                "margin_pct": 18.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 7
+            }
+        }
+    }
+}

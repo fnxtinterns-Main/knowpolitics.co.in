@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 73
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 23
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 0
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 67
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 65
+            }
+        ],
+        "total_questions": 150,
+        "starred_count": 14,
+        "unstarred_count": 136,
+        "recent_questions": [
+            {
+                "date": "27.03.2026",
+                "title": "P&I Insurance for Vessels",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5534_bAf9W3.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "Poor Condition of Old Station Road at Chirakkal",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5372_XNe9E0.pdf?source=pqals"
+            },
+            {
+                "date": "19.03.2026",
+                "title": "Receivable Days for Sale of Power",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4394_ASWhMy.pdf?source=pqals"
+            },
+            {
+                "date": "19.03.2026",
+                "title": "Import and Domestic Production of Bitumen",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4456_aQHSSk.pdf?source=pqals"
+            },
+            {
+                "date": "18.03.2026",
+                "title": "Demand for Skilled Workers in Electronics Manufacturing Sector",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4149_25lMXN.pdf?source=pqals"
+            },
+            {
+                "date": "18.03.2026",
+                "title": "Anti-Spam Framework",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4249_w7m7rE.pdf?source=pqals"
+            },
+            {
+                "date": "18.03.2026",
+                "title": "Stoppage for Venad Express at Vaikom Road Railway Station",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4268_uAPAwz.pdf?source=pqals"
+            },
+            {
+                "date": "17.03.2026",
+                "title": "Farmers and Land Insured under PMFBY",
+                "type": "Unstarred",
+                "ministry": "Agriculture And Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3932_l8m8qa.pdf?source=pqals"
+            },
+            {
+                "date": "17.03.2026",
+                "title": "Economic Empowerment of DNTs Scheme",
+                "type": "Unstarred",
+                "ministry": "Social Justice And Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4030_wrtDy1.pdf?source=pqals"
+            },
+            {
+                "date": "13.03.2026",
+                "title": "Strengthening of Child Protection and Tracking Mechanisms",
+                "type": "Starred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS313_JhovDb.pdf?source=pqals"
+            },
+            {
+                "date": "12.03.2026",
+                "title": "Toll Collection on NH-66 in Kerala",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3315_Tg3TPR.pdf?source=pqals"
+            },
+            {
+                "date": "10.03.2026",
+                "title": "Distribution of Assistive Devices",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2793_LQwJaE.pdf?source=pqals"
+            },
+            {
+                "date": "09.03.2026",
+                "title": "Assistance for Protection of Muzhappilangad Beach, Kannur",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2654_FoYep4.pdf?source=pqals"
+            },
+            {
+                "date": "13.02.2026",
+                "title": "th India-European Union (EU) Summit",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2369_H82Jfx.pdf?source=pqals"
+            },
+            {
+                "date": "12.02.2026",
+                "title": "Projects under PMKSY, PMFME and PLISFPI Schemes",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2293_sfoYxA.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "36,194,0,2,7",
+        "allocated_cr": 16.45,
+        "expenditure_cr": 3.09,
+        "works_recommended": 304,
+        "works_sanctioned": 240,
+        "works_completed": 96,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/150114-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of School Bus For NSS Higher Secondary School, Alakode",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 25.42,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/92"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/146798-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of 01 Electronic Wheel Chair for Differently abled person-Kannur Corporation-Division -no-14",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/88"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/146799-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of 01 Electronic Wheel Chair for Differently abled person-Anjarakandy Grama Panchayath-Ward-no.11",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/88"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/146795-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of 01 Electronic Wheel Chair for Differently abled person- kizhaloor Grama Panchayath-Ward-11",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/88"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/146796-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of 01 Electronic Wheel Chair for Differently abled person-Keezhallur Grama Panchayath-Ward-10",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/88"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/146797-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of 01 Electronic Wheel Chair for Differently abled person-Malapattam Grama Panchayath-Ward-no.10",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/88"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/146794-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of 01 Electronic Wheel Chair for Differently abled person- Peralassery Grama Panchayath -Ward-04",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/88"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/146785-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of 01 Electronic Wheel Chair for Differently abled person- Kannur Corporation -Division-No.38",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/87"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/146784-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of 01 Electronic Wheel Chair for Differently abled person- Kannur Corporation -Division-No.38",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/86"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/165971-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of School Bus For Puratheel New Mappila U.P.School,Valiyannoor Division in Kannur Corporation",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 9.19,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/110"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/149228-10.6 Street lights",
+                "description": "Installation of Mini Mast lights at Nedumunda Bus Stop  in Kurumathur Grama Panchayath –(08 Meter High Mast With 5x150 Watts -Flood LIGHT)",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/91"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/149229-10.6 Street lights",
+                "description": "Installation of Mini Mast lights at\nCherukara Road Junction in Kurumathur  Grama Panchayath –(08 Meter High Mast With 5x150 Watts -Flood LIGHT)",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/91"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/149227-10.6 Street lights",
+                "description": "Installation of Mini Mast lights at Panniyoor-Pallivayal  Road Junction in Kurumathur Grama Panchayath –(08 Meter High Mast With 5x150 Watts -Flood LIGHT)",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/91"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/141871-11.1 Construction of culverts and bridges",
+                "description": "MP-LADS-Construction Of Bridge Accross Poothara Road in Thillenkeri Grama Panchayath.",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 15.92,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/69"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/147562-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of 01 Scooter With Side Wheel for Differently abled person- Kannur Corporation -Division-No.33",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 1.05,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/89"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/147561-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of 01  Scooter With Side Wheel for Differently abled person- Kannur Corporation -Division-No.34",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 1.05,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/89"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/147565-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of 01 Scooter With Side Wheel for Differently abled person- Mangattidam  Grama Panchayath -Ward-No.03",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 1.05,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/89"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/147564-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of 01 Scooter With Side Wheel for Differently abled person- Perallasery  Grama Panchayath -Ward-No.10",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 1.05,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/89"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/147563-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Purchase of 01 Scooter With Side Wheel for Differently abled person- Vengad Grama Panchayath -Ward-No.06",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 1.05,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/89"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP351\/2025-2026\/141862-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Madakkal Anayadi Road-Tarring",
+                "agency": "KANNUR(DISTRICT COLLECTOR KANNUR_IDA)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP351\/2024-2025\/67"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kannur_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "S. K. Pottekkatt",
+                "party": "Independent"
+            },
+            {
+                "year": "1967",
+                "member": "Pattiam Gopalan",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1971",
+                "member": "C.K. Chandrappan",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1977",
+                "member": "C.K. Chandrappan",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1980",
+                "member": "K. Kunhambu",
+                "party": "Indian National Congress (U)"
+            },
+            {
+                "year": "1984",
+                "member": "Mullappally Ramachandran",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Mullappally Ramachandran",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Mullappally Ramachandran",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Mullappally Ramachandran",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Mullappally Ramachandran",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "A. P. Abdullakutty",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2004",
+                "member": "A. P. Abdullakutty",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2009",
+                "member": "K. Sudhakaran",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "P. K. Sreemathy",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2019",
+                "member": "K. Sudhakaran",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2024",
+                "member": "K. Sudhakaran",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "K. Sudhakaran",
+                "winner_party": "INC",
+                "winner_votes": 518524,
+                "winner_pct": 48.74,
+                "runner_up": "M. V. Jayarajan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 409542,
+                "runner_pct": 38.5,
+                "margin_votes": 108982,
+                "margin_pct": 10.24,
+                "nota_votes": 8873,
+                "nota_pct": 0.83,
+                "turnout_pct": 78.24
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "K. Sudhakaran",
+                "winner_party": "INC",
+                "winner_votes": 529741,
+                "winner_pct": 50.74,
+                "runner_up": "P. K. Sreemathy",
+                "runner_party": "CPI(M)",
+                "runner_votes": 435182,
+                "runner_pct": 41.68,
+                "margin_votes": 94559,
+                "margin_pct": 9.06,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 83.28
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "P. K. Sreemathy",
+                "winner_party": "CPI(M)",
+                "winner_votes": 427622,
+                "winner_pct": 45.15,
+                "runner_up": "K. Sudhakaran",
+                "runner_party": "INC",
+                "runner_votes": 421056,
+                "runner_pct": 44.46,
+                "margin_votes": 6566,
+                "margin_pct": 0.69,
+                "nota_votes": 7026,
+                "nota_pct": 0.74,
+                "turnout_pct": 81.06
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "K. Sudhakaran",
+                "winner_party": "INC",
+                "winner_votes": 432878,
+                "winner_pct": 50.11,
+                "runner_up": "K. K Ragesh",
+                "runner_party": "CPI(M)",
+                "runner_votes": 389727,
+                "runner_pct": 45.12,
+                "margin_votes": 43151,
+                "margin_pct": 5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.84
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "A. P. Abdullakutty",
+                "winner_party": "CPI(M)",
+                "winner_votes": 435058,
+                "winner_pct": 50.53,
+                "runner_up": "Mullappally Ramachandran",
+                "runner_party": "INC",
+                "runner_votes": 351209,
+                "runner_pct": 40.79,
+                "margin_votes": 83849,
+                "margin_pct": 9.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 79.19
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "A. P. Abdullakutty",
+                "winner_party": "CPI(M)",
+                "winner_votes": 428390,
+                "winner_pct": 48.67,
+                "runner_up": "Mullappally Ramachandran",
+                "runner_party": "INC",
+                "runner_votes": 418143,
+                "runner_pct": 47.51,
+                "margin_votes": 10247,
+                "margin_pct": 1.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 79.05
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Mullappally Ramachandran",
+                "winner_party": "INC",
+                "winner_votes": 380465,
+                "winner_pct": 43.91,
+                "runner_up": "A. C. Shanmukha Das",
+                "runner_party": "Independent",
+                "runner_votes": 378285,
+                "runner_pct": 43.66,
+                "margin_votes": 2180,
+                "margin_pct": 0.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.9
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Mullappally Ramachandran",
+                "winner_party": "INC",
+                "winner_votes": 371924,
+                "winner_pct": 49.07,
+                "runner_up": "Ramachandran Kadannappalli",
+                "runner_party": "IC(S)",
+                "runner_votes": 332622,
+                "runner_pct": 43.89,
+                "margin_votes": 39302,
+                "margin_pct": 5.19,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.06
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Mullappally Ramachandran",
+                "winner_party": "INC",
+                "winner_votes": 376696,
+                "winner_pct": 50.58,
+                "runner_up": "E. Ebranhim Kutty",
+                "runner_party": "CPI(M)",
+                "runner_votes": 335569,
+                "runner_pct": 45.06,
+                "margin_votes": 41127,
+                "margin_pct": 5.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.43
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Mullappally Ramachandran",
+                "winner_party": "INC",
+                "winner_votes": 391042,
+                "winner_pct": 50.3,
+                "runner_up": "P. Sasi",
+                "runner_party": "CPI(M)",
+                "runner_votes": 348638,
+                "runner_pct": 44.85,
+                "margin_votes": 42404,
+                "margin_pct": 5.45,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 83.14
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Mullappally Ramachandran",
+                "winner_party": "INC",
+                "winner_votes": 288791,
+                "winner_pct": 51.66,
+                "runner_up": "Pattiam Rajan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 263738,
+                "runner_pct": 47.18,
+                "margin_votes": 25053,
+                "margin_pct": 4.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 81.94
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "K. Kunhambu",
+                "winner_party": "INC(U)",
+                "winner_votes": 257812,
+                "winner_pct": 57.7,
+                "runner_up": "N. Ramakrishnan",
+                "runner_party": "INC(I)",
+                "runner_votes": 184555,
+                "runner_pct": 41.3,
+                "margin_votes": 73257,
+                "margin_pct": 16.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.52
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "C. K. Chandrappan",
+                "winner_party": "CPI",
+                "winner_votes": 225328,
+                "winner_pct": 50.38,
+                "runner_up": "O. Bharathan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 212451,
+                "runner_pct": 47.5,
+                "margin_votes": 12877,
+                "margin_pct": 2.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 82.74
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "C. K. Chandrappan",
+                "winner_party": "CPI",
+                "winner_votes": 204483,
+                "winner_pct": 51.41,
+                "runner_up": "Pattiam Gopalan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 164659,
+                "runner_pct": 41.4,
+                "margin_votes": 39824,
+                "margin_pct": 10.01,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.12
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Pattiam Gopalan",
+                "winner_party": "CPI(M)",
+                "winner_votes": 221374,
+                "winner_pct": 61.76,
+                "runner_up": "T. M. Abdulla",
+                "runner_party": "INC",
+                "runner_votes": 137062,
+                "runner_pct": 38.24,
+                "margin_votes": 84312,
+                "margin_pct": 23.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.51
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "S. K. Pottekkatt",
+                "winner_party": "Independent",
+                "winner_votes": 216836,
+                "winner_pct": 58.81,
+                "runner_up": "K. T. Sukumaran",
+                "runner_party": "INC",
+                "runner_votes": 151886,
+                "runner_pct": 41.19,
+                "margin_votes": 64950,
+                "margin_pct": 17.61,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.82
+            }
+        }
+    }
+}

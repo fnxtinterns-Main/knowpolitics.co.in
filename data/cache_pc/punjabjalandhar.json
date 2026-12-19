@@ -1,0 +1,562 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 73
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 71
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 13
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 43
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 25
+            }
+        ],
+        "total_questions": 130,
+        "starred_count": 11,
+        "unstarred_count": 119,
+        "recent_questions": [
+            {
+                "date": "31.07.2026",
+                "title": "Ebola Virus Outbreak",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS184_g6Bt0J.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Development of Chabahar Port",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2080_0HOHCk.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Introduction of AI Education in Punjab",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1232_N24BxT.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Ethanol-Blending and Consumer Choice",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU700_CehVn4.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Expansion of Public Broadcasting in Punjab",
+                "type": "Unstarred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU482_qq1ceS.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Development of Heavy Industrial Ecosystem in Punjab",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU457_3A7Aoc.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Employment Generation and Skill Gaps in Punjab",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU142_8YXf91.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Flights for Indians stranded in West Asian Countries",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6343_XW3tHJ.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "ROB Projects in Jalandhar Lok Sabha Constituency",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6111_hU3en2.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Seed Replacement Rate",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5145_WMvdQl.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Implementation of VB-G RAM G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5254_RW5OHg.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "Regulation of Non-Specified Foods and Food Ingredients",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4605_WraDkV.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "Racist Attacks on Indians in Israel",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4682_qIwg5I.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "Consumption Data of Chemical Fertiliser and Pesticide",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4775_jxmFdH.pdf?source=pqals"
+            },
+            {
+                "date": "19.03.2026",
+                "title": "Drinking Water Shortages and Irrigation Stress in Ladakh",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4468_WhXKRP.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "1,331,0,2,7",
+        "allocated_cr": 14.97,
+        "expenditure_cr": 3.05,
+        "works_recommended": 359,
+        "works_sanctioned": 298,
+        "works_completed": 58,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/185309-13.8 Installation of multi-gym equipment",
+                "description": "Installation of Gym Equipment at  Mussa(84), Tehsil Mansa Dist Mansa Punjab 151508",
+                "agency": "MANSA(DEPUTY COMMISSIONER MANSA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/185308-13.8 Installation of multi-gym equipment",
+                "description": "Installation of Gym Equipment at Gram Karandi (201)Gram Karandi",
+                "agency": "MANSA(DEPUTY COMMISSIONER MANSA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/185310-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PL BM Jinda Road Jinda Pind Toor enclave New Ward no 85 Old Ward No 1  Jalandhar",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 28.36,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/211009-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "For construction of road (Happy wali galli) ward no 14 Jalandhar",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 2.89,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/211019-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Laying of Interlock tiles in streets Boota pind,Ward no.35 Jalandhar-1",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 2.86,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/201765-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Nagar Road Nagra Pind Shiv Nagar New Ward no 83 Old Ward No 79 Jalandhar  From house number 1 to 6",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 4.75,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2025-2026\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/201762-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Nagra Road Nagra Pind Shiv Nagar New Ward no 83 Old Ward No 79 Jalandhar From house number 7 to 12",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2025-2026\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/185280-13.8 Installation of multi-gym equipment",
+                "description": "Purchasing of gym equipment for Ward no -1 NP Mehatpur",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 2.23,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/219886-2.3 Fitting of sitting RCC Benches in public places",
+                "description": "Installation of benches in park",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 0.97,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2025-2026\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/219877-13.7 Installation of fixed garden gym equipment",
+                "description": "Installation of  an outdoor gym",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 0.97,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2025-2026\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/201763-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Nagar Road Nagra Pind Shiv Nagar New Ward no 83 Old Ward No 79 Jalandhar From house of Sharafat Ali Sheikh upto the house of Shri Krishna Kumar",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 4.79,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2025-2026\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/201764-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Nagar Road Nagra Pind Shiv Nagar New Ward no 83 Old Ward No 79 Jalandhar From house  of Shri Kuldeep Singh upto the House of Shri Sulesh Kumar",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 4.78,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2025-2026\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18156\/2025-2026\/184803-12.5 Renovation of ponds and lakes",
+                "description": "Renovate Of Village Pond Village Kala Bahian",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/183667-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Lane of floor at cremation ground at Kohar Khurd, Block Shahkot",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/184800-9.6 Providing drains and gutters for public drainage",
+                "description": "Drain System of Gill Colony Village Gill, Block Jalandhar West",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/184798-10.3 Purchase of non-conventional energy system and devices for community use",
+                "description": "Solar Lights Inside or Outside of Village Chitti Gram Panchayat Village Chitti Block Jalandhar East",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/184809-10.5 Setting up public non-conventional energy plants",
+                "description": "Installation of solar lights for inside or outside of village Nangal Salempur  Block Jalandhar East",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/184804-10.5 Setting up public non-conventional energy plants",
+                "description": "Solar Lights for Inside or Outside of Village Ghorewahi Block Bhogpur",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/184811-10.5 Setting up public non-conventional energy plants",
+                "description": "Installation of solar lights inside and outside of village Nawa Pind Block Jalandhar West",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18156\/2025-2026\/184806-10.5 Setting up public non-conventional energy plants",
+                "description": "Installation of Solar lights  inside or outside of village Dhirpur village Dhirpur Block Jalandhar West",
+                "agency": "JALANDHAR(DEPUTY COMMISSIONER JALANDHAR_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP18156\/2024-2025\/4"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Jalandhar_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Swaran Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Swaran Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1969",
+                "member": "Swaran Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Swaran Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Iqbal Singh Dhillon",
+                "party": "Shiromani Akali Dal"
+            },
+            {
+                "year": "1980",
+                "member": "Rajinder Singh Sparrow",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Rajinder Singh Sparrow",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Inder Kumar Gujral",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1992",
+                "member": "Yash",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1993",
+                "member": "Umrao Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Darbara Singh",
+                "party": "Shiromani Akali Dal"
+            },
+            {
+                "year": "1998",
+                "member": "Inder Kumar Gujral",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1999",
+                "member": "Balbir Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Rana Gurjeet Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Mohinder S. Kaypee",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Santokh Singh Chaudhary",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Santokh Singh Chaudhary",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2023",
+                "member": "Sushil Kumar Rinku",
+                "party": "Aam Aadmi Party"
+            },
+            {
+                "year": "2024",
+                "member": "Charanjit Singh Channi",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Charanjit Singh Channi",
+                "winner_party": "INC",
+                "winner_votes": 390053,
+                "winner_pct": 39.43,
+                "runner_up": "Sushil Rinku",
+                "runner_party": "BJP",
+                "runner_votes": 214060,
+                "runner_pct": 21.64,
+                "margin_votes": 175993,
+                "margin_pct": 17.79,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.75
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Santokh Singh Chaudhary",
+                "winner_party": "INC",
+                "winner_votes": 385712,
+                "winner_pct": 37.9,
+                "runner_up": "Charanjit Singh Atwal",
+                "runner_party": "SAD",
+                "runner_votes": 366221,
+                "runner_pct": 35.9,
+                "margin_votes": 19491,
+                "margin_pct": 1.91,
+                "nota_votes": 12324,
+                "nota_pct": 1.21,
+                "turnout_pct": 63.04
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Santokh Singh Chaudhary",
+                "winner_party": "INC",
+                "winner_votes": 380479,
+                "winner_pct": 36.56,
+                "runner_up": "Pawan Kumar Tinu",
+                "runner_party": "SAD",
+                "runner_votes": 309498,
+                "runner_pct": 29.74,
+                "margin_votes": 70981,
+                "margin_pct": 6.82,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.08
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Mohinder Singh Kaypee",
+                "winner_party": "INC",
+                "winner_votes": 408103,
+                "winner_pct": 45.34,
+                "runner_up": "Hans Raj Hans",
+                "runner_party": "SAD",
+                "runner_votes": 371658,
+                "runner_pct": 41.29,
+                "margin_votes": 36445,
+                "margin_pct": 4.05,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.15
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "I.K. Gujral",
+                "winner_party": "JD",
+                "winner_votes": 380785,
+                "winner_pct": 58.51,
+                "runner_up": "Umrao Singh",
+                "runner_party": "INC",
+                "runner_votes": 249769,
+                "runner_pct": 38.38,
+                "margin_votes": 131016,
+                "margin_pct": 20.13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 6
+            }
+        }
+    }
+}

@@ -1,0 +1,563 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 146,
+        "starred_count": 10,
+        "unstarred_count": 136,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Non-Operational Airports",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Application Of Radiation Technologies For Agriculture And Food Security",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3919_jfNIAh.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Millet Procurement And Distribution Under The Public Distribution System",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3926_z9wZw4.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Quartz And Feldspar Minerals In Rajasthan",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3949_w3XgHK.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Promotion of Natural Farming",
+                "type": "Starred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS331_0bpiJC.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Assessment of Impact of PM-KISAN",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3787_cyiPAP.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Quality of Generic Medicines",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3286_po26qC.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "National Aquifer Mapping and Management Programme",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3008_Wk3UzV.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "PMUY and City Gas Distribution Network",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3085_a6GzAQ.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Foodgrains Procurement at MSP in Rajasthan",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2892_okamDP.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Fare Structure for Special Trains",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2982_4Dhl3n.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Merchandise and Service Exports under FTA",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2612_mtw1BT.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Corporate Social Responsibility Spending in States",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2312_KlGFeG.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Tourism Competitiveness and Global Promotion of India",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2315_M4e16B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Promotion of Apprenticeship and DBT Support",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2326_DpCjrS.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "28,348,0,2,7",
+        "allocated_cr": 14.93,
+        "expenditure_cr": 8.09,
+        "works_recommended": 243,
+        "works_sanctioned": 196,
+        "works_completed": 78,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/138083-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Cement interlocking kharanja Nirman karya purendra ke Ghar se main raste ki AVN vibhinn galiyan gram banji work agency GP Ekta",
+                "agency": "BHARATPUR(DISTRICT COLLECTOR BHARATPUR_IDA)",
+                "amount_lakh": 4.84,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/138102-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC interlocking kharanja May nali Nirman karya Kamaal ke kamre se akwali ke Ghar ki or kawan ka bas work agency GP Garhi Mewat",
+                "agency": "Deeg(DISTRICT COLLECTOR Deeg_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/138079-1.5 Construction of community centers and community halls",
+                "description": "Ambedkar bhavan ki chardiwari Nirman karya kareeli work agency GP kareeli",
+                "agency": "BHARATPUR(DISTRICT COLLECTOR BHARATPUR_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/138068-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Interlocking sadak Nirman karya vishram ke Makan se sodan ke Makan ki or gram Bahupada work agency GP nahar khora",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/141091-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "naveen panchayat bhawan barauli chhar ke parishar me interlocking karya gram barauli chhar work agency gp barauli chhar",
+                "agency": "BHARATPUR(DISTRICT COLLECTOR BHARATPUR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/86"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/136673-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc \/ interlocking sadak nirman karya moti ka nagla chauraha se bhagchand ke ghar ki taraf gram Doroli work agency- g p Doroli",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 4.94,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/136674-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc \/ interlocking sadak nirman karya kaare khan ke ghar se sandoli road ki taraf gram patwari ka nagla Chainpura work agency- g p Doroli",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/138071-9.4 Installing hand pumps",
+                "description": "Sarvjanik handpump Nirman karya school wala Mandir ke pass gram Hulyana work agency GP tikri",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 0.99,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/136671-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc \/ interlocking sadak nirman karya shamshan ghat se beej godam ki taraf jatav mohalla gram -Rampura work agency- GP Bahrampur",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 5.98,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/136672-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc \/ interlocking sadak nirman karya prakash meena ke ghar se pwd sadak ki taraf gram -Govind Pura work agency- gp Bahrampur",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 3.94,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/136228-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc\/interlocking sadak with nali nirman karya jaggi ke makan se shamshan ghat ki taraf gram garoo",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 4.94,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/136229-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc\/interlocking sadak with nali nirman karya kuaa se ramkhiladi  ki taraf gram garoo",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 7.56,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/136230-10.2 Lighting of public spaces",
+                "description": "sarwjanik high maast light lagane ka karya gram garoo",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 4.89,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/136668-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc \/ interlocking sadak with nali nirman karya ambedkar bhavan se ramjilal jatav ke ghar ki taraf gram -Gahalawata work agency- GP Kuttin sahabdas",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/136669-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "shamshan ghat ki chardiwari with gate v anya vikas karya gram -Gahalawata work agency- GP Kuttin sahabdas",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 4.94,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/136232-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc\/interlocking sadak with nali nirman karya rajesh ramprasad ke ghar se moharsingh jatav v makkhan ke ghar ki taraf gram gahlawata",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 5.95,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/138066-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC interlocking sadak Nirman karya shishram Gurjar ke Ghar se ration dealer ki dukaan ki or gram Gurjar ka nagla work agency GP sonkhAri",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 3.99,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/138065-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC interlocking sadak Nirman karya Nandlal jatav ke Makan se munesh ke Makan hote hue catar jatav ke Makan ki taraf gram sonkhri work agency G P sonkhri",
+                "agency": "ALWAR(DISTRICT COLLECTOR ALWAR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/25"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/151704-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cement interlocking ent kharnja nirman karya shamshan ghat gram suhari work agency gp suhari",
+                "agency": "BHARATPUR(DISTRICT COLLECTOR BHARATPUR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/91"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18161\/2024-2025\/138100-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Interlocking Nirman karya bhullan ke Ghar se ramjeet master ke Ghar ki or dhamari work agency GP dhamari",
+                "agency": "Deeg(DISTRICT COLLECTOR Deeg_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18161\/2024-2025\/60"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bharatpur_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Raj Bahadur",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Maharaja Brijendra Singh",
+                "party": "Independent"
+            },
+            {
+                "year": "1971",
+                "member": "Raj Bahadur",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Ram Kishan",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Rajesh Pilot",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Kunwar Natwar Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Maharaja Vishvendra Singh",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Krishnendra Kaur",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Maharani Divya Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Kunwar Natwar Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Maharaja Vishvendra Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Maharaja Vishvendra Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Ratan Singh Jatav",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Bahadur Koli",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Ranjeeta Koli",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Sanjana Jatav",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Sanjana Jatav",
+                "winner_party": "INC",
+                "winner_votes": 579890,
+                "winner_pct": 51.18,
+                "runner_up": "Ramswaroop Koli",
+                "runner_party": "BJP",
+                "runner_votes": 527907,
+                "runner_pct": 46.59,
+                "margin_votes": 51983,
+                "margin_pct": 4.59,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.8
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ranjeeta Koli",
+                "winner_party": "BJP",
+                "winner_votes": 707992,
+                "winner_pct": 61.62,
+                "runner_up": "Abhijeet Kumar Jatav",
+                "runner_party": "INC",
+                "runner_votes": 389593,
+                "runner_pct": 33.91,
+                "margin_votes": 318399,
+                "margin_pct": 27.77,
+                "nota_votes": 5638,
+                "nota_pct": 0.49,
+                "turnout_pct": 59.11
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Bahadur Singh Koli",
+                "winner_party": "BJP",
+                "winner_votes": 579825,
+                "winner_pct": 60.38,
+                "runner_up": "Dr. Suresh Jatav",
+                "runner_party": "INC",
+                "runner_votes": 334357,
+                "runner_pct": 34.82,
+                "margin_votes": 245468,
+                "margin_pct": 25.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Ratan Singh Jatav",
+                "winner_party": "INC",
+                "winner_votes": 301434,
+                "winner_pct": 53.73,
+                "runner_up": "Khemchand",
+                "runner_party": "BJP",
+                "runner_votes": 219980,
+                "runner_pct": 39.21,
+                "margin_votes": 81454,
+                "margin_pct": 14.53,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 39.02
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Vishvendra Singh",
+                "winner_party": "BJP",
+                "winner_votes": 319904,
+                "winner_pct": 55.44,
+                "runner_up": "Ved Prakash",
+                "runner_party": "INC",
+                "runner_votes": 208555,
+                "runner_pct": 36.14,
+                "margin_votes": 111349,
+                "margin_pct": 19.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.54
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Vishvendra Singh",
+                "winner_party": "BJP",
+                "winner_votes": 277460,
+                "winner_pct": 48.37,
+                "runner_up": "Jagat Singh",
+                "runner_party": "INC",
+                "runner_votes": 180442,
+                "runner_pct": 31.45,
+                "margin_votes": 97018,
+                "margin_pct": 16.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.45
+            }
+        }
+    }
+}

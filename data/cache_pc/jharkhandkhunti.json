@@ -1,0 +1,394 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Budget Session 2026",
+                "pct": 74
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 62
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            },
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            }
+        ],
+        "total_questions": 4,
+        "starred_count": 0,
+        "unstarred_count": 4,
+        "recent_questions": [
+            {
+                "date": "24.07.2026",
+                "title": "Service Condition of AWWs and AWHs",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1109_NXz67L.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Status of Rajkharsawan Railway Station under ABSS",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU515_dBGLJe.pdf?source=lsapps"
+            },
+            {
+                "date": "18.12.2025",
+                "title": "Status of EMRS in Jharkhand",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2995_ZebeHN.pdf?source=pqals"
+            },
+            {
+                "date": "16.12.2025",
+                "title": "Projects under National Bee Board and National Bamboo Mission",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2746_DluVXo.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "17,164,0,2,7",
+        "allocated_cr": 15.12,
+        "expenditure_cr": 10.72,
+        "works_recommended": 434,
+        "works_sanctioned": 310,
+        "works_completed": 31,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138467-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC path near Rameshwar's farm in Kutmakchar Panchayat of Kurdeg block.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138474-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Road from Bano Road Bongram Pucca Road towards Pahantoli under Kolebira block.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138471-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Road in Naneshera Tongritoli path in Keshalapur Panchayat of Pakar tanr block.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138469-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Road from Jhimri to Dhori Patra path of Kutmakchar Panchayat of Kurdeg block.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138477-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road in Gidiburu of Urate Panchayat under Bansjor Block.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/140257-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Road from Sabir Khan's house to Mohd. Bin Asnari's house in Eidgah Mohalla under Ward number -19.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 9,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138478-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road in Bendosera Kudatoli of Parka Revenue Village under Jaldega Block.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138476-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Road from village Ginikera Bartoli Sadam Chaaki towards Jamgachh of Urte Panchayat under Bansjor Block.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138465-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC path from Praveen Baah's house towards James Dungdung's house in Banghatoli village of Konjoba Panchayat of Kersai block.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138479-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road in Kusumtoli of Thethaitanger Panchayat under Thethaitanger Block.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138470-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Road in Naneshera Devantoli in Kesalpur Panchayat of Pakar tanr block.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138473-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Road from Barwadih road towards Sebartoli under Kolebira block.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138475-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Road from Bolba main road via PHC towards Doctor Quarter under Bolba block.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138468-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Road near Salaya tree located in Banghatoli in Kutmakchar Panchayat of Kurdeg block.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/140256-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Road from Bhattitoli Azad Basti Khaja Garib Nawaz Mosque to Haki Masjid towards ex- Army’s house under Ward number -19.",
+                "agency": "SIMDEGA(Deputy Commissioner simdega_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/137035-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PCC road construction from School Toli to Tangara Toli in village Rewa under Khunti block.",
+                "agency": "KHUNTI(DEPUTY COMMISSIONER KHUNTI_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138720-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Ravidas Mohalla towards Ganesh Pramanik's house in village Tamar of Panchayat Tamar East under Tamar block.",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 5.35,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138718-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Govt High School towards Gambhir Mahato's house in village Dimbujarda of Panchayat Dimbujarda under Tamar Block.",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 5.42,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138713-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC Road from Gutuhatu main road towards the house of Pritnath Munda (Durga Temple) in village Gutuhatu of Panchayat Kanchi under Bundu block.",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 8.32,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18074\/2024-2025\/138714-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Amit Munda's house towards Vrindavan Mahato's house in village Datamda of Panchayat Sumandih under Bundu block.",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 3.59,
+                "date": "",
+                "letter_no": "LN\/MP18074\/2024-2025\/5"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Khunti_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Kariya Munda",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Kariya Munda",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Arjun Munda",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Kali Charan Munda",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री काली चरण मुंडा (Kali Charan Munda)",
+                "winner_party": "INC",
+                "winner_votes": 96399,
+                "winner_pct": 62.3,
+                "runner_up": "Arjun Munda",
+                "runner_party": "BJP",
+                "runner_votes": 48804,
+                "runner_pct": 31.54,
+                "margin_votes": 47595,
+                "margin_pct": 30.76,
+                "nota_votes": 21919,
+                "nota_pct": 2.34,
+                "turnout_pct": 70.73
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Arjun Munda",
+                "winner_party": "BJP",
+                "winner_votes": 382638,
+                "winner_pct": 45.97,
+                "runner_up": "Kali Charan Munda",
+                "runner_party": "INC",
+                "runner_votes": 381193,
+                "runner_pct": 45.8,
+                "margin_votes": 1445,
+                "margin_pct": 0.17,
+                "nota_votes": 21245,
+                "nota_pct": 2.55,
+                "turnout_pct": 69.25
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Kariya Munda",
+                "winner_party": "BJP",
+                "winner_votes": 269185,
+                "winner_pct": 36.49,
+                "runner_up": "Anosh Ekka",
+                "runner_party": "Jharkhand Party",
+                "runner_votes": 176937,
+                "runner_pct": 23.99,
+                "margin_votes": 92248,
+                "margin_pct": 12.5,
+                "nota_votes": 23816,
+                "nota_pct": 3.23,
+                "turnout_pct": 66.34
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Kariya Munda",
+                "winner_party": "BJP",
+                "winner_votes": 210214,
+                "winner_pct": 41.19,
+                "runner_up": "Neil Tirkey",
+                "runner_party": "INC",
+                "runner_votes": 130039,
+                "runner_pct": 25.48,
+                "margin_votes": 80175,
+                "margin_pct": 15.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.03
+            }
+        }
+    }
+}

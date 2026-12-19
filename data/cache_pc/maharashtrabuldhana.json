@@ -1,0 +1,386 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "21,272,0,2,7",
+        "allocated_cr": 15.32,
+        "expenditure_cr": 0.12,
+        "works_recommended": 97,
+        "works_sanctioned": 2,
+        "works_completed": 0,
+        "works": [
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP675\/2025-2026\/257402-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community hall in front of the ancient Khandoba hill area in Deulgaon Raja",
+                "agency": "BULDHANA(DISTRICT COLLECTOR BULDHANA_IDA)",
+                "amount_lakh": 10,
+                "date": "02-Mar-2026",
+                "letter_no": "LN\/MP675\/2025-2026\/196"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP675\/2025-2026\/257406-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Construction of toilets and installation of paver blocks in the ancient Khandoba hill area of Deulgaon Raja",
+                "agency": "BULDHANA(DISTRICT COLLECTOR BULDHANA_IDA)",
+                "amount_lakh": 5,
+                "date": "02-Mar-2026",
+                "letter_no": "LN\/MP675\/2025-2026\/197"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Buldhana_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Shivram Rane",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "Shivram Rane",
+                "party": "INC"
+            },
+            {
+                "year": "1971",
+                "member": "Yadav Shivram Mahajan",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Daulat Gunaji Gawai",
+                "party": "RPI(K)"
+            },
+            {
+                "year": "1980",
+                "member": "Balkrishna Wasnik",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "Mukul Wasnik",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Sukhdev Kale",
+                "party": "BJP"
+            },
+            {
+                "year": "1991",
+                "member": "Mukul Wasnik",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "Anandrao Adsul",
+                "party": "SS"
+            },
+            {
+                "year": "1998",
+                "member": "Mukul Wasnik",
+                "party": "INC"
+            },
+            {
+                "year": "1999",
+                "member": "Anandrao Adsul",
+                "party": "SS"
+            },
+            {
+                "year": "2004",
+                "member": "Anandrao Adsul",
+                "party": "SS"
+            },
+            {
+                "year": "2009",
+                "member": "Prataprao Jadhav",
+                "party": "SS"
+            },
+            {
+                "year": "2014",
+                "member": "Prataprao Jadhav",
+                "party": "SS"
+            },
+            {
+                "year": "2019",
+                "member": "Prataprao Jadhav",
+                "party": "SS"
+            },
+            {
+                "year": "2024",
+                "member": "Prataprao Jadhav",
+                "party": "SHS"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Prataprao Jadhav",
+                "winner_party": "SHS",
+                "winner_votes": 349867,
+                "winner_pct": 31.51,
+                "runner_up": "Narendra Khedekar",
+                "runner_party": "SS(UBT)",
+                "runner_votes": 320388,
+                "runner_pct": 28.86,
+                "margin_votes": 29479,
+                "margin_pct": 2.65,
+                "nota_votes": 3786,
+                "nota_pct": 0.34,
+                "turnout_pct": 62.08
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Prataprao Jadhav",
+                "winner_party": "SS",
+                "winner_votes": 521977,
+                "winner_pct": 46.59,
+                "runner_up": "Rajendra Shingne",
+                "runner_party": "NCP",
+                "runner_votes": 388690,
+                "runner_pct": 34.69,
+                "margin_votes": 133587,
+                "margin_pct": 11.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.6
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Prataprao Jadhav",
+                "winner_party": "SS",
+                "winner_votes": 509145,
+                "winner_pct": 52.01,
+                "runner_up": "Krushanrao Ingle",
+                "runner_party": "NCP",
+                "runner_votes": 349566,
+                "runner_pct": 35.71,
+                "margin_votes": 159579,
+                "margin_pct": 16.3,
+                "nota_votes": 10546,
+                "nota_pct": 1.08,
+                "turnout_pct": 61.35
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Prataprao Jadhav",
+                "winner_party": "SS",
+                "winner_votes": 353671,
+                "winner_pct": 41.45,
+                "runner_up": "Rajendra Shingne",
+                "runner_party": "NCP",
+                "runner_votes": 325593,
+                "runner_pct": 38.16,
+                "margin_votes": 28078,
+                "margin_pct": 3.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.72
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Anandrao Adsul",
+                "winner_party": "SS",
+                "winner_votes": 369975,
+                "winner_pct": 48.6,
+                "runner_up": "Mukul Wasnik",
+                "runner_party": "INC",
+                "runner_votes": 310068,
+                "runner_pct": 40.73,
+                "margin_votes": 59907,
+                "margin_pct": 7.87,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.5
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Anandrao Adsul",
+                "winner_party": "SS",
+                "winner_votes": 294922,
+                "winner_pct": 41.82,
+                "runner_up": "Mukul Wasnik",
+                "runner_party": "INC",
+                "runner_votes": 249915,
+                "runner_pct": 35.44,
+                "margin_votes": 45007,
+                "margin_pct": 6.38,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.56
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Mukul Wasnik",
+                "winner_party": "INC",
+                "winner_votes": 348094,
+                "winner_pct": 51.82,
+                "runner_up": "Anandrao Adsul",
+                "runner_party": "SS",
+                "runner_votes": 294537,
+                "runner_pct": 43.85,
+                "margin_votes": 53557,
+                "margin_pct": 7.97,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.48
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Anandrao Adsul",
+                "winner_party": "SS",
+                "winner_votes": 281953,
+                "winner_pct": 47.5,
+                "runner_up": "Mukul Wasnik",
+                "runner_party": "INC",
+                "runner_votes": 212522,
+                "runner_pct": 35.81,
+                "margin_votes": 69431,
+                "margin_pct": 11.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.72
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Mukul Wasnik",
+                "winner_party": "INC",
+                "winner_votes": 213495,
+                "winner_pct": 46.53,
+                "runner_up": "P. G. Gawai",
+                "runner_party": "BJP",
+                "runner_votes": 176404,
+                "runner_pct": 38.44,
+                "margin_votes": 37091,
+                "margin_pct": 8.09,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.83
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Sukhdev Kale",
+                "winner_party": "BJP",
+                "winner_votes": 297984,
+                "winner_pct": 50.84,
+                "runner_up": "Mukul Wasnik",
+                "runner_party": "INC",
+                "runner_votes": 231990,
+                "runner_pct": 39.58,
+                "margin_votes": 65994,
+                "margin_pct": 11.26,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.19
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Mukul Wasnik",
+                "winner_party": "INC",
+                "winner_votes": 166281,
+                "winner_pct": 35.91,
+                "runner_up": "Sukhdev Kale",
+                "runner_party": "IC(S)",
+                "runner_votes": 118223,
+                "runner_pct": 25.53,
+                "margin_votes": 48058,
+                "margin_pct": 10.38,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.44
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Balkrishna Wasnik",
+                "winner_party": "INC(I)",
+                "winner_votes": 175800,
+                "winner_pct": 52.48,
+                "runner_up": "Datta Hiwale",
+                "runner_party": "INC(U)",
+                "runner_votes": 62704,
+                "runner_pct": 18.72,
+                "margin_votes": 113096,
+                "margin_pct": 33.76,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.92
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Daulat Gunaji Gawai",
+                "winner_party": "RPI(K)",
+                "winner_votes": 183460,
+                "winner_pct": 53.62,
+                "runner_up": "Gopalrao Jadhav",
+                "runner_party": "RPI",
+                "runner_votes": 140605,
+                "runner_pct": 41.09,
+                "margin_votes": 42855,
+                "margin_pct": 12.53,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.77
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Yadav Shivram Mahajan",
+                "winner_party": "INC",
+                "winner_votes": 206180,
+                "winner_pct": 66.91,
+                "runner_up": "Uttamrao Patil",
+                "runner_party": "ABJS",
+                "runner_votes": 92457,
+                "runner_pct": 30.01,
+                "margin_votes": 113723,
+                "margin_pct": 36.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.94
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Shivram Rane",
+                "winner_party": "INC",
+                "winner_votes": 172178,
+                "winner_pct": 52.09,
+                "runner_up": "Kisanlal Sancheti",
+                "runner_party": "ABJS",
+                "runner_votes": 77274,
+                "runner_pct": 23.38,
+                "margin_votes": 94904,
+                "margin_pct": 28.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.48
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Shivram Rane",
+                "winner_party": "INC",
+                "winner_votes": 153490,
+                "winner_pct": 53.93,
+                "runner_up": "Sonu Ananda Pandit",
+                "runner_party": "PWPI",
+                "runner_votes": 71311,
+                "runner_pct": 25.05,
+                "margin_votes": 82179,
+                "margin_pct": 28.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.32
+            }
+        }
+    }
+}

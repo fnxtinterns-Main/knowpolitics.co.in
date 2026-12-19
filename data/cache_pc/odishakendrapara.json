@@ -1,0 +1,536 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 77
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 35
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 153,
+        "starred_count": 14,
+        "unstarred_count": 139,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Role Of Railways In Economic Growth",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3936_IlgCKt.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Anchor Investments and Textile Value-Chain",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3721_4UkhoM.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "HRIDAY Projects",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3460_CYFxF5.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Inland Waterways in North-East Region",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3328_9FG8xD.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expansion of LPG Distribution Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3159_oZBznM.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Electrification Broad-Gauge Network of Railways",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2862_rgJjLp.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "PLI Scheme for Textiles",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2706_KW1JNX.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Tax Reforms for Expanding Tax Base",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2479_7maATv.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Telemedicine Services",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2093_jyUmTx.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Farm-to-Market Value Chain Integration",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1876_EjCrM4.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Domestic Coking Coal Production",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1773_yr1Vxk.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "SHGs Mapped on Digital Platforms",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1436_WhRO8p.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "National Mission for Manuscripts",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1278_Pak7jx.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Research and Clinical Trials in AYUSH",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1000_HcmIXK.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Hostels for ST Students under PM-JANMAN in Odisha",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU835_lMHINv.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "25,313,0,2,7",
+        "allocated_cr": 14.97,
+        "expenditure_cr": 2.17,
+        "works_recommended": 55,
+        "works_sanctioned": 44,
+        "works_completed": 9,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/160336-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of classroom of Saraswati Sishu Mandir",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18145\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/160351-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of classroom of Saraswati Sishu Vidya Mandir",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18145\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2024-2025\/160337-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of classroom of Saraswati Sishu Vidya Mandir",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18145\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/185863-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of one classroom of R.D.M. Girls High School at Adhanga, Post Bhagabanpur, GP Indalo, Derabish Block, Kendrapara",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18145\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/185842-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of classroom of Saraswati Sishu Mandir to be fully completed at Purusottampur, Dist-Kendrapara, Pin 754223",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18145\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/160346-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of classroom of Saraswati Sishu Mandir",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18145\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/185849-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of one Girls Common room of Delta Higher Secondary School at Narayani Vihar, Bhitara Bampu, GP-Janara Barimula, Kendrapara",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 6.18,
+                "date": "",
+                "letter_no": "LN\/MP18145\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/185819-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of one classroom of Mallikeswar Govt. High School at Adhanga, Palei GP, Derabish Block, Kendrapara",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18145\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/211335-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Mandap to be fully completed at Jagannathpur near Melana Padia RI office, Po GP Jaripada, Block Tangi Choudwar, Dist Cuttack",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 25.24,
+                "date": "",
+                "letter_no": "LN\/MP18145\/2025-2026\/24"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/247405-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of one classroom of Balaram Kalaram High School to be fully completed  At Bhimrajpur, Via Rameswar, Salipur Block, District Cuttack",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 10,
+                "date": "22-Dec-2025",
+                "letter_no": "LN\/MP18145\/2025-2026\/35"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/160355-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of classroom of Saraswati Sishu Vidya Mandir",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 8,
+                "date": "01-Jul-2025",
+                "letter_no": "LN\/MP18145\/2024-2025\/5"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/211336-6.3 Construction of toilet blocks",
+                "description": "Construction of Community Toilet of Panchayat High School to be fully completed At Po Jaripada, Via Rameswar, Block Tangi Choudwar, Dist Cuttack",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 10,
+                "date": "11-Nov-2025",
+                "letter_no": "LN\/MP18145\/2025-2026\/24"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2026-2027\/278195-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of Community Toilet of Govt. High School to be fully completed at Bhatimunda, Tangi Choudwar Block,  District Cuttack  754022",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 10,
+                "date": "24-Jun-2026",
+                "letter_no": "LN\/MP18145\/2026-2027\/41"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2026-2027\/278196-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of two classrooms of Japakud Girls Higher Secondary School to be fully completed at Japakud, P.O. Mohan, Katarapa GP, Block- Salipur, Dist- Cuttack",
+                "agency": "Kataka(DISTRICT COLLECTOR CUTTACK_IDA)",
+                "amount_lakh": 20,
+                "date": "04-Nov-2026",
+                "letter_no": "LN\/MP18145\/2026-2027\/41"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/220348-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of one classroom of Swapneswar Primary School to be fully completed at Kantia, Dhola GP, Kendrapara",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 8,
+                "date": "06-Nov-2025",
+                "letter_no": "LN\/MP18145\/2025-2026\/25"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2026-2027\/268662-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Provision of 67 nos. of Motirized Tricycle with Lithium-Ion Battery (3 years warranty) for PWDS patients in Kendrapara district",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 40.2,
+                "date": "10-Aug-2026",
+                "letter_no": "LN\/MP18145\/2025-2026\/39"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/220347-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of 8 inch deep production well of 270 mtrs, pipeline, pump house, 3 phases electrification etc. to be fully completed at Ward No.1 and 2, Ujanga village, Parinuapada Habalaganda GP, Rajkanika, Kendrapara",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 29,
+                "date": "18-Oct-2025",
+                "letter_no": "LN\/MP18145\/2025-2026\/25"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/211328-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of 200 mm dia Production Well, construction of Pump House, compound wall, approach road, site development etc at Kanapur, GP Baraha Domunda, Block Rajkanika, Dist Kendrapara",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 28,
+                "date": "18-Oct-2025",
+                "letter_no": "LN\/MP18145\/2025-2026\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/220349-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of 200 mm dia deep production well and ancillary work in CHC, Indupur to be fully completed at Indupur, Kendrapara",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 19,
+                "date": "18-Oct-2025",
+                "letter_no": "LN\/MP18145\/2025-2026\/26"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18145\/2025-2026\/211326-9.2 Construction of water tanks",
+                "description": "Construction of permanent structure of Water Tank, Pump House near Maa Matia Mangala Pitha at Baragaon, Po Bhitaragada, GP Chandibaunsamula, Block Rajnagar, Dist Kendrapara",
+                "agency": "Kendrapada(DISTRICT COLLECTOR KENDRAPARA_IDA)",
+                "amount_lakh": 30,
+                "date": "08-Dec-2025",
+                "letter_no": "LN\/MP18145\/2025-2026\/23"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kendrapara_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "Biju Janata Dal",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Surendranath Dwivedy",
+                "party": "Praja Socialist Party"
+            },
+            {
+                "year": "1967",
+                "member": "Surendranath Dwivedy",
+                "party": "Praja Socialist Party"
+            },
+            {
+                "year": "1971",
+                "member": "Surendra Mohanty",
+                "party": "Utkal Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Biju Patnaik",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Biju Patnaik",
+                "party": "Janata Party (Secular)"
+            },
+            {
+                "year": "1984",
+                "member": "Biju Patnaik",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1985",
+                "member": "Sarat Kumar Deb",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1989",
+                "member": "Rabi Ray",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Rabi Ray",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1996",
+                "member": "Srikant Kumar Jena",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1998",
+                "member": "Prabhat Kumar Samantaray",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "1999",
+                "member": "Prabhat Kumar Samantaray",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2004",
+                "member": "Archana Nayak",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2009",
+                "member": "Baijayant Panda",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2014",
+                "member": "Baijayant Panda",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2019",
+                "member": "Anubhav Mohanty",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2024",
+                "member": "Baijayant Panda",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Baijayant Panda",
+                "winner_party": "BJP",
+                "winner_votes": 615705,
+                "winner_pct": 48.21,
+                "runner_up": "Anshuman Mohanty",
+                "runner_party": "BJD",
+                "runner_votes": 549169,
+                "runner_pct": 43,
+                "margin_votes": 66536,
+                "margin_pct": 5.21,
+                "nota_votes": 5815,
+                "nota_pct": 0.46,
+                "turnout_pct": 71.22
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Anubhav Mohanty",
+                "winner_party": "BJD",
+                "winner_votes": 628939,
+                "winner_pct": 50.87,
+                "runner_up": "Baijayant Panda",
+                "runner_party": "BJP",
+                "runner_votes": 447456,
+                "runner_pct": 38.53,
+                "margin_votes": 152584,
+                "margin_pct": 12.32,
+                "nota_votes": 6588,
+                "nota_pct": 0.53,
+                "turnout_pct": 72.39
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Baijayant Panda",
+                "winner_party": "BJD",
+                "winner_votes": 601574,
+                "winner_pct": 52.72,
+                "runner_up": "Dharanidhar Nayak",
+                "runner_party": "INC",
+                "runner_votes": 392466,
+                "runner_pct": 34.4,
+                "margin_votes": 209108,
+                "margin_pct": 18.32,
+                "nota_votes": 7610,
+                "nota_pct": 0.67,
+                "turnout_pct": 73.14
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Baijayant Panda",
+                "winner_party": "BJD",
+                "winner_votes": 502635,
+                "winner_pct": 35.04,
+                "runner_up": "Ranjib Biswal",
+                "runner_party": "INC",
+                "runner_votes": 375528,
+                "runner_pct": 26.18,
+                "margin_votes": 127107,
+                "margin_pct": 12.93,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.53
+            }
+        }
+    }
+}

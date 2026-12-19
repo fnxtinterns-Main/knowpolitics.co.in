@@ -1,0 +1,536 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 51,
+        "starred_count": 7,
+        "unstarred_count": 44,
+        "recent_questions": [
+            {
+                "date": "07.08.2026",
+                "title": "Opening of AYUSH Wellness Centre Abroad",
+                "type": "Starred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS300_6RMEDq.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Grants to Startups in Technical Textiles",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2605_MkfMGz.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Implementation and Impact of Atal Bhujal Yojana",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1855_hPMjoC.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Railway Electrification and Green Transportation",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1624_vCJKPK.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Lakhpati Didis under DAY-NRLM",
+                "type": "Starred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS123_3PK8V5.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Draft Floating Solar PV Potential Assessment Report",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU471_EDpkOQ.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Phase-wise Construction of Rural Roads under PMGSY",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU244_aq6qmK.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Kala Sanskriti Vikas Yojana",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU18_PdOGK0.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Social Security for Unorganised Workers through Shram Portal",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3_UiQpso.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Affordable Regional Air Connectivity under UDAN Scheme",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6436_wh8uYF.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "PAIMANA Portal and Management of Major Infrastructure Projects",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5340_cGdl5Q.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "Growth of Bharat 6G Alliance",
+                "type": "Starred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS466_b1X8YH.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "Agricultural Feeders Solarised under PM-KUSUM",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5292_1MeyXZ.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "EPOS Device Equipped in Fair Price Shops",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5331_Ptyo2D.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "20,241,0,2,7",
+        "allocated_cr": 14.78,
+        "expenditure_cr": 11.07,
+        "works_recommended": 353,
+        "works_sanctioned": 306,
+        "works_completed": 54,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2024-2025\/138724-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "General workshed (40×30feet)",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 13.86,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2024-2025\/138725-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "General workshed with toilets full brick work (40×30feet)",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 22.59,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2024-2025\/138722-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "General workshed with toilets (40×30feet)",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 14,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2024-2025\/138721-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "General workshed with toilets (125×80feet)",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 161.77,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/179895-9.12 Purchase of mobile water tankers",
+                "description": "purchase mobile water tanker",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/142841-13.7 Installation of fixed garden gym equipment",
+                "description": "open gym material (ped deck, rover, air swing swing, leg press, surf board, cross trainer, parralel bar)",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 3.88,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/142853-13.7 Installation of fixed garden gym equipment",
+                "description": "open gym material (ped deck, rover, air swing swing, leg press, surf board, cross trainer, parralel bar)",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 3.88,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2024-2025\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/142869-13.7 Installation of fixed garden gym equipment",
+                "description": "open gym material (ped deck, rover, air swing swing, leg press, surf board, cross trainer, parralel bar)",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 3.88,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/142900-13.7 Installation of fixed garden gym equipment",
+                "description": "open gym material (ped deck, rover, air swing swing, leg press, surf board, cross trainer, parralel bar)",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 3.88,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/142901-13.7 Installation of fixed garden gym equipment",
+                "description": "open gym material (ped deck, rover, air swing swing, leg press, surf board, cross trainer, parralel bar, cross trainer, parralel bar)",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 3.88,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/142908-13.7 Installation of fixed garden gym equipment",
+                "description": "open gym material (ped deck, rover, air swing swing, leg press, surf board cross trainer, parralel bar)",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 3.88,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/179905-1.5 Construction of community centers and community halls",
+                "description": "construction of community hall",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 4.75,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/227356-9.12 Purchase of mobile water tankers",
+                "description": "G.I. water tanker capacity 5000 liter with chiller and filter plant",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 4.8,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2025-2026\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/255671-11.10 Installation of firmly fixed waiting chairs and benches at railway stations",
+                "description": "pre cost concreat re inforced bench with arm rest three seeter",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 0.64,
+                "date": "",
+                "letter_no": "LN\/\t MP443\/2025-2026\/82"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/227630-13.7 Installation of fixed garden gym equipment",
+                "description": "fixed gym equipment.",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "13-Oct-2025",
+                "letter_no": "LN\/\t MP443\/2025-2026\/70"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/227635-13.7 Installation of fixed garden gym equipment",
+                "description": "fixed garden gym equipments.",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 9.44,
+                "date": "07-Dec-2025",
+                "letter_no": "LN\/\t MP443\/2025-2026\/71"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/227643-13.7 Installation of fixed garden gym equipment",
+                "description": "fixed garden gym equipments.",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 9.44,
+                "date": "07-Dec-2025",
+                "letter_no": "LN\/\t MP443\/2025-2026\/72"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/229283-13.7 Installation of fixed garden gym equipment",
+                "description": "open gym eqipment",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "13-Oct-2025",
+                "letter_no": "LN\/\t MP443\/2025-2026\/73"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/229286-13.7 Installation of fixed garden gym equipment",
+                "description": "garden gym eqipment",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "13-Oct-2025",
+                "letter_no": "LN\/\t MP443\/2025-2026\/73"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/\t MP443\/2025-2026\/229287-13.7 Installation of fixed garden gym equipment",
+                "description": "gaden gym eqipment",
+                "agency": "RAJGARH(DISTRICT COLLECTOR RAJGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "13-Oct-2025",
+                "letter_no": "LN\/\t MP443\/2025-2026\/73"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Rajgarh_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Bhanu Prakash Singh",
+                "party": "Independent"
+            },
+            {
+                "year": "1967",
+                "member": "Baburao Patel",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1971",
+                "member": "Jagannathrao Joshi",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1977",
+                "member": "Vasant Kumar Pandit",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Vasant Kumar Pandit",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1984",
+                "member": "Digvijaya Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Pyarelal Khandelwal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Digvijaya Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1994",
+                "member": "Lakshman Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Lakshman Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Lakshman Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Lakshman Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Lakshman Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Narayan Singh Amlabe",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Rodmal Nagar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Rodmal Nagar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Rodmal Nagar",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Rodmal Nagar",
+                "winner_party": "BJP",
+                "winner_votes": 758743,
+                "winner_pct": 53.1,
+                "runner_up": "Digvijaya Singh",
+                "runner_party": "INC",
+                "runner_votes": 612654,
+                "runner_pct": 42.87,
+                "margin_votes": 146089,
+                "margin_pct": 10.23,
+                "nota_votes": 7260,
+                "nota_pct": 0.51,
+                "turnout_pct": 76.04
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Rodmal Nagar",
+                "winner_party": "BJP",
+                "winner_votes": 823824,
+                "winner_pct": 65.37,
+                "runner_up": "Smt. Mona Sustani",
+                "runner_party": "INC",
+                "runner_votes": 392805,
+                "runner_pct": 31.17,
+                "margin_votes": 431019,
+                "margin_pct": 34.19,
+                "nota_votes": 10375,
+                "nota_pct": 0.82,
+                "turnout_pct": 74.42
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Rodmal Nagar",
+                "winner_party": "BJP",
+                "winner_votes": 596727,
+                "winner_pct": 59.04,
+                "runner_up": "Narayan Singh Amlabe",
+                "runner_party": "INC",
+                "runner_votes": 367990,
+                "runner_pct": 36.41,
+                "margin_votes": 228737,
+                "margin_pct": 22.63,
+                "nota_votes": 10292,
+                "nota_pct": 1.02,
+                "turnout_pct": 64.03
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Narayan Singh Amlabe",
+                "winner_party": "INC",
+                "winner_votes": 319371,
+                "winner_pct": 49.1,
+                "runner_up": "Lakshman Singh",
+                "runner_party": "BJP",
+                "runner_votes": 294983,
+                "runner_pct": 45.35,
+                "margin_votes": 24388,
+                "margin_pct": 3.75,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.57
+            }
+        }
+    }
+}

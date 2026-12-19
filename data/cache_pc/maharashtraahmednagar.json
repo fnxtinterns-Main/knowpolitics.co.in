@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 53
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 265,
+        "starred_count": 16,
+        "unstarred_count": 249,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Common Facility Centres",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Solar Energy Projects",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3950_HghF2w.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "AgriStack and Crop Insurance Claims",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3715_y8bmQL.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Digital Agriculture Mission",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3879_hkKITk.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Allocation of Funds for Primary Education",
+                "type": "Starred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS310_Qpaawv.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Restoration of Degraded Forest Land",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3491_cEWlg3.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Shortage of Judges",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3239_rNylJ2.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Cases of Food Adulteration in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3418_8oe29z.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Greenfield Airports",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3026_ODl1K9.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Railway Lines in Maharashtra\/Madhya Pradesh and Northeast Frontier Railway Zone",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2885_FoqIdD.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Pradhan Mantri Kisan Maan Dhan Yojana",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2662_Af1iq1.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Permanent Employment under VB-GRAM-G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2684_8JO8EN.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Proposal to Open New Medical Collage under ESIC",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2403_CQh2S7.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Integration of AYUSH Systems",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2183_2YiDCT.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Digital Monitoring Portals and Mobile Applications for JJM and SBM",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1933_hrhfUL.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,275,0,2,7",
+        "allocated_cr": 15.51,
+        "expenditure_cr": 3.72,
+        "works_recommended": 113,
+        "works_sanctioned": 69,
+        "works_completed": 12,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2024-2025\/167291-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "N\/A",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 9.74,
+                "date": "",
+                "letter_no": "LN\/MP18110\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209773-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centers and community halls at Shirapur in front of Datta Mandir GP property No 4125 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209775-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centers   and community halls at Nighoj (Morwadi) in front of Savta Maharaj Mandir GP property No 1507 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209776-13.5 Development of playfields and sports grounds",
+                "description": "Development of playfields and sport ground GP property No 4485 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 14.94,
+                "date": "",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209772-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centers and community halls at Hanga in GP property No 1045 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 47.77,
+                "date": "",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209774-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centers and community halls at Shirapur in front of Kanifnath Mandir GP property No 546 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209784-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "installing paver blocks at Varanwadi in front of Ganpati Mandir GP property No 691 4 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 9.71,
+                "date": "",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209782-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centers   and community halls at Karjule Harya in front of Swami Samarth Mandir GP property No 1468 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/242059-1.5 Construction of community centers and community halls",
+                "description": "Installing paver blocks at Nimgaon Ghana in front of Ahilyabai Holkar Samajik Sabhagruha GP property No 92 B Tal Nagar",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18110\/2025-2026\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209777-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centers   and community halls at Khadakwadi in front of Sharanpuri Maharaj Mandir GP property No 82 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 14.75,
+                "date": "",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209785-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "installing paver blocks at Mhasoba Zap in front of Maruti Mandir GP property No 95 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/242056-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centres and community halls at Dhakanwadi Morkhila Wasti in front of Mahadev Mandir in GP property No 15 3 D Khata No. 1383 Tal Pathardi",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 9.68,
+                "date": "",
+                "letter_no": "LN\/MP18110\/2025-2026\/3"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209778-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centers   and community halls at Kinhi (Bahirobawadi) in GP property No 173 2 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 15,
+                "date": "24-Jul-2025",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209779-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centers   and community halls at Kasare in front of Renukamata Mandir GP property No 67 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 15,
+                "date": "24-Jul-2025",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209780-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centers   and community halls at Savargaon in front of Buddha Vihar GP property No 483 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 15,
+                "date": "24-Jul-2025",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209781-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centers   and community halls at Renawadigavthan GP property No 205 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 20,
+                "date": "24-Jul-2025",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/209783-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centers   and community halls at Nighoj (Sirsule) in front of Hanuman Mandir GP property No 0004 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 15,
+                "date": "24-Jul-2025",
+                "letter_no": "LN\/MP18110\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2026-2027\/242057-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centres and community halls at Walki in front of Dharmnath Mandir GP property No 0458 Tal Nagar",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 15,
+                "date": "18-Jun-2026",
+                "letter_no": "LN\/MP18110\/2025-2026\/3"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2026-2027\/242058-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centres and community halls at Wakodi in front of Hanuman Mandir GP property No 265 Tal Nagar",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 25,
+                "date": "01-Jul-2026",
+                "letter_no": "LN\/MP18110\/2025-2026\/3"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18110\/2025-2026\/248577-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community centres and community halls at Alkuti Gholap Mala in front of Sant Savata Mali Mandir GP property No 1502 2 Tal Parner",
+                "agency": "Ahilyanagar(DISTRICT COLLECTOR AHMEDNAGAR_IDA)",
+                "amount_lakh": 15,
+                "date": "23-Jan-2026",
+                "letter_no": "LN\/MP18110\/2025-2026\/4"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Ahmednagar_Lok_Sabha_constituency",
+        "swing_count": 5,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Motilal Firodia",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "Anantrao Patil",
+                "party": "INC"
+            },
+            {
+                "year": "1971",
+                "member": "Annasaheb Shinde",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Annasaheb Shinde",
+                "party": "INC"
+            },
+            {
+                "year": "1980",
+                "member": "Chandrabhan Balaji Athare",
+                "party": "INC"
+            },
+            {
+                "year": "1984",
+                "member": "Yashwantrao Gadakh",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Yashwantrao Gadakh",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "Yashwantrao Gadakh",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "Maruti Deoram Shelke",
+                "party": "INC"
+            },
+            {
+                "year": "1998",
+                "member": "Balasaheb Vikhe",
+                "party": "SS"
+            },
+            {
+                "year": "1999",
+                "member": "Dilip Gandhi",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "Tukaram Gadakh",
+                "party": "NCP"
+            },
+            {
+                "year": "2009",
+                "member": "Dilip Gandhi",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Dilip Gandhi",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Sujay Vikhe Patil",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Nilesh Dnyandev Lanke",
+                "party": "NCP-SP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Nilesh Lanke",
+                "winner_party": "NCP(SP)",
+                "winner_votes": 624797,
+                "winner_pct": 47.08,
+                "runner_up": "Sujay Vikhe Patil",
+                "runner_party": "BJP",
+                "runner_votes": 595868,
+                "runner_pct": 44.9,
+                "margin_votes": 28929,
+                "margin_pct": 2.18,
+                "nota_votes": 3282,
+                "nota_pct": 0.25,
+                "turnout_pct": 66.64
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sujay Vikhe Patil",
+                "winner_party": "BJP",
+                "winner_votes": 704660,
+                "winner_pct": 58.54,
+                "runner_up": "Sangram Arun Jagtap",
+                "runner_party": "NCP",
+                "runner_votes": 423186,
+                "runner_pct": 35.15,
+                "margin_votes": 281526,
+                "margin_pct": 23.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.79
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Dilip Gandhi",
+                "winner_party": "BJP",
+                "winner_votes": 605185,
+                "winner_pct": 56.97,
+                "runner_up": "Rajeev Rajale",
+                "runner_party": "NCP",
+                "runner_votes": 396063,
+                "runner_pct": 37.28,
+                "margin_votes": 209122,
+                "margin_pct": 19.69,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.33
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Dilip Gandhi",
+                "winner_party": "BJP",
+                "winner_votes": 312047,
+                "winner_pct": 39.65,
+                "runner_up": "Shivaji Kardile",
+                "runner_party": "NCP",
+                "runner_votes": 265316,
+                "runner_pct": 33.71,
+                "margin_votes": 46731,
+                "margin_pct": 5.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.84
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Tukaram Gadakh",
+                "winner_party": "NCP",
+                "winner_votes": 362938,
+                "winner_pct": 52.77,
+                "runner_up": "Prof. N. S. Pharande",
+                "runner_party": "BJP",
+                "runner_votes": 287861,
+                "runner_pct": 41.86,
+                "margin_votes": 75077,
+                "margin_pct": 10.92,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.84
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Dilip Gandhi",
+                "winner_party": "BJP",
+                "winner_votes": 278508,
+                "winner_pct": 38.05,
+                "runner_up": "Maruti Deoram Shelke",
+                "runner_party": "NCP",
+                "runner_votes": 250051,
+                "runner_pct": 34.17,
+                "margin_votes": 28457,
+                "margin_pct": 3.89,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.64
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Balasaheb Vikhe",
+                "winner_party": "SS",
+                "winner_votes": 323024,
+                "winner_pct": 49.33,
+                "runner_up": "Maruti Deoram Shelke",
+                "runner_party": "INC",
+                "runner_votes": 308779,
+                "runner_pct": 47.15,
+                "margin_votes": 14245,
+                "margin_pct": 5.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.68
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Maruti Deoram Shelke",
+                "winner_party": "INC",
+                "winner_votes": 212751,
+                "winner_pct": 38.4,
+                "runner_up": "Parvez Damaniya",
+                "runner_party": "SS",
+                "runner_votes": 163342,
+                "runner_pct": 29.48,
+                "margin_votes": 49409,
+                "margin_pct": 5.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.39
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Yashwantrao Gadakh",
+                "winner_party": "INC",
+                "winner_votes": 279520,
+                "winner_pct": 46.41,
+                "runner_up": "Balasaheb Vikhe",
+                "runner_party": "Independent",
+                "runner_votes": 267883,
+                "runner_pct": 44.48,
+                "margin_votes": 11637,
+                "margin_pct": 5.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.42
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Yashwantrao Gadakh",
+                "winner_party": "INC",
+                "winner_votes": 297209,
+                "winner_pct": 56.08,
+                "runner_up": "N. S. Faranda",
+                "runner_party": "BJP",
+                "runner_votes": 143464,
+                "runner_pct": 27.07,
+                "margin_votes": 153745,
+                "margin_pct": 5.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.53
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Yashwantrao Gadakh",
+                "winner_party": "INC",
+                "winner_votes": 281873,
+                "winner_pct": 58.89,
+                "runner_up": "Babanrao Dhakne",
+                "runner_party": "JP",
+                "runner_votes": 181550,
+                "runner_pct": 37.93,
+                "margin_votes": 100322,
+                "margin_pct": 5.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.98
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Chandrabhan Balaji Athare",
+                "winner_party": "INC",
+                "winner_votes": 260459,
+                "winner_pct": 63.5,
+                "runner_up": "Eknath B. Nimbalkar",
+                "runner_party": "INC(U)",
+                "runner_votes": 80245,
+                "runner_pct": 19.56,
+                "margin_votes": 153745,
+                "margin_pct": 5.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.12
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Annasaheb Shinde",
+                "winner_party": "INC",
+                "winner_votes": 114737,
+                "winner_pct": 35.39,
+                "runner_up": "Mohanrao Abasaheb Gade",
+                "runner_party": "BLD",
+                "runner_votes": 80245,
+                "runner_pct": 19.56,
+                "margin_votes": 64813,
+                "margin_pct": 5.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.06
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Annasaheb Shinde",
+                "winner_party": "INC",
+                "winner_votes": 152262,
+                "winner_pct": 54.81,
+                "runner_up": "Prabhakar Kondaji Bhapkar",
+                "runner_party": "Independent",
+                "runner_votes": 104419,
+                "runner_pct": 37.59,
+                "margin_votes": 47843,
+                "margin_pct": 17.22,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.57
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Anantrao Patil",
+                "winner_party": "INC",
+                "winner_votes": 142925,
+                "winner_pct": 51.53,
+                "runner_up": "E. L. Bhagwat",
+                "runner_party": "CPI",
+                "runner_votes": 92285,
+                "runner_pct": 33.27,
+                "margin_votes": 50640,
+                "margin_pct": 18.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.72
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Motilal Firodia",
+                "winner_party": "INC",
+                "winner_votes": 113159,
+                "winner_pct": 53.31,
+                "runner_up": "Prabhakar Kondaji Bhapkar",
+                "runner_party": "Independent",
+                "runner_votes": 99121,
+                "runner_pct": 46.69,
+                "margin_votes": 14038,
+                "margin_pct": 6.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.98
+            }
+        }
+    }
+}

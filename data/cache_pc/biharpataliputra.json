@@ -1,0 +1,105 @@
+{
+    "questions": null,
+    "mplads": {
+        "combo": "6,48,0,2,7",
+        "allocated_cr": 16.25,
+        "expenditure_cr": 0,
+        "works_recommended": 0,
+        "works_sanctioned": 0,
+        "works_completed": 0,
+        "works": []
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Pataliputra_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Ranjan Prasad Yadav",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2014",
+                "member": "Ram Kripal Yadav",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Ram Kripal Yadav",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Misa Bharti",
+                "party": "RJD"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्रीमती मीसा भारती (Misa Bharti)",
+                "winner_party": "RJD",
+                "winner_votes": 613283,
+                "winner_pct": 49.86,
+                "runner_up": "Ram Kripal Yadav",
+                "runner_party": "BJP",
+                "runner_votes": 528109,
+                "runner_pct": 42.93,
+                "margin_votes": 85174,
+                "margin_pct": 6.93,
+                "nota_votes": 5606,
+                "nota_pct": 0.46,
+                "turnout_pct": 59.27
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ram Kripal Yadav",
+                "winner_party": "BJP",
+                "winner_votes": 509557,
+                "winner_pct": 47.28,
+                "runner_up": "Misha Bharti",
+                "runner_party": "RJD",
+                "runner_votes": 470236,
+                "runner_pct": 43.63,
+                "margin_votes": 39321,
+                "margin_pct": 3.65,
+                "nota_votes": 6576,
+                "nota_pct": 0.61,
+                "turnout_pct": 56.03
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ram Kripal Yadav",
+                "winner_party": "BJP",
+                "winner_votes": 383262,
+                "winner_pct": 39.16,
+                "runner_up": "Misha Bharti",
+                "runner_party": "RJD",
+                "runner_votes": 342940,
+                "runner_pct": 35.04,
+                "margin_votes": 40322,
+                "margin_pct": 4.12,
+                "nota_votes": 4678,
+                "nota_pct": 0.48,
+                "turnout_pct": 56.38
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Ranjan Prasad Yadav",
+                "winner_party": "JD(U)",
+                "winner_votes": 269298,
+                "winner_pct": 42.86,
+                "runner_up": "Lalu Prasad Yadav",
+                "runner_party": "RJD",
+                "runner_votes": 245757,
+                "runner_pct": 39.12,
+                "margin_votes": 23541,
+                "margin_pct": 3.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.17
+            }
+        }
+    }
+}

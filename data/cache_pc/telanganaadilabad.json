@@ -1,0 +1,744 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 154,
+        "starred_count": 11,
+        "unstarred_count": 143,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Cases of Fake ST Certificates",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Operationalisation Of Auctioned Mineral Blocks",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3923_XJtAvc.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Millet Procurement And Distribution Under The Public Distribution System",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3926_z9wZw4.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Assistance to Coastal Fishermen",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3898_WKn6Y0.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Jawahar Navodaya and Kendriya Vidyalaya in Telangana",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3660_lAkM5R.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "National Aquifer Mapping and Management Programme",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3008_Wk3UzV.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Parvatmala Pariyojana and Ropeway Projects",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3133_R3YvRP.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Certified Kavach Train Protection System",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS241_zCTHXI.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Star Rating Policy for Coal and Lignite Mines",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2789_uqRRgb.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Frameworks to Track and Monitor Mineral Block",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2814_vUBjng.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayat Empowerment & Accountability Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2564_mGei5q.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Grants to Startups in Technical Textiles",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2605_MkfMGz.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Production Linked Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1657_GMXYiX.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Record Coal Production in Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1816_YGs2rm.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "National Apprenticeship Promotion Scheme",
+                "type": "Starred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS104_qNwtzs.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "129,399,0,2,7",
+        "allocated_cr": 15.32,
+        "expenditure_cr": 4.42,
+        "works_recommended": 421,
+        "works_sanctioned": 236,
+        "works_completed": 82,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189888-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of Borewell and Installation of Submersible Pump set  at Kallur village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 1.2,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189987-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of Community hall at Guridekapu Colony Dilawarpur village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/99"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189886-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Road from R and B road to Sangvi Village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189978-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at SC Colony Waddial village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/91"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189991-1.5 Construction of community centers and community halls",
+                "description": "Construction of Compound wall Community Hall at Rajaka Colony Vengwapet village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 1.49,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/102"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189990-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall Compound wall at Munnurukapu Colony Vengwapet village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/101"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/222669-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of common use Shed at Chichdhari",
+                "agency": "ADILABAD(DISTRICT COLLECTOR ADILABAD_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/247"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/222670-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of common use Shed at Khanapur",
+                "agency": "ADILABAD(DISTRICT COLLECTOR ADILABAD_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/248"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189909-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of Borewell and Installation of Submersible Pump set at Dhobi Galli of Mudhole",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 1.22,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189916-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from R and B road to Wadi Village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/69"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189901-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of  Road from Linguram Patil Field to Boddu Sathish Field at Ashta Village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 1.49,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189894-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Road from J Ashok Field to Udgiri Gangadhar field near Badrashala road at Ashta Village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 1.99,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189896-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of  Road from Kandela Bhojareddy Field to Linguram Patil field near Badarshala road at Ashta Village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 1.99,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189908-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Road from Ravula Kista Reddy Fields to Kandela Kashi Ram Fields at Edbid Village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189906-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of  Road from Grave Yard to Medari Chinnanna Agri. field at Edbid Village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/60"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189907-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Road from Medari Chinnanna field to Sadula Sudershan Field at Edbid Village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/189905-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at St Nayakpod Colony, Edbid Village",
+                "agency": "Nirmal(DISTRICT COLLECTOR NIRMAL_3)",
+                "amount_lakh": 1.92,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/222667-10.6 Street lights",
+                "description": "Providing High Mast Lights in BC Locality at Mavala",
+                "agency": "ADILABAD(DISTRICT COLLECTOR ADILABAD_IDA)",
+                "amount_lakh": 3.73,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/245"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/222668-10.6 Street lights",
+                "description": "Providing High Mast Lights in SC Locality at Mavala",
+                "agency": "ADILABAD(DISTRICT COLLECTOR ADILABAD_IDA)",
+                "amount_lakh": 3.73,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/246"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18187\/2025-2026\/222644-10.2 Lighting of public spaces",
+                "description": "Providing Street Lights with Poles at Ada",
+                "agency": "ADILABAD(DISTRICT COLLECTOR ADILABAD_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18187\/2025-2026\/222"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Adilabad_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "G. Narayan Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Poddutoori Ganga Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Poddutoori Ganga Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "G. Narsimha Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "G. Narsimha Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "C. Madhava Reddy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "P. Narsa Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Allola Indrakaran Reddy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1996",
+                "member": "Samudrala Venugopal Chary",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1998",
+                "member": "Samudrala Venugopal Chary",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1999",
+                "member": "Samudrala Venugopal Chary",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2004",
+                "member": "T. Madhusudan Reddy",
+                "party": "Bharat Rashtra Samithi"
+            },
+            {
+                "year": "2008",
+                "member": "Allola Indrakaran Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Ramesh Rathod",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2014",
+                "member": "Godam Nagesh",
+                "party": "Telangana Rashtra Samithi"
+            },
+            {
+                "year": "2019",
+                "member": "Bapu Rao Soyam",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Godam Nagesh",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Godam Nagesh",
+                "winner_party": "BJP",
+                "winner_votes": 568168,
+                "winner_pct": 45.98,
+                "runner_up": "Atram Suguna",
+                "runner_party": "INC",
+                "runner_votes": 477516,
+                "runner_pct": 38.65,
+                "margin_votes": 90652,
+                "margin_pct": 7.33,
+                "nota_votes": 11762,
+                "nota_pct": 0.95,
+                "turnout_pct": 74.03
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Bapu Rao Soyam",
+                "winner_party": "BJP",
+                "winner_votes": 377374,
+                "winner_pct": 35.48,
+                "runner_up": "Godam Nagesh",
+                "runner_party": "TRS",
+                "runner_votes": 318814,
+                "runner_pct": 29.97,
+                "margin_votes": 58560,
+                "margin_pct": 5.51,
+                "nota_votes": 13036,
+                "nota_pct": 1.23,
+                "turnout_pct": 71.42
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Godam Nagesh",
+                "winner_party": "TRS",
+                "winner_votes": 430847,
+                "winner_pct": 40.82,
+                "runner_up": "Dr. Naresh Jadhav",
+                "runner_party": "INC",
+                "runner_votes": 259557,
+                "runner_pct": 24.59,
+                "margin_votes": 171290,
+                "margin_pct": 16.38,
+                "nota_votes": 17084,
+                "nota_pct": 1.62,
+                "turnout_pct": 76.15
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Ramesh Rathod",
+                "winner_party": "TDP",
+                "winner_votes": 372268,
+                "winner_pct": 43.11,
+                "runner_up": "Kotnak Ramesh",
+                "runner_party": "INC",
+                "runner_votes": 257181,
+                "runner_pct": 29.78,
+                "margin_votes": 115087,
+                "margin_pct": 13.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.32
+            },
+            "2008": {
+                "year": 2008,
+                "winner": "Allola Indrakaran Reddy",
+                "winner_party": "INC",
+                "winner_votes": 323109,
+                "winner_pct": 41.72,
+                "runner_up": "Dr. Samudrala Venugopal Chary",
+                "runner_party": "TDP",
+                "runner_votes": 267139,
+                "runner_pct": 34.49,
+                "margin_votes": 55970,
+                "margin_pct": 7.23,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 774
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Madhusudhan Reddy Takkala",
+                "winner_party": "TRS",
+                "winner_votes": 415429,
+                "winner_pct": 49.97,
+                "runner_up": "Dr. Samudrala Venugopal Chary",
+                "runner_party": "TDP",
+                "runner_votes": 374455,
+                "runner_pct": 45.04,
+                "margin_votes": 40974,
+                "margin_pct": 4.93,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.91
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Dr. Samudrala Venugopal Chary",
+                "winner_party": "TDP",
+                "winner_votes": 390308,
+                "winner_pct": 52.49,
+                "runner_up": "Mohd. Sultan Ahmed",
+                "runner_party": "INC",
+                "runner_votes": 280585,
+                "runner_pct": 37.73,
+                "margin_votes": 110023,
+                "margin_pct": 14.79,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.34
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Dr. S. Venugopala Chary",
+                "winner_party": "TDP",
+                "winner_votes": 291168,
+                "winner_pct": 39.49,
+                "runner_up": "Allola Indrakaran Reddy",
+                "runner_party": "INC",
+                "runner_votes": 257634,
+                "runner_pct": 34.94,
+                "margin_votes": 33534,
+                "margin_pct": 4.55,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.79
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "S. Venugopala Chary",
+                "winner_party": "TDP",
+                "winner_votes": 286477,
+                "winner_pct": 43.05,
+                "runner_up": "Allola Indrakaran Reddy",
+                "runner_party": "INC",
+                "runner_votes": 249117,
+                "runner_pct": 37.44,
+                "margin_votes": 37360,
+                "margin_pct": 5.61,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Allola Indrakaran Reddy",
+                "winner_party": "TDP",
+                "winner_votes": 208792,
+                "winner_pct": 40.96,
+                "runner_up": "P. Narasa Reddy",
+                "runner_party": "INC",
+                "runner_votes": 168816,
+                "runner_pct": 33.12,
+                "margin_votes": 39976,
+                "margin_pct": 7.84,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.18
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "P. Narasa Reddy",
+                "winner_party": "INC",
+                "winner_votes": 290072,
+                "winner_pct": 52.52,
+                "runner_up": "C. Madhava Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 245707,
+                "runner_pct": 44.49,
+                "margin_votes": 44365,
+                "margin_pct": 8.03,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.34
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "C. Madhav Reddy",
+                "winner_party": "TDP",
+                "winner_votes": 238440,
+                "winner_pct": 55.66,
+                "runner_up": "C. Narisimha Reddy",
+                "runner_party": "INC",
+                "runner_votes": 183882,
+                "runner_pct": 42.93,
+                "margin_votes": 54558,
+                "margin_pct": 12.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.52
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "G. Narasimha Reddy",
+                "winner_party": "INC(I)",
+                "winner_votes": 234300,
+                "winner_pct": 70.59,
+                "runner_up": "P. Rajeshwar Rao",
+                "runner_party": "JP",
+                "runner_votes": 52345,
+                "runner_pct": 15.77,
+                "margin_votes": 181955,
+                "margin_pct": 54.82,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.72
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "G. Narsimha Reddy",
+                "winner_party": "INC",
+                "winner_votes": 167410,
+                "winner_pct": 57.47,
+                "runner_up": "Gopidi Ganga Reddy",
+                "runner_party": "JP",
+                "runner_votes": 96244,
+                "runner_pct": 33.04,
+                "margin_votes": 71166,
+                "margin_pct": 24.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.64
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "P. Ganga Reddy",
+                "winner_party": "INC",
+                "winner_votes": 151482,
+                "winner_pct": 52.6,
+                "runner_up": "K. V. Kishan Rao",
+                "runner_party": "TPS",
+                "runner_votes": 136532,
+                "runner_pct": 47.4,
+                "margin_votes": 14950,
+                "margin_pct": 5.2,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.9
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "P. G. Reddy",
+                "winner_party": "INC",
+                "winner_votes": 160494,
+                "winner_pct": 59.52,
+                "runner_up": "D. S. Rao",
+                "runner_party": "CPI",
+                "runner_votes": 86244,
+                "runner_pct": 31.98,
+                "margin_votes": 74250,
+                "margin_pct": 27.54,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.11
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "G. Narayan Reddy",
+                "winner_party": "INC",
+                "winner_votes": 129068,
+                "winner_pct": 61.45,
+                "runner_up": "V. G. Dora Sami",
+                "runner_party": "Independent",
+                "runner_votes": 39983,
+                "runner_pct": 19.04,
+                "margin_votes": 89085,
+                "margin_pct": 42.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.51
+            }
+        }
+    }
+}

@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 73
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 42
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 40
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 29
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 46
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 15
+            }
+        ],
+        "total_questions": 130,
+        "starred_count": 13,
+        "unstarred_count": 117,
+        "recent_questions": [
+            {
+                "date": "07.08.2026",
+                "title": "Central Adoption Resource Authority",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3279_zhtmCq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "DBT in Implementation of Scholarship Schemes for Tribals",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3091_8zhQNN.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Parvatmala Pariyojana and Ropeway Projects",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3133_R3YvRP.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of IES",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3187_QulOQE.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Mining in Dumka Lok Sabha Constituency",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2949_vLZX5L.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayat Empowerment & Accountability Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2564_mGei5q.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Strengthening of Ayushman Arogya Mandirs",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS185_nVJtfw.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Expenditure on Evacuation Operations",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2081_RTvirB.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Reduction in Dependence on Imports of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2088_6H6hN3.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Houses under PMAY-U 2 0 in Dumka, Jharkhand",
+                "type": "Starred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS173_Gh4MDh.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Expansion of AYUSH Services in Dumka, Jharkhand",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1136_RBJSQy.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Regional Air Connectivity for Dumka",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU910_7mBS5a.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Illegal Coal Mining in Jharkhand",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU551_wWgMR7.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Phase-wise Construction of Rural Roads under PMGSY",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU244_aq6qmK.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "17,159,0,2,7",
+        "allocated_cr": 14.74,
+        "expenditure_cr": 10.41,
+        "works_recommended": 436,
+        "works_sanctioned": 381,
+        "works_completed": 106,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2024-2025\/140642-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from PWD Road to the Way of School in Panchayat- Kalajhar, Village- Kalajhar",
+                "agency": "DUMKA(DEPUTY COMMISSIONER DUMKA_IDA)",
+                "amount_lakh": 4.5,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183080-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Saharpura, Panchayat- Saharpura",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183074-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Mohra, Panchayat- Sonbad",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183065-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Mirgaw, Panchayat- Dighari",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183056-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Saharjori, Panchayat- Barmundi",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183068-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Dudhpania, Panchayat- Butberiya",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183093-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Ranidih, Panchayat- Pabia",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183076-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Jitpur, Panchayat- Chandradipa",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183101-12.2 Creation of new ponds",
+                "description": "Construction of Irrigation Pond in Village- Jerotanr, Panchayat- Jhilua",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183071-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Katanki, Panchayat- Gopalpur",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183091-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Mugiyamarni, Panchayat- Bandrachuwa",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183081-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Raghunathpur, Panchayat- Narayanpur",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183069-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Champapur, Panchayat- Champapur",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183070-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Saharjori, Panchayat- Panjania",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183052-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Chengaidih, Panchayat- Chengaidih",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183053-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Sonbad, Panchayat- Sonbad",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183054-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Naradih, Panchayat- Sonbad",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183055-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Mejhia, Panchayat- Mejhia",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183057-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Gokhladih, Panchayat- Mejhia",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18322\/2025-2026\/183085-12.2 Creation of new ponds",
+                "description": "Construction of Pond in Village- Beldih, Panchayat- Mejhia",
+                "agency": "JAMTARA(Deputy Commissioner Jamtara_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18322\/2024-2025\/3"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Dumka_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "JMM",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Satya Charan Besra",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "Satya Charan Besra",
+                "party": "INC"
+            },
+            {
+                "year": "1971",
+                "member": "Satya Charan Besra",
+                "party": "INC"
+            },
+            {
+                "year": "1977",
+                "member": "Bateshwar Hembram",
+                "party": "JP"
+            },
+            {
+                "year": "1980",
+                "member": "Shibu Soren",
+                "party": "Independent"
+            },
+            {
+                "year": "1984",
+                "member": "Prithvi Chand Kisku",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Shibu Soren",
+                "party": "JMM"
+            },
+            {
+                "year": "1991",
+                "member": "Shibu Soren",
+                "party": "JMM"
+            },
+            {
+                "year": "1996",
+                "member": "Shibu Soren",
+                "party": "JMM"
+            },
+            {
+                "year": "1998",
+                "member": "Babulal Marandi",
+                "party": "BJP"
+            },
+            {
+                "year": "1999",
+                "member": "Babulal Marandi",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "Shibu Soren",
+                "party": "JMM"
+            },
+            {
+                "year": "2009",
+                "member": "Shibu Soren",
+                "party": "JMM"
+            },
+            {
+                "year": "2014",
+                "member": "Shibu Soren",
+                "party": "JMM"
+            },
+            {
+                "year": "2019",
+                "member": "Sunil Soren",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Nalin Soren",
+                "party": "JMM"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री नलिन सोरेन (Nalin Soren)",
+                "winner_party": "JMM",
+                "winner_votes": 89211,
+                "winner_pct": 48.94,
+                "runner_up": "Nalin Soren",
+                "runner_party": "JMM",
+                "runner_votes": 78778,
+                "runner_pct": 43.22,
+                "margin_votes": 10433,
+                "margin_pct": 5.72,
+                "nota_votes": 4526,
+                "nota_pct": 0.38,
+                "turnout_pct": 74.44
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sunil Soren",
+                "winner_party": "BJP",
+                "winner_votes": 484923,
+                "winner_pct": 47.26,
+                "runner_up": "Shibu Soren",
+                "runner_party": "JMM",
+                "runner_votes": 437333,
+                "runner_pct": 42.63,
+                "margin_votes": 47590,
+                "margin_pct": 4.63,
+                "nota_votes": 14396,
+                "nota_pct": 1.4,
+                "turnout_pct": 73.43
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Shibu Soren",
+                "winner_party": "JMM",
+                "winner_votes": 335815,
+                "winner_pct": 37.19,
+                "runner_up": "Sunil Soren",
+                "runner_party": "BJP",
+                "runner_votes": 296785,
+                "runner_pct": 32.86,
+                "margin_votes": 39030,
+                "margin_pct": 4.32,
+                "nota_votes": 18325,
+                "nota_pct": 2.03,
+                "turnout_pct": 70.94
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Shibu Soren",
+                "winner_party": "JMM",
+                "winner_votes": 208518,
+                "winner_pct": 33.52,
+                "runner_up": "Sunil Soren",
+                "runner_party": "BJP",
+                "runner_votes": 189706,
+                "runner_pct": 30.5,
+                "margin_votes": 18812,
+                "margin_pct": 3.02,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.13
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Shibu Soren",
+                "winner_party": "JMM",
+                "winner_votes": 339542,
+                "winner_pct": 33.52,
+                "runner_up": "Sonelal Hembrom",
+                "runner_party": "BJP",
+                "runner_votes": 224527,
+                "runner_pct": 30.5,
+                "margin_votes": 115015,
+                "margin_pct": 3.02,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.13
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Babulal Marandi",
+                "winner_party": "BJP",
+                "winner_votes": 201141,
+                "winner_pct": 36.87,
+                "runner_up": "Rupi Soren Kisku",
+                "runner_party": "JMM",
+                "runner_votes": 196493,
+                "runner_pct": 36.02,
+                "margin_votes": 4648,
+                "margin_pct": 4.32,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.26
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Babulal Marandi",
+                "winner_party": "BJP",
+                "winner_votes": 277334,
+                "winner_pct": 47.01,
+                "runner_up": "Shibu Soren",
+                "runner_party": "JMM",
+                "runner_votes": 264778,
+                "runner_pct": 44.88,
+                "margin_votes": 12556,
+                "margin_pct": 2.13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.23
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Shibu Soren",
+                "winner_party": "JMM",
+                "winner_votes": 165411,
+                "winner_pct": 31.94,
+                "runner_up": "Babulal Marandi",
+                "runner_party": "BJP",
+                "runner_votes": 159933,
+                "runner_pct": 30.89,
+                "margin_votes": 5478,
+                "margin_pct": 1.05,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.66
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Shibu Soren",
+                "winner_party": "JMM",
+                "winner_votes": 260169,
+                "winner_pct": 58.28,
+                "runner_up": "Babulal Marandi",
+                "runner_party": "BJP",
+                "runner_votes": 126528,
+                "runner_pct": 28.34,
+                "margin_votes": 133641,
+                "margin_pct": 29.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.16
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Shibu Soren",
+                "winner_party": "JMM",
+                "winner_votes": 247502,
+                "winner_pct": 60.97,
+                "runner_up": "Prithvi Chand Kisku",
+                "runner_party": "INC",
+                "runner_votes": 137901,
+                "runner_pct": 33.97,
+                "margin_votes": 109601,
+                "margin_pct": 27,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47.9
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Prithvi Chand Kisku",
+                "winner_party": "INC",
+                "winner_votes": 199722,
+                "winner_pct": 53.89,
+                "runner_up": "Shibu Soren",
+                "runner_party": "JMM",
+                "runner_votes": 102535,
+                "runner_pct": 27.67,
+                "margin_votes": 97187,
+                "margin_pct": 26.22,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.78
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Shibu Soren",
+                "winner_party": "Independent",
+                "winner_votes": 112160,
+                "winner_pct": 37.55,
+                "runner_up": "Prithvi Chand Kisku",
+                "runner_party": "INC(I)",
+                "runner_votes": 108647,
+                "runner_pct": 36.37,
+                "margin_votes": 3513,
+                "margin_pct": 1.18,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.1
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Bateshwar Hembram",
+                "winner_party": "JP",
+                "winner_votes": 115386,
+                "winner_pct": 49.45,
+                "runner_up": "Prithvi Chand Kisku",
+                "runner_party": "INC",
+                "runner_votes": 62132,
+                "runner_pct": 26.63,
+                "margin_votes": 53254,
+                "margin_pct": 22.82,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.42
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Satya Charan Besra",
+                "winner_party": "INC",
+                "winner_votes": 56888,
+                "winner_pct": 35.41,
+                "runner_up": "Satrughan Besra",
+                "runner_party": "CPI",
+                "runner_votes": 46804,
+                "runner_pct": 29.13,
+                "margin_votes": 10084,
+                "margin_pct": 6.28,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 31.6
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Satya Charan Besra",
+                "winner_party": "INC",
+                "winner_votes": 60108,
+                "winner_pct": 38.83,
+                "runner_up": "B. Marandi",
+                "runner_party": "CPI",
+                "runner_votes": 48068,
+                "runner_pct": 31.05,
+                "margin_votes": 12040,
+                "margin_pct": 7.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 33.91
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Satya Charan Besra",
+                "winner_party": "INC",
+                "winner_votes": 50430,
+                "winner_pct": 37.73,
+                "runner_up": "Debi Soren",
+                "runner_party": "Jharkhand Party",
+                "runner_votes": 49345,
+                "runner_pct": 36.92,
+                "margin_votes": 1085,
+                "margin_pct": 0.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 35.28
+            }
+        }
+    }
+}

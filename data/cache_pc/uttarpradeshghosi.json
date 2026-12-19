@@ -1,0 +1,520 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 147,
+        "starred_count": 10,
+        "unstarred_count": 137,
+        "recent_questions": [
+            {
+                "date": "11.08.2026",
+                "title": "Disease Resistant Sugarcane Seeds",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3753_Ehnqwo.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Vacancies of Teachers in Schools of Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3568_PpPAjd.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Heart and Liver Transplant Services",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3228_fxw96P.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Irrigation Projects under PMKSY-AIBP",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3016_faHoYo.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Development of Airports in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3177_snFpkN.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Hygiene Standards in Superfast Trains",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2823_JteWJz.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Performance Appraisal of MECON",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2681_tpU20m.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Investment made by LIC in Private Companies",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2433_FuVHL3.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Promotion of Organic Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2184_yj7Rd4.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Domestic LPG Prices",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2033_ek0ATh.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "West Asia Crisis and its Impact on Edible Oil Availability",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1700_LMNATy.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Availability of Bharat Taxi in Purvanchal areas of UP",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1392_VQYayi.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Disinvestment of Government Properties and PSUs",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1166_4O8ifZ.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Upgradation of AYUSH Postgraduation Educational Institutions",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1065_LvwGEA.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Edible Oil Extraction and Processing Capacity",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU817_jGqHU8.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,433,0,2,7",
+        "allocated_cr": 14.76,
+        "expenditure_cr": 7.44,
+        "works_recommended": 363,
+        "works_sanctioned": 211,
+        "works_completed": 108,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2024-2025\/153578-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "sansadiya khetra me divyang jano ko motorized tricycle uplabdha karane hetu",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2024-2025\/153703-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "block kopaganj gram danguali me link pitch road se highdil wa D.R.Convent School tak interlocking(71 meter)",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 4.48,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2024-2025\/153696-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "pahsa indara marg se jagdeesh rajbhar ke ghar tak inter locking(220 meter)",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 11.62,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2024-2025\/153692-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "block badroan graam bhairopur khurma (paranpur) me phoolbadan ke ghar se hari yadav kr ghar tak interlocking(150 meter)",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 9.11,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2024-2025\/153691-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "block fatehpur mandaav graam saudi ke mukhya maarg pokhre se paschim jai bahadur yadav , ram vinay yadav, ram nayan yadav,ke taraf cc road ka karya (150 meter)",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 7.52,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2024-2025\/153690-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "block muhammadabad gohna gram alauddin patti ramharsh yadav ke ghar se harivansh yadav ke ghar tak interlocking(150 meter)",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 7.36,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2024-2025\/153688-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "block ranipur graam jashara me pitch road se ram janki mandir tak C.C. road (153 meter)",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 10.58,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2024-2025\/153687-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "block kopaganj graam shahroj me pujaari gond ke ghar se ramakant rai ke ghar hote huye diwakar rai ke ghar tak interlocking (104 meter)",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 2.39,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2024-2025\/153686-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block madhuban graam mahmud sarai (bankari) tola me yogendra yadav ke ghar se swargeeya rama shankar ydav ke ghar tak interlocking (102 meter)",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 3.58,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2025-2026\/156850-10.1 Improvement of electricity distribution infrastructure",
+                "description": "vidyut vitran khand tritiya ghosi me gram padarathpur, post maryadpur, tehseel madhuban me suresh ram ke khet se 11000 volt taar se rajesh mishra ke bageeche tak 8 pole, taar aur 25 k.v. ka transfarmer",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 2.23,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2025-2026\/176013-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "janpad mau vikaskhand doharighat gramsabha saraya mutalike usari khurd me prathmik vidyalaya ke nikat rakesh shahi ke darwaaje se prem prakash shahi ke gate tak interlocking (210 meter)",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 11.09,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2025-2026\/176011-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "janpad mau vikas khand doharighat gram dhanauli rampur me shrikant yadav(kariya) ke ghar se lallan yadav ke ghar tak interlocking (400 meter)",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 19.2,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2025-2026\/176005-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "janpad mau vikas khand ghosi gram mungmas me sulabh shauchaalay se rajesh rai master ke khet ke taraf interlocking (300 meter)",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 14.65,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2025-2026\/176004-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "janpad mau vikas khand ghosi gram sabha semari zamalpur harijan basti shreekant pradhaan ke ghar ke saamne hote hue ghura harijan ke ghar ke aage tak interlocking (172 meter)",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 7.63,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2025-2026\/152642-10.2 Lighting of public spaces",
+                "description": "Gram rekwardih ke badi kotiya masjid ke bagal me chaurahe par",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 2.07,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2025-2026\/152646-10.2 Lighting of public spaces",
+                "description": "Gram achhar me achhar tirahe par",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 2.07,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2025-2026\/152655-10.2 Lighting of public spaces",
+                "description": "Prathmik vidyalaya pipersath khilla ke samne",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 2.07,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2025-2026\/152656-10.2 Lighting of public spaces",
+                "description": "Gram bhimhar samanpura mod ke chaurahe par",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 2.07,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2025-2026\/152768-10.2 Lighting of public spaces",
+                "description": "Gram usari ke sharda tiraha par",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 2.07,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18352\/2025-2026\/152767-10.2 Lighting of public spaces",
+                "description": "Gram gangaupur ke M S D hospital gangaupur me",
+                "agency": "MAU(DISTRICT MAGISTRATE MAU_IDA)",
+                "amount_lakh": 2.07,
+                "date": "",
+                "letter_no": "LN\/MP18352\/2024-2025\/5"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Ghosi_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "Communist Party of India",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Jai Bahadur Singh",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1967",
+                "member": "Jai Bahadur Singh",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1968",
+                "member": "Jharkhande Rai",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1971",
+                "member": "Jharkhande Rai",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1977",
+                "member": "Shiv Ram Rai",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Jharkhande Rai",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1984",
+                "member": "Rajkumar Rai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Kalpnath Rai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Kalpnath Rai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Kalpnath Rai",
+                "party": "Independent"
+            },
+            {
+                "year": "1998",
+                "member": "Kalpnath Rai",
+                "party": "Samata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Bal Krishna Chauhan",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2004",
+                "member": "Chandradeo Prasad Rajbhar",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "Dara Singh Chauhan",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2014",
+                "member": "Harinarayan Rajbhar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Atul Rai",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2024",
+                "member": "Rajeev Rai",
+                "party": "Samajwadi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Rajeev Kumar Rai",
+                "winner_party": "SP",
+                "winner_votes": 503131,
+                "winner_pct": 43.73,
+                "runner_up": "Arvind Rajbhar",
+                "runner_party": "SBSP",
+                "runner_votes": 340188,
+                "runner_pct": 29.57,
+                "margin_votes": 162943,
+                "margin_pct": 14.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.05
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Atul Rai",
+                "winner_party": "BSP",
+                "winner_votes": 573829,
+                "winner_pct": 50.3,
+                "runner_up": "Harinarayan Rajbhar",
+                "runner_party": "BJP",
+                "runner_votes": 451261,
+                "runner_pct": 39.56,
+                "margin_votes": 122568,
+                "margin_pct": 10.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.31
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Harinarayan Rajbhar",
+                "winner_party": "BJP",
+                "winner_votes": 379797,
+                "winner_pct": 36.52,
+                "runner_up": "Dara Singh Chauhan",
+                "runner_party": "BSP",
+                "runner_votes": 233782,
+                "runner_pct": 22.48,
+                "margin_votes": 146015,
+                "margin_pct": 14.04,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.99
+            }
+        }
+    }
+}

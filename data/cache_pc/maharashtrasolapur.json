@@ -1,0 +1,552 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 68
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 171,
+        "starred_count": 3,
+        "unstarred_count": 168,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Air Connectivity under UDAN Scheme in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Guidelines to enhance Walkability in Cities",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Involvement Of Public Representatives In Review Of Pm-Kusum",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3953_7Mi7Rt.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Promotion of Exports from MSMEs and SHGs",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3742_zQHXlR.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Access to Sports Infrastructure and Training",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3483_UWohrR.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "AI-based Training and Skill Development Initiatives",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3494_cqx3ma.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Vacancies in Government Hospitals and Medical Colleges",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3246_pyXI6h.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Credit Access and Support for Women Entrepreneurs in MSMEs",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3043_dXQLbE.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Civil Aviation Services at Solapur Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3164_ykAKUu.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Girdawari Survey",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2772_oXLicm.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Railway Projects in Solapur",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2780_ZwXHd9.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayati Raj Devolution and Grassroots Governance",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2615_Pdn328.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Steel Exports and Competitiveness",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2716_E2JA3H.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Airshed-Based Management for Air Pollution Control",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2371_8Q0RZx.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Rising Rates of Caesarean Deliveries",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2132_VpjAUF.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,286,0,2,7",
+        "allocated_cr": 14.93,
+        "expenditure_cr": 2.01,
+        "works_recommended": 119,
+        "works_sanctioned": 23,
+        "works_completed": 2,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2025-2026\/137670-10.6 Street lights",
+                "description": "Installation of Light in front of Khandoba Temple at Waluj Gaon in Mohol Taluka",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18327\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2025-2026\/235510-1.3 Construction of buildings for community cultural activities",
+                "description": "At Post Wadata North Solapur Shri Krishna Mandir somoril Gram Panchayat jage Madhya Sabha mandap bandhne",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18327\/2025-2026\/27"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/241887-1.5 Construction of community centers and community halls",
+                "description": "Construction of community hall infront of Ganesh temple in GP Land at Ankoli tq.mohol",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "25-Nov-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/30"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/241888-1.5 Construction of community centers and community halls",
+                "description": "Construction of community hall infront of Ganesh temple in GP Land at Shirapur So. tq.mohol",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "14-Jul-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/30"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/241889-1.5 Construction of community centers and community halls",
+                "description": "Construction of community hall infront of Hanuman temple in GP Land at Konheri tq.mohol",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "08-Dec-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/30"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/245532-1.5 Construction of community centers and community halls",
+                "description": "Construction of community hall at Malikpeth Tq.Mohol",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "26-Nov-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/32"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/258401-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "gunjegaon Taluka mangalwedha yethil ambika madira jawalil Grampanchayat jage madhe sabhamandap bandhne",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "05-Nov-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/36"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/259000-1.3 Construction of buildings for community cultural activities",
+                "description": "Maujhe Nimbargi Taluka Dakshin Solapur yethe Ahilyadevi Holakar samajuk madala shejaril Grampanchayat Jage madhe Sabhamadap Bandhne",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "03-Dec-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/39"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/213808-1.3 Construction of buildings for community cultural activities",
+                "description": "Nandeshwar Taluka Mangalwedha yethe grampanchayat jaget Sabhamandap Bandhne",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "14-May-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/13"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/227932-1.3 Construction of buildings for community cultural activities",
+                "description": "construction work at taluka mohol ashti village balkrushan mandir front grampanchayat land building for community culture activiities",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "03-Sep-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/26"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/290141-6.5 Purchase of books and periodicals for libraries \/ digitization of library books",
+                "description": "To purchase books and other literature at Shri Basaveshwar Public Library, D-27, Bombay Park, Jule Solapur.",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "28-Oct-2026",
+                "letter_no": "LN\/MP18327\/2026-2027\/45"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/282558-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Const of road at arvind dham from police colony to YES news marathi to waghmode house in solapur city",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "21-May-2026",
+                "letter_no": "LN\/MP18327\/2026-2027\/43"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/258907-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Dakshin Solapur yethil Nanadani Bolakawatha Fata te Nandarale kadae janara rasta karane.",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 6,
+                "date": "08-Oct-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/37"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/243964-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Solapur saharatil ashiyana nagar yethe rasta karane",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "30-Jun-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/31"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/246148-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "const.of road in solapur city at Bramha chaitanchya nagar, vijapur road",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "22-Oct-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/33"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/246149-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Const.of road in solapur city at ST colony, near New RTO ffice",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "03-Sep-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/33"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/246151-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "const.of road from shaikh house to mansur laundry in solapur city MNC",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "21-Jul-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/33"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/246155-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "const.of road at venugopal nagar infront of solapur house in solapur city",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "04-Nov-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/33"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/246156-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "const.of road at bharatmata nagar from dattatray jadhav house to gangadhar yamgar house in solapur city",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "04-Nov-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/33"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18327\/2026-2027\/246157-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "const.of road at bharatmata nagar from namdev mane house to suryakant masale house in solapur city",
+                "agency": "SOLAPUR(DISTRICT COLLECTOR SOLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "04-Nov-2026",
+                "letter_no": "LN\/MP18327\/2025-2026\/33"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Solapur_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Madeppa Kadadi alias Appasaheb Kadadi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Surajratan Damani",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Surajratan Damani",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Surajratan Damani",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Gangadharpant Kuchan",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Gangadharpant Kuchan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Dharmanna Sadul",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Dharmanna Sadul",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Lingaraj Valyal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Sushilkumar Shinde",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Sushilkumar Shinde",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2003",
+                "member": "Pratapsinh Mohite-Patil",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Subhash Deshmukh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Sushilkumar Shinde",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Sharad Bansode",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Jaisidhesvar Swami",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Praniti Shinde",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Praniti Shinde",
+                "winner_party": "INC",
+                "winner_votes": 620225,
+                "winner_pct": 51.47,
+                "runner_up": "Ram Satpute",
+                "runner_party": "BJP",
+                "runner_votes": 546028,
+                "runner_pct": 45.31,
+                "margin_votes": 74197,
+                "margin_pct": 6.16,
+                "nota_votes": 2725,
+                "nota_pct": 0.23,
+                "turnout_pct": 59.28
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Jaisidhesvar Swami",
+                "winner_party": "BJP",
+                "winner_votes": 524985,
+                "winner_pct": 48.33,
+                "runner_up": "Sushilkumar Shinde",
+                "runner_party": "INC",
+                "runner_votes": 366377,
+                "runner_pct": 33.78,
+                "margin_votes": 158608,
+                "margin_pct": 14.63,
+                "nota_votes": 6191,
+                "nota_pct": 0.57,
+                "turnout_pct": 58.57
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Sharad Bansode",
+                "winner_party": "BJP",
+                "winner_votes": 517879,
+                "winner_pct": 54.43,
+                "runner_up": "Sushilkumar Shinde",
+                "runner_party": "INC",
+                "runner_votes": 368205,
+                "runner_pct": 38.7,
+                "margin_votes": 149674,
+                "margin_pct": 15.73,
+                "nota_votes": 13778,
+                "nota_pct": 1.45,
+                "turnout_pct": 55.88
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Sushilkumar Shinde",
+                "winner_party": "INC",
+                "winner_votes": 387591,
+                "winner_pct": 52.15,
+                "runner_up": "Sharad Bansode",
+                "runner_party": "BJP",
+                "runner_votes": 287959,
+                "runner_pct": 38.74,
+                "margin_votes": 99632,
+                "margin_pct": 13.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.62
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Deshmukh Subhash Sureshchandra",
+                "winner_party": "BJP",
+                "winner_votes": 316188,
+                "winner_pct": 48.1,
+                "runner_up": "Ujwalatai Sushilkumar Shinde",
+                "runner_party": "INC",
+                "runner_votes": 310390,
+                "runner_pct": 47.2,
+                "margin_votes": 5798,
+                "margin_pct": 0.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.4
+            }
+        }
+    }
+}

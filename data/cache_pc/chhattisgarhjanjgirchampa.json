@@ -1,0 +1,541 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 215,
+        "starred_count": 15,
+        "unstarred_count": 200,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Strengthening PM-JANMAN for PVTGs",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "FHTCs under Jal Jeevan Mission",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Millet Procurement And Distribution Under The Public Distribution System",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3926_z9wZw4.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Operational Efficiency Of Coal Mines",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3980_kSgALK.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Indian Culture Portal Version 2 0",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3481_XwTTpM.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Ek Ped Maa Ke Naam Campaign",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3511_6JEFtj.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "National Green Hydrogen Mission in Ports",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3364_w1T12J.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Implementation of e-Jagriti Platform",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2781_hQOpR7.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Tourism Competitiveness and Global Promotion of India",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2315_M4e16B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Green Credit Programme",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2328_aGqfFi.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo Bharat Niti and Grassroots Sports Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2336_tQOJ0B.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Reduction in Dependence on Imports of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2088_6H6hN3.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Shipbuilding Projects",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2137_m8Njyp.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "8,89,0,2,7",
+        "allocated_cr": 15.04,
+        "expenditure_cr": 10.9,
+        "works_recommended": 453,
+        "works_sanctioned": 375,
+        "works_completed": 262,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134671-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road- From the Godhan Raju ahead of the house.",
+                "agency": "JANJGIR-CHAMPA(DISTRICT COLLECTOR JANJGIR CHAMPA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134668-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road- Amit Sahu ahead of the house.",
+                "agency": "JANJGIR-CHAMPA(DISTRICT COLLECTOR JANJGIR CHAMPA_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134638-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of common sitting area (Chaburta)",
+                "agency": "SAKTI(COLLECTOR SAKTI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134644-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road- Ahead from the main road towards the canal.",
+                "agency": "SAKTI(COLLECTOR SAKTI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134646-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road- From the road towards the Colony",
+                "agency": "SAKTI(COLLECTOR SAKTI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134674-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road- Community Building to Patharri pond (Taalab).",
+                "agency": "JANJGIR-CHAMPA(DISTRICT COLLECTOR JANJGIR CHAMPA_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134672-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road- From the high school towards the Fair Ground",
+                "agency": "JANJGIR-CHAMPA(DISTRICT COLLECTOR JANJGIR CHAMPA_IDA)",
+                "amount_lakh": 9.92,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134649-11.1 Construction of culverts and bridges",
+                "description": "Construction of culverts and bridges- Between Singhra and Chhote Kot",
+                "agency": "SAKTI(COLLECTOR SAKTI_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/137687-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM SULAUNI ME C.C. ROAD NIRMARAN (RADHELAL GHAR SE SULIPALI KI ORE)",
+                "agency": "SAKTI(COLLECTOR SAKTI_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/137689-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM ANDA ME C.C. ROAD NIRMARAN ( ASHOK KI KHET SE AAGE KI ORE)",
+                "agency": "SAKTI(COLLECTOR SAKTI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/137679-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM SONIYAPATH ME C.C. ROAD NIRMARAN (SHYAM LAL BHAINA GHAR SE NADI KI ORE)",
+                "agency": "JANJGIR-CHAMPA(DISTRICT COLLECTOR JANJGIR CHAMPA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134670-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of community building in the Muslim locality.",
+                "agency": "JANJGIR-CHAMPA(DISTRICT COLLECTOR JANJGIR CHAMPA_IDA)",
+                "amount_lakh": 5.99,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/137680-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM DURPA ME C.C. ROAD NIRMARAN (DAURAM SIDAR GHAR SE CHHEDI LAL GHAR KI ORE)",
+                "agency": "JANJGIR-CHAMPA(DISTRICT COLLECTOR JANJGIR CHAMPA_IDA)",
+                "amount_lakh": 9.85,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134673-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road- From Jogiram house to Teejram house.",
+                "agency": "JANJGIR-CHAMPA(DISTRICT COLLECTOR JANJGIR CHAMPA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134630-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of boundary walls",
+                "agency": "SAKTI(COLLECTOR SAKTI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/137691-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM JUDGA ME C.C. ROAD NIRMARAN ( SHIV PRASAD KAWAR GHAR SE BASTI KI ORE)",
+                "agency": "SAKTI(COLLECTOR SAKTI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134633-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road- Prakash ahead of home, Gram panchayat- Chorbhatthi",
+                "agency": "SAKTI(COLLECTOR SAKTI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134631-2.2 Construction of cycle tracks, cycle stand and segregated non-motorized vehicle (NMV) lanes",
+                "description": "Construction of cycle stand.",
+                "agency": "SAKTI(COLLECTOR SAKTI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134632-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road.\nShyam Lal Chandra ahead of home, Gram Panchayat - Kashigarh",
+                "agency": "SAKTI(COLLECTOR SAKTI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18278\/2024-2025\/134660-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road- From Anand House towards Muktidham.",
+                "agency": "SAKTI(COLLECTOR SAKTI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18278\/2024-2025\/5"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Janjgir%E2%80%93Champa_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Amar Singh Sahgal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1962",
+                "member": "Minimata Agam Dass Guru",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Minimata Agam Dass Guru",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Minimata Agam Dass Guru",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1974",
+                "member": "Manhar Bhagatram",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Madan Lal Shukla",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Ram Gopal Tiwari",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Prabhat Kumar Mishra",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Dilip Singh Judeo",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Bhawani Lal Verma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Manharan Lal Pandey",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Charan Das Mahant",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Charan Das Mahant",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Karuna Shukla",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Kamla Devi Patle",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Kamla Devi Patle",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Guharam Ajgalle",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Kamlesh Jangre",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Kamlesh Jangde",
+                "winner_party": "BJP",
+                "winner_votes": 678199,
+                "winner_pct": 48.71,
+                "runner_up": "Shivkumar Dahariya",
+                "runner_party": "INC",
+                "runner_votes": 618199,
+                "runner_pct": 44.4,
+                "margin_votes": 60000,
+                "margin_pct": 4.31,
+                "nota_votes": 5098,
+                "nota_pct": 0.37,
+                "turnout_pct": 67.77
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Guharam Ajgalle",
+                "winner_party": "BJP",
+                "winner_votes": 572790,
+                "winner_pct": 45.91,
+                "runner_up": "Ravi Parasaram Bhardwaj",
+                "runner_party": "INC",
+                "runner_votes": 489535,
+                "runner_pct": 39.24,
+                "margin_votes": 83255,
+                "margin_pct": 6.67,
+                "nota_votes": 9981,
+                "nota_pct": 0.8,
+                "turnout_pct": 65.81
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Kamla Patle",
+                "winner_party": "BJP",
+                "winner_votes": 518909,
+                "winner_pct": 48.34,
+                "runner_up": "Prem Chand Jayasi",
+                "runner_party": "INC",
+                "runner_votes": 343948,
+                "runner_pct": 32.04,
+                "margin_votes": 174961,
+                "margin_pct": 16.3,
+                "nota_votes": 18438,
+                "nota_pct": 1.72,
+                "turnout_pct": 61.54
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Shrimati Kamla Devi Patle",
+                "winner_party": "BJP",
+                "winner_votes": 302142,
+                "winner_pct": 40.96,
+                "runner_up": "Dr. Shivkumar Dahariya",
+                "runner_party": "INC",
+                "runner_votes": 214931,
+                "runner_pct": 29.14,
+                "margin_votes": 87211,
+                "margin_pct": 11.82,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.57
+            }
+        }
+    }
+}

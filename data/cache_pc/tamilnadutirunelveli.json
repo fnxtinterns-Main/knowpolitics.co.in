@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 62,
+        "starred_count": 6,
+        "unstarred_count": 56,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Grid Capacity Expansion Projects under GEC Phase-II Scheme",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Enforcement Proceedings under the Companies Compliance Facilitation Scheme, 2026",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3496_EXEMH0.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Installation of Automated Train Protection System-Kavach on Tirunelveli Routes",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2934_jqAfhE.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Financial Assistance to Handloom Weavers",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2660_ESJOqJ.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "TOPS for 2028 Olympics",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2469_mLMowJ.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Domestic Pharmaceutical Manufacturers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2258_wj0Kuq.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Tap Connections to Rural Households in Tirunelveli District",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1998_o3u5yr.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Mineral Exploration by Geological Survey of India",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1724_N2obEN.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Allocation of Funds for Tamil Nadu under PMMSY",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1558_7oQiMI.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Self Certification under Water Pollution Guidelines, 2026",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1201_RewovG.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Repatriation of Mortal Remains",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1091_T6SIAS.pdf?source=lsapps"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Redevelopment of Tirunelveli Junction Railway Station",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6034_7uwqBU.pdf?source=pqals"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Sea Erosion in Coastal Areas",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5647_4lDVno.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "Cantonment Vlogs and Security Risks",
+                "type": "Unstarred",
+                "ministry": "Defence",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4676_UZerra.pdf?source=pqals"
+            },
+            {
+                "date": "18.03.2026",
+                "title": "Restoration of Trains at Tirunelveli Junction",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4323_3wCdXj.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,360,0,2,7",
+        "allocated_cr": 15.27,
+        "expenditure_cr": 7.68,
+        "works_recommended": 157,
+        "works_sanctioned": 131,
+        "works_completed": 76,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/176200-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of Flood Protection Wall on Palayam channel in Manapadaiveedu Village in Palayamkottai Union.",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 25,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/176110-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of Flood Protection Wall in Palayam Channl in L.S.36780 M in Naduvakurichi Village at Palayamkottai Taluk.",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 9.93,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/179373-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Construction of Flood Protective Wall in Palayam Channel L.S.19200M in Tirunelveli Corporation.",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 24.96,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180076-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Government Higher Secondary School in Vellanguli(1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180075-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for the Government High School in Chattramkudiyuruppu (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180074-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for the Government Higher Secondary School in Moolakkaraipatti (2 Nos)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 5.98,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180081-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Boys Government Higher Secondary School in Suthamalli  (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180080-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Boys Government Higher Secondary School in Earvadi (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180079-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Government Higher Secondary School in Veeravanallur (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180078-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Government Higher Secondary School in kallidakurichi (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180077-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Periyar Government Higher Secondary School in Cheranmahadevi (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180084-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Government Higher Secondary School in Pudukudi (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180083-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Government Higher Secondary School in Munanjipatti (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180082-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Girls Government Higher Secondary School in Nanguneri  (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180106-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Government Higher Secondary School in Munnirpallam (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180105-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Government Higher Secondary School in Kadampankulam (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180104-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Government Higher Secondary School in Pettai (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180103-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Government Higher Secondary School in Tirunelveli (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180110-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Government High School in Vellappaneri (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18185\/2025-2026\/180102-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Setting up a Smart Class for a Government Higher Secondary School in Vadaku Ariyanayagipuram (1 No)",
+                "agency": "TIRUNELVELI(DISTRICT COLLECTOR TIRUNELVELI_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18185\/2024-2025\/23"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Tirunelveli_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "All India Anna Dravida Munnetra Kazhagam",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Muthiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "S. Xavier",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1971",
+                "member": "S. A. Muruganantham",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1977",
+                "member": "Aladi Aruna",
+                "party": "All India Anna Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "1980",
+                "member": "D. S. A. Sivaprakasam",
+                "party": "Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "1984",
+                "member": "Kadambur R. Janarthanan",
+                "party": "All India Anna Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "1989",
+                "member": "Kadambur R. Janarthanan",
+                "party": "All India Anna Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "1991",
+                "member": "Kadambur R. Janarthanan",
+                "party": "All India Anna Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "1996",
+                "member": "D. S. A. Sivaprakasam",
+                "party": "Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "1998",
+                "member": "Kadambur R. Janarthanan",
+                "party": "All India Anna Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "1999",
+                "member": "P. H. Pandian",
+                "party": "All India Anna Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "2004",
+                "member": "R. Dhanuskodi Athithan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "S. S. Ramasubbu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "K. R. P. Prabakaran",
+                "party": "All India Anna Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "2019",
+                "member": "S. Gnanathiraviam",
+                "party": "Dravida Munnetra Kazhagam"
+            },
+            {
+                "year": "2024",
+                "member": "Robert Bruce",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Robert Bruce",
+                "winner_party": "INC",
+                "winner_votes": 502296,
+                "winner_pct": 47.06,
+                "runner_up": "Nainar Nagendran",
+                "runner_party": "BJP",
+                "runner_votes": 336676,
+                "runner_pct": 31.54,
+                "margin_votes": 165620,
+                "margin_pct": 15.52,
+                "nota_votes": 7396,
+                "nota_pct": 0.69,
+                "turnout_pct": 64.1
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "S. Gnanathiraviam",
+                "winner_party": "DMK (UPA)",
+                "winner_votes": 522993,
+                "winner_pct": 50.65,
+                "runner_up": "P. H. Manoj Pandian",
+                "runner_party": "AIADMK (NDA)",
+                "runner_votes": 337273,
+                "runner_pct": 32.66,
+                "margin_votes": 185720,
+                "margin_pct": 17.99,
+                "nota_votes": 10968,
+                "nota_pct": 1.06,
+                "turnout_pct": 67.22
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "K. R. P. Prabakaran",
+                "winner_party": "AIADMK",
+                "winner_votes": 398139,
+                "winner_pct": 41.93,
+                "runner_up": "Devadasa Sundaram",
+                "runner_party": "DMK",
+                "runner_votes": 272040,
+                "runner_pct": 28.65,
+                "margin_votes": 126099,
+                "margin_pct": 13.28,
+                "nota_votes": 12893,
+                "nota_pct": 1.36,
+                "turnout_pct": 67.77
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "S. S. Ramasubbu",
+                "winner_party": "INC",
+                "winner_votes": 274932,
+                "winner_pct": 39.29,
+                "runner_up": "K. Annamalai",
+                "runner_party": "AIADMK",
+                "runner_votes": 253629,
+                "runner_pct": 36.24,
+                "margin_votes": 21303,
+                "margin_pct": 3.04,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.13
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "R. Dhanuskodi Athithan",
+                "winner_party": "INC",
+                "winner_votes": 370127,
+                "winner_pct": 58.4,
+                "runner_up": "R. Amirtha Ganesan",
+                "runner_party": "AIADMK",
+                "runner_votes": 203052,
+                "runner_pct": 32.04,
+                "margin_votes": 167075,
+                "margin_pct": 26.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.35
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "P. H. Pandian",
+                "winner_party": "AIADMK",
+                "winner_votes": 249975,
+                "winner_pct": 41.62,
+                "runner_up": "P. Geetha Jeevan",
+                "runner_party": "DMK",
+                "runner_votes": 223481,
+                "runner_pct": 37.21,
+                "margin_votes": 26494,
+                "margin_pct": 4.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.46
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Kadambur R. Janarthanan",
+                "winner_party": "AIADMK",
+                "winner_votes": 247823,
+                "winner_pct": 41.44,
+                "runner_up": "R. Sarathkumar",
+                "runner_party": "DMK",
+                "runner_votes": 240919,
+                "runner_pct": 40.29,
+                "margin_votes": 6904,
+                "margin_pct": 1.15,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.68
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "D. S. A. Sivaprakasam",
+                "winner_party": "DMK",
+                "winner_votes": 295001,
+                "winner_pct": 45.53,
+                "runner_up": "A. R. Rajaselvam",
+                "runner_party": "AIADMK",
+                "runner_votes": 176721,
+                "runner_pct": 27.27,
+                "margin_votes": 118280,
+                "margin_pct": 18.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.42
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Kadambur R. Janarthanan",
+                "winner_party": "AIADMK",
+                "winner_votes": 351048,
+                "winner_pct": 62.09,
+                "runner_up": "K. P. Kandasamy",
+                "runner_party": "DMK",
+                "runner_votes": 197456,
+                "runner_pct": 34.92,
+                "margin_votes": 153592,
+                "margin_pct": 27.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.63
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Kadambur R. Janarthanan",
+                "winner_party": "AIADMK",
+                "winner_votes": 394444,
+                "winner_pct": 65.01,
+                "runner_up": "D. S. A. Sivaprakasam",
+                "runner_party": "DMK",
+                "runner_votes": 203309,
+                "runner_pct": 33.51,
+                "margin_votes": 191135,
+                "margin_pct": 31.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.37
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Kadambur R. Janarthanan",
+                "winner_party": "AIADMK",
+                "winner_votes": 296897,
+                "winner_pct": 57.64,
+                "runner_up": "D. S. A. Sivaprakasam",
+                "runner_party": "DMK",
+                "runner_votes": 210951,
+                "runner_pct": 40.95,
+                "margin_votes": 85946,
+                "margin_pct": 16.69,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.52
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "D. S. A. Sivaprakasam",
+                "winner_party": "DMK",
+                "winner_votes": 256626,
+                "winner_pct": 54.89,
+                "runner_up": "Aladi Aruna",
+                "runner_party": "AIADMK",
+                "runner_votes": 196664,
+                "runner_pct": 42.06,
+                "margin_votes": 59962,
+                "margin_pct": 12.83,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.7
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Aladi Aruna",
+                "winner_party": "AIADMK",
+                "winner_votes": 304562,
+                "winner_pct": 69.82,
+                "runner_up": "K. M. Samsuddin Alias Kathiravan",
+                "runner_party": "DMK",
+                "runner_votes": 121869,
+                "runner_pct": 27.94,
+                "margin_votes": 182693,
+                "margin_pct": 41.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.04
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "S. A. Muruganantham",
+                "winner_party": "CPI",
+                "winner_votes": 214214,
+                "winner_pct": 56.26,
+                "runner_up": "S. Palaniswaminathan",
+                "runner_party": "SWA",
+                "runner_votes": 154277,
+                "runner_pct": 40.52,
+                "margin_votes": 59937,
+                "margin_pct": 15.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.5
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "S. Xavier",
+                "winner_party": "SWA",
+                "winner_votes": 186864,
+                "winner_pct": 48.12,
+                "runner_up": "A. P. C. Veerabahu",
+                "runner_party": "INC",
+                "runner_votes": 144873,
+                "runner_pct": 37.31,
+                "margin_votes": 41991,
+                "margin_pct": 10.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.73
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Muthiah",
+                "winner_party": "INC",
+                "winner_votes": 151822,
+                "winner_pct": 47.69,
+                "runner_up": "Mariadas Ruthnasamy",
+                "runner_party": "SWA",
+                "runner_votes": 129803,
+                "runner_pct": 40.77,
+                "margin_votes": 22019,
+                "margin_pct": 6.92,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.52
+            }
+        }
+    }
+}

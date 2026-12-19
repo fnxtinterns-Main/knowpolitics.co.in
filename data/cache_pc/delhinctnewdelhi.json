@@ -1,0 +1,744 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 94
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 41,
+        "starred_count": 4,
+        "unstarred_count": 37,
+        "recent_questions": [
+            {
+                "date": "05.08.2026",
+                "title": "Mission Karmayogi & iGOT Digital Capacity Building",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2896_AMZimb.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "CPGRAMS & Digital Pension Reforms",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2872_VEeX1H.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Onboarding of Legislatures onto the NeVA",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2769_2b0M6y.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Progress of AB-PMJAY",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2111_GmDWoT.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Status of Metro Rail Projects",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1943_vmUqd2.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Carbon Capture Outlay & Climate-Resilient Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1842_1Kfan0.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Free Coaching Scheme",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1540_CnqxqC.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "GREAT Scheme",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1504_vavW0H.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Funds to DDRS",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1404_9KHyRu.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Expansion of Digital Learning, Research and Creative Technology Initiatives",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1191_2VdL33.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Digital Skill Development Platform",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1187_FbDIpm.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Expansion of Healthcare Facilities by ESIC",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1330_L77lxX.pdf?source=lsapps"
+            },
+            {
+                "date": "11.12.2025",
+                "title": "Employment Opportunities under PMEGP",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU1906_fmh5VJ.pdf?source=pqals"
+            },
+            {
+                "date": "07.08.2025",
+                "title": "Reservation for Persons with Disabilities in Housing",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AU3024_lP4PXl.pdf?source=pqals"
+            },
+            {
+                "date": "07.08.2025",
+                "title": "Data on Groundwater Depth-to-Water-Level",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AU3007_TxQSeV.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "11,103,0,2,7",
+        "allocated_cr": 15.96,
+        "expenditure_cr": 3.15,
+        "works_recommended": 129,
+        "works_sanctioned": 87,
+        "works_completed": 52,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2024-2025\/152495-10.6 Street lights",
+                "description": "Installation of street lights",
+                "agency": "CENTRAL(COMMISSIONER MCD (CENTRAL DISTRICT))",
+                "amount_lakh": 3.21,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2024-2025\/163099-10.2 Lighting of public spaces",
+                "description": "Provision of Lighting arrangements",
+                "agency": "CENTRAL(COMMISSIONER MCD (CENTRAL DISTRICT))",
+                "amount_lakh": 7.01,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2024-2025\/163660-10.2 Lighting of public spaces",
+                "description": "Provision of High Mast Pole with LED Lights",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 3.59,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2024-2025\/152492-10.6 Street lights",
+                "description": "Installation of 2 High Mast Light Poles with fittings",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 4.42,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/193709-10.2 Lighting of public spaces",
+                "description": "Provision of Street Lights and High Mast Light",
+                "agency": "CENTRAL(COMMISSIONER MCD (CENTRAL DISTRICT))",
+                "amount_lakh": 7.14,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2025-2026\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2024-2025\/163825-10.2 Lighting of public spaces",
+                "description": "Provision of 2 Semi High Mast Lights and Lights for Dark Spots",
+                "agency": "CENTRAL(COMMISSIONER MCD (CENTRAL DISTRICT))",
+                "amount_lakh": 7.18,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/218078-10.2 Lighting of public spaces",
+                "description": "Provision of Semi High Mast Light.",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 4.69,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2025-2026\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/222212-10.2 Lighting of public spaces",
+                "description": "Provision of lighting arrangement",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 5.75,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2025-2026\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/218203-10.2 Lighting of public spaces",
+                "description": "Provision of Semi High Mast Lights",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 3.64,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2025-2026\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/212787-10.2 Lighting of public spaces",
+                "description": "Provision of lighting arrangement",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 4.91,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2025-2026\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/159529-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Provision of School Van",
+                "agency": "CENTRAL(COMMISSIONER MCD (CENTRAL DISTRICT))",
+                "amount_lakh": 4.94,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/194463-13.5 Development of playfields and sports grounds",
+                "description": "Provision and Laying of Synthetic Track",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 28.8,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2025-2026\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/230355-10.2 Lighting of public spaces",
+                "description": "Provision of lighting arrangement",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 3.28,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2025-2026\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/224814-10.2 Lighting of public spaces",
+                "description": "Provision of lighting arrangement",
+                "agency": "CENTRAL(COMMISSIONER MCD (CENTRAL DISTRICT))",
+                "amount_lakh": 4.25,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2025-2026\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/182266-13.6 Development of public parks",
+                "description": "Installation of Open Gym Equipment at Azmal Khan Park",
+                "agency": "CENTRAL(COMMISSIONER MCD (CENTRAL DISTRICT))",
+                "amount_lakh": 4.42,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18397\/2025-2026\/231768-10.2 Lighting of public spaces",
+                "description": "Provision of lighting Arrangement",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 6.98,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2025-2026\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/178694-10.2 Lighting of public spaces",
+                "description": "Provision of Two High Mast Lights",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 4.39,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/218069-10.2 Lighting of public spaces",
+                "description": "Provision of High Mast Lights",
+                "agency": "CENTRAL(COMMISSIONER MCD (CENTRAL DISTRICT))",
+                "amount_lakh": 1.77,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2025-2026\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/155640-2.7 Providing CCTV camera system for security of public areas",
+                "description": "Installation of Surveillance Cameras at all entry and exit points",
+                "agency": "CENTRAL(COMMISSIONER MCD (CENTRAL DISTRICT))",
+                "amount_lakh": 4.75,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18397\/2025-2026\/202250-13.5 Development of playfields and sports grounds",
+                "description": "Supply and Installation of Children Play Equipment",
+                "agency": "SOUTH(COMMISSIONER SOUTH)",
+                "amount_lakh": 6.2,
+                "date": "",
+                "letter_no": "LN\/MP18397\/2025-2026\/32"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/New_Delhi_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Mehr Chand Khanna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Manohar Lal Sondhi",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1971",
+                "member": "Mukul Banerji",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Atal Bihari Vajpayee",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Atal Bihari Vajpayee",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1984",
+                "member": "Krishan Chandra Pant",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Lal Krishna Advani",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Lal Krishna Advani",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1992",
+                "member": "Rajesh Khanna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Jagmohan Malhotra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Jagmohan Malhotra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Jagmohan Malhotra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Ajay Maken",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Ajay Maken",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Meenakashi Lekhi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Meenakashi Lekhi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Bansuri Swaraj",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Bansuri Swaraj",
+                "winner_party": "BJP",
+                "winner_votes": 453185,
+                "winner_pct": 53.48,
+                "runner_up": "Somnath Bharti",
+                "runner_party": "AAP",
+                "runner_votes": 374815,
+                "runner_pct": 44.23,
+                "margin_votes": 78370,
+                "margin_pct": 9.25,
+                "nota_votes": 4813,
+                "nota_pct": 0.57,
+                "turnout_pct": 55.53
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Meenakshi Lekhi",
+                "winner_party": "BJP",
+                "winner_votes": 504206,
+                "winner_pct": 54.77,
+                "runner_up": "Ajay Maken",
+                "runner_party": "INC",
+                "runner_votes": 247702,
+                "runner_pct": 26.91,
+                "margin_votes": 256504,
+                "margin_pct": 27.86,
+                "nota_votes": 6601,
+                "nota_pct": 0.72,
+                "turnout_pct": 56.91
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Meenakshi Lekhi",
+                "winner_party": "BJP",
+                "winner_votes": 453350,
+                "winner_pct": 46.75,
+                "runner_up": "Ashish Khetan",
+                "runner_party": "AAP",
+                "runner_votes": 290642,
+                "runner_pct": 29.97,
+                "margin_votes": 162708,
+                "margin_pct": 16.78,
+                "nota_votes": 5589,
+                "nota_pct": 0.58,
+                "turnout_pct": 65.08
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Ajay Maken",
+                "winner_party": "INC",
+                "winner_votes": 455867,
+                "winner_pct": 59.59,
+                "runner_up": "Vijay Goel",
+                "runner_party": "BJP",
+                "runner_votes": 268058,
+                "runner_pct": 35.04,
+                "margin_votes": 187809,
+                "margin_pct": 24.55,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.83
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Ajay Maken",
+                "winner_party": "INC",
+                "winner_votes": 105415,
+                "winner_pct": 52.04,
+                "runner_up": "Jagmohan",
+                "runner_party": "BJP",
+                "runner_votes": 92631,
+                "runner_pct": 45.73,
+                "margin_votes": 12784,
+                "margin_pct": 6.31,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 44.59
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Jag Mohan",
+                "winner_party": "BJP",
+                "winner_votes": 124626,
+                "winner_pct": 54.95,
+                "runner_up": "R. K. Dhawan",
+                "runner_party": "INC",
+                "runner_votes": 96733,
+                "runner_pct": 42.65,
+                "margin_votes": 27893,
+                "margin_pct": 12.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.78
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Jagmohan",
+                "winner_party": "BJP",
+                "winner_votes": 139905,
+                "winner_pct": 54.36,
+                "runner_up": "R. K. Dhawan",
+                "runner_party": "INC",
+                "runner_votes": 107258,
+                "runner_pct": 41.67,
+                "margin_votes": 32647,
+                "margin_pct": 12.69,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.21
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Jagmohan",
+                "winner_party": "BJP",
+                "winner_votes": 139945,
+                "winner_pct": 54.34,
+                "runner_up": "Rajesh Khanna",
+                "runner_party": "INC",
+                "runner_votes": 81630,
+                "runner_pct": 31.7,
+                "margin_votes": 58315,
+                "margin_pct": 22.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.95
+            },
+            "1992": {
+                "year": 1992,
+                "winner": "Rajesh Khanna",
+                "winner_party": "INC",
+                "winner_votes": 101625,
+                "winner_pct": 52.48,
+                "runner_up": "Shatrughan Sinha",
+                "runner_party": "BJP",
+                "runner_votes": 73369,
+                "runner_pct": 37.89,
+                "margin_votes": 28256,
+                "margin_pct": 14.59,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 42.45
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Lal Krishna Advani",
+                "winner_party": "BJP",
+                "winner_votes": 93662,
+                "winner_pct": 43.4,
+                "runner_up": "Rajesh Khanna",
+                "runner_party": "INC",
+                "runner_votes": 92073,
+                "runner_pct": 42.66,
+                "margin_votes": 1589,
+                "margin_pct": 0.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47.32
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Lal Krishna Advani",
+                "winner_party": "BJP",
+                "winner_votes": 129256,
+                "winner_pct": 55.54,
+                "runner_up": "V. Mohini Giri",
+                "runner_party": "INC",
+                "runner_votes": 97415,
+                "runner_pct": 41.85,
+                "margin_votes": 31841,
+                "margin_pct": 13.69,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.19
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Krishna Chandra Pant",
+                "winner_party": "INC",
+                "winner_votes": 131932,
+                "winner_pct": 67.86,
+                "runner_up": "Kanwar Lal Gupta",
+                "runner_party": "BJP",
+                "runner_votes": 59046,
+                "runner_pct": 30.37,
+                "margin_votes": 72886,
+                "margin_pct": 37.49,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.93
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Atal Bihari Vajpayee",
+                "winner_party": "JP",
+                "winner_votes": 94098,
+                "winner_pct": 48.52,
+                "runner_up": "C. M. Stephen",
+                "runner_party": "INC",
+                "runner_votes": 89053,
+                "runner_pct": 45.92,
+                "margin_votes": 5045,
+                "margin_pct": 2.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.41
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Atal Bihari Vajpayee",
+                "winner_party": "JP",
+                "winner_votes": 125936,
+                "winner_pct": 71.26,
+                "runner_up": "Shashi Bhushan",
+                "runner_party": "INC(R)",
+                "runner_votes": 48750,
+                "runner_pct": 27.58,
+                "margin_votes": 77186,
+                "margin_pct": 43.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.29
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Mukul Banerji",
+                "winner_party": "INC(R)",
+                "winner_votes": 81867,
+                "winner_pct": 64.38,
+                "runner_up": "M. L. Sondhi",
+                "runner_party": "ABJS",
+                "runner_votes": 37334,
+                "runner_pct": 29.36,
+                "margin_votes": 44533,
+                "margin_pct": 35.02,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.52
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Manohar Lal Sondhi",
+                "winner_party": "ABJS",
+                "winner_votes": 82173,
+                "winner_pct": 55.39,
+                "runner_up": "Mehr Chand Khanna",
+                "runner_party": "INC",
+                "runner_votes": 57313,
+                "runner_pct": 38.63,
+                "margin_votes": 24860,
+                "margin_pct": 16.76,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.07
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Mehr Chand Khanna",
+                "winner_party": "INC",
+                "winner_votes": 96264,
+                "winner_pct": 56.66,
+                "runner_up": "Balraj Madhok",
+                "runner_party": "ABJS",
+                "runner_votes": 64669,
+                "runner_pct": 38.06,
+                "margin_votes": 31595,
+                "margin_pct": 18.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.41
+            }
+        }
+    }
+}

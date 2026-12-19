@@ -1,0 +1,492 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 283,
+        "starred_count": 15,
+        "unstarred_count": 268,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Garbage Free Cities and Solid Waste Management",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Progress under PM-JANMAN",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Installation Of Kavach On High-Density And High-Passenger Traffic Routes",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4021_8SHnIQ.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Progress under SMILE Scheme",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3728_5w1bqx.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Skill Development for Heavy Industries Workforce",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3861_a5QbPQ.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Central Adoption Resource Authority",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3279_zhtmCq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Multimodal Logistics Parks under Bharatmala Pariyojana",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3005_Jocowh.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of MAHA Water Mission",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3032_wL2qqT.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Borivali-Virar and Virar-Dahanu Railway Lines",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2897_foVSRm.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayat Empowerment & Accountability Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2564_mGei5q.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Fisheries Cooperatives",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2598_wx05z4.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Tourism Competitiveness and Global Promotion of India",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2315_M4e16B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo Bharat Niti and Grassroots Sports Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2336_tQOJ0B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Tribal Centre of Excellence for Skill Development in Palghar",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2492_qgWJp5.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,292,0,2,7",
+        "allocated_cr": 15.38,
+        "expenditure_cr": 1.62,
+        "works_recommended": 89,
+        "works_sanctioned": 22,
+        "works_completed": 1,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/217799-1.5 Construction of community centers and community halls",
+                "description": "Constructing a community hall at Jamshet Gorwadi, Taluka and District Palghar.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 9.91,
+                "date": "",
+                "letter_no": "LN\/MP18128\/2025-2026\/15"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/217790-1.5 Construction of community centers and community halls",
+                "description": "construct community halls at Shigaon-Surumpada and Sumdi Garvipada under the jurisdiction of Shigaon Khutad Gram Panchayat.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "07-Sep-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/6"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/220027-1.5 Construction of community centers and community halls",
+                "description": "Construction of a Community Hall At.Rayatale Ruichamatha,Tal.Jawhar,Dist.Palghar.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "19-Jun-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/35"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/231485-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community hall At. Winaval Gavthan, Tal. Jawhar, Dist. Palghar.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 5,
+                "date": "07-Apr-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/47"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/231487-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community hall At. Nyahale Bk., Bivaldhar (Mogarawadi), Tal. Jawhar, Dist. Palghar.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 5,
+                "date": "19-Jun-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/49"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/231489-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community hall At.Chandranagar( Kharvand), Tal. Jawhar, Dist. Palghar.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 5,
+                "date": "07-Apr-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/51"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/238442-1.5 Construction of community centers and community halls",
+                "description": "Construction of a meeting hall At.Bhanapur (Bhadangepada), Tal. Vikramgad, Dist. Palghar.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "16-Sep-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/60"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/217820-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Beautification of Arnala crematorium.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "25-Aug-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/25"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/217791-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Constructing a rest shed at Tembhi cremation ground.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "29-Sep-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/217792-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Constructing a rest shed at Alevadi cremation ground.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "29-Sep-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/220010-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Constructing a cremation ground shed at Zhanjaroli. Tal. and Dist. Palghar.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "04-Nov-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/29"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/211848-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "contruction of open shed in front of Maruti Mandir at.khoch pimpalpada, Tal.Mokhada,Dist.Palghar.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "02-Apr-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/3"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/217863-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Constructing an open stage at Kalamb.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "25-Aug-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/27"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/238452-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of a public open auditorium At. Kev-Gangdepada, Tal. Vikramgad, Dist. Palghar.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 7.5,
+                "date": "06-Apr-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/64"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/238454-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of a public open auditorium At.Boranda, Tal. Vikramgad, Dist. Palghar.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 5,
+                "date": "06-Apr-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/65"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/214175-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Repair of the erosuon control bund in at.satpati village tal.palghar,dist.palghar",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "06-Aug-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/4"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/217864-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Constructing a road to the Arnala Fort cremation ground.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "25-Aug-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/28"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/285928-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Work of concreting the Galtare-Bagpada road in Tal. Wada, Dist. Palghar.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "28-Sep-2026",
+                "letter_no": "LN\/MP18128\/2026-2027\/89"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/285958-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Work of constructing a cement concrete road at Shivechapada in Village Sange, Tal. Wada, Dist. Palghar.",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "28-Sep-2026",
+                "letter_no": "LN\/MP18128\/2026-2027\/90"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18128\/2026-2027\/235609-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of link road from biloshi to katholepada, At.Biloshi, Tal.Wada,Dist.Palghar",
+                "agency": "PALGHAR(DISTRICT COLLECTOR PALGHAR_IDA)",
+                "amount_lakh": 10,
+                "date": "02-Apr-2026",
+                "letter_no": "LN\/MP18128\/2025-2026\/59"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Palghar_Lok_Sabha_constituency",
+        "swing_count": 3,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Baliram Jadhav",
+                "party": "BVA"
+            },
+            {
+                "year": "2014",
+                "member": "Chintaman Vanaga",
+                "party": "BJP"
+            },
+            {
+                "year": "2018",
+                "member": "Rajendra Dhedya Gavit",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Rajendra Dhedya Gavit",
+                "party": "SS"
+            },
+            {
+                "year": "2024",
+                "member": "Hemant Savara",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Hemant Savara",
+                "winner_party": "BJP",
+                "winner_votes": 601244,
+                "winner_pct": 43.67,
+                "runner_up": "Bharti Kamdi",
+                "runner_party": "SS(UBT)",
+                "runner_votes": 417938,
+                "runner_pct": 30.36,
+                "margin_votes": 183306,
+                "margin_pct": 13.31,
+                "nota_votes": 23385,
+                "nota_pct": 1.7,
+                "turnout_pct": 64.04
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Rajendra Dhedya Gavit",
+                "winner_party": "SS",
+                "winner_votes": 580479,
+                "winner_pct": 48.28,
+                "runner_up": "Baliram Jadhav",
+                "runner_party": "BVA",
+                "runner_votes": 491596,
+                "runner_pct": 40.89,
+                "margin_votes": 88883,
+                "margin_pct": 7.39,
+                "nota_votes": 29479,
+                "nota_pct": 2.45,
+                "turnout_pct": 63.76
+            },
+            "2018": {
+                "year": 2018,
+                "winner": "Rajendra Dhedya Gavit",
+                "winner_party": "BJP",
+                "winner_votes": 272782,
+                "winner_pct": 30.76,
+                "runner_up": "Shrinivas Chintaman Vanaga",
+                "runner_party": "SS",
+                "runner_votes": 243210,
+                "runner_pct": 27.42,
+                "margin_votes": 29572,
+                "margin_pct": 3.34,
+                "nota_votes": 16884,
+                "nota_pct": 1.9,
+                "turnout_pct": 51.23
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Chintaman Vanaga",
+                "winner_party": "BJP",
+                "winner_votes": 533201,
+                "winner_pct": 53.72,
+                "runner_up": "Baliram Jadhav",
+                "runner_party": "BVA",
+                "runner_votes": 293681,
+                "runner_pct": 29.59,
+                "margin_votes": 239520,
+                "margin_pct": 24.13,
+                "nota_votes": 21797,
+                "nota_pct": 2.2,
+                "turnout_pct": 62.9
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Baliram Jadhav",
+                "winner_party": "BVA",
+                "winner_votes": 223234,
+                "winner_pct": 30.47,
+                "runner_up": "Chintaman Vanaga",
+                "runner_party": "BJP",
+                "runner_votes": 210875,
+                "runner_pct": 28.78,
+                "margin_votes": 12360,
+                "margin_pct": 1.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.1
+            }
+        }
+    }
+}

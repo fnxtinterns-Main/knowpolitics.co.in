@@ -1,0 +1,515 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 34,
+        "starred_count": 4,
+        "unstarred_count": 30,
+        "recent_questions": [
+            {
+                "date": "06.08.2026",
+                "title": "Road Projects in Bihar",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3202_aVtMpa.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Locking of e-Rickshaw Batteries",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2971_lYs0rT.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Construction of NHs in Bihar and Uttar Pradesh",
+                "type": "Starred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS179_Tde9mY.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Farmers Demands for Legal Guarantee of MSP",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1390_jmFVLm.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Relief to Borrowers in Times of Natural Calamities",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1350_GDzPCQ.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Introduction of Plastic Notes",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1335_algiYE.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Impact of Bangladesh and China Ties on India",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1130_7TYTNL.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Uniform Code for Marketing Practices",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1150_MypyFc.pdf?source=lsapps"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Sports Infrastructure in Banda and Chitrakoot",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5952_M1YFUq.pdf?source=pqals"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Maintenance and Repair of Rural Roads",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5248_whjUoQ.pdf?source=pqals"
+            },
+            {
+                "date": "19.03.2026",
+                "title": "Operationalisation of Chitrakoot Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4587_4XSnb9.pdf?source=pqals"
+            },
+            {
+                "date": "16.03.2026",
+                "title": "Establishment of Mini Stadiums in Banda Constituency",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs And Sports",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3895_uhgY9J.pdf?source=pqals"
+            },
+            {
+                "date": "10.03.2026",
+                "title": "Glass Factory in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2976_oiEyYR.pdf?source=pqals"
+            },
+            {
+                "date": "13.02.2026",
+                "title": "Functional AYUSH Wellness Centres in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2496_Sh9i8b.pdf?source=pqals"
+            },
+            {
+                "date": "10.02.2026",
+                "title": "Agro Productivity and Irrigation Capacity",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1833_g4DFqB.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,481,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 9.45,
+        "works_recommended": 521,
+        "works_sanctioned": 344,
+        "works_completed": 203,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/137994-10.2 Lighting of public spaces",
+                "description": "gram panchayat dhundhui me rameshwar yadav ke makan ke chaurahe ke paas sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/137993-10.2 Lighting of public spaces",
+                "description": "gram panchayat andaura me mahendra pratap a d o sahab ke tirahe me sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/137995-10.2 Lighting of public spaces",
+                "description": "gram panchayat bhadanv me nanku yadav poorv pradhan ke tirahe ke paas sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/137996-10.2 Lighting of public spaces",
+                "description": "gram panchayat maraulee me baberu oran marg me bade dev baba ke paas sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/137999-10.2 Lighting of public spaces",
+                "description": "gram panchayat badaganv me thakur ji ke sthan par sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/137998-10.2 Lighting of public spaces",
+                "description": "gram panchayat baroulee azam me bala prasad ke hnuman mandir ke paas sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/137997-10.2 Lighting of public spaces",
+                "description": "gram panchayat bakal me jogini mata mandir ke paas sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/138001-10.2 Lighting of public spaces",
+                "description": "gram panchayat bhadehadu me Rajesh kumar master sahab ke paas sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/138000-10.2 Lighting of public spaces",
+                "description": "gram panchayat vinvat me sabhajeet yadav ke makan ke chaurahe ke paas sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/138002-10.2 Lighting of public spaces",
+                "description": "gram panchyat milathu me karoo baba ke sthan par sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/138004-10.2 Lighting of public spaces",
+                "description": "gram panchayat Beera ka majara sandi Beera ka majara sandi me shivmangal yadav ka dera  sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/138003-10.2 Lighting of public spaces",
+                "description": "gram panchayat chandrayal me dhama baba mandir ke paas sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/138005-10.2 Lighting of public spaces",
+                "description": "gram panchayat marka me mukhy tirahe me sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/138006-10.2 Lighting of public spaces",
+                "description": "gram panchayat kamasin ke dando tirahe me sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/138007-10.2 Lighting of public spaces",
+                "description": "gram panchayat dandau me chunubad yadav poorv pradhan ke sarvjanik sthsn par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/138008-10.2 Lighting of public spaces",
+                "description": "gram panchayat kalana me devi ji ke sthan par sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/138010-10.2 Lighting of public spaces",
+                "description": "gram panchayat ragoulee ke majra baghanda me bhairav baba ke sthan par sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/138011-10.2 Lighting of public spaces",
+                "description": "gram panchayat hardaoulee me imambada masjid ke paas sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/138013-10.2 Lighting of public spaces",
+                "description": "gram panchayat pindaran ke muhalla bajar koora me shankar ji ke sthan par sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18206\/2024-2025\/138012-10.2 Lighting of public spaces",
+                "description": "gram panchayat armar me jind baba ke sthsn par sarvjanik sthan par himax light sthapna kary",
+                "agency": "BANDA(DISTRICT MAGISTRATE BANDA_IDA)",
+                "amount_lakh": 2.32,
+                "date": "",
+                "letter_no": "LN\/MP18206\/2024-2025\/1"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Banda_Lok_Sabha_constituency",
+        "swing_count": 12,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Savitri Nigam",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Jageshwar Yadav",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1971",
+                "member": "Ram Ratan Sharma",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1977",
+                "member": "Ambika Prasad Pandey",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Ramnath Dubey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Bhishma Deo Dubey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Ram Sajeevan",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1991",
+                "member": "Prakash Narain Tripathi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Ram Sajeevan",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "1998",
+                "member": "Ramesh Chandra Dwivedi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Ram Sajeevan",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2004",
+                "member": "Shyama Charan Gupta",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "R. K. Singh Patel",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2014",
+                "member": "Bhairon Prasad Mishra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "R. K. Singh Patel",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Krishna Devi Shivshanker",
+                "party": "Samajwadi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Krishna Devi Patel",
+                "winner_party": "SP",
+                "winner_votes": 406567,
+                "winner_pct": 38.94,
+                "runner_up": "R. K. Singh Patel",
+                "runner_party": "BJP",
+                "runner_votes": 335357,
+                "runner_pct": 32.12,
+                "margin_votes": 71210,
+                "margin_pct": 6.82,
+                "nota_votes": 13235,
+                "nota_pct": 1.27,
+                "turnout_pct": 59.7
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "R. K. Singh Patel",
+                "winner_party": "BJP",
+                "winner_votes": 477926,
+                "winner_pct": 46.2,
+                "runner_up": "Shyama Charan Gupta",
+                "runner_party": "SP",
+                "runner_votes": 418988,
+                "runner_pct": 40.5,
+                "margin_votes": 58938,
+                "margin_pct": 5.69,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.8
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Bhairon Prasad Mishra",
+                "winner_party": "BJP",
+                "winner_votes": 342066,
+                "winner_pct": 39.84,
+                "runner_up": "R. K. Singh Patel",
+                "runner_party": "BSP",
+                "runner_votes": 226278,
+                "runner_pct": 26.3,
+                "margin_votes": 115788,
+                "margin_pct": 13.49,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.61
+            }
+        }
+    }
+}

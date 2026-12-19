@@ -1,0 +1,552 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 69
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 91,
+        "starred_count": 6,
+        "unstarred_count": 85,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Promotion of Food Processing Industries under PLI Scheme",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Promoting Domestic Manufacture Of Solar Equipments",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4016_wTEIji.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Promotion of Textile Industry in Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3840_wDj4Ux.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Prime Minister's Internship Scheme in Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3514_PiMqpk.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Central Adoption Resource Authority",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3279_zhtmCq.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Neem Coated Urea",
+                "type": "Starred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS286_CHTEkF.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Parvatmala Pariyojana and Ropeway Projects",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3133_R3YvRP.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of AMRUT 2 0",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3022_tT0QXq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expansion of National Gas Grid and CGD Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3002_WgvZci.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "PM-KUSUM in Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2818_f9D4HN.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Status of Projects under PMMSY",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2705_l6Ghij.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Assessment of Carbon Sink Targets",
+                "type": "Starred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS205_Ultv5F.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Upgradation of District Hospitals and Medical Colleges",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2202_Kalzh3.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "20,230,0,2,7",
+        "allocated_cr": 15.08,
+        "expenditure_cr": 5.83,
+        "works_recommended": 298,
+        "works_sanctioned": 240,
+        "works_completed": 81,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2024-2025\/163596-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "janpad panchayat ratlam ke gram panchayat delanpur me men rod se mohanlal ke ghar tak sisi rod nirman kary",
+                "agency": "RATLAM(District Collector Ratlam_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2024-2025\/163598-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "janpad panchayat ratlam ke gram panchayat simlavda me dines ke ghar se aadivasi balak chatravas tak sisi rod nirman",
+                "agency": "RATLAM(District Collector Ratlam_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2024-2025\/163597-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "janpad pnchayat ratlam ke gram panchayat muddyi me mukttidham me sisi rod nirman kary",
+                "agency": "RATLAM(District Collector Ratlam_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2024-2025\/163599-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "janpad panchayat ratlam ke gram panchayt hatnara me nathibai ke ghar se laxmiram ke  ghar tarf sisi rod nirman kary",
+                "agency": "RATLAM(District Collector Ratlam_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2024-2025\/163609-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Distt Rarlam Block Bajna Gram Panchayat Kundia Pada Ke Gram Borpada me Jalu ke Khar se kalu Ghar tak CC Road Nirman.",
+                "agency": "RATLAM(District Collector Ratlam_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2024-2025\/163607-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Distt Ratlam Mp Gram Panchayat Ambapada me nirman kary Sudur Sadak Rs 200000 only",
+                "agency": "RATLAM(District Collector Ratlam_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2024-2025\/163611-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Distt Rarlam Block Bajna Gram Panchayat Piplipada nirman kary CC Road RS 200000 Aproved",
+                "agency": "RATLAM(District Collector Ratlam_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2025-2026\/175281-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Panchayat Ratamba Block Patlawad Distt. Jhabu  Me CC Road Nirman kary Savikrit Rs. 500000 Only",
+                "agency": "JHABUA(DISTRICT COLLECTOR JHABUA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2025-2026\/175282-11.1 Construction of culverts and bridges",
+                "description": "Gram Panchayat jhawalia Block Patlawad Distt. Jhabu  MePuliya  Nirman kary Savikrit Rs. 500000 Only",
+                "agency": "JHABUA(DISTRICT COLLECTOR JHABUA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2025-2026\/175280-11.1 Construction of culverts and bridges",
+                "description": "Gram Panchayat Parewa Block Patlawad Distt. Jhabu  MePuliya Nirman kary Savikrit Rs. 500000 Only",
+                "agency": "JHABUA(DISTRICT COLLECTOR JHABUA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2025-2026\/175277-11.8 Construction of road under bridge",
+                "description": "Gram Panchayat Matapada Block Patlawad Distt. Jhabu  Me CC Road Nirman kary Savikrit Rs. 500000 Only",
+                "agency": "JHABUA(DISTRICT COLLECTOR JHABUA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2024-2025\/163606-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Distt. Ratlam Block Bajna Gram Panchayat Amarpura Kala me Bedihani Mohalle me Sadak Nirman Kary Rs 300000",
+                "agency": "RATLAM(District Collector Ratlam_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2024-2025\/163608-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Distt Rarlam Block Bajna Gram Panchayat Karbal Khora nirman kary CC Road RS 200000 Aproved",
+                "agency": "RATLAM(District Collector Ratlam_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2024-2025\/163614-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Distt Rarlam Block Bajna Gram Panchayat Chikni nirman kary CC Road RS 200000 Aproved",
+                "agency": "RATLAM(District Collector Ratlam_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2024-2025\/163616-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Distt Rarlam Block Sailana Gram PanchayatSarvan nirman kary CC Road RS 1000000 Aproved",
+                "agency": "RATLAM(District Collector Ratlam_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2025-2026\/161501-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Improvement of electricity distribution infrastructure",
+                "agency": "ALIRAJPUR(District Collector Alirajpur_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2025-2026\/175326-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Gram Panchayat Pahadwa Block jobat Distt. Alirajpur ke Waskal Faliya me Transformar Savikarit Rs 1016418 only.",
+                "agency": "ALIRAJPUR(District Collector Alirajpur_IDA)",
+                "amount_lakh": 10.16,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2025-2026\/175328-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Gram PanchayatWagdi Block jobat Distt. Alirajpur ke mafidarFaliya me Transformar Savikarit Rs 690986 only.",
+                "agency": "ALIRAJPUR(District Collector Alirajpur_IDA)",
+                "amount_lakh": 6.9,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2025-2026\/175327-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Gram Panchayat Umri Block jobat Distt. Alirajpur ke Behdiya Faliya me Transformar Savikarit Rs 765539 only.",
+                "agency": "ALIRAJPUR(District Collector Alirajpur_IDA)",
+                "amount_lakh": 7.65,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18107\/2025-2026\/178634-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Distt. Alirajpur Balock Jobat ki Gram Panhayat Chouti Hirapur ke Patel faliya Me Navin Vidhut Transfor Savikart",
+                "agency": "ALIRAJPUR(District Collector Alirajpur_IDA)",
+                "amount_lakh": 6.69,
+                "date": "",
+                "letter_no": "LN\/MP18107\/2024-2025\/8"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Ratlam_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Jamuna Devi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Sur Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Bhagirath Bhanwar",
+                "party": "Samyukta Socialist Party"
+            },
+            {
+                "year": "1977",
+                "member": "Bhagirath Bhanwar",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Dileep Singh Bhuria",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Dileep Singh Bhuria",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Dileep Singh Bhuria",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Dileep Singh Bhuria",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Dileep Singh Bhuria",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Kantilal Bhuria",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Kantilal Bhuria",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Kantilal Bhuria",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Kantilal Bhuria",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Dileep Singh Bhuria",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2015",
+                "member": "Kantilal Bhuria",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Guman Singh Damor",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Anita Nagarsingh Chouhan",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Anita Nagar Singh Chouhan",
+                "winner_party": "BJP",
+                "winner_votes": 795863,
+                "winner_pct": 51.93,
+                "runner_up": "Kantilal Bhuria",
+                "runner_party": "INC",
+                "runner_votes": 588631,
+                "runner_pct": 38.41,
+                "margin_votes": 207232,
+                "margin_pct": 13.52,
+                "nota_votes": 31735,
+                "nota_pct": 2.07,
+                "turnout_pct": 72.94
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Guman Singh Damor",
+                "winner_party": "BJP",
+                "winner_votes": 696103,
+                "winner_pct": 49.7,
+                "runner_up": "Kantilal Bhuria",
+                "runner_party": "INC",
+                "runner_votes": 605467,
+                "runner_pct": 43.23,
+                "margin_votes": 90636,
+                "margin_pct": 6.47,
+                "nota_votes": 30364,
+                "nota_pct": 2.8,
+                "turnout_pct": 75.7
+            },
+            "2015": {
+                "year": 2015,
+                "winner": "Kantilal Bhuria",
+                "winner_party": "INC",
+                "winner_votes": 536743,
+                "winner_pct": 50.19,
+                "runner_up": "Nirmala Bhuria",
+                "runner_party": "BJP",
+                "runner_votes": 447911,
+                "runner_pct": 41.88,
+                "margin_votes": 88832,
+                "margin_pct": 8.31,
+                "nota_votes": 24426,
+                "nota_pct": 2.28,
+                "turnout_pct": 61.35
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Dileep Singh Bhuria",
+                "winner_party": "BJP",
+                "winner_votes": 545980,
+                "winner_pct": 50.41,
+                "runner_up": "Kantilal Bhuria",
+                "runner_party": "INC",
+                "runner_votes": 437523,
+                "runner_pct": 40.39,
+                "margin_votes": 108457,
+                "margin_pct": 10.02,
+                "nota_votes": 30364,
+                "nota_pct": 2.8,
+                "turnout_pct": 63.59
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Kantilal Bhuria",
+                "winner_party": "INC",
+                "winner_votes": 308923,
+                "winner_pct": 48.46,
+                "runner_up": "Dileepsingh Bhuria",
+                "runner_party": "BJP",
+                "runner_votes": 251255,
+                "runner_pct": 39.41,
+                "margin_votes": 57668,
+                "margin_pct": 9.03,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.93
+            }
+        }
+    }
+}

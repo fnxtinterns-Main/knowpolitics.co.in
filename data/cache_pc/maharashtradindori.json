@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 230,
+        "starred_count": 7,
+        "unstarred_count": 223,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Reform-linked MoUs with Maharashtra under JJM 2 0",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Sustained Growth of Steel Production",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3711_OFAxBJ.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Sports Ecosystem in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3485_yOevoe.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Functioning of Anganwadi Centres in the Tribal Areas",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3427_NeWWKq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "KVIC Programmes in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3062_uvcNkP.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Modes of Complaint Registration on NCH",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2773_Q8gEOg.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Railway Connectivity in Tribal\/Aspirational Districts of Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2984_mWhGak.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo India Scheme in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2323_YEaXwl.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Teleconsultation Services",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2090_WVKHKq.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Incidence of Food Adulteration in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2281_JGQAyB.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Toll Collection Infrastructure in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1853_F6ose0.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "MRP Printed on Consumer Goods",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1621_w4MdS0.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "PM-YASASVI Scheme",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1395_JwpEdA.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "PLI Scheme",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1507_PBpBp2.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Review of Compliance of Labour Law and Grievance Redressal Initiatives",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1174_Ttt2QH.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,277,0,2,7",
+        "allocated_cr": 15.14,
+        "expenditure_cr": 4.96,
+        "works_recommended": 129,
+        "works_sanctioned": 92,
+        "works_completed": 20,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/188299-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of Dashakriya ritual shed at Krishnagaon. Taluka Dindori District Nashik (Survey No. and Sub-Division-306)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/188318-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "To carry out furniture and other ancillary works of Pade Gram Panchayat Office. Taluka Dindori District Nashik (M.No. 718)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/188314-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of a crematorium at Lingavane, Taluka Peth, District Nashik (Group No. and Sub-Division 26 2)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 6.99,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/188292-1.5 Construction of community centers and community halls",
+                "description": "Construction of a meeting hall at Donwada. Tal. Peth Dist. Nashik (Property No. 353)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18118\/2025-2026\/188300-1.5 Construction of community centers and community halls",
+                "description": "Construction of a meeting hall in front of Maruti Temple at Palkhed (Mirchi). Taluka Niphad, Dist. Nashik (Property No. 415)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 9.9,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/188445-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Improvement of road toward crematorium way at Pimpalnare Tal Dindori Dist Nashik",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/188284-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of a cemetery at Thavilpada, Surgana, Chikadi, Mouje (ST) (No. 418))",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 6.98,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/188286-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of a meeting hall in the premises of the ZP Primary School in Mouje Pratapgad, Taluka Surgana. (M.No. 182)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 6.99,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/188310-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of a cemetery at Narayangaon, Malegaon (A) Taluka Nandgaon. (Group No. and Sub-Division 99)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/252880-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community hall near Prati Bhadra Maruti Temple at Mouje Savargaon, Tal. Niphad  (Gat  No. 346)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 9.91,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/252862-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of Dashakriya vidhi shed at Manjargaon, Tal. Niphad (Property No. 330 Gat No. 115)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 9.97,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/252881-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Improvement of the road from Nimgavhan Road to Nilesh Thakare vasti, at Mouje Ganur Tal. Chandwad",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/252855-1.5 Construction of community centers and community halls",
+                "description": "Construction of a hall near Maruti Temple at Group Gram Panchayat Gujarkhede (Dhanakwadi), Taluka Yeola (Survey Number and Sub-Division 149)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/252857-1.5 Construction of community centers and community halls",
+                "description": "Construction of hall at Umbarkhed, Taluka Niphad. (Property No. 7, Gat No. 213)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 9.94,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/252882-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community hall near the cemetery at Gram Panchayat Dhulgaon,  Tal. Yeola (Property No. 857)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/252879-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Providing 50 schools, junior and senior colleges, ashram schools with other teaching materials in Nashik district, including 1 ASL-3000R PA Lectern System-Podium 5 Years Warranty with Additional neck band with Speaker, a",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 30,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/252884-13.6 Development of public parks",
+                "description": "Improvement of open space area in NDCC Colony area under Pimpalgaon Baswant Municipal Council, Taluka Niphad (Survey No. and Subdivision 530-1-1-Plot-19)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 9.36,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/188306-1.5 Construction of community centers and community halls",
+                "description": "Construction of a pavilion at the Senior Citizens Building in Vadner Bhairav Chandwad, Village Property No. 208 1A",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/252883-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community hall in open space under Pimpalgaon Baswant Municipal Council, Tal. Niphad (Survey No. and Subdivision 530-1-1-Plot-19)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 9.64,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18118\/2025-2026\/188312-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of a cemetery at Mauje Mahaje, Dindori Taluka. (ST) (M.No.321)",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 7.98,
+                "date": "",
+                "letter_no": "LN\/MP18118\/2024-2025\/8"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Dindori_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Harischandra Devram Chavan",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Harischandra Devram Chavan",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Bharati Pawar",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Bhaskar Murlidhar Bhagare",
+                "party": "NCP-SP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Bhaskar Bhagare",
+                "winner_party": "NCP(SP)",
+                "winner_votes": 577339,
+                "winner_pct": 46.49,
+                "runner_up": "Bharati Pawar",
+                "runner_party": "BJP",
+                "runner_votes": 464140,
+                "runner_pct": 37.37,
+                "margin_votes": 113199,
+                "margin_pct": 9.12,
+                "nota_votes": 8246,
+                "nota_pct": 0.66,
+                "turnout_pct": 66.79
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Bharati Pawar",
+                "winner_party": "BJP",
+                "winner_votes": 567470,
+                "winner_pct": 49.88,
+                "runner_up": "Dhanraj Mahale",
+                "runner_party": "NCP",
+                "runner_votes": 368691,
+                "runner_pct": 32.41,
+                "margin_votes": 198779,
+                "margin_pct": 17.47,
+                "nota_votes": 9446,
+                "nota_pct": 0.83,
+                "turnout_pct": 65.71
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Harischandra Devram Chavan",
+                "winner_party": "BJP",
+                "winner_votes": 542784,
+                "winner_pct": 55.95,
+                "runner_up": "Bharati Pawar",
+                "runner_party": "NCP",
+                "runner_votes": 295165,
+                "runner_pct": 30.42,
+                "margin_votes": 247619,
+                "margin_pct": 25.53,
+                "nota_votes": 10897,
+                "nota_pct": 1.12,
+                "turnout_pct": 63.4
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Harischandra Devram Chavan",
+                "winner_party": "BJP",
+                "winner_votes": 281254,
+                "winner_pct": 41.26,
+                "runner_up": "Narhari Sitaram Zirwal",
+                "runner_party": "NCP",
+                "runner_votes": 243907,
+                "runner_pct": 35.78,
+                "margin_votes": 37347,
+                "margin_pct": 5.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47.57
+            }
+        }
+    }
+}

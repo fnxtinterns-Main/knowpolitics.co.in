@@ -1,0 +1,487 @@
+{
+    "questions": null,
+    "mplads": {
+        "combo": "2,23,0,2,7",
+        "allocated_cr": 17.11,
+        "expenditure_cr": 4.5,
+        "works_recommended": 229,
+        "works_sanctioned": 158,
+        "works_completed": 144,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/173477-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to scheme source in ST Colony at Kodumur Village and Mandal",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/173486-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to scheme source near ST Colony in Pulakurthy",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/173487-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to scheme source near in SC colony in Pyalakurthy",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/173497-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near in Digopadu Rastha at Gargeyapuram",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/174022-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near SC colony at Sangala",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/174021-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near BC colony at Krishnadoddi",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/174020-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near SC colony at Byatholi",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/174019-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near BC colony at Yanagandla",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/174018-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near SC colony at Yanagandla",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/174015-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source in Road side at Chillabanda",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/174014-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near BC colony at Kalapari",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/174013-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near SC colony at Krishnapuram",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/173515-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near in BC colony at C Belagal",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/173512-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near in ST Colony at Polakal",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/173514-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near in SC colony at C Belagal",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/173505-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near modern school at Julakallu",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/173509-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near Shed at Munagala",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/173511-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near village entrance at Mallapuram",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/173496-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near in ST colony at Gargeyapuram",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18011\/2024-2025\/173504-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell to Scheme source near shed at R Khanapuram",
+                "agency": "KURNOOL(DISTRICT COLLECTOR KURNOOL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18011\/2024-2025\/28"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kurnool_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Yashoda Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Y. Gadilingana Gowd",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1971",
+                "member": "K. Kodanda Rami Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Kotla Vijaya Bhaskara Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Kotla Vijaya Bhaskara Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "E. Ayyapu Reddy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "Kotla Vijaya Bhaskara Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Kotla Vijaya Bhaskara Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Kotla Jayasurya Prakasha Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Kotla Vijaya Bhaskara Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Kotla Vijaya Bhaskara Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "K. E. Krishna Murthy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2004",
+                "member": "Kotla Jayasurya Prakasha Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Kotla Jayasurya Prakasha Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Butta Renuka",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2019",
+                "member": "Sanjeev Kumar",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "Bastipati Nagaraju Panchalingala",
+                "party": "Telugu Desam Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "B. Nagaraju Panchalingala",
+                "winner_party": "TDP",
+                "winner_votes": 658914,
+                "winner_pct": 49.51,
+                "runner_up": "B. Y. Ramaiah",
+                "runner_party": "YCP",
+                "runner_votes": 547616,
+                "runner_pct": 41.15,
+                "margin_votes": 111298,
+                "margin_pct": 8.36,
+                "nota_votes": 10511,
+                "nota_pct": 0.8,
+                "turnout_pct": 77.69
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sanjeev Kumar",
+                "winner_party": "YSRCP",
+                "winner_votes": 602554,
+                "winner_pct": 50.98,
+                "runner_up": "Kotla Jayasurya Prakasha Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 453665,
+                "runner_pct": 38.38,
+                "margin_votes": 148889,
+                "margin_pct": 12.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.69
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Butta Renuka",
+                "winner_party": "YSRCP",
+                "winner_votes": 472782,
+                "winner_pct": 44.36,
+                "runner_up": "B. T. Naidu",
+                "runner_party": "TDP",
+                "runner_votes": 428651,
+                "runner_pct": 40.22,
+                "margin_votes": 44131,
+                "margin_pct": 4.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.92
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Kotla Jayasurya Prakasha Reddy",
+                "winner_party": "INC",
+                "winner_votes": 382974,
+                "winner_pct": 43.93,
+                "runner_up": "B. T. Naidu",
+                "runner_party": "TDP",
+                "runner_votes": 308895,
+                "runner_pct": 35.44,
+                "margin_votes": 74079,
+                "margin_pct": 12.35,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.48
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Kotla Jayasurya Prakasha Reddy",
+                "winner_party": "INC",
+                "winner_votes": 433529,
+                "winner_pct": 52.95,
+                "runner_up": "K. E. Krishnamurthy",
+                "runner_party": "TDP",
+                "runner_votes": 332431,
+                "runner_pct": 40.6,
+                "margin_votes": 101098,
+                "margin_pct": 12.35,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.48
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "K. E. Krishna Murthy",
+                "winner_party": "TDP",
+                "winner_votes": 385688,
+                "winner_pct": 51.27,
+                "runner_up": "Kotla Vijaya Bhaskara Reddy",
+                "runner_party": "INC",
+                "runner_votes": 361201,
+                "runner_pct": 48.01,
+                "margin_votes": 24487,
+                "margin_pct": 3.26,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.66
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Kotla Vijaya Bhaskara Reddy",
+                "winner_party": "INC",
+                "winner_votes": 368044,
+                "winner_pct": 48.91,
+                "runner_up": "K. E. Krishnamurthy",
+                "runner_party": "TDP",
+                "runner_votes": 355208,
+                "runner_pct": 47.21,
+                "margin_votes": 12836,
+                "margin_pct": 1.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.16
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Kotla Vijaya Bhaskara Reddy",
+                "winner_party": "INC",
+                "winner_votes": 323208,
+                "winner_pct": 46.43,
+                "runner_up": "S.V. Subba Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 290389,
+                "runner_pct": 41.72,
+                "margin_votes": 32819,
+                "margin_pct": 4.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.58
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Kotla Vijaya Bhaskara Reddy",
+                "winner_party": "INC",
+                "winner_votes": 302352,
+                "winner_pct": 51.92,
+                "runner_up": "S.V. Subba Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 249885,
+                "runner_pct": 42.91,
+                "margin_votes": 52467,
+                "margin_pct": 9.01,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.84
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Kotla Vijaya Bhaskara Reddy",
+                "winner_party": "INC",
+                "winner_votes": 363955,
+                "winner_pct": 57.89,
+                "runner_up": "Erasu Ayyapu Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 253537,
+                "runner_pct": 40.32,
+                "margin_votes": 110418,
+                "margin_pct": 17.57,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.91
+            }
+        }
+    }
+}

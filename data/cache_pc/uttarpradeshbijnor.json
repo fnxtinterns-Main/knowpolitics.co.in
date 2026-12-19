@@ -1,0 +1,733 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 88,
+        "starred_count": 4,
+        "unstarred_count": 84,
+        "recent_questions": [
+            {
+                "date": "05.08.2026",
+                "title": "Educational Development of Minority Students",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2792_ku7j7j.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Pests Control in Sugarcane",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2680_zuVkSa.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Development of Mahatma Vidur Kutir",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2529_rCCOEp.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Sub-Standard Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2216_8HxfMp.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "National Digital Registry for Legal Profession",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2194_w7L5dF.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Pili Dam Reservoir in Bijnor District",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2037_crWgdp.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "National Electric Vehicles Policy",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1412_jJKnPJ.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Talented Sportspersons in Bijnor",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1326_xd2Esa.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Use of Palm Oil in Snacks and Packaged Foods",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1148_98qqUp.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Food Processing Industry Hub",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU871_hE06zi.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Petroleum and Natural Gas Supply Security",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU777_gGkwz8.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Misuse of Mobile Applications to Remotely Disable e-Rickshaws",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU657_NJS5Ip.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Loans to Self-Help Groups",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU415_zi3VeL.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Conservation of Ganga Dolphins",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU189_eswOBu.pdf?source=lsapps"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Prescription of Generic Medicines",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS481_ZtVAmJ.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,485,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 8.69,
+        "works_recommended": 157,
+        "works_sanctioned": 111,
+        "works_completed": 15,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/144706-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of drain and CC road in branch street from Dharamraj's house to Suresh Prajapati's house in village Buwapur.",
+                "agency": "MUZAFFARNAGAR(DISTRICT MAGISTRATE MUZAFFARNAGAR_IDA)",
+                "amount_lakh": 9.41,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/144767-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road and drain construction work of the road from Main Road  to Kabristaan in Village Sherpur, block- Purkaji.",
+                "agency": "MUZAFFARNAGAR(DISTRICT MAGISTRATE MUZAFFARNAGAR_IDA)",
+                "amount_lakh": 6.02,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/145437-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Mitti khdanza work of the road from ajeet S% Vikram foji Fram to Sompal Farm  in village khindiya block purkaji",
+                "agency": "MUZAFFARNAGAR(DISTRICT MAGISTRATE MUZAFFARNAGAR_IDA)",
+                "amount_lakh": 5.58,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/144763-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road and drain construction work of the road from Harender’s house to Punit’s house in Village  Ghatayan Uttri, block- Jansath",
+                "agency": "MUZAFFARNAGAR(DISTRICT MAGISTRATE MUZAFFARNAGAR_IDA)",
+                "amount_lakh": 9.31,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/144761-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of drain and CC road in Branch Street from the house of Village Sikri Appi Pardhan to the house of Khalil Ahmed.",
+                "agency": "MUZAFFARNAGAR(DISTRICT MAGISTRATE MUZAFFARNAGAR_IDA)",
+                "amount_lakh": 10.95,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/145498-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Transformer and power line to be installed work in North Rampuri lucky vihar",
+                "agency": "MUZAFFARNAGAR(DISTRICT MAGISTRATE MUZAFFARNAGAR_IDA)",
+                "amount_lakh": 2.16,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/160743-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of CC road and drain from the house of Hakeem to the House of Satish Pajapati of Village Agwanpur Fist",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/144762-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Drain construction work from Ravinder’s house to Sinny\/Aditya's farm in Village Karhera, Block Jansath.",
+                "agency": "MUZAFFARNAGAR(DISTRICT MAGISTRATE MUZAFFARNAGAR_IDA)",
+                "amount_lakh": 14.12,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/144766-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road and drain construction work of the road from Ranjeet’s house to Chandarpal’s house in Village Lalbhag, Purkaji",
+                "agency": "MUZAFFARNAGAR(DISTRICT MAGISTRATE MUZAFFARNAGAR_IDA)",
+                "amount_lakh": 5.19,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/160607-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of Interloking tiles and drain from the house of aejaaj to the Chabutra of Baabar  of village Bahadurpur.",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 9.91,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/160616-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of Interloking tiles and drain from the house of Vinod to the House of Shushil of Village Kareempur.",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 6.36,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/164686-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of CC road and drain from the house of Lokenser to the House of Dharmender of Village Ahrola.",
+                "agency": "BIJNOR(DISTRICT MAGISTRATE BIJNOR_IDA)",
+                "amount_lakh": 13.8,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/159316-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road and Drain construction work from NH58 to Jagan Tuble  in Rampur village",
+                "agency": "MUZAFFARNAGAR(DISTRICT MAGISTRATE MUZAFFARNAGAR_IDA)",
+                "amount_lakh": 6.94,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/199607-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of RCC Road and Draning Road system to Satpal Malik House to Dinesh House in Maholla Gali No 6 Ankit Vihar ward 31",
+                "agency": "MUZAFFARNAGAR(DISTRICT MAGISTRATE MUZAFFARNAGAR_IDA)",
+                "amount_lakh": 3.95,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/230822-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of CC Road and Draning Road system to Sanidev Temple to Deepak  House in village Faridpur Bhogi",
+                "agency": "BIJNOR(DISTRICT MAGISTRATE BIJNOR_IDA)",
+                "amount_lakh": 6.46,
+                "date": "",
+                "letter_no": "LN\/MP18209\/2025-2026\/15"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/175676-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction work of Room and Toilet in Shri Ranjit Pandit Inter Collage Naini Paryagraj.",
+                "agency": "PRAYAGRAJ(DISTRICT MAGISTRAE ALLAHABAD_IDA)",
+                "amount_lakh": 10,
+                "date": "27-Aug-2025",
+                "letter_no": "LN\/MP18209\/2024-2025\/11"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/191618-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of RCC Road and draining from the Ram Aashram to the House of Ajay Kumar village Bhensa",
+                "agency": "BIJNOR(DISTRICT MAGISTRATE BIJNOR_IDA)",
+                "amount_lakh": 9.95,
+                "date": "28-Jun-2025",
+                "letter_no": "LN\/MP18209\/2025-2026\/12"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/191619-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of RCC Road and draining from the Devender House to the House of Omparkash in village Rajpur Parsu.",
+                "agency": "BIJNOR(DISTRICT MAGISTRATE BIJNOR_IDA)",
+                "amount_lakh": 9.88,
+                "date": "28-Jun-2025",
+                "letter_no": "LN\/MP18209\/2025-2026\/12"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/191620-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of RCC Road and draining from the Ashok Vishwash  House to the House of Mritrujay Vishvaash in village Chandpur noabad",
+                "agency": "BIJNOR(DISTRICT MAGISTRATE BIJNOR_IDA)",
+                "amount_lakh": 11.31,
+                "date": "28-Jun-2025",
+                "letter_no": "LN\/MP18209\/2025-2026\/12"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18209\/2025-2026\/164681-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of CC road and drain from the house of Ravish to the House of Subham of Village Mirapur",
+                "agency": "BIJNOR(DISTRICT MAGISTRATE BIJNOR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "16-Jun-2025",
+                "letter_no": "LN\/MP18209\/2024-2025\/8"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bijnor_Lok_Sabha_constituency",
+        "swing_count": 12,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Prakash Vir Shastri",
+                "party": "Independent"
+            },
+            {
+                "year": "1967",
+                "member": "Swami Ramanand Shastri",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Swami Ramanand Shastri",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1974",
+                "member": "Ram Dayal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Mahi Lal",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Mangal Ram Premi",
+                "party": "Janata Party (Secular)"
+            },
+            {
+                "year": "1984",
+                "member": "Chowdhry Girdhari Lal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1985",
+                "member": "Meira Kumar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Mayawati",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "1991",
+                "member": "Mangal Ram Premi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Mangal Ram Premi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Omvati Devi",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "1999",
+                "member": "Sheesh Ram Singh Ravi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Munshiram Singh",
+                "party": "Rashtriya Lok Dal"
+            },
+            {
+                "year": "2009",
+                "member": "Sanjay Singh Chauhan",
+                "party": "Rashtriya Lok Dal"
+            },
+            {
+                "year": "2014",
+                "member": "Bharatendra Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Malook Nagar",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2024",
+                "member": "Chandan Chauhan",
+                "party": "Rashtriya Lok Dal"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Chandan Chauhan",
+                "winner_party": "RLD",
+                "winner_votes": 404493,
+                "winner_pct": 39.48,
+                "runner_up": "Deepak Saini",
+                "runner_party": "SP",
+                "runner_votes": 366985,
+                "runner_pct": 35.82,
+                "margin_votes": 37508,
+                "margin_pct": 3.66,
+                "nota_votes": 4446,
+                "nota_pct": 0.43,
+                "turnout_pct": 58.73
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Malook Nagar",
+                "winner_party": "BSP",
+                "winner_votes": 561045,
+                "winner_pct": 50.91,
+                "runner_up": "Bharatendra Singh",
+                "runner_party": "BJP",
+                "runner_votes": 491104,
+                "runner_pct": 44.57,
+                "margin_votes": 69941,
+                "margin_pct": 6.34,
+                "nota_votes": 4404,
+                "nota_pct": 0.4,
+                "turnout_pct": 66.15
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Bharatendra Singh",
+                "winner_party": "BJP",
+                "winner_votes": 486913,
+                "winner_pct": 45.92,
+                "runner_up": "Shahnawaz Rana",
+                "runner_party": "SP",
+                "runner_votes": 281139,
+                "runner_pct": 26.51,
+                "margin_votes": 205774,
+                "margin_pct": 19.41,
+                "nota_votes": 5775,
+                "nota_pct": 0.54,
+                "turnout_pct": 67.88
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Sanjay Singh Chauhan",
+                "winner_party": "RLD",
+                "winner_votes": 244587,
+                "winner_pct": 34.57,
+                "runner_up": "Shahid Siddiqui",
+                "runner_party": "BSP",
+                "runner_votes": 216157,
+                "runner_pct": 30.55,
+                "margin_votes": 28430,
+                "margin_pct": 4.02,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Munshiram Singh",
+                "winner_party": "RLD",
+                "winner_votes": 301599,
+                "winner_pct": 42.74,
+                "runner_up": "Ghan Shyam Kharwar",
+                "runner_party": "BSP",
+                "runner_votes": 221424,
+                "runner_pct": 31.37,
+                "margin_votes": 80175,
+                "margin_pct": 11.37,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Sheeshram Singh Ravi",
+                "winner_party": "BJP",
+                "winner_votes": 214266,
+                "winner_pct": 30.4,
+                "runner_up": "Omvati Devi",
+                "runner_party": "SP",
+                "runner_votes": 190566,
+                "runner_pct": 27.03,
+                "margin_votes": 23700,
+                "margin_pct": 3.37,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Omvati Devi",
+                "winner_party": "SP",
+                "winner_votes": 282612,
+                "winner_pct": 37.09,
+                "runner_up": "Mangal Ram Premi",
+                "runner_party": "BJP",
+                "runner_votes": 273400,
+                "runner_pct": 35.88,
+                "margin_votes": 9212,
+                "margin_pct": 1.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.06
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Mangal Ram Premi",
+                "winner_party": "BJP",
+                "winner_votes": 220806,
+                "winner_pct": 36.49,
+                "runner_up": "Satish Kumar",
+                "runner_party": "SP",
+                "runner_votes": 193389,
+                "runner_pct": 31.96,
+                "margin_votes": 27417,
+                "margin_pct": 4.53,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Mangal Ram Premi",
+                "winner_party": "BJP",
+                "winner_votes": 247465,
+                "winner_pct": 47.21,
+                "runner_up": "Mayawati",
+                "runner_party": "BSP",
+                "runner_votes": 159731,
+                "runner_pct": 30.47,
+                "margin_votes": 87734,
+                "margin_pct": 16.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.49
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Mayawati",
+                "winner_party": "BSP",
+                "winner_votes": 183189,
+                "winner_pct": 37.96,
+                "runner_up": "Mangal Ram Premi",
+                "runner_party": "JD",
+                "runner_votes": 174310,
+                "runner_pct": 36.12,
+                "margin_votes": 8879,
+                "margin_pct": 1.84,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.83
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Girdhar Lal",
+                "winner_party": "INC",
+                "winner_votes": 219185,
+                "winner_pct": 56.78,
+                "runner_up": "Mangal Ram Premi",
+                "runner_party": "LKD",
+                "runner_votes": 119372,
+                "runner_pct": 30.92,
+                "margin_votes": 99813,
+                "margin_pct": 25.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.44
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Mangal Ram Premi",
+                "winner_party": "JP(S)",
+                "winner_votes": 145514,
+                "winner_pct": 42.44,
+                "runner_up": "Mahi Lal",
+                "runner_party": "JP",
+                "runner_votes": 99415,
+                "runner_pct": 28.99,
+                "margin_votes": 46099,
+                "margin_pct": 13.45,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.59
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Mahi Lal",
+                "winner_party": "JP",
+                "winner_votes": 258663,
+                "winner_pct": 74.36,
+                "runner_up": "Ram Dayal",
+                "runner_party": "INC",
+                "runner_votes": 62849,
+                "runner_pct": 18.07,
+                "margin_votes": 195814,
+                "margin_pct": 56.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.54
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Swami Ramanand Shastri",
+                "winner_party": "INC",
+                "winner_votes": 144728,
+                "winner_pct": 66.6,
+                "runner_up": "Mahi Lal",
+                "runner_party": "BKD",
+                "runner_votes": 40900,
+                "runner_pct": 18.82,
+                "margin_votes": 103828,
+                "margin_pct": 47.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 43.07
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "S. R. Nand",
+                "winner_party": "INC",
+                "winner_votes": 103874,
+                "winner_pct": 34.53,
+                "runner_up": "S. Ram",
+                "runner_party": "ABJS",
+                "runner_votes": 71093,
+                "runner_pct": 23.64,
+                "margin_votes": 32781,
+                "margin_pct": 10.89,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.74
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Prakash Vir Shastri",
+                "winner_party": "Independent",
+                "winner_votes": 125777,
+                "winner_pct": 49.5,
+                "runner_up": "Abdul Lateef",
+                "runner_party": "INC",
+                "runner_votes": 76584,
+                "runner_pct": 30.14,
+                "margin_votes": 49193,
+                "margin_pct": 19.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.41
+            }
+        }
+    }
+}

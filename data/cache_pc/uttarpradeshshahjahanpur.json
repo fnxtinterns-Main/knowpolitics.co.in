@@ -1,0 +1,388 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 147,
+        "starred_count": 13,
+        "unstarred_count": 134,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Construction of Toilets under SBM-G",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Coach\/Locomotive\/Dmu Factory At Shahjahanpur, Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4044_22r3cC.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Rural Schemes implemented for SHGs",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3687_XtpT52.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Implementation of Rashtriya Madhyamik Shiksha Abhiyan in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3538_EJsx2Y.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Non-Availability of ASHA Drug Kits",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3434_127Hg0.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Schemes for Road Accident Victims",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3014_HEXawE.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Corporate Social Responsibility",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2551_VAeBaN.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Establishment of Navodaya Vidyalayas for Providing Technical Education",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2330_X64GZk.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Contribution of India to Global Peace",
+                "type": "Starred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS187_U3RhYB.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Allocation of Power from Central Power Projects to Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2052_zzEbDm.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Dilapidated condition of Railway Stations under Shahjahanpur Lok Sabha Constituency, Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1728_S8ctJx.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Identified Backward Roads of Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1591_cAouSI.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Pollution caused by KRIBHCO in Shahjahanpur",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1275_xg2gKo.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Schemes for Child Nutrition",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1047_FGovGS.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Projects and Schemes under Smart Cities Mission",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU888_nyJcSk.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,477,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 14.59,
+        "works_recommended": 9,
+        "works_sanctioned": 7,
+        "works_completed": 5,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP492\/2024-2025\/134984-10.2 Lighting of public spaces",
+                "description": "Installation of 156 LED Highmast Lights for Rural and Urban areas as per enclosed List",
+                "agency": "SHAHJAHANPUR(DISTRICT MAGISTRAE SHAHJAHANAPUR_IDA)",
+                "amount_lakh": 379.08,
+                "date": "",
+                "letter_no": "LN\/MP492\/2024-2025\/109"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP492\/2024-2025\/134981-2.1 Construction of bus-sheds or bus-stops",
+                "description": "15 Yatri Tin\/Bus shades List for rural and Urban Areas as per enclosed List",
+                "agency": "SHAHJAHANPUR(DISTRICT MAGISTRAE SHAHJAHANAPUR_IDA)",
+                "amount_lakh": 99,
+                "date": "",
+                "letter_no": "LN\/MP492\/2024-2025\/108"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP492\/2025-2026\/189846-2.1 Construction of bus-sheds or bus-stops",
+                "description": "14 Yatri Tin Bus shades List for rural and Urban Areas as per enclosed List",
+                "agency": "SHAHJAHANPUR(DISTRICT MAGISTRAE SHAHJAHANAPUR_IDA)",
+                "amount_lakh": 92.4,
+                "date": "",
+                "letter_no": "LN\/MP492\/2025-2026\/111"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP492\/2025-2026\/194809-10.2 Lighting of public spaces",
+                "description": "Installation of 165 LED Highmast Lights for rural and urban areas as per enclosed list",
+                "agency": "SHAHJAHANPUR(DISTRICT MAGISTRAE SHAHJAHANAPUR_IDA)",
+                "amount_lakh": 400.95,
+                "date": "",
+                "letter_no": "LN\/MP492\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP492\/2026-2027\/282269-10.2 Lighting of public spaces",
+                "description": "Installation of 125 LED Semi Highmast Lights for rural and urban areas as per enclosed list",
+                "agency": "SHAHJAHANPUR(DISTRICT MAGISTRAE SHAHJAHANAPUR_IDA)",
+                "amount_lakh": 312,
+                "date": "",
+                "letter_no": "LN\/MP492\/2026-2027\/114"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Trust and Society",
+                "activity": "WS\/MP492\/2026-2027\/282327-1.5 Construction of community centers and community halls",
+                "description": "for the Construction of Rooms at College Hostel, Powayan",
+                "agency": "SHAHJAHANPUR(DISTRICT MAGISTRAE SHAHJAHANAPUR_IDA)",
+                "amount_lakh": 30,
+                "date": "27-Jul-2026",
+                "letter_no": "LN\/MP492\/2026-2027\/115"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP492\/2026-2027\/294027-2.1 Construction of bus-sheds or bus-stops",
+                "description": "22 Yatri Tin Bus shades List for rural and Urban Areas as per enclosed List",
+                "agency": "SHAHJAHANPUR(DISTRICT MAGISTRAE SHAHJAHANAPUR_IDA)",
+                "amount_lakh": 145.33,
+                "date": "14-Aug-2026",
+                "letter_no": "LN\/MP492\/2026-2027\/116"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Shahjahanpur_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Prem Krishna Khanna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Prem Krishna Khanna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Jitendra Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Surendra Vikram",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Jitendra Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Jitendra Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Satyapal Singh Yadav",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Satyapal Singh Yadav",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Rammurti Singh Verma",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "1998",
+                "member": "Satyapal Singh Yadav",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Jitendra Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Jitin Prasada",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Mithlesh Kumar",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2014",
+                "member": "Krishna Raj",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Arun Kumar Sagar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Arun Kumar Sagar",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Arun Kumar Sagar",
+                "winner_party": "BJP",
+                "winner_votes": 592718,
+                "winner_pct": 47.5,
+                "runner_up": "Jyotsna Gond",
+                "runner_party": "SP",
+                "runner_votes": 537339,
+                "runner_pct": 43.06,
+                "margin_votes": 55379,
+                "margin_pct": 4.44,
+                "nota_votes": 8490,
+                "nota_pct": 0.68,
+                "turnout_pct": 53.36
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Arun Kumar Sagar",
+                "winner_party": "BJP",
+                "winner_votes": 688990,
+                "winner_pct": 58.09,
+                "runner_up": "Amar Chandra Jauhar",
+                "runner_party": "BSP",
+                "runner_votes": 420572,
+                "runner_pct": 35.46,
+                "margin_votes": 268418,
+                "margin_pct": 22.63,
+                "nota_votes": 9037,
+                "nota_pct": 0.76,
+                "turnout_pct": 56.15
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Krishna Raj",
+                "winner_party": "BJP",
+                "winner_votes": 525132,
+                "winner_pct": 46.45,
+                "runner_up": "Umed Singh Kashyap",
+                "runner_party": "BSP",
+                "runner_votes": 289603,
+                "runner_pct": 25.62,
+                "margin_votes": 235529,
+                "margin_pct": 20.83,
+                "nota_votes": 9964,
+                "nota_pct": 0.88,
+                "turnout_pct": 57.12
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Mithlesh Kumar",
+                "winner_party": "SP",
+                "winner_votes": 257033,
+                "winner_pct": 32.43,
+                "runner_up": "Sunita Singh",
+                "runner_party": "BSP",
+                "runner_votes": 186454,
+                "runner_pct": 23.53,
+                "margin_votes": 70579,
+                "margin_pct": 8.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.68
+            }
+        }
+    }
+}

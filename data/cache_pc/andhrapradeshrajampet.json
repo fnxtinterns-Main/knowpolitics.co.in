@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 77
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 71
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 0
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 57
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 45
+            }
+        ],
+        "total_questions": 148,
+        "starred_count": 16,
+        "unstarred_count": 132,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "National Mission for Enhanced Energy Efficiency",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Offshore Wind Energy Projects Along Coast Of Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3941_PUIwEr.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Crop Loss Compensation",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3825_joiHcd.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Malnutrition in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3297_1PRgMf.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Funding for Polavaram Phase-I",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3007_dETnz9.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Food Inflation Variation",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2893_nH05tz.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Fishing Harbour Development",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2607_H9nbV6.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Fifty-Year Interest Free Capital Loans to Andhra Pradesh under SASCI Scheme",
+                "type": "Starred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS203_ovNF6X.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Public Debt and Fiscal Sustainability of Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2408_OchGGb.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "PM-CARES Scheme for Children",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2116_38KP9B.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "National Highway Projects in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1979_7MIMi2.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Semiconductor Fabrication and OSAT Potential in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1723_D5hDFF.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Adarsh Gram under PM-AJAY",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1464_Khcn53.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Teacher Recruitment Examination in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1156_X72c8a.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Indigenous Production of Critical Chemical Materials",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU948_fXD9b7.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "2,26,0,2,7",
+        "allocated_cr": 18.42,
+        "expenditure_cr": 7.3,
+        "works_recommended": 540,
+        "works_sanctioned": 530,
+        "works_completed": 234,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2024-2025\/147048-9.5 Installing tube-wells and borewells",
+                "description": "Providing Borewell at SC Colony, Itikinellore",
+                "agency": "CHITTOOR(DISTRICT COLLECTOR CHITTOOR_IDA)",
+                "amount_lakh": 1.74,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/457"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2024-2025\/151577-9.5 Installing tube-wells and borewells",
+                "description": "Providing Borewell & Motor at Balireddigaripalli (V), Devalampeta (G.P)",
+                "agency": "CHITTOOR(DISTRICT COLLECTOR CHITTOOR_IDA)",
+                "amount_lakh": 2.92,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/468"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2024-2025\/152577-9.5 Installing tube-wells and borewells",
+                "description": "Providing Borewell in Jagananna Clony, Tamatamvaripalli (V), Chinthalavaripalli (G.P) Near Sri Mallikarjuna Swamy Temple",
+                "agency": "CHITTOOR(DISTRICT COLLECTOR CHITTOOR_IDA)",
+                "amount_lakh": 1.75,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/476"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2024-2025\/151568-9.5 Installing tube-wells and borewells",
+                "description": "Providing Borewell in Nayunivaripalli (V), Jogivaripalli (G.P)",
+                "agency": "CHITTOOR(DISTRICT COLLECTOR CHITTOOR_IDA)",
+                "amount_lakh": 1.6,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/460"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2024-2025\/151569-9.5 Installing tube-wells and borewells",
+                "description": "Providing Borewell at Seelayyagaripalli (V), Cherukuvaripalli (G.P)",
+                "agency": "CHITTOOR(DISTRICT COLLECTOR CHITTOOR_IDA)",
+                "amount_lakh": 1.71,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/461"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2024-2025\/157643-12.1 Construction of artificial reef",
+                "description": "Providing Artificial leg to Mr Ganes, Pileru (V&G.P)\nPhysically Challenged",
+                "agency": "Annamayya(DISTRICT COLLECTOR ANNAMAYYA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/492"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2024-2025\/147049-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Formation of Road Srinivasapuram Road to Thummakuntla Bandla at Elavanellore (G.P)",
+                "agency": "Annamayya(DISTRICT COLLECTOR ANNAMAYYA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/458"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2024-2025\/151570-9.5 Installing tube-wells and borewells",
+                "description": "Providing Borewell at Marthuvaripalli H.W, Jogivaripalli G.P",
+                "agency": "CHITTOOR(DISTRICT COLLECTOR CHITTOOR_IDA)",
+                "amount_lakh": 0.84,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/462"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2024-2025\/168922-9.5 Installing tube-wells and borewells",
+                "description": "Installing Borewell at Dinnevaddipalli Village Booragamanda G.P",
+                "agency": "CHITTOOR(DISTRICT COLLECTOR CHITTOOR_IDA)",
+                "amount_lakh": 1.61,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/516"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2024-2025\/168911-9.5 Installing tube-wells and borewells",
+                "description": "Providing Borewell at Cheekalachenu, Moravapalli (G.P)",
+                "agency": "CHITTOOR(DISTRICT COLLECTOR CHITTOOR_IDA)",
+                "amount_lakh": 1.95,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/511"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2025-2026\/191848-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Providing Try Motorised Electric Scooter BMR Group  to Venkatesh M",
+                "agency": "Annamayya(DISTRICT COLLECTOR ANNAMAYYA_IDA)",
+                "amount_lakh": 0.9,
+                "date": "",
+                "letter_no": "LN\/MP524\/2025-2026\/546"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2025-2026\/191847-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Providing Try Motorised Electric Scooter BMR Group to EV Ramana in Guttakindapalli",
+                "agency": "Annamayya(DISTRICT COLLECTOR ANNAMAYYA_IDA)",
+                "amount_lakh": 0.9,
+                "date": "",
+                "letter_no": "LN\/MP524\/2025-2026\/545"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2025-2026\/180607-8.6 Purchase of other aids \/ devices required for P \/M \/V \/H impaired for differently abled persons",
+                "description": "Providing Two Artificial Hands to Mr Devendra, Regallu V and G P",
+                "agency": "Annamayya(DISTRICT COLLECTOR ANNAMAYYA_IDA)",
+                "amount_lakh": 6.35,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/525"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2025-2026\/191844-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Providing Tri Motorised Electric Scooter BMR Group to Appachula Nagaraja Sodum",
+                "agency": "CHITTOOR(DISTRICT COLLECTOR CHITTOOR_IDA)",
+                "amount_lakh": 0.9,
+                "date": "",
+                "letter_no": "LN\/MP524\/2025-2026\/542"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2025-2026\/191845-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Providing Try Motorised Electric Scooter BMR Group to C Ramana Gandlapalli Village",
+                "agency": "CHITTOOR(DISTRICT COLLECTOR CHITTOOR_IDA)",
+                "amount_lakh": 0.9,
+                "date": "",
+                "letter_no": "LN\/MP524\/2025-2026\/543"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2025-2026\/191846-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Providing Try Motorised Electric Scooter BMR Group to Mansoor Ahmed NS Peta",
+                "agency": "CHITTOOR(DISTRICT COLLECTOR CHITTOOR_IDA)",
+                "amount_lakh": 0.9,
+                "date": "",
+                "letter_no": "LN\/MP524\/2025-2026\/544"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2024-2025\/147045-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction & Upgradation of Road from R&B Road Kammapalli to Reddivari Gangamma Temple via Reddivaripalli",
+                "agency": "Annamayya(DISTRICT COLLECTOR ANNAMAYYA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/454"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2024-2025\/157651-9.5 Installing tube-wells and borewells",
+                "description": "Motor & Pump Set in PN Colony (V&G.P)",
+                "agency": "Annamayya(DISTRICT COLLECTOR ANNAMAYYA_IDA)",
+                "amount_lakh": 0.89,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/495"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2024-2025\/157649-9.12 Purchase of mobile water tankers",
+                "description": "Providing Motor, Pump Set & Sintex Tank in Dasuravandlapalli (V), Prakash Nagar Colony G.P",
+                "agency": "Annamayya(DISTRICT COLLECTOR ANNAMAYYA_IDA)",
+                "amount_lakh": 0.83,
+                "date": "",
+                "letter_no": "LN\/MP524\/2024-2025\/494"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP524\/2025-2026\/200841-8.6 Purchase of other aids \/ devices required for P \/M \/V \/H impaired for differently abled persons",
+                "description": "Providing Artificial Leg to Eswaraiah, Adavikammapalli (V)Settipalli G.P Mobile Number 9346259757",
+                "agency": "Annamayya(DISTRICT COLLECTOR ANNAMAYYA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP524\/2025-2026\/680"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Rajampet_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "C. L. Narasimha Reddy",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1967",
+                "member": "Pothuraju Parthasarthy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Pothuraju Parthasarthy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Pothuraju Parthasarthy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Pothuraju Parthasarthy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Palakondrayudu Sugavasi",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "Sai Prathap Annayyagari",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Sai Prathap Annayyagari",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Sai Prathap Annayyagari",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Sai Prathap Annayyagari",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Gunipati Ramaiah",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2004",
+                "member": "Sai Prathap Annayyagari",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Sai Prathap Annayyagari",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "P. V. Midhun Reddy",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2019",
+                "member": "P. V. Midhun Reddy",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "P. V. Midhun Reddy",
+                "party": "YSR Congress Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "P. V. Midhun Reddy",
+                "winner_party": "YSRCP",
+                "winner_votes": 644844,
+                "winner_pct": 48.38,
+                "runner_up": "Kiran Kumar Reddy",
+                "runner_party": "BJP",
+                "runner_votes": 568773,
+                "runner_pct": 42.67,
+                "margin_votes": 76071,
+                "margin_pct": 5.71,
+                "nota_votes": 11400,
+                "nota_pct": 0.86,
+                "turnout_pct": 80.24
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "P. V. Midhun Reddy",
+                "winner_party": "YSRCP",
+                "winner_votes": 702211,
+                "winner_pct": 57.27,
+                "runner_up": "D A Satya Prabha",
+                "runner_party": "TDP",
+                "runner_votes": 433927,
+                "runner_pct": 35.39,
+                "margin_votes": 268284,
+                "margin_pct": 21.88,
+                "nota_votes": 21339,
+                "nota_pct": 1.74,
+                "turnout_pct": 79.15
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "P. V. Midhun Reddy",
+                "winner_party": "YSRCP",
+                "winner_votes": 601752,
+                "winner_pct": 51.95,
+                "runner_up": "Daggubati Purandeswari",
+                "runner_party": "BJP",
+                "runner_votes": 426990,
+                "runner_pct": 36.86,
+                "margin_votes": 174762,
+                "margin_pct": 15.09,
+                "nota_votes": 7116,
+                "nota_pct": 0.61,
+                "turnout_pct": 77.87
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Sai Prathap Annayyagari",
+                "winner_party": "INC",
+                "winner_votes": 423910,
+                "winner_pct": 42.58,
+                "runner_up": "Ramesh Kumar Reddy Reddappagari",
+                "runner_party": "TDP",
+                "runner_votes": 313533,
+                "runner_pct": 31.49,
+                "margin_votes": 110377,
+                "margin_pct": 11.09,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.92
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Sai Prathap Annayyagari",
+                "winner_party": "INC",
+                "winner_votes": 369797,
+                "winner_pct": 53.49,
+                "runner_up": "Gunipati Ramaiah",
+                "runner_party": "TDP",
+                "runner_votes": 291712,
+                "runner_pct": 42.2,
+                "margin_votes": 78085,
+                "margin_pct": 11.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.5
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Gunipati Ramaiah",
+                "winner_party": "TDP",
+                "winner_votes": 322107,
+                "winner_pct": 48.76,
+                "runner_up": "Sai Prathap Annayyagari",
+                "runner_party": "INC",
+                "runner_votes": 294937,
+                "runner_pct": 44.65,
+                "margin_votes": 27170,
+                "margin_pct": 4.11,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.8
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Sai Prathap Annayyagari",
+                "winner_party": "INC",
+                "winner_votes": 274889,
+                "winner_pct": 45.35,
+                "runner_up": "Gunipati Ramaiah",
+                "runner_party": "TDP",
+                "runner_votes": 226993,
+                "runner_pct": 37.45,
+                "margin_votes": 47896,
+                "margin_pct": 7.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.36
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Sai Prathap Annayyagari",
+                "winner_party": "INC",
+                "winner_votes": 280557,
+                "winner_pct": 48.42,
+                "runner_up": "Pothuraju Prathap",
+                "runner_party": "TDP",
+                "runner_votes": 230165,
+                "runner_pct": 39.72,
+                "margin_votes": 50392,
+                "margin_pct": 8.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.86
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Sai Prathap Annayyagari",
+                "winner_party": "INC",
+                "winner_votes": 325107,
+                "winner_pct": 57.94,
+                "runner_up": "Palakondrayudu Sugavasi",
+                "runner_party": "TDP",
+                "runner_votes": 162813,
+                "runner_pct": 29.02,
+                "margin_votes": 162294,
+                "margin_pct": 28.92,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.23
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Sai Prathap Annayyagari",
+                "winner_party": "INC",
+                "winner_votes": 340796,
+                "winner_pct": 51.93,
+                "runner_up": "C Ramachandraiah",
+                "runner_party": "TDP",
+                "runner_votes": 302373,
+                "runner_pct": 46.07,
+                "margin_votes": 38423,
+                "margin_pct": 5.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.4
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Palakondrayudu Sugavasi",
+                "winner_party": "TDP",
+                "winner_votes": 298060,
+                "winner_pct": 60.37,
+                "runner_up": "A. Sai Prathap",
+                "runner_party": "INC",
+                "runner_votes": 180913,
+                "runner_pct": 36.64,
+                "margin_votes": 117147,
+                "margin_pct": 23.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.74
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "P. Parthasarathy",
+                "winner_party": "INC(I)",
+                "winner_votes": 189311,
+                "winner_pct": 52.51,
+                "runner_up": "Rathnasabapathy Bandaru",
+                "runner_party": "INC(U)",
+                "runner_votes": 147910,
+                "runner_pct": 41.02,
+                "margin_votes": 41401,
+                "margin_pct": 11.49,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.69
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Pothuraju Parthasarathi",
+                "winner_party": "INC",
+                "winner_votes": 233844,
+                "winner_pct": 54.58,
+                "runner_up": "P. Thimma Reddy",
+                "runner_party": "JP",
+                "runner_votes": 179293,
+                "runner_pct": 41.85,
+                "margin_votes": 54551,
+                "margin_pct": 12.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.36
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Parthasarathi Pothuraju",
+                "winner_party": "INC",
+                "winner_votes": 243603,
+                "winner_pct": 72.97,
+                "runner_up": "Yesoda Reddy",
+                "runner_party": "INC(O)",
+                "runner_votes": 65735,
+                "runner_pct": 19.69,
+                "margin_votes": 177868,
+                "margin_pct": 53.28,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.35
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "P. Parthasarathy",
+                "winner_party": "INC",
+                "winner_votes": 189874,
+                "winner_pct": 52.62,
+                "runner_up": "C. L. N. Reddy",
+                "runner_party": "SWA",
+                "runner_votes": 123325,
+                "runner_pct": 34.18,
+                "margin_votes": 66549,
+                "margin_pct": 18.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.11
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "C. L. Narasimha Reddy",
+                "winner_party": "SWA",
+                "winner_votes": 155017,
+                "winner_pct": 52.95,
+                "runner_up": "T. N. Viswanatha Reddy",
+                "runner_party": "INC",
+                "runner_votes": 137752,
+                "runner_pct": 47.05,
+                "margin_votes": 17265,
+                "margin_pct": 5.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.17
+            }
+        }
+    }
+}

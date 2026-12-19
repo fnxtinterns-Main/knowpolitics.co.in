@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 91,
+        "starred_count": 13,
+        "unstarred_count": 78,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Implementation of MSME Schemes in Shravasti",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Crop Insurance Claims for Damage of Crops",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3874_7oTPnX.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Lack of Educational Infrastructure in Aspirational Districts of Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3655_SqjtOk.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Dilapiadated Condition of Road",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3182_YsBWbY.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Stoppage of Gorakhpur-Gomti Nagar Intercity, Gorakhpur-Panvel Express at Kauwapur and Gainsari Railway Station",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2840_j8Hxvw.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Academic Assistance in Higher Education",
+                "type": "Starred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS212_gpQmfz.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "POSHAN Abhiyan",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2128_glqqFk.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Lack of Rail Connectivity in Shravasti, Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1658_mH8Cky.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Special Schemes for Farmers of Aspirational Districts",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1576_PXtubv.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Discontinuation of Higher Studies due to Rising Education Costs",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1204_oJFC32.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Strengthening of Health Services in Uttar Pradesh",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS90_uZYtTB.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Basic Amenities in Tribal Areas",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU891_GDJRjn.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Railway Connectivity for Shravasti",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS60_HoqbSv.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Lack of Modern Agricultural Facilities",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU316_h2U2Cc.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Equal Pay for Equal Work",
+                "type": "Starred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS13_oDhCB1.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,496,0,2,7",
+        "allocated_cr": 15.17,
+        "expenditure_cr": 3.25,
+        "works_recommended": 1357,
+        "works_sanctioned": 652,
+        "works_completed": 0,
+        "works": [
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Trust and Society",
+                "activity": "WS\/MP815\/2026-2027\/275751-6.2 Construction of rooms and halls in school and colleges",
+                "description": "construction of rooms and building for the convenience of students in Azad Mahavidyalaya Saraiya Palhna Azamgarh UP (D.El.Ed.B.T.C. Faculty",
+                "agency": "AZAMGARH(DISTRICT MAGISTRATE AZAMGARH_IDA)",
+                "amount_lakh": 5,
+                "date": "15-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/244"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Trust and Society",
+                "activity": "WS\/MP815\/2026-2027\/275753-6.2 Construction of rooms and halls in school and colleges",
+                "description": "construction of rooms and building for the convenience of students in Azad Mahavidyalaya Saraiya Palhna Azamgarh UP (B.Ed. Faculty",
+                "agency": "AZAMGARH(DISTRICT MAGISTRATE AZAMGARH_IDA)",
+                "amount_lakh": 10,
+                "date": "15-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/244"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2025-2026\/236772-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "graam p.nchaayat-kaTaraa me.n raahul ke ghar ke pashchim bagal galee me.n andar aabaadee kee or lambaa_ee lagabhag 150 mee0 see0see0 roD nirmaaN kaary.",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 23.04,
+                "date": "21-Jan-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/102"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264639-10.2 Lighting of public spaces",
+                "description": "1-Installation of a high mast light (9.06 meters in length, including the light) near the Durga Mata temple, near the Kali Mata temple in Jagdishpur",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "30-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/157"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264649-10.2 Lighting of public spaces",
+                "description": "4-Installation of a high mast light (9.06 meters in length, including the light) near the Shiva temple",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "30-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/158"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264650-10.2 Lighting of public spaces",
+                "description": "5-Installation of a high mast light (9.06 meters in length, including the light) at Amwa Mod",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "30-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/158"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264651-10.2 Lighting of public spaces",
+                "description": "6-Installation of a high mast light (9.06 meters in length, including the light) near the intersection near Shakir Mistri house in Zakhirapurwa",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "30-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/158"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264652-10.2 Lighting of public spaces",
+                "description": "7-Installation of a high mast light (9.06 meters in length, including the light) near Mulayam Yadav house near Manihar Tirahe.",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "30-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/158"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264655-10.2 Lighting of public spaces",
+                "description": "10-Installation of a high mast light (9.06 meters in length, including the light) near  Ram Adhar house in Goddhoi.",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/158"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264656-10.2 Lighting of public spaces",
+                "description": "11-Installation of a high mast light (9.06 meters in length, including the light) near the bank at Deorania intersection",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/158"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264657-10.2 Lighting of public spaces",
+                "description": "12-Installation of a high mast light (9.06 meters in length, including the light) near the dargah of Sailani Baba",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/158"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264658-10.2 Lighting of public spaces",
+                "description": "13-Installation of a high mast light (9.06 meters in length, including the light) near Sanghai Mosque",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/158"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264660-10.2 Lighting of public spaces",
+                "description": "15-Installation of a high mast light (9.06 meters in length including the light) near Western Pasipurwa DIET",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/158"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264661-10.2 Lighting of public spaces",
+                "description": "16-Installation of a high mast light (9.06 meters in length including the light) near Kauapur Mujhaniya Chowk",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/158"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264662-10.2 Lighting of public spaces",
+                "description": "17-Installation of a high mast light (9.06 meters in length including the light) near Nageshwar Nath Temple in Koripurwa",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/158"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264669-10.2 Lighting of public spaces",
+                "description": "21-Installation of a high mast light (9.06 meters in length including the light) at Parshotampur T-junction near Shankar Ji Temple",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/159"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264670-10.2 Lighting of public spaces",
+                "description": "22-nstallation of a high mast light (9.06 meters in length including the light) near Skin Beninpurwa Mosque",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/159"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264671-10.2 Lighting of public spaces",
+                "description": "23-Installation of a high mast light (9.06 meters in length including the light) near Vikas Verma house",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/159"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264685-10.2 Lighting of public spaces",
+                "description": "24-Installation of a high mast light (9.06 meters in length, including the light) near the intersection in Bhatpurwa Kala village.",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/160"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP815\/2026-2027\/264687-10.2 Lighting of public spaces",
+                "description": "26-Installation of a high mast light (9.06 meters in length, including the light) near the Maa Vageshwari premises in Nathapurwa.",
+                "agency": "Shrawasti(DISTRICT MAGISTRATE SHRAVASTI_IDA)",
+                "amount_lakh": 2.22,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP815\/2025-2026\/160"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Shravasti_Lok_Sabha_constituency",
+        "swing_count": 3,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Vinay Kumar Pandey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Daddan Mishra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Ram Shiromani Verma",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2024",
+                "member": "Ram Shiromani Verma",
+                "party": "Samajwadi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Ram Shiromani Verma",
+                "winner_party": "SP",
+                "winner_votes": 511055,
+                "winner_pct": 48.83,
+                "runner_up": "Saket Mishra",
+                "runner_party": "BJP",
+                "runner_votes": 434382,
+                "runner_pct": 41.51,
+                "margin_votes": 76673,
+                "margin_pct": 7.32,
+                "nota_votes": 9872,
+                "nota_pct": 0.94,
+                "turnout_pct": 52.83
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ram Shiromani Verma",
+                "winner_party": "BSP",
+                "winner_votes": 441771,
+                "winner_pct": 44.31,
+                "runner_up": "Daddan Mishra",
+                "runner_party": "BJP",
+                "runner_votes": 436451,
+                "runner_pct": 43.78,
+                "margin_votes": 5320,
+                "margin_pct": 0.53,
+                "nota_votes": 17108,
+                "nota_pct": 1.72,
+                "turnout_pct": 52.08
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Daddan Mishra",
+                "winner_party": "BJP",
+                "winner_votes": 345964,
+                "winner_pct": 35.3,
+                "runner_up": "Atiq Ahmed",
+                "runner_party": "SP",
+                "runner_votes": 260051,
+                "runner_pct": 26.53,
+                "margin_votes": 85913,
+                "margin_pct": 8.77,
+                "nota_votes": 14587,
+                "nota_pct": 1.49,
+                "turnout_pct": 54.82
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Vinay Kumar Pandey",
+                "winner_party": "INC",
+                "winner_votes": 201556,
+                "winner_pct": 33.29,
+                "runner_up": "Rizwan Zaheer",
+                "runner_party": "BSP",
+                "runner_votes": 159527,
+                "runner_pct": 26.35,
+                "margin_votes": 42029,
+                "margin_pct": 6.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 43.06
+            }
+        }
+    }
+}

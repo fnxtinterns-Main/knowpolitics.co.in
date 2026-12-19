@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 68
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 48
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 40
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 52
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 65
+            }
+        ],
+        "total_questions": 125,
+        "starred_count": 13,
+        "unstarred_count": 112,
+        "recent_questions": [
+            {
+                "date": "11.08.2026",
+                "title": "Digital General Crop Estimation Survey",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3850_zlRSl2.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Pollution in Metro Cities",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3652_SSsMzP.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Microplastic Contamination in Food Products",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3422_t43lrq.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Women's at Senior Posts in Corporate Companies",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2979_40Unlq.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cyber Awareness Programmes for Cyber Frauds",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1417_TIBonD.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Overseas Indians to Promote Tourism",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1354_8e1Fl8.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Portal for Sexual Harassment Cases",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1089_1oFLNJ.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Survey on Glacial Lake Outburst Floods",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU883_Vsdm5C.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Panchayat Samiti and Zilla Parishad",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU430_13LKKm.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Preservation of Manuscript Books and Records Papers",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU179_i3yT09.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Expansion of Coimbatore and Salem Airports",
+                "type": "Starred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS545_gIh9ap.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Proposal for Mega Movie Production Studio",
+                "type": "Starred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS537_MuTJzt.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Indian Institute of Tourism and Travel Management",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5929_63tPYC.pdf?source=pqals"
+            },
+            {
+                "date": "25.03.2026",
+                "title": "Development projects\/ schemes for the North Eastern Region",
+                "type": "Unstarred",
+                "ministry": "Development of North Eastern Region",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5476_1rCYDF.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "e-Cigarettes",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4810_GQk3yi.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,367,0,2,7",
+        "allocated_cr": 14.78,
+        "expenditure_cr": 7.76,
+        "works_recommended": 120,
+        "works_sanctioned": 79,
+        "works_completed": 45,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/176317-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Road 150 M at Puliyangudi Village Thenharirajapuram Panchayat in Keerapalayam Block.",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP756\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/176387-9.2 Construction of water tanks",
+                "description": "Construction of Overhead Tank (OHT) 30,000 Litre Capacity at Pinnathur West Village in Pinnathur Panchayat Parangipettai Block.",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 18.49,
+                "date": "",
+                "letter_no": "LN\/MP756\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/170981-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Road at Melavanniyur School Street Nedvumbur   Panchayat in Kumartchi Block.(115m)",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 7.99,
+                "date": "",
+                "letter_no": "LN\/MP756\/2024-2025\/25"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/170885-9.2 Construction of water tanks",
+                "description": "Construction of Overhead Tank (OHT) 30,000 Litre Capacity at Natarajapuram Village Vasaputhur Panchayat in Parangipettai Block.",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 18.41,
+                "date": "",
+                "letter_no": "LN\/MP756\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/202458-6.16 Setting up of laboratories",
+                "description": "Supply of Lab Equipment at Poyyathanallur Government High. Secondary School in Eluppaiyur Panchayat.",
+                "agency": "Ariyalur(District Collector Ariyalur_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP756\/2025-2026\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/170385-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Road at Villiyanallur Panchayat in Parangipettai Block.(200m)",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP756\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/170957-2.2 Construction of cycle tracks, cycle stand and segregated non-motorized vehicle (NMV) lanes",
+                "description": "Construction of Two Wheeler Shed and Entrance Arch at Kattumanarkoil Govt Art and Science College Kilvanniyur Village in Kumartchi Block.",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 24.94,
+                "date": "",
+                "letter_no": "LN\/MP756\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/175358-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Road at B.C Street Sakthi Vilagam   Panchayat in Keerapalayam Block.(100m)",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP756\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/202462-6.16 Setting up of laboratories",
+                "description": "Supply of Lab Equipment at Karu.Poyyur Government High. Secondary School in Melakaruppur Panchayat.",
+                "agency": "Ariyalur(District Collector Ariyalur_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP756\/2025-2026\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/171142-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providng Asphalt Road from Thirumandurai Main Road to Elaimiruchi Village Thirumandurai Panchayat Veppur Block.",
+                "agency": "PERAMBALUR(DISTRICT COLLECTOR PERAMBALUR_IDA)",
+                "amount_lakh": 21.96,
+                "date": "",
+                "letter_no": "LN\/MP756\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/202466-6.16 Setting up of laboratories",
+                "description": "Supply of Lab Equipment at Keezhakavattankurichi Government High. Secondary School in Keezhakavattankurichi Panchayat.",
+                "agency": "Ariyalur(District Collector Ariyalur_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP756\/2025-2026\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/202479-6.16 Setting up of laboratories",
+                "description": "Supply of Lab Equipment at Andimadam Government High. Secondary School in Andimadam Panchayat.",
+                "agency": "Ariyalur(District Collector Ariyalur_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP756\/2025-2026\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/202484-6.16 Setting up of laboratories",
+                "description": "Supply of Lab Equipment at Vilandai Government Girls High. Secondary School in Vilandai Panchayat.",
+                "agency": "Ariyalur(District Collector Ariyalur_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP756\/2025-2026\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/202470-6.16 Setting up of laboratories",
+                "description": "Supply of Lab Equipment at Meensuriti Government Girls High. Secondary School in Gundaveli Panchayat.",
+                "agency": "Ariyalur(District Collector Ariyalur_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP756\/2025-2026\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/202473-6.16 Setting up of laboratories",
+                "description": "Supply of Lab Equipment at Meensuriti Government Boys High. Secondary School in Gundaveli Panchayat.",
+                "agency": "Ariyalur(District Collector Ariyalur_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP756\/2025-2026\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/202497-6.16 Setting up of laboratories",
+                "description": "Supply of Lab Equipment at Melanikuzhi Government High. Secondary School in Melanikuzhi Panchayat.",
+                "agency": "Ariyalur(District Collector Ariyalur_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP756\/2025-2026\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/202498-6.16 Setting up of laboratories",
+                "description": "Supply of Lab Equipment at Chinnavalayam Government High. Secondary School in Jayankondam Municipality.",
+                "agency": "Ariyalur(District Collector Ariyalur_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP756\/2025-2026\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/202480-6.16 Setting up of laboratories",
+                "description": "Supply of Lab Equipment at Elaiyur Government High. Secondary School in Elaiyur Panchayat.",
+                "agency": "Ariyalur(District Collector Ariyalur_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP756\/2025-2026\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/170250-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Road  at Ward No 5 Delhi Sahib Dharka street in Parangipettai TP.",
+                "agency": "CUDDALORE(DISTRICT COLLECTOR CUDDALORE_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP756\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP756\/2025-2026\/202486-6.16 Setting up of laboratories",
+                "description": "Supply of Lab Equipment at Karaikurichi Government High. Secondary School in Karaikurichi Panchayat.",
+                "agency": "Ariyalur(District Collector Ariyalur_IDA)",
+                "amount_lakh": 6.25,
+                "date": "",
+                "letter_no": "LN\/MP756\/2025-2026\/56"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Chidambaram_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "R. Kanagasabai Pillai",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "V. Mayavan",
+                "party": "DMK"
+            },
+            {
+                "year": "1971",
+                "member": "V. Mayavan",
+                "party": "DMK"
+            },
+            {
+                "year": "1977",
+                "member": "A. Murugesan",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1980",
+                "member": "V. Kulandaivelu",
+                "party": "DMK"
+            },
+            {
+                "year": "1984",
+                "member": "P. Vallalperuman",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "P. Vallalperuman",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "P. Vallalperuman",
+                "party": "INC"
+            },
+            {
+                "year": "1996",
+                "member": "C. V. Ganesan",
+                "party": "DMK"
+            },
+            {
+                "year": "1998",
+                "member": "R. Ezhilmalai",
+                "party": "PMK"
+            },
+            {
+                "year": "1999",
+                "member": "E. Ponnuswamy",
+                "party": "PMK"
+            },
+            {
+                "year": "2004",
+                "member": "E. Ponnuswamy",
+                "party": "PMK"
+            },
+            {
+                "year": "2009",
+                "member": "Thol. Thirumavalavan",
+                "party": "VCK"
+            },
+            {
+                "year": "2014",
+                "member": "M. Chandrakasi",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "Thol. Thirumavalavan",
+                "party": "VCK"
+            },
+            {
+                "year": "2024",
+                "member": "Thol. Thirumavalavan",
+                "party": "VCK"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Thol. Thirumavalavan",
+                "winner_party": "VCK",
+                "winner_votes": 505084,
+                "winner_pct": 43.28,
+                "runner_up": "M. Chandrahaasan",
+                "runner_party": "ADMK",
+                "runner_votes": 401530,
+                "runner_pct": 34.4,
+                "margin_votes": 103554,
+                "margin_pct": 8.88,
+                "nota_votes": 8761,
+                "nota_pct": 0.75,
+                "turnout_pct": 76.37
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Thol. Thirumavalavan",
+                "winner_party": "VCK",
+                "winner_votes": 500229,
+                "winner_pct": 43.52,
+                "runner_up": "P. Chandrasekar",
+                "runner_party": "AIADMK",
+                "runner_votes": 497010,
+                "runner_pct": 43.24,
+                "margin_votes": 3219,
+                "margin_pct": 0.28,
+                "nota_votes": 15535,
+                "nota_pct": 1.35,
+                "turnout_pct": 77.98
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "M. Chandrakasi",
+                "winner_party": "AIADMK",
+                "winner_votes": 429536,
+                "winner_pct": 39.91,
+                "runner_up": "Thol. Thirumavalavan",
+                "runner_party": "VCK",
+                "runner_votes": 301041,
+                "runner_pct": 27.97,
+                "margin_votes": 128495,
+                "margin_pct": 11.94,
+                "nota_votes": 12138,
+                "nota_pct": 1.13,
+                "turnout_pct": 79.7
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Thol. Thirumavalavan",
+                "winner_party": "VCK",
+                "winner_votes": 428804,
+                "winner_pct": 49.37,
+                "runner_up": "E. Ponnuswamy",
+                "runner_party": "PMK",
+                "runner_votes": 329721,
+                "runner_pct": 37.96,
+                "margin_votes": 99083,
+                "margin_pct": 11.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.18
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "E. Ponnuswamy",
+                "winner_party": "PMK",
+                "winner_votes": 343424,
+                "winner_pct": 46.2,
+                "runner_up": "Thol. Thirumavalavan",
+                "runner_party": "JD(U)",
+                "runner_votes": 255773,
+                "runner_pct": 34.41,
+                "margin_votes": 87651,
+                "margin_pct": 11.79,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.09
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "E. Ponnuswamy",
+                "winner_party": "PMK",
+                "winner_votes": 345331,
+                "winner_pct": 47.68,
+                "runner_up": "Thol. Thirumavalavan",
+                "runner_party": "TMC(M)",
+                "runner_votes": 225768,
+                "runner_pct": 31.17,
+                "margin_votes": 119563,
+                "margin_pct": 16.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.02
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "R. Ezhilmalai",
+                "winner_party": "PMK",
+                "winner_votes": 305372,
+                "winner_pct": 45.81,
+                "runner_up": "C. V. Ganesan",
+                "runner_party": "DMK",
+                "runner_votes": 297417,
+                "runner_pct": 44.62,
+                "margin_votes": 7955,
+                "margin_pct": 1.19,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.87
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "C. V. Ganesan",
+                "winner_party": "DMK",
+                "winner_votes": 336164,
+                "winner_pct": 48.69,
+                "runner_up": "R. Ezhilmalai",
+                "runner_party": "PMK",
+                "runner_votes": 159898,
+                "runner_pct": 23.16,
+                "margin_votes": 176266,
+                "margin_pct": 25.53,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.69
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "P. Vallalperuman",
+                "winner_party": "INC",
+                "winner_votes": 306121,
+                "winner_pct": 48.77,
+                "runner_up": "Sulochana Ayyasamy",
+                "runner_party": "DMK",
+                "runner_votes": 169231,
+                "runner_pct": 26.96,
+                "margin_votes": 136890,
+                "margin_pct": 21.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.46
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "P. Vallalperuman",
+                "winner_party": "INC",
+                "winner_votes": 205229,
+                "winner_pct": 30.98,
+                "runner_up": "A. Ayyasamy",
+                "runner_party": "DMK",
+                "runner_votes": 176946,
+                "runner_pct": 26.71,
+                "margin_votes": 28283,
+                "margin_pct": 4.27,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.48
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "P. Vallalperuman",
+                "winner_party": "INC",
+                "winner_votes": 329892,
+                "winner_pct": 61.22,
+                "runner_up": "S. Kannapiran",
+                "runner_party": "DMK",
+                "runner_votes": 209001,
+                "runner_pct": 38.78,
+                "margin_votes": 120891,
+                "margin_pct": 22.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.1
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "V. Kulandaivelu",
+                "winner_party": "DMK",
+                "winner_votes": 302523,
+                "winner_pct": 63.59,
+                "runner_up": "S. Mahalingam",
+                "runner_party": "CPI(M)",
+                "runner_votes": 163798,
+                "runner_pct": 34.43,
+                "margin_votes": 138725,
+                "margin_pct": 29.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.14
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "A. Murugesan",
+                "winner_party": "AIADMK",
+                "winner_votes": 278406,
+                "winner_pct": 62.2,
+                "runner_up": "N. Rajangam",
+                "runner_party": "DMK",
+                "runner_votes": 169172,
+                "runner_pct": 37.8,
+                "margin_votes": 109234,
+                "margin_pct": 24.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.29
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "V. Mayavan",
+                "winner_party": "DMK",
+                "winner_votes": 203059,
+                "winner_pct": 51.09,
+                "runner_up": "L. Elayaperumal",
+                "runner_party": "INC(O)",
+                "runner_votes": 180661,
+                "runner_pct": 45.46,
+                "margin_votes": 22398,
+                "margin_pct": 5.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "V. Mayavan",
+                "winner_party": "DMK",
+                "winner_votes": 205193,
+                "winner_pct": 52.22,
+                "runner_up": "L. Elayaperumal",
+                "runner_party": "INC",
+                "runner_votes": 187764,
+                "runner_pct": 47.78,
+                "margin_votes": 17429,
+                "margin_pct": 4.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.88
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "R. Kanagasabai Pillai",
+                "winner_party": "INC",
+                "winner_votes": 140731,
+                "winner_pct": 44.63,
+                "runner_up": "R. Thillaivaillalan",
+                "runner_party": "DMK",
+                "runner_votes": 136671,
+                "runner_pct": 43.34,
+                "margin_votes": 4060,
+                "margin_pct": 1.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.53
+            }
+        }
+    }
+}

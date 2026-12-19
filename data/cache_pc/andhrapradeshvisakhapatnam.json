@@ -1,0 +1,563 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 84
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 157,
+        "starred_count": 10,
+        "unstarred_count": 147,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Strengthening Food Processing and Industrial Clusters in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Implementation Of White Rabbit Technology",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4009_7SpfOF.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Financial Assistance under PMMSY",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3765_kGPwO8.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Insurance Claim Repudiation and Consumer Protection",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3556_EndnJB.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Turnaround Time of Ships",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3331_4xqtYc.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Safety Assessments for Dams and Reservoirs",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3066_Q1K7y7.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Challenges in Integrating Renewable Energy",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2861_38pIUi.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Exclusion of Households from PMAY-G in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2718_ueZnwb.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Delayed GST Refunds to Exporters and MSMEs",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2478_F9xV38.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Shortage of Allied Health Professionals",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2300_mcTNsH.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Fund Allocation for Andhra Pradesh under PMAY-U",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2046_i1AUXY.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Access of GPUs under the IndiaAI Compute Portal",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1812_81bZkR.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Funds Released under RGSA",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1459_j0kL7F.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Deployment of School Teachers as BLOs",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1282_0P7SeQ.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Import of Standard Quality Chemicals",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU952_B0UlmZ.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "2,20,0,2,7",
+        "allocated_cr": 18.51,
+        "expenditure_cr": 2.86,
+        "works_recommended": 45,
+        "works_sanctioned": 40,
+        "works_completed": 1,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2025-2026\/262094-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Civil repair works to the entire school including painting. Ground levelling along with increasing height. Mentioned works in all respects.",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 25.79,
+                "date": "",
+                "letter_no": "LN\/MP18017\/2025-2026\/16"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2026-2027\/278184-6.4 Development of playground",
+                "description": "Completion of stage with RCC roof and allied works, and development of playground with Basketball court and Badminton court  with standard specifications, complete in all respects.",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 17,
+                "date": "16-Sep-2026",
+                "letter_no": "LN\/MP18017\/2026-2027\/34"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2026-2027\/278185-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of a new Anganwadi building comprising one main room, one stock room, and one washroom at the combined premises of UPHC and Sachivalayam at ASR Nagar,  including all allied works, complete in all respects.",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 17,
+                "date": "16-Sep-2026",
+                "letter_no": "LN\/MP18017\/2026-2027\/35"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2026-2027\/278186-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of a new Anganwadi building comprising one main room, one stock room, and one washroom at Sanjeevgiri Nagar including all allied works as per standards, complete in all respects",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 17,
+                "date": "16-Sep-2026",
+                "letter_no": "LN\/MP18017\/2026-2027\/36"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2026-2027\/278187-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of a new Anganwadi building to accommodate the combined strength of two Anganwadies (Fakreer Takya -2 (SC) and Fakreer Takya -1) Centres, with provision of required facilities including required stock room a",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 25,
+                "date": "16-May-2026",
+                "letter_no": "LN\/MP18017\/2026-2027\/37"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2026-2027\/278180-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Dismantling existing old structure and construction of new building comprising one main room, one stock room, and one washroom including all allied works as per standards, complete in all respects. UNDER SC COMPONENT",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 21,
+                "date": "16-May-2026",
+                "letter_no": "LN\/MP18017\/2026-2027\/30"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2026-2027\/278181-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of a new Anganwadi building at Kotta Padmanabapuram, comprising one main room, one stock room, and one washroom at proposed site identified near Kapu Kalyana Mandapam, backside of TIDCO Houses, including all",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 17,
+                "date": "16-May-2026",
+                "letter_no": "LN\/MP18017\/2026-2027\/31"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2026-2027\/278182-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of a new Anganwadi building comprising one main room, one stock room, and one washroom at Laxmi Nagar, including all allied works as per standards, complete in all respects.",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 17,
+                "date": "16-May-2026",
+                "letter_no": "LN\/MP18017\/2026-2027\/32"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2026-2027\/278183-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of a new Anganwadi building comprising one main room, one stock room, and one washroom at Veterinary Colony (backside of Ramalayam) including all allied works, complete in all respects.",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 17,
+                "date": "16-May-2026",
+                "letter_no": "LN\/MP18017\/2026-2027\/33"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2026-2027\/278177-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Dismantling of the existing structure and construction of a new Anganwadi building comprising one main room, one stock room, and one washroom, including all allied works as per standards, complete in all respects.",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 20,
+                "date": "16-May-2026",
+                "letter_no": "LN\/MP18017\/2026-2027\/27"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2026-2027\/299044-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Anganwadi Building with small store room cum Kitchen and washroom in all respects",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 20,
+                "date": "16-Sep-2026",
+                "letter_no": "LN\/MP18017\/2026-2027\/39"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2026-2027\/299045-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Anganwadi Building with small store room cum Kitchen and washroom in all respects",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 20,
+                "date": "16-Sep-2026",
+                "letter_no": "LN\/MP18017\/2026-2027\/40"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18017\/2025-2026\/230972-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of new Anganwadi building in the place of old Abandoned building",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 20,
+                "date": "22-Oct-2025",
+                "letter_no": "LN\/MP18017\/2025-2026\/6"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18017\/2025-2026\/231001-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Renovation of Anganwadi building and toilet along with Construction of Small Stockroom",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 8,
+                "date": "22-Oct-2025",
+                "letter_no": "LN\/MP18017\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2025-2026\/262099-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Anganwadi with proper store room  and washroom, in all respects",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 15,
+                "date": "13-Feb-2026",
+                "letter_no": "LN\/MP18017\/2025-2026\/17"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2025-2026\/262102-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Anganwadi with proper store room and washroom in all respects",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 15,
+                "date": "13-Feb-2026",
+                "letter_no": "LN\/MP18017\/2025-2026\/18"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18017\/2025-2026\/206727-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Renovation of the existing Anganwadi building to restore its functionality. The proposed work includes construction of toilets, renovation of the building, and installation of a water tank or municipal water connection a",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 17.15,
+                "date": "08-Dec-2025",
+                "letter_no": "LN\/MP18017\/2025-2026\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2025-2026\/262118-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of New Anganwadi Building with toilet and store room in place of old Balwadi Building with feasibility In all respects",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 15,
+                "date": "13-Feb-2026",
+                "letter_no": "LN\/MP18017\/2025-2026\/20"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2025-2026\/262120-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of New Anganwadi Building with small store room and washroom in all respects dismantling old one",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 15,
+                "date": "13-Feb-2026",
+                "letter_no": "LN\/MP18017\/2025-2026\/21"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18017\/2025-2026\/262128-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Anganwadi Building with small store room and washroom in all respects",
+                "agency": "Visakhapatnam(DISTRICT COLLECTOR VISAKHAPATNAM_IDA)",
+                "amount_lakh": 15,
+                "date": "13-Feb-2026",
+                "letter_no": "LN\/MP18017\/2025-2026\/22"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Visakhapatnam_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Maharajkumar of Vizianagram",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Tenneti Viswanadham",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Pusapati Vijayarama Gajapati Raju",
+                "party": "Indian National Congress (R)"
+            },
+            {
+                "year": "1977",
+                "member": "Dronamraju Satyanarayana",
+                "party": "Indian National Congress (R)"
+            },
+            {
+                "year": "1980",
+                "member": "Appalaswamy Kommuru",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Bhattam Srirama Murthy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "Uma Gajapathi Raju",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "M. V. V. S. Murthi",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1996",
+                "member": "T. Subbarami Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "T. Subbarami Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "M. V. V. S. Murthi",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2004",
+                "member": "N. Janardhana Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Daggubati Purandeswari",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Kambhampati Hari Babu",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "M. V. V. Satyanarayana",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "Mathukumilli Bharat",
+                "party": "Telugu Desam Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Mathukumilli Bharat",
+                "winner_party": "TDP",
+                "winner_votes": 907467,
+                "winner_pct": 65.42,
+                "runner_up": "Botcha Jhansi Lakshmi",
+                "runner_party": "YCP",
+                "runner_votes": 403220,
+                "runner_pct": 29.07,
+                "margin_votes": 504247,
+                "margin_pct": 36.35,
+                "nota_votes": 5313,
+                "nota_pct": 0.38,
+                "turnout_pct": 72.03
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "M. V. V. Satyanarayana",
+                "winner_party": "YSRCP",
+                "winner_votes": 436906,
+                "winner_pct": 35.24,
+                "runner_up": "Mathukumilli Sribharat",
+                "runner_party": "TDP",
+                "runner_votes": 432492,
+                "runner_pct": 34.89,
+                "margin_votes": 4414,
+                "margin_pct": 0.35,
+                "nota_votes": 16646,
+                "nota_pct": 1.34,
+                "turnout_pct": 67.79
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Kambhampati Hari Babu",
+                "winner_party": "BJP",
+                "winner_votes": 566832,
+                "winner_pct": 48.71,
+                "runner_up": "Y. S. Vijayamma",
+                "runner_party": "YSRCP",
+                "runner_votes": 476344,
+                "runner_pct": 40.94,
+                "margin_votes": 90488,
+                "margin_pct": 7.78,
+                "nota_votes": 7329,
+                "nota_pct": 0.63,
+                "turnout_pct": 67.54
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Daggubati Purandeswari",
+                "winner_party": "INC",
+                "winner_votes": 368812,
+                "winner_pct": 36.43,
+                "runner_up": "Palla Srinivasa Rao",
+                "runner_party": "PRP",
+                "runner_votes": 302126,
+                "runner_pct": 29.85,
+                "margin_votes": 66686,
+                "margin_pct": 6.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.95
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Nedurumalli Janardhana Reddy",
+                "winner_party": "INC",
+                "winner_votes": 524122,
+                "winner_pct": 54.27,
+                "runner_up": "Dr. M. V. V. S. Murthi",
+                "runner_party": "TDP",
+                "runner_votes": 393551,
+                "runner_pct": 40.75,
+                "margin_votes": 130571,
+                "margin_pct": 13.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.75
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "T. Subbarami Reddy",
+                "winner_party": "INC",
+                "winner_votes": 375782,
+                "winner_pct": 42.21,
+                "runner_up": "Pusapati Ananda Gajapati Raju",
+                "runner_party": "TDP",
+                "runner_votes": 314265,
+                "runner_pct": 35.3,
+                "margin_votes": 61517,
+                "margin_pct": 6.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65
+            }
+        }
+    }
+}

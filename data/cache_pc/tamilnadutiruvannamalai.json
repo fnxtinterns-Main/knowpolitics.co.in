@@ -1,0 +1,492 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 26
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 47
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 70
+            }
+        ],
+        "total_questions": 262,
+        "starred_count": 20,
+        "unstarred_count": 242,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Bharatmala Pariyojana Projects in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Lack Of Train Services To Tiruvannamalai",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3932_PPV5m9.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Animal Healthcare Services",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3737_EcmVqm.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Rural Skill Development in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3524_QoF0M0.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Progress of AYUSH Healthcare Services for Women",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3236_JCByi1.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Integrating Modern Healthcare AYUSH Systems in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3327_KBkJT8.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of PMAY-U 2 0 in Tamil Nadu",
+                "type": "Starred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS262_GXTlV5.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expansion of Airport Infrastructure in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3054_U85p4W.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Hygiene and Catering Services in Long-distance Trains in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2865_B7j1af.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Implementation of RGM in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2577_f9yQ2X.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Central Schemes for Welfare of Farmers",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2740_qxTklh.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Bank Mitra Network in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2317_rEACiI.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Preservation, Conservation and Promotion of Cultural Heritage in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2524_eYI5Wp.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Coastal and Inland Water Transport in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2134_kn7yBO.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Monitoring of Essential Medicines in Hospitals",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2199_4Ldn13.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,384,0,2,7",
+        "allocated_cr": 14.9,
+        "expenditure_cr": 9.29,
+        "works_recommended": 252,
+        "works_sanctioned": 191,
+        "works_completed": 184,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2024-2025\/134677-10.6 Street lights",
+                "description": "Providing High mast light at Melkaripur Panchayat at Thandarampet Block",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 4.35,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2024-2025\/134684-10.6 Street lights",
+                "description": "Providing High mast light at Devanampattu Panchayat at Thurinjapuram Block",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 4.35,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2024-2025\/134680-10.6 Street lights",
+                "description": "Providing High mast light at Sathanoor Panchayat at Thandarampet Block",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 4.35,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2024-2025\/134687-10.6 Street lights",
+                "description": "Providing High mast light at Che. Sorpanandal Panchayat at Chengam Block",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 4.35,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2024-2025\/134688-10.6 Street lights",
+                "description": "Providing High mast light at Che. Nachipattu Panchayat at Chengam Block",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 4.35,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2024-2025\/134689-10.6 Street lights",
+                "description": "Providing High mast light at Che. Kayampattu Panchayat at Chengam Block",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 4.35,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2024-2025\/137468-10.6 Street lights",
+                "description": "Providing LED Street Light arrangements in pakkirithaka at Katteri panchayat km 0\/0-0\/300",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2024-2025\/137469-10.6 Street lights",
+                "description": "Providing LED Street Light arrangements in pakkirithaka at Katteri panchayat km 0\/301-0\/600",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2024-2025\/137470-10.6 Street lights",
+                "description": "Providing LED Street Light arrangements in Koratti at Kandali Block km 0\/0-0\/300",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2024-2025\/137471-10.6 Street lights",
+                "description": "Providing LED Street Light arrangements in Koratti at Kandali Block km 0\/301-0\/600",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2024-2025\/137472-10.6 Street lights",
+                "description": "Providing LED Street Light arrangements in Thoranampathi at Kandali Block km 0\/0 - 0\/300",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2024-2025\/137473-10.6 Street lights",
+                "description": "Providing LED Street Light arrangements in Thoranampathi at Kandali Block km 0\/301 - 0\/600",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2025-2026\/166139-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC Pavement in Kalthampadi mariyamman koil street at Agarampallipattupanchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 1.99,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2025-2026\/164162-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC pavement in Nadu street at Kalur Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2025-2026\/164160-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC Pavement in murugar koil street at Aniyalai panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2024-2025\/164191-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC pavement in Bajani koil lane at Aruddirapattu panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2025-2026\/166138-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC Pavement in Thombar street in Thenmudiyanur panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2025-2026\/166141-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC Pavement in Ambedkar street at Kolundampattu panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2025-2026\/165176-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC pavement in ADC cross street at Puthur chekkadi",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 1.99,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP508\/2025-2026\/166144-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC Pavement in New colony santhu street at Porasapattu panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP508\/2024-2025\/24"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Tiruvannamalai_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "DMK",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Dharmalingam",
+                "party": "DMK"
+            },
+            {
+                "year": "2009",
+                "member": "D. Venugopal",
+                "party": "DMK"
+            },
+            {
+                "year": "2014",
+                "member": "R. Vanaroja",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "Annadurai C N",
+                "party": "DMK"
+            },
+            {
+                "year": "2024",
+                "member": "Annadurai C N",
+                "party": "DMK"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "C.N. Annadurai",
+                "winner_party": "DMK",
+                "winner_votes": 547379,
+                "winner_pct": 47.75,
+                "runner_up": "M. Kaliyaperumal",
+                "runner_party": "ADMK",
+                "runner_votes": 313448,
+                "runner_pct": 27.34,
+                "margin_votes": 233931,
+                "margin_pct": 20.41,
+                "nota_votes": 11957,
+                "nota_pct": 1.04,
+                "turnout_pct": 74.24
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Annadurai C N",
+                "winner_party": "DMK",
+                "winner_votes": 666272,
+                "winner_pct": 58.21,
+                "runner_up": "Agri S. S. Krishnamurthy",
+                "runner_party": "AIADMK",
+                "runner_votes": 362085,
+                "runner_pct": 31.64,
+                "margin_votes": 304187,
+                "margin_pct": 26.58,
+                "nota_votes": 12317,
+                "nota_pct": 1.08,
+                "turnout_pct": 77.66
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "R. Vanaroja",
+                "winner_party": "AIADMK",
+                "winner_votes": 500751,
+                "winner_pct": 47.34,
+                "runner_up": "Annadurai C N",
+                "runner_party": "DMK",
+                "runner_votes": 332145,
+                "runner_pct": 31.4,
+                "margin_votes": 168606,
+                "margin_pct": 15.94,
+                "nota_votes": 9595,
+                "nota_pct": 0.91,
+                "turnout_pct": 78.19
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "D. Venugopal",
+                "winner_party": "DMK",
+                "winner_votes": 436866,
+                "winner_pct": 52.1,
+                "runner_up": "Kaduvetti Guru",
+                "runner_party": "PMK",
+                "runner_votes": 288566,
+                "runner_pct": 34.42,
+                "margin_votes": 148300,
+                "margin_pct": 17.69,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 79.66
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Dharmalingam",
+                "winner_party": "DMK",
+                "winner_votes": 141254,
+                "winner_pct": 48.99,
+                "runner_up": "G. Neelakantan",
+                "runner_party": "INC",
+                "runner_votes": 137528,
+                "runner_pct": 47.69,
+                "margin_votes": 3726,
+                "margin_pct": 1.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.61
+            }
+        }
+    }
+}

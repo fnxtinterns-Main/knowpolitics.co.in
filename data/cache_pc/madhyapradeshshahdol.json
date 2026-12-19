@@ -1,0 +1,536 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 172,
+        "starred_count": 2,
+        "unstarred_count": 170,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Foodgrain Stock Position And Procurement",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3935_03Luxd.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Bhoomi Rashi Portal for Land Acquisition",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3006_jMQaRJ.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "DBT in Implementation of Scholarship Schemes for Tribals",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3091_8zhQNN.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Onboarding of Legislatures onto the NeVA",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2769_2b0M6y.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Implementation of e-Jagriti Platform",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2781_hQOpR7.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Train Service in Shahdol\/Anuppur\/Umaria\/Katni Districts",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2952_BXIjge.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Gyan Bharatam Mission and Preservation of Manuscript Heritage",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2307_AmrxnK.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Implementation and Impact of Atal Bhujal Yojana",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1855_hPMjoC.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Strengthening and Expansion of EMRSs",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1930_iYF68y.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Alternative Energy Resources in Tribal Areas",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1615_lmytw5.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Record Coal Production in Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1816_YGs2rm.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Football Infrastructure in Vicharpur",
+                "type": "Starred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS116_jK22R1.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU932_rqqLzM.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "20,221,0,2,7",
+        "allocated_cr": 15.07,
+        "expenditure_cr": 8.49,
+        "works_recommended": 228,
+        "works_sanctioned": 154,
+        "works_completed": 64,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2024-2025\/142741-11.1 Construction of culverts and bridges",
+                "description": "construction of culvert near sant kumar's field.",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2024-2025\/142740-11.1 Construction of culverts and bridges",
+                "description": "Construction work of a culvert in ward no. 09, Dadratola",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2024-2025\/142739-11.1 Construction of culverts and bridges",
+                "description": "Construction work of a culvert in semardhar nala, village Mauhari.",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2024-2025\/142738-11.1 Construction of culverts and bridges",
+                "description": "Construction work of a culvert in  Kahjuraha Nala, Baiga Mohalla",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 14.96,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2024-2025\/149305-9.6 Providing drains and gutters for public drainage",
+                "description": "RCC drain construction work from next to Panchayat Bhawan towards  Gendlal  Bhaina's house.\nImplementing Agency - Gram Panchayat",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 14.71,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2024-2025\/157994-11.1 Construction of culverts and bridges",
+                "description": "Construction work of RCC culvert on the road below Lula Das Kothiya house in Dongritola, village Lalpur.\nImplementing Agency: Gram Panchayat",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2024-2025\/173848-11.1 Construction of culverts and bridges",
+                "description": "Construction work of culvert below Thakur Baba on village Bijaha Tola to Pakariha road. Implementing Agency - Gram Panchayat",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2024-2025\/176419-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PCC Road construction work from near Mandal Baiga house towards Chaiti Baiga house Implementing Agency - Gram Panchayat",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2024-2025\/169096-1.5 Construction of community centers and community halls",
+                "description": "Community Building construction work near Badi Madhiya. Implementing Agency - Gram Panchayat",
+                "agency": "KATNI(District Collector Katni_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2024-2025\/169095-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "About 600 meter on Population Route C.C. Road construction work. Implementing Agency - Gram Panchayat",
+                "agency": "KATNI(District Collector Katni_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2024-2025\/177651-11.1 Construction of culverts and bridges",
+                "description": "Culvert construction work on Anganwadi access road from main road. Implementing Agency - Gram Panchayat.",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2024-2025\/181580-11.1 Construction of culverts and bridges",
+                "description": "RCC culvert construction work on the access road from Khodari Main Road to Lalu Jaiswal house. Implementing Agency - Gram Panchayat",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2025-2026\/181581-11.1 Construction of culverts and bridges",
+                "description": "Culvert construction work near Man Singh farm on Sakola road in Jogitola village. Implementing Agency - Gram Panchayat.",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2025-2026\/187334-11.1 Construction of culverts and bridges",
+                "description": "Culvert construction work on Kurrihatola road. Implementing Agency - Gram Panchayat",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2025-2026\/187333-11.1 Construction of culverts and bridges",
+                "description": "RCC culvert construction work near Ramadhar Yadav house. Implementing Agency - Gram Panchayat",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2024-2025\/172125-10.6 Street lights",
+                "description": "12 solar street light installation work. Implementing Agency - PWD EM, Rewa Division",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 3.67,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2025-2026\/199793-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC culvert on Pipraha village to Chauradadar road. Implementing Agency - Gram Panchayat",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP654\/2025-2026\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2025-2026\/198007-11.1 Construction of culverts and bridges",
+                "description": "RCC culvert construction work near Nanki Bai Patel farm near Dahkudia Nala from Semariha main road. Implementing Agency - Gram Panchayat",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP654\/2025-2026\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2025-2026\/198006-11.1 Construction of culverts and bridges",
+                "description": "RCC culvert construction work near Nanda Gond farm on the main road Deori to Jamgaon road. Implementing agency - Gram Panchayat",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP654\/2025-2026\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP654\/2025-2026\/181109-9.12 Purchase of mobile water tankers",
+                "description": "G.I. coated water tanker capacity 5000 liter fire fighter pump. Implementing Agency - Manager, M.P. Agro Industries development corporation limited.",
+                "agency": "ANUPPUR(DISTRICT COLLECTOR ANUPPUR_IDA)",
+                "amount_lakh": 1.99,
+                "date": "",
+                "letter_no": "LN\/MP654\/2024-2025\/47"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Shahdol_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Buddhu Singh Utiya",
+                "party": "Socialist Party"
+            },
+            {
+                "year": "1967",
+                "member": "Girja Kumari",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Dhan Shah Pradhan",
+                "party": "Independent"
+            },
+            {
+                "year": "1977",
+                "member": "Dalpat Singh Paraste",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Dalbir Singh",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Dalbir Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Dalpat Singh Paraste",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Dalbir Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Gyan Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Gyan Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Dalpat Singh Paraste",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Dalpat Singh Paraste",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Rajesh Nandini Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Dalpat Singh Paraste",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2016",
+                "member": "Gyan Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Himadri Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Himadri Singh",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Himadri Singh",
+                "winner_party": "BJP",
+                "winner_votes": 711143,
+                "winner_pct": 61.73,
+                "runner_up": "Phundelal Singh Marko",
+                "runner_party": "INC",
+                "runner_votes": 313803,
+                "runner_pct": 27.24,
+                "margin_votes": 397340,
+                "margin_pct": 34.49,
+                "nota_votes": 19361,
+                "nota_pct": 1.68,
+                "turnout_pct": 64.68
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Himadri Singh",
+                "winner_party": "BJP",
+                "winner_votes": 747977,
+                "winner_pct": 60.43,
+                "runner_up": "Pramila Singh",
+                "runner_party": "INC",
+                "runner_votes": 344644,
+                "runner_pct": 27.84,
+                "margin_votes": 403333,
+                "margin_pct": 32.59,
+                "nota_votes": 20027,
+                "nota_pct": 1.62,
+                "turnout_pct": 74.77
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Dalpat Singh Paraste",
+                "winner_party": "BJP",
+                "winner_votes": 525419,
+                "winner_pct": 54.22,
+                "runner_up": "Rajesh Nandini Singh",
+                "runner_party": "INC",
+                "runner_votes": 284118,
+                "runner_pct": 29.32,
+                "margin_votes": 241301,
+                "margin_pct": 24.9,
+                "nota_votes": 21376,
+                "nota_pct": 2.21,
+                "turnout_pct": 62.05
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Rajesh Nandini Singh",
+                "winner_party": "INC",
+                "winner_votes": 263434,
+                "winner_pct": 41.82,
+                "runner_up": "Narendra Singh Maravi",
+                "runner_party": "BJP",
+                "runner_votes": 250019,
+                "runner_pct": 39.69,
+                "margin_votes": 13415,
+                "margin_pct": 2.13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.5
+            }
+        }
+    }
+}

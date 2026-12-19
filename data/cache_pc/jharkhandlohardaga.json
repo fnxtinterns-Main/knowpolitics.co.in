@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 67,
+        "starred_count": 6,
+        "unstarred_count": 61,
+        "recent_questions": [
+            {
+                "date": "27.07.2026",
+                "title": "Impact of redevelopment projects on Historical and Heritage Values",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1371_xReVxs.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Regional Imbalance in Fertilizers Availability",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1142_rS2YAF.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Increase in Domestic Airfare",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU902_YcOcex.pdf?source=lsapps"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Protection of Community Forest Titles",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5245_pTlX10.pdf?source=pqals"
+            },
+            {
+                "date": "09.03.2026",
+                "title": "Utilisation of Khelo India Fund",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2751_dghsCD.pdf?source=pqals"
+            },
+            {
+                "date": "09.02.2026",
+                "title": "Position of India in Global Tourism Competitiveness",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1583_uKhOKM.pdf?source=pqals"
+            },
+            {
+                "date": "06.02.2026",
+                "title": "Increase in Operational Share of Private Sector in Ports",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1356_X9WUTb.pdf?source=pqals"
+            },
+            {
+                "date": "03.02.2026",
+                "title": "Edible Oil Security",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU653_f2GYLT.pdf?source=pqals"
+            },
+            {
+                "date": "02.02.2026",
+                "title": "Expanding Quality Higher Education through States and State Public Universities",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU423_sO7TAI.pdf?source=pqals"
+            },
+            {
+                "date": "19.12.2025",
+                "title": "India Justice Report, 2025",
+                "type": "Starred",
+                "ministry": "Law and Justice",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "19.12.2025",
+                "title": "Misleading AYUSH Claims",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "18.12.2025",
+                "title": "Findings of Dynamic Groundwater Resources Assessment",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU3012_umJjcu.pdf?source=pqals"
+            },
+            {
+                "date": "11.12.2025",
+                "title": "Preservation of Tribal Identity and Collective Rights",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU2034_SPCu4r.pdf?source=pqals"
+            },
+            {
+                "date": "04.12.2025",
+                "title": "Strengthening of Rural Food Supply-Chain Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU919_pLWjxt.pdf?source=pqals"
+            },
+            {
+                "date": "01.12.2025",
+                "title": "Unrecognized Schools",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/186\/AU209_SaHKoQ.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "17,157,0,2,7",
+        "allocated_cr": 17.18,
+        "expenditure_cr": 14.32,
+        "works_recommended": 286,
+        "works_sanctioned": 270,
+        "works_completed": 208,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177109-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC Bridge on the way towards Garhagaon road from Kodahtikri",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 14.3,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177113-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC Bridge on the way towards Tangratoli from Pipartoli",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 13.6,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177112-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC Bridge on the way towards Ghaghari road from Hutar",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 14.6,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177111-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC Bridge on the way towards Panchayat bhawan road from Dighiya Oraon masna.",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 14.4,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177118-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC Bridge on the way towards Lawagai road from sauka",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 14.2,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177658-9.1 Construction of public toilets and bathrooms",
+                "description": "construction of bathing ghat in Purnapokar pond situated at Mukunda Ropagadi",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177123-9.1 Construction of public toilets and bathrooms",
+                "description": "Construction of Bathing House in Nagri Mundatoli Pond.",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 11.7,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177114-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC Bridge on the way towards Tangarbasli road from Uchri",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 14.4,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177110-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC Bridge in Mukunda village road",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 13.7,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177117-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC Bridge near Kodhi chowk",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 13.8,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177120-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC Bridge on the way towards Boreya road from Tikrotoli",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 13.5,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177115-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC Bridge on the way towards Khuntitoli road from Budhkutoli",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 14.1,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177121-9.1 Construction of public toilets and bathrooms",
+                "description": "Construction of Bathing ghat in Taberkhudra Manda Pond",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 11.2,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177116-9.1 Construction of public toilets and bathrooms",
+                "description": "Construction of bathing ghat\/ Snanghat in Naro Kumhargadiya pond.",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 14.9,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177119-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC Bridge on the way towards Purna pani road from Nagri Mundatoli",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 14.5,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177122-9.1 Construction of public toilets and bathrooms",
+                "description": "Construction of Bathing ghat in Tukobaas Pond",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 12.8,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177655-9.1 Construction of public toilets and bathrooms",
+                "description": "construction of bathing ghat in Bada Talaab khaddeori patratoli",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 12.3,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2024-2025\/177657-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of guardwall in Hutar road to Birniweda",
+                "agency": "RANCHI(DEPUTY COMMISSIONER RANCHI_IDA)",
+                "amount_lakh": 7.9,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2025-2026\/185376-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of 200 feet Guard wall at pond located in Tunjo",
+                "agency": "GUMLA(DEPUTY COMMISSIONER GUMLA_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18075\/2025-2026\/185375-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of 330 feet laying paver block.",
+                "agency": "GUMLA(DEPUTY COMMISSIONER GUMLA_IDA)",
+                "amount_lakh": 4.78,
+                "date": "",
+                "letter_no": "LN\/MP18075\/2024-2025\/6"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Lohardaga_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "David Munzni",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1967",
+                "member": "Kartik Oraon",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Kartik Oraon",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Laloo Oraon",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Kartik Oraon",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Sumati Oraon",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Sumati Oraon",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Lalit Oraon",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Lalit Oraon",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Indra Nath Bhagat",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Dukha Bhagat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Rameshwar Oraon",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Sudarshan Bhagat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Sudarshan Bhagat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Sudarshan Bhagat",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Sukhdeo Bhagat",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री सुखदेव भगत (Sukhdeo Bhagat)",
+                "winner_party": "INC",
+                "winner_votes": 97310,
+                "winner_pct": 49.18,
+                "runner_up": "Samir Oraon",
+                "runner_party": "BJP",
+                "runner_votes": 70056,
+                "runner_pct": 35.41,
+                "margin_votes": 27254,
+                "margin_pct": 13.77,
+                "nota_votes": 11384,
+                "nota_pct": 1.18,
+                "turnout_pct": 67.09
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sudarshan Bhagat",
+                "winner_party": "BJP",
+                "winner_votes": 371595,
+                "winner_pct": 45.45,
+                "runner_up": "Sukhdeo Bhagat",
+                "runner_party": "INC",
+                "runner_votes": 361232,
+                "runner_pct": 44.18,
+                "margin_votes": 10363,
+                "margin_pct": 1.27,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.3
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Sudarshan Bhagat",
+                "winner_party": "BJP",
+                "winner_votes": 226666,
+                "winner_pct": 34.79,
+                "runner_up": "Rameshwar Oraon",
+                "runner_party": "INC",
+                "runner_votes": 220177,
+                "runner_pct": 33.8,
+                "margin_votes": 6489,
+                "margin_pct": 1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.23
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Sudarshan Bhagat",
+                "winner_party": "BJP",
+                "winner_votes": 144628,
+                "winner_pct": 27.58,
+                "runner_up": "Chamra Linda",
+                "runner_party": "Independent",
+                "runner_votes": 136345,
+                "runner_pct": 26,
+                "margin_votes": 8283,
+                "margin_pct": 1.59,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.42
+            }
+        }
+    }
+}

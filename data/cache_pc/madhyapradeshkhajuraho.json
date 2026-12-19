@@ -1,0 +1,526 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 55
+            }
+        ],
+        "total_questions": 151,
+        "starred_count": 17,
+        "unstarred_count": 134,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Expansion of Connectivity at Khajuraho Airport",
+                "type": "Starred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Rural Technology Demonstration Projects",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4008_PjV52Q.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "One District One Product",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3725_0ezIRn.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Dependence on Guest Faculty against Vacant Teaching Posts in Universities",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3630_sLfOqI.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Availability and Accessibility of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3261_GvSH5e.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Acute Water Stress in Khajuraho",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3153_BNRiBz.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Solar Energy Potential of Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2869_r4D04K.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Implementation of Veterinary Services",
+                "type": "Starred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS233_PBJ2kQ.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Development and Professional Management of Heritage Destinations",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2467_yWplwi.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "PSK and POPSK in Katni",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2126_t7hNyY.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Status of AMRUT 2 0 in Katni",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1985_tA3z01.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Utilisation and Quality of Services under BharatNet and PM-WANI",
+                "type": "Starred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS146_gFUtzy.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "District Export Action Plans",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1572_HdGw0Z.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Conservation of Archaeological Assets in Katni, Panna and Khajuraho",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1321_SsF8YU.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Jan Aushadhi Kendras",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1029_AVvsCR.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "20,243,0,2,7",
+        "allocated_cr": 15.24,
+        "expenditure_cr": 6.1,
+        "works_recommended": 183,
+        "works_sanctioned": 133,
+        "works_completed": 5,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2024-2025\/156588-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC ROAD NIRMAN MUKHYA SADAK SE RAM JANKI MANDIR KI OR, GRAM SINGHAURA, GRAM PANCHAYAT SINGHAURA, JANPAD PANCHAYAT GUNOUR, JILA PANNA",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 24.23,
+                "date": "",
+                "letter_no": "LN\/MP446\/2024-2025\/136"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP446\/2024-2025\/156590-6.2 Construction of rooms and halls in school and colleges",
+                "description": "SARASWATI SHISHU MANDIR PANNA ME ATIRIKT KAKSH NIRMAN, PANNA, JILA PANNA",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP446\/2024-2025\/136"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2025-2026\/156589-10.1 Improvement of electricity distribution infrastructure",
+                "description": "GRAM SINGHAURA PANDAV PRAYAG ME VIDYUTIKARAN KARY. GRAM PANCHAYAT SINGHAURA, JANPAD PANCHAYAT GUNOUR, JILA PANNA",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 9.87,
+                "date": "",
+                "letter_no": "LN\/MP446\/2024-2025\/136"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2025-2026\/229240-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C.C. ROAD NIRMAN BAMHAUR, C.C. ROAD NIRMAN BAMHAUR C.C. ROAD SE RAMKRIPAL CHAURASIYA KE GHAR TAK",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 12,
+                "date": "",
+                "letter_no": "LN\/MP446\/2025-2026\/137"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/288604-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PATNA ME CC ROAD NIRMNA",
+                "agency": "CHHATARPUR(District Collector Chhatarpur_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP446\/2026-2027\/152"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/311173-5.3 Construction of rainwater harvesting structures",
+                "description": "NALA ME STOPDAM NIRMAN KARY GRAM SATHANIYA",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 10,
+                "date": "09-Nov-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/171"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/311174-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC ROAD NIRMAN PRAMOD UPADHYAY KE GHAR SE NALAPAR NAI BASTI KI OR GRAM ELHA",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 8,
+                "date": "09-Nov-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/171"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/312759-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "RAMKESH GAUTAM KE DARWAJE SE MUKHYA MARG KE BAGAL ME RAM MANDIR TAK NALI NIRMAN EVAM PRAHLAD GAUTAM SANJAY PAROHA KE GHAR KE SAMNE CC ROAD NIRMAN GRAM SHYAMARDADA",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 10,
+                "date": "09-Nov-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/172"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/311171-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "HIRALAL CHAUDHARI KE GHAR SE SAUKHI CHAUDHARI KE GHAR KI OR CC ROAD NIRMAN GRAM JHAGRA",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 6,
+                "date": "09-Nov-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/171"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/311143-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC ROAD NIRMAN SHYAMARDADA MUKHYA MARG SE KAMTA TRIPATHI KE GHAR KI OR",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 10,
+                "date": "13-Nov-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/167"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/311144-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAVEL ROAD NIRMAN MAJRA RAMPURA SE CHANDA KI OR GRAM BASAI",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 10,
+                "date": "13-Oct-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/167"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/311145-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "BHILSAY SE LALCHAHA KI OR GRAVEL ROAD NIRMAN BHAG 2",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 10,
+                "date": "13-Oct-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/167"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/311163-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM BARSOBHA ME CC ROAD NIRMAN",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 10,
+                "date": "15-Oct-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/170"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/311165-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CHANDRABHAN SEN KE GHAR SE RAMESH SEN KE GHAR KI OR CC ROAD NIRMAN GRAM KAMTANA",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 6,
+                "date": "10-Nov-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/170"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/311166-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "MADHYAMIK SHALA BARHA KHURD SE BHOPAL SINGH KE MAKAN KI OR CC ROAD NIRMAN",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 10,
+                "date": "09-Nov-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/170"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/311167-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KACHNARA VIDYALAYA SE CHARAN SINGH KE GHAR KI OR CC ROAD NIRMAN",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 6,
+                "date": "10-Nov-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/170"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/311168-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GAUSHALA ME CC ROAD NIRMAN GRAM KACHNARA",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 6,
+                "date": "10-Nov-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/171"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/297655-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM HINOUTA MISHR ME MADHYAMIK SHALA KE PAS SE SHAMSAN GHAT TAK CC ROAD NIRMAN",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 20,
+                "date": "28-Sep-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/164"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/297667-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "MUKHYA SADAK SE HARDEV SINGH KE GHAR KI OR PULIYA NIRMAN EVAM MURUMIKARAN",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 10,
+                "date": "13-Oct-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/164"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP446\/2026-2027\/297671-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "RASHTRIYA RAJMARG 39 SE JHINNA TAK GRAVEL ROAD",
+                "agency": "PANNA(DISTRICT COLLECTOR PANNA_IDA)",
+                "amount_lakh": 10,
+                "date": "27-Aug-2026",
+                "letter_no": "LN\/MP446\/2026-2027\/164"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Khajuraho_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Ram Sahai Tiwary",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "1967-1977 : Constituency defunct",
+                "party": "1967-1977 : Constituency defunct"
+            },
+            {
+                "year": "1977",
+                "member": "Laxminarayan Nayak",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Vidyawati Chaturvedi",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Vidyawati Chaturvedi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Uma Bharti",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Uma Bharti",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Uma Bharti",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Uma Bharti",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Satyavrat Chaturvedi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Ramkrishna Kusmaria",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Jeetendra Singh Bundela",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Nagendra Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "V. D. Sharma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "V. D. Sharma",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "V. D. Sharma",
+                "winner_party": "BJP",
+                "winner_votes": 772774,
+                "winner_pct": 67.75,
+                "runner_up": "Kamlesh Kumar",
+                "runner_party": "BSP",
+                "runner_votes": 231545,
+                "runner_pct": 20.3,
+                "margin_votes": 541229,
+                "margin_pct": 47.45,
+                "nota_votes": 16157,
+                "nota_pct": 1.42,
+                "turnout_pct": 56.97
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Vishnu Datt Sharma",
+                "winner_party": "BJP",
+                "winner_votes": 811135,
+                "winner_pct": 64.49,
+                "runner_up": "Kavita Singh",
+                "runner_party": "INC",
+                "runner_votes": 318753,
+                "runner_pct": 25.34,
+                "margin_votes": 492382,
+                "margin_pct": 39.15,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.31
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Nagendra Singh",
+                "winner_party": "BJP",
+                "winner_votes": 474966,
+                "winner_pct": 54.31,
+                "runner_up": "Raja Pateria",
+                "runner_party": "INC",
+                "runner_votes": 227476,
+                "runner_pct": 26.01,
+                "margin_votes": 247490,
+                "margin_pct": 28.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.36
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Jeetendra Singh Bundela",
+                "winner_party": "BJP",
+                "winner_votes": 229369,
+                "winner_pct": 39.33,
+                "runner_up": "Raja Paterya",
+                "runner_party": "INC",
+                "runner_votes": 201037,
+                "runner_pct": 34.47,
+                "margin_votes": 28332,
+                "margin_pct": 4.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 43.21
+            }
+        }
+    }
+}

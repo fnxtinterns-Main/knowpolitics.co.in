@@ -1,0 +1,332 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "27,121,0,2,7",
+        "allocated_cr": 16.07,
+        "expenditure_cr": 7.93,
+        "works_recommended": 412,
+        "works_sanctioned": 409,
+        "works_completed": 295,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2024-2025\/164812-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "To Make a Smart Class  of  Khokharpati Primary School Manage by District Panchayat Education Committee Navsari at Pati Village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2024-2025\/98"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197106-9.5 Installing tube-wells and borewells",
+                "description": "25  work of water harvesting in Bhinar village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197105-9.5 Installing tube-wells and borewells",
+                "description": "25  work of water harvesting in Parujan village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197104-9.5 Installing tube-wells and borewells",
+                "description": "25  work of water harvesting in parsoli village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197103-9.5 Installing tube-wells and borewells",
+                "description": "25  work of water harvesting in Nimlai village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197102-9.5 Installing tube-wells and borewells",
+                "description": "20  work of water harvesting in Nadod village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197101-9.5 Installing tube-wells and borewells",
+                "description": "25  work of water harvesting in Mirjapor village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197100-9.5 Installing tube-wells and borewells",
+                "description": "20  work of water harvesting in Maroli village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197099-9.5 Installing tube-wells and borewells",
+                "description": "25  work of water harvesting in Mangrol village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197098-9.5 Installing tube-wells and borewells",
+                "description": "25  work of water harvesting in Magob-Bhatha village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197097-9.5 Installing tube-wells and borewells",
+                "description": "20  work of water harvesting in Kolasana village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197096-9.5 Installing tube-wells and borewells",
+                "description": "25  work of water harvesting in Delwada-Vadoli-Alura village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197095-9.5 Installing tube-wells and borewells",
+                "description": "20  work of water harvesting in Simalgam village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197092-9.5 Installing tube-wells and borewells",
+                "description": "25  work of water harvesting in Vansi village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197093-9.5 Installing tube-wells and borewells",
+                "description": "25  work of water harvesting in Borsi village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197094-9.5 Installing tube-wells and borewells",
+                "description": "25  work of water harvesting in Ubharat village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197091-9.5 Installing tube-wells and borewells",
+                "description": "25  work of water harvesting in Dipala village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/197090-9.5 Installing tube-wells and borewells",
+                "description": "25  work of water harvesting in Danti village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/112"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/201899-5.3 Construction of rainwater harvesting structures",
+                "description": "15 work of water harvesting in Balwada village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 3.75,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/117"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP575\/2025-2026\/201924-5.3 Construction of rainwater harvesting structures",
+                "description": "10 work of water harvesting in Vankal village",
+                "agency": "NAVSARI(DISTRICT COLLECTOR NAVSARI_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/\t MP575\/2025-2026\/117"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Navsari_Lok_Sabha_constituency",
+        "swing_count": 0,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "C. R. Patil",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "C. R. Patil",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "C. R. Patil",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "C. R. Patil",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "C. R. Patil",
+                "winner_party": "BJP",
+                "winner_votes": 1031065,
+                "winner_pct": 76.98,
+                "runner_up": "Naishadh Desai",
+                "runner_party": "INC",
+                "runner_votes": 257514,
+                "runner_pct": 19.23,
+                "margin_votes": 773551,
+                "margin_pct": 57.75,
+                "nota_votes": 20462,
+                "nota_pct": 1.53,
+                "turnout_pct": 60.23
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "C. R. Patil",
+                "winner_party": "BJP",
+                "winner_votes": 972739,
+                "winner_pct": 74.37,
+                "runner_up": "Dharmeshbhai Bhimbhai Patel",
+                "runner_party": "INC",
+                "runner_votes": 283071,
+                "runner_pct": 21.64,
+                "margin_votes": 689688,
+                "margin_pct": 52.73,
+                "nota_votes": 9033,
+                "nota_pct": 0.69,
+                "turnout_pct": 66.4
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "C. R. Patil",
+                "winner_party": "BJP",
+                "winner_votes": 820831,
+                "winner_pct": 70.72,
+                "runner_up": "Maksud Mirza",
+                "runner_party": "INC",
+                "runner_votes": 262715,
+                "runner_pct": 22.63,
+                "margin_votes": 558116,
+                "margin_pct": 48.09,
+                "nota_votes": 9322,
+                "nota_pct": 0.8,
+                "turnout_pct": 65.82
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "C. R. Patil",
+                "winner_party": "BJP",
+                "winner_votes": 423413,
+                "winner_pct": 55.89,
+                "runner_up": "Dhansukh Rajput",
+                "runner_party": "INC",
+                "runner_votes": 290770,
+                "runner_pct": 38.38,
+                "margin_votes": 132643,
+                "margin_pct": 17.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.66
+            }
+        }
+    }
+}

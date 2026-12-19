@@ -1,0 +1,712 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 36
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 19
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 13
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 33
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 43
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 40
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 23
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 35
+            }
+        ],
+        "total_questions": 69,
+        "starred_count": 1,
+        "unstarred_count": 68,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Flood Control Measures in DVC Command Area in West Bengal",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Post-Matric Scholarship Funds for Scheduled Castes",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3852_CPc2ON.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Status of Implementation and Utilisation of the ONOS Scheme",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3549_BXMble.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Performance under the Nutrition Mission (POSHAN Abhiyaan)",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3306_odWYUB.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Consumer Complaints on E20 Petrol",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3049_TaGYMw.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Inclusion of Gig Workers in PLFS Data",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2950_WVnnPU.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Menu Control under PM POSHAN",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2426_a4XKV8.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Revision of Passport Fee",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2208_QoCaen.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Street Vendors under Street Vendors Act, 2014",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1856_uRJCuY.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Protection of Food Security Entitlements during Electoral Roll Revisions",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1760_uji9jW.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Foodgrains used for Ethanol Production",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1746_bqUWcO.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Subsidies under NHB Schemes",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1399_qbBDys.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Nutritional Standards under the PM POSHAN Scheme",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1265_FaObFL.pdf?source=lsapps"
+            },
+            {
+                "date": "16.03.2026",
+                "title": "Loans Written Off",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3748_ioeoaq.pdf?source=pqals"
+            },
+            {
+                "date": "11.03.2026",
+                "title": "Fare Structure and Affordability of Vande Bharat Sleeper Trains",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3057_MpvCR7.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "34,524,0,2,7",
+        "allocated_cr": 14.89,
+        "expenditure_cr": 7.48,
+        "works_recommended": 320,
+        "works_sanctioned": 315,
+        "works_completed": 257,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/139244-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road with Drain from Holding No. T-119 to T-121 Marry Road. (50 mtr)",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/67"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/139245-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road with Drain from Holding No. Y-82 toY-86 Madarsaheb Ground Road. (40 mtr)",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/67"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138024-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction Of CC Road from H\/O Dilip Mal to H\/O Kanai Mal. (75 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138045-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road with Brick Soling from H\/O Swapan Natuya to H\/O Samiya Sk. (150 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138026-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from H\/O Monirul Sk to H\/O liyakat Sipai. (120 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138031-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from H\/O Hamanto Dalui to H\/O Madhai Khamaru.(100 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138039-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from H\/O Pratap Shee to H\/O Sanjoy Shee. (150 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138044-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road with Brick Soling from H\/O Suvendu Mondal to H\/O Pintu Halder. (105 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138049-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road with  Brick Soling from H\/O Ashis Sardar to H\/O Kachari Sardar. (120 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138051-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road with Brick Soling from Daluipur Khalpar to H\/O Dipak Mondal via Pachanantala at Daluipur. (150 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138052-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road with Brick Soling from Mudidokan of Najrul Sk to Bonmalipur Tea Stall of Abdul Sk at Krishnamadhabpur. (115 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138050-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road with Brick Soling from Mudi dokan of Sabir Sk to H\/O Jantu Sk via H\/O Alamin Molla at Gopalpur-I. (150 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138054-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from H\/O Bapan Naskar to H\/O Souvik Naskar. (100 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138025-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of CC Drain from H\/O Latika Mondal to Shamalesh Halder's land Via H\/O Sanat Haldar. (120 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138042-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Sargoria Pole  To Netaji Stachu. (400 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138040-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from H\/O Pradyut Chowdhury  to H\/O Arun Chowdhury. (300 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138053-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road with Brick Soling from Saifuddin Molla's Shop to Ajijul's Shop,at Mulpunja. (300 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138041-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from H\/O Hafija Beoya to H\/O Naju Molla. (100 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138043-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from H\/O Rafik Sekh to H\/O Khalek Sekh. (45 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP423\/2024-2025\/138027-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Sri Krishna Builders to  H\/O Bimal Mukherjee. (135 mtr)",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP423\/2024-2025\/59"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Diamond_Harbour_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "Communist Party of India (Marxist)",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Sudhansu Bhushan Das",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Jyotirmoy Basu",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1971",
+                "member": "Jyotirmoy Basu",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1977",
+                "member": "Jyotirmoy Basu",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1980",
+                "member": "Jyotirmoy Basu",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1982",
+                "member": "Amal Datta",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1984",
+                "member": "Amal Datta",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1989",
+                "member": "Amal Datta",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1991",
+                "member": "Amal Datta",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1996",
+                "member": "Samik Lahiri",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1998",
+                "member": "Samik Lahiri",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1999",
+                "member": "Samik Lahiri",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2004",
+                "member": "Samik Lahiri",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2009",
+                "member": "Somen Mitra",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Abhishek Banerjee",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Abhishek Banerjee",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2024",
+                "member": "Abhishek Banerjee",
+                "party": "Trinamool Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Abhishek Banerjee",
+                "winner_party": "AITC",
+                "winner_votes": 1048230,
+                "winner_pct": 68.48,
+                "runner_up": "Abhijit Das",
+                "runner_party": "BJP",
+                "runner_votes": 337300,
+                "runner_pct": 22.03,
+                "margin_votes": 710930,
+                "margin_pct": 46.45,
+                "nota_votes": 10188,
+                "nota_pct": 0.67,
+                "turnout_pct": 81.04
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Abhishek Banerjee",
+                "winner_party": "AITC",
+                "winner_votes": 791127,
+                "winner_pct": 56.15,
+                "runner_up": "Nilanjan Roy",
+                "runner_party": "BJP",
+                "runner_votes": 470533,
+                "runner_pct": 33.39,
+                "margin_votes": 320594,
+                "margin_pct": 22.76,
+                "nota_votes": 16247,
+                "nota_pct": 1.15,
+                "turnout_pct": 81.98
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Abhishek Banerjee",
+                "winner_party": "AITC",
+                "winner_votes": 508481,
+                "winner_pct": 40.31,
+                "runner_up": "Dr. Abul Hasnat",
+                "runner_party": "CPI(M)",
+                "runner_votes": 437183,
+                "runner_pct": 34.66,
+                "margin_votes": 71298,
+                "margin_pct": 5.65,
+                "nota_votes": 10657,
+                "nota_pct": 0.84,
+                "turnout_pct": null
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Somendra Nath Mitra",
+                "winner_party": "AITC",
+                "winner_votes": 564612,
+                "winner_pct": 53.56,
+                "runner_up": "Samik Lahiri",
+                "runner_party": "CPI(M)",
+                "runner_votes": 412923,
+                "runner_pct": 39.17,
+                "margin_votes": 151689,
+                "margin_pct": 14.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Samik Lahiri",
+                "winner_party": "CPI(M)",
+                "winner_votes": 430890,
+                "winner_pct": 51.51,
+                "runner_up": "Saugata Roy",
+                "runner_party": "AITC",
+                "runner_votes": 277106,
+                "runner_pct": 33.13,
+                "margin_votes": 153784,
+                "margin_pct": 18.38,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Samik Lahiri",
+                "winner_party": "CPI(M)",
+                "winner_votes": 402761,
+                "winner_pct": 47.7,
+                "runner_up": "Sardar Amjad Ali",
+                "runner_party": "AITC",
+                "runner_votes": 331598,
+                "runner_pct": 39.27,
+                "margin_votes": 71163,
+                "margin_pct": 8.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.49
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Samik Lahiri",
+                "winner_party": "CPI(M)",
+                "winner_votes": 405048,
+                "winner_pct": 45.97,
+                "runner_up": "Kakoli Ghosh Dastidar",
+                "runner_party": "AITC",
+                "runner_votes": 344092,
+                "runner_pct": 39.05,
+                "margin_votes": 60956,
+                "margin_pct": 6.92,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Samik Lahiri",
+                "winner_party": "CPI(M)",
+                "winner_votes": 411844,
+                "winner_pct": 47.37,
+                "runner_up": "Amjad Ali Sardar",
+                "runner_party": "INC",
+                "runner_votes": 389318,
+                "runner_pct": 44.77,
+                "margin_votes": 22526,
+                "margin_pct": 2.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 80.48
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Amal Dutta",
+                "winner_party": "CPI(M)",
+                "winner_votes": 338884,
+                "winner_pct": 48.12,
+                "runner_up": "Maya Ghosh",
+                "runner_party": "INC",
+                "runner_votes": 293372,
+                "runner_pct": 41.66,
+                "margin_votes": 45512,
+                "margin_pct": 6.46,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.9
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Amal Datta",
+                "winner_party": "CPI(M)",
+                "winner_votes": 374532,
+                "winner_pct": 51.08,
+                "runner_up": "Maya Ghosh",
+                "runner_party": "INC",
+                "runner_votes": 331487,
+                "runner_pct": 45.21,
+                "margin_votes": 43045,
+                "margin_pct": 5.87,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 79.34
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Amal Datta",
+                "winner_party": "CPI(M)",
+                "winner_votes": 281271,
+                "winner_pct": 48,
+                "runner_up": "Sudhendu Mundle",
+                "runner_party": "INC",
+                "runner_votes": 276598,
+                "runner_pct": 47.2,
+                "margin_votes": 4673,
+                "margin_pct": 0.8,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.23
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Jyotirmoy Basu",
+                "winner_party": "CPI(M)",
+                "winner_votes": 310406,
+                "winner_pct": 63.78,
+                "runner_up": "A. K. M. Ishaque",
+                "runner_party": "INC(I)",
+                "runner_votes": 164474,
+                "runner_pct": 33.8,
+                "margin_votes": 145932,
+                "margin_pct": 29.98,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.88
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Jyotirmoy Basu",
+                "winner_party": "CPI(M)",
+                "winner_votes": 267890,
+                "winner_pct": 70.61,
+                "runner_up": "Biren Mahanti",
+                "runner_party": "INC",
+                "runner_votes": 111486,
+                "runner_pct": 29.39,
+                "margin_votes": 156404,
+                "margin_pct": 41.22,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.95
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Jyotirmoy Basu",
+                "winner_party": "CPI(M)",
+                "winner_votes": 204987,
+                "winner_pct": 53.35,
+                "runner_up": "Ambar Prosad Bandopadhaya",
+                "runner_party": "INC",
+                "runner_votes": 131651,
+                "runner_pct": 34.27,
+                "margin_votes": 73336,
+                "margin_pct": 19.08,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.71
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "J. Basu",
+                "winner_party": "CPI(M)",
+                "winner_votes": 196176,
+                "winner_pct": 51.09,
+                "runner_up": "S. B. Das",
+                "runner_party": "INC",
+                "runner_votes": 125202,
+                "runner_pct": 32.61,
+                "margin_votes": 70974,
+                "margin_pct": 18.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.3
+            }
+        }
+    }
+}

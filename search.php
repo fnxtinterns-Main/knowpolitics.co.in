@@ -8,7 +8,7 @@ $tab = isset($_GET['tab']) ? strtolower(trim($_GET['tab'])) : 'all';
 
 $all_mlas = get_mlas('all')['data'];
 $all_mps = get_mps('all')['data'];
-$works = json_decode(file_get_contents(__DIR__ . '/data/works_data.json'), true);
+$jan_mudda = kp_load_json_cached('data/jan_mudda.json');
 
 $matched_reps = [];
 $matched_works = [];
@@ -16,41 +16,57 @@ $matched_works = [];
 if ($query !== '') {
     $q = mb_strtolower($query);
 
-    // Search MPs
-    foreach ($all_mps as $m) {
-        if (mb_stripos($m['name'], $q) !== false || 
-            mb_stripos($m['constituency'], $q) !== false || 
-            mb_stripos($m['constituency_en'] ?? '', $q) !== false || 
-            mb_stripos($m['party'], $q) !== false) {
-            $m['rep_type'] = 'MP (Lok Sabha)';
-            $matched_reps[] = $m;
+    $is_pin_search = (bool)preg_match('/^\d{6}$/', $query);
+    if ($is_pin_search) {
+        $pinEntry = kp_lookup_pin_entry($query);
+        if ($pinEntry && !empty($pinEntry['pc'])) {
+            $mpHit = kp_find_representative($all_mps, '', $pinEntry['pc'], $pinEntry['s'] ?? '');
+            if (!$mpHit) {
+                $mpHit = kp_find_representative($all_mps, '', $pinEntry['pc'], '');
+            }
+            if ($mpHit) {
+                $mpHit['rep_type'] = 'MP (Lok Sabha)';
+                $matched_reps[] = $mpHit;
+                foreach (kp_find_mlas_for_mp($mpHit) as $cm) {
+                    $cm['rep_type'] = 'MLA (Vidhan Sabha)';
+                    $matched_reps[] = $cm;
+                }
+            }
         }
     }
 
-    // Search MLAs
-    foreach ($all_mlas as $m) {
-        if (mb_stripos($m['name'], $q) !== false || 
-            mb_stripos($m['constituency'], $q) !== false || 
-            mb_stripos($m['party'] ?? '', $q) !== false) {
-            $m['rep_type'] = 'MLA (Vidhan Sabha)';
-            $matched_reps[] = $m;
+    if (!$is_pin_search || empty($matched_reps)) {
+        // Search MPs
+        foreach ($all_mps as $m) {
+            if (kp_fuzzy_match_record($m, $query)) {
+                $m['rep_type'] = 'MP (Lok Sabha)';
+                $matched_reps[] = $m;
+            }
+        }
+
+        // Search MLAs
+        foreach ($all_mlas as $m) {
+            if (kp_fuzzy_match_record($m, $query)) {
+                $m['rep_type'] = 'MLA (Vidhan Sabha)';
+                $matched_reps[] = $m;
+            }
         }
     }
 
-    // Search Works
-    foreach ($works as $w) {
-        if (mb_stripos($w['title'] ?? '', $q) !== false || 
-            mb_stripos($w['title_hi'] ?? '', $q) !== false || 
-            mb_stripos($w['category'] ?? '', $q) !== false || 
-            mb_stripos($w['constituency'] ?? '', $q) !== false || 
-            mb_stripos($w['constituency_en'] ?? '', $q) !== false) {
-            $matched_works[] = $w;
+    // Search Approved Citizen Local Issues (Jan-Mudda)
+    foreach ($jan_mudda as $jm) {
+        if (($jm['status'] ?? '') !== 'approved') continue;
+        if (mb_stripos($jm['title'] ?? '', $q) !== false ||
+            mb_stripos($jm['details'] ?? '', $q) !== false ||
+            mb_stripos($jm['category'] ?? '', $q) !== false ||
+            mb_stripos($jm['constituency'] ?? '', $q) !== false) {
+            $matched_works[] = $jm;
         }
     }
 } else {
     // Default recommendations if search is empty
     $matched_reps = array_slice($all_mps, 0, 8);
-    $matched_works = $works;
+    $matched_works = array_values(array_filter($jan_mudda, fn($jm) => ($jm['status'] ?? '') === 'approved'));
 }
 
 include __DIR__ . '/includes/header.php';
@@ -125,43 +141,47 @@ include __DIR__ . '/includes/header.php';
             </div>
         <?php endif; ?>
 
-        <!-- 2. DEVELOPMENT WORKS (THEIR WORK) -->
+        <!-- 2. CITIZEN JAN-MUDDA & OFFICIAL WORKS PORTALS -->
         <?php if ($tab === 'all' || $tab === 'works'): ?>
             <div>
                 <div class="flex items-center justify-between mb-4">
                     <h2 class="text-xl font-black text-slateNavy flex items-center gap-2">
-                        <span>🏗️ Development Works & Projects Tracked</span>
+                        <span>📢 Citizen-Reported Local Issues &amp; Official Works Portals</span>
                         <span class="text-xs bg-slate-200 text-slate-700 px-2 py-0.5 rounded-full font-bold"><?php echo count($matched_works); ?></span>
                     </h2>
                 </div>
 
                 <?php if (empty($matched_works)): ?>
-                    <p class="text-sm text-slate-500 bg-white p-6 rounded-2xl border border-slate-200 text-center">No projects matched your search query.</p>
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200 text-sm text-slate-600 space-y-4">
+                        <p class="font-semibold">No citizen-submitted issues matched yet. KnowPolitics never displays template or estimated project costs — inspect official government work sanctions directly below, or submit a verified local issue on your MP/MLA's report card.</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                            <a href="https://mplads.mospi.gov.in" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 font-bold text-emerald-900 hover:bg-emerald-100">💰 MoSPI MPLADS e-Sakshi ↗</a>
+                            <a href="https://omms.nic.in" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-blue-50 border border-blue-200 font-bold text-brandNavy hover:bg-blue-100">🛣️ PMGSY Rural Roads (OMMS) ↗</a>
+                            <a href="https://ejalshakti.gov.in/jjmreport/JJMByState.aspx" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-xl bg-cyan-50 border border-cyan-200 font-bold text-cyan-900 hover:bg-cyan-100">💧 Jal Jeevan Mission Reports ↗</a>
+                        </div>
+                    </div>
                 <?php else: ?>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <?php foreach ($matched_works as $w): ?>
+                        <?php foreach ($matched_works as $jm): ?>
                             <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between">
                                 <div>
                                     <div class="flex items-center justify-between mb-2">
-                                        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider <?php echo $w['status'] === 'Completed' ? 'bg-emerald-100 text-emerald-800' : 'bg-orange-100 text-brandOrange'; ?>">
-                                            <?php echo $w['status']; ?> • <?php echo $w['completion_pct']; ?>% Done
+                                        <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-amber-900">
+                                            <?php echo htmlspecialchars($jm['category'] ?? 'Civic Issue'); ?>
                                         </span>
-                                        <span class="text-sm font-black text-slateNavy">₹ <?php echo $w['cost_cr']; ?> Cr</span>
+                                        <span class="text-xs font-bold text-slate-500">👍 <?php echo (int)($jm['upvotes'] ?? 0); ?></span>
                                     </div>
                                     <h3 class="text-base font-bold text-slateNavy mb-1">
-                                        <?php echo htmlspecialchars($w['title']); ?>
+                                        <?php echo htmlspecialchars($jm['title'] ?? ''); ?>
                                     </h3>
-                                    <div class="text-xs text-slate-500 mb-3">
-                                        📍 <?php echo htmlspecialchars($w['constituency']); ?> (<?php echo htmlspecialchars($w['constituency_en']); ?>), <?php echo $w['state']; ?>
+                                    <div class="text-xs text-slate-500 mb-2">
+                                        📍 <?php echo htmlspecialchars($jm['constituency'] ?? ''); ?>, <?php echo htmlspecialchars($jm['state'] ?? ''); ?>
                                     </div>
-                                    <!-- Progress -->
-                                    <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden mb-3">
-                                        <div class="bg-brandTeal h-full rounded-full" style="width: <?php echo $w['completion_pct']; ?>%"></div>
-                                    </div>
+                                    <p class="text-xs text-slate-600"><?php echo htmlspecialchars($jm['details'] ?? ''); ?></p>
                                 </div>
-                                <div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
-                                    <span class="text-slate-500 font-medium">Scheme: <strong><?php echo htmlspecialchars($w['scheme']); ?></strong></span>
-                                    <a href="report-card?const=<?php echo urlencode($w['constituency_en']); ?>" class="text-brandTeal font-bold hover:underline">
+                                <div class="pt-3 mt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+                                    <span class="text-slate-500 font-medium">Reported: <?php echo htmlspecialchars($jm['created_at'] ?? ''); ?></span>
+                                    <a href="report-card?const=<?php echo urlencode($jm['constituency'] ?? ''); ?>" class="text-brandTeal font-bold hover:underline">
                                         Constituency Report →
                                     </a>
                                 </div>

@@ -1,0 +1,492 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 45
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 60
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 70
+            }
+        ],
+        "total_questions": 237,
+        "starred_count": 20,
+        "unstarred_count": 217,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "LPG Connections and DBT under PMUY",
+                "type": "Starred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Common Facility Centres",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Solar Energy Projects",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3950_HghF2w.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "AgriStack and Crop Insurance Claims",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3715_y8bmQL.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Restoration of Degraded Forest Land",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3491_cEWlg3.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Shortage of Judges",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3239_rNylJ2.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Early Screening Programmes for NCDs",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3374_uHleEV.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Vacancies of Doctors and Paramedical Staff",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3449_yjOBVL.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Greenfield Airports",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3026_ODl1K9.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Railway Lines in Maharashtra\/Madhya Pradesh and Northeast Frontier Railway Zone",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2885_FoqIdD.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Pradhan Mantri Kisan Maan Dhan Yojana",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2662_Af1iq1.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Permanent Employment under VB-GRAM-G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2684_8JO8EN.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Proposal to Open New Medical Collage under ESIC",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2403_CQh2S7.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Allocation of Funds under Various Schemes",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2501_AMWH0i.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Strengthening of Rural Healthcare System",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS194_wabVEG.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,258,0,2,7",
+        "allocated_cr": 15.01,
+        "expenditure_cr": 6.25,
+        "works_recommended": 102,
+        "works_sanctioned": 48,
+        "works_completed": 29,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/162518-1.5 Construction of community centers and community halls",
+                "description": "GADHEGAON GANGAPUR TQ PAITHAN SHRIRAM DNYANDA WARKARI ASHRAM",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 14.92,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/176732-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "SHANKARPUR CONSTRUCTION OF CC ROAD",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 19.91,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/162522-1.5 Construction of community centers and community halls",
+                "description": "VERUL SHRINATH ASHRAM PARISARAT COMMUNITY HALLS RS 25 LAKH",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 25,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/176734-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "work of Malkapur Main road to grampanchayat cc road",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 19.99,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/193132-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "JALGAONGHAT KANNAD VAIJAPUR RAOD TO RAJPUT WASTI CONSTRUCTION OF ROAD",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 9.93,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2025-2026\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/192641-1.5 Construction of community centers and community halls",
+                "description": "SHIRASGAON TQ KANNAD GUT NO 163 CONSTRUCTION OF COMMUNITY HALLS",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2025-2026\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/193579-1.5 Construction of community centers and community halls",
+                "description": "Nagar Parishad Ward No 4 Jakhamatha Construction Of Community Halls",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 19.98,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2025-2026\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/193577-1.5 Construction of community centers and community halls",
+                "description": "nagarparishan ward no 4 jagmatha construction of community halls",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2025-2026\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/219628-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Jalgaon Ghat Tq Kannad HM 51 Kannad Vaijapur Road To Rajput Wasti Gut NO. 35 CC Road",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 9.9,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2025-2026\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/219666-1.5 Construction of community centers and community halls",
+                "description": "SHIRASGAON GUT NO 163 TQ KANNAD CONSTRUCTION OF COMMUNITY HALLS",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 9.93,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2025-2026\/87"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/202118-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Mangegaon Tq Gangapur constructon of cc road",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2025-2026\/69"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/180320-1.5 Construction of community centers and community halls",
+                "description": "GOKULWADI MAROTI MANDIR PARISARAT CONSTRUCTION OF COMMUNITY HALLS",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 9.75,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/226276-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Vaijapur Nagar Parishad Prabhag No 8 Survey NO 393 Construction of CC Road",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 9.94,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2025-2026\/102"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/219691-13.6 Development of public parks",
+                "description": "Padampura Mochi Mohhala Development of Public Park",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2025-2026\/88"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/166722-1.5 Construction of community centers and community halls",
+                "description": "construction of community centers and community halls and dom",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 24.83,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/219638-1.5 Construction of community centers and community halls",
+                "description": "INDRAKAMAL SHRI PANDURANG SEVA MANDAL BEED BYPASS PARISAR CONSTRUCTION OF COMMUNITY HALLS",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 14.99,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2025-2026\/85"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/193125-1.5 Construction of community centers and community halls",
+                "description": "PALASGAON TQ KANNAD CONSTRUCTION OF COMMUNITY HALLS",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 9.94,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2025-2026\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/194151-1.5 Construction of community centers and community halls",
+                "description": "DHONGAON TQ KANNAD CONSTRUCTION OF COMMUNITY HALLS",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 19.9,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2025-2026\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/185623-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Nandurkhok Tq Vaijapur Hirade Wasti Raod 1.5 km",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2024-2025\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18113\/2025-2026\/185620-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Talwada Tq Vaijapur Nagwadi Road",
+                "agency": "Chhatrapati Sambhajinagar(DISTRICT COLLECTOR AURANGABAD_IDA)",
+                "amount_lakh": 14.72,
+                "date": "",
+                "letter_no": "LN\/MP18113\/2024-2025\/33"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Aurangabad,_Maharashtra_Lok_Sabha_constituency",
+        "swing_count": 3,
+        "dominant_party": "SS",
+        "timeline": [
+            {
+                "year": "1980",
+                "member": "Qazi Saleem",
+                "party": "INC"
+            },
+            {
+                "year": "2009",
+                "member": "Chandrakant Khaire",
+                "party": "SS"
+            },
+            {
+                "year": "2014",
+                "member": "Chandrakant Khaire",
+                "party": "SS"
+            },
+            {
+                "year": "2019",
+                "member": "Imtiaz Jaleel Syed",
+                "party": "AIMIM"
+            },
+            {
+                "year": "2024",
+                "member": "Sandipanrao Bhumre",
+                "party": "SHS"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Sandipanrao Bhumre",
+                "winner_party": "SHS",
+                "winner_votes": 476130,
+                "winner_pct": 36.55,
+                "runner_up": "Imtiyaz Jaleel",
+                "runner_party": "AIMIM",
+                "runner_votes": 341480,
+                "runner_pct": 26.21,
+                "margin_votes": 134650,
+                "margin_pct": 10.34,
+                "nota_votes": 5773,
+                "nota_pct": 0.44,
+                "turnout_pct": 63.18
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Imtiaz Jaleel Syed",
+                "winner_party": "AIMIM",
+                "winner_votes": 389042,
+                "winner_pct": 32.47,
+                "runner_up": "Chandrakant Khaire",
+                "runner_party": "SS",
+                "runner_votes": 384550,
+                "runner_pct": 32.09,
+                "margin_votes": 4492,
+                "margin_pct": 0.38,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.55
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Chandrakant Khaire",
+                "winner_party": "SS",
+                "winner_votes": 520902,
+                "winner_pct": 52.99,
+                "runner_up": "Nitin Suresh Patil",
+                "runner_party": "INC",
+                "runner_votes": 358902,
+                "runner_pct": 36.51,
+                "margin_votes": 162000,
+                "margin_pct": 16.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.85
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Chandrakant Khaire",
+                "winner_party": "SS",
+                "winner_votes": 255786,
+                "winner_pct": 35,
+                "runner_up": "Uttamsingh Pawar",
+                "runner_party": "INC",
+                "runner_votes": 222882,
+                "runner_pct": 30.48,
+                "margin_votes": 33014,
+                "margin_pct": 4.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.56
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Qazi Saleem",
+                "winner_party": "INC",
+                "winner_votes": 169723,
+                "winner_pct": 50.91,
+                "runner_up": "Sahebrao Patil Dongaonkar",
+                "runner_party": "INC(U)",
+                "runner_votes": 85975,
+                "runner_pct": 25.79,
+                "margin_votes": 83748,
+                "margin_pct": 25.12,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.75
+            }
+        }
+    }
+}

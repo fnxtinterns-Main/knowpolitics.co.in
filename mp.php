@@ -19,10 +19,20 @@ $total_pages = max(1, (int)ceil($total_items / $per_page));
 $page = max(1, min($total_pages, (int)($_GET['page'] ?? 1)));
 $paged_mps = array_slice($filtered_mps, ($page - 1) * $per_page, $per_page);
 
-// Counts for tabs
-$all_count = count(get_mps('all')['data']);
-$bihar_count = count(get_mps('bihar')['data']);
-$jharkhand_count = count(get_mps('jharkhand')['data']);
+// Counts & state dropdown list from single pass over all MPs
+$all_mps_list = get_mps('all')['data'];
+$all_count = count($all_mps_list);
+$bihar_count = 0;
+$jharkhand_count = 0;
+$all_mp_states = [];
+foreach ($all_mps_list as $m) {
+    $st = $m['state'] ?? '';
+    if ($st !== '') $all_mp_states[$st] = true;
+    if (strcasecmp($st, 'Bihar') === 0) $bihar_count++;
+    elseif (strcasecmp($st, 'Jharkhand') === 0) $jharkhand_count++;
+}
+$all_mp_states = array_keys($all_mp_states);
+sort($all_mp_states);
 
 include __DIR__ . '/includes/header.php';
 ?>
@@ -76,17 +86,9 @@ include __DIR__ . '/includes/header.php';
                 </p>
             </div>
             <div class="flex flex-wrap items-center gap-2">
-                <a href="database/knowpolitics_mps.sql" download class="inline-flex items-center gap-1.5 bg-brandOrange hover:bg-brandOrangeDark text-white text-xs font-black px-3.5 py-2 rounded-xl transition-all shadow-sm">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-                    <span>MySQL .SQL Dump</span>
-                </a>
-                <a href="data/mps_all.csv" download class="inline-flex items-center gap-1.5 bg-slate-700 hover:bg-slate-600 text-white text-xs font-bold px-3.5 py-2 rounded-xl border border-slate-600 transition-all">
-                    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                <a href="data/mps_all.csv" download class="inline-flex items-center gap-1.5 bg-brandOrange hover:bg-brandOrangeDark text-white text-xs font-black px-4 py-2 rounded-xl transition-all shadow-sm">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
                     <span>Excel / CSV</span>
-                </a>
-                <a href="data/mps_all_india.json" download class="inline-flex items-center gap-1.5 bg-slate-700 hover:bg-slate-600 text-white text-xs font-bold px-3.5 py-2 rounded-xl border border-slate-600 transition-all">
-                    <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
-                    <span>JSON API</span>
                 </a>
             </div>
         </div>
@@ -112,7 +114,6 @@ include __DIR__ . '/includes/header.php';
                             <?php echo __t('state_jharkhand'); ?> (<?php echo $jharkhand_count; ?>)
                         </a>
                     </div>
-                    <?php $all_mp_states = array_values(array_unique(array_column(get_mps('all')['data'], 'state'))); sort($all_mp_states); ?>
                     <select onchange="window.location.href='mp?state=' + encodeURIComponent(this.value);" class="bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-xs font-bold text-slateNavy focus:outline-none focus:border-brandOrange">
                         <option value="all">-- All 36 States / UTs --</option>
                         <?php foreach ($all_mp_states as $stOpt): ?>

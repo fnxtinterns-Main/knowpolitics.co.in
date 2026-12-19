@@ -1,0 +1,547 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 32
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 38
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 47
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 19
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 30
+            }
+        ],
+        "total_questions": 117,
+        "starred_count": 3,
+        "unstarred_count": 114,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Strengthening of PLISFPI Scheme",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Employment and Entrepreneurship in Sports Sector",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3482_IQY0OH.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Development of Aviation Infrastructure under UDAN Scheme",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3137_my7gfW.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expansion of Airport Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3181_Eplze3.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Howrah�Bardhaman Chord Section",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2960_GknwQv.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Implementation of ONDC",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2549_ma8WCQ.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Engagement with Countries of Global South",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2122_7DLFM4.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Implementation of National Highways Projects in West Bengal",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1857_fF0xeD.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Consumer Protection and E-Commerce Regulation",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1680_rengiL.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Target Olympic Podium Scheme",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1184_mQNOtZ.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Implementation of Mission Shakti",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU926_qncZYH.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Impact of Mission Shakti Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU969_u3VK7M.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Expansion of Natural Gas Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU722_ZZM4aN.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Petroleum and Natural Gas Supply Security",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU777_gGkwz8.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Howrah-Bally-Dankuni-Hooghly Corridor",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU476_9dmTNl.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "34,504,0,2,7",
+        "allocated_cr": 14.74,
+        "expenditure_cr": 4.34,
+        "works_recommended": 125,
+        "works_sanctioned": 91,
+        "works_completed": 51,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/143560-10.6 Street lights",
+                "description": "Installation of 30(Thirty)  Solar Street Light form Saptagram Colony area  to Saptagram Station,",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 10.92,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/156738-10.6 Street lights",
+                "description": "High Mast Street Light(length 10 Mtrs.) at Sahana Harisabha Bakultala More",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 2.83,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/138639-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "Seating Arregment at the premises of Dhanikhali State General Hospital",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 30.88,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/143559-9.3 Installing community drinking water plants",
+                "description": "Supply & Installation of Water ATM with RO Facility for chilled\/normal drinking water at Government Training College , Ward no – 9 Chawbazar, Hooghly-Chinsurah, Municipality, Hooghly",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/143555-9.3 Installing community drinking water plants",
+                "description": "Supply & Installation of Water ATM with RO Facility for chilled\/normal drinking water at Khanyan Purbopara, Khanyan G.P under Pandua Block",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/143558-9.3 Installing community drinking water plants",
+                "description": "Supply & Installation of Water ATM with RO Facility for chilled\/normal drinking water at Gojina Daspur Bazartola, Ilchoba Daspur G.P, under Pandua Block",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/143557-9.3 Installing community drinking water plants",
+                "description": "Supply & Installation of Water ATM with RO Facility for chilled\/normal drinking water at Horal Hattola, Horal Daspur G.P under Pandua Block",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/143556-9.3 Installing community drinking water plants",
+                "description": "Standard Iron Removal Plant Solar Powered Standalone Iron & Heavy Metal Advance FRP Pressure vessels & Media based (with NSF 372&61 CSIR\/BARC Certi?ed) drinking water puri?cation system capacity 2000-2500 LHP at Beta Mor",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 10.66,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/167221-10.6 Street lights",
+                "description": "High Mast Street Light(length10 Mtrs.) at Jirat Hospital Road Near STKK Crossing.",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 3.77,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/167222-10.6 Street lights",
+                "description": "High Mast Street Light(length10 Mtrs.) at Asanpur Kalimandir.",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 3.77,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/167223-10.6 Street lights",
+                "description": "High Mast Street Light(length10 Mtrs.) at Jirat Mosh Pukur.",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 3.77,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/167219-10.6 Street lights",
+                "description": "High Mast Street Light(length10 Mtrs.) at Sripubazar Near Jonaki Cinema Hall.",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 3.77,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/167220-10.6 Street lights",
+                "description": "High Mast Street Light(length10 Mtrs.) at Araji Bhabanipur Near Badam Bill.",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 3.77,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/143553-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Anganwadi centre (ICDS) at Beta Paschim ICDS\nCentre code- 206 Under Harit G.P",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 10.45,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2025-2026\/181782-10.6 Street lights",
+                "description": "Supply and installation of 12.5 mtr.1200 Watt LED based electric high mast lighting system with complete set.",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 2.84,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/138644-8.3 Purchase of ambulances (Four, Three and Two wheelers)",
+                "description": "Purchase Mahindra Neo+ Bolero Ac Ambulance at Gurap Police station",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 13.95,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2025-2026\/156748-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "MODIFICATION & CONSTUCTION OF SMART CLASS ROOM (Between 300 to 350 Sqft.) along with the following: \n1.Touchsceen 4K Interactive flat panel (IFP) Make Gladwin with Android 11 os\n2.Open Pluggable Specification (OPS) (i3\/R",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 10.26,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2025-2026\/156749-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "MODIFICATION & CONSTUCTION OF SMART CLASS ROOM (Between 450 to 500 Sqft.) along with the following: \n1.Touchsceen 4K Interactive flat panel (IFP) Make Gladwin with Android 11 os\n2.Open Pluggable Specification (OPS) (i3\/R",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 10.34,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/138643-8.3 Purchase of ambulances (Four, Three and Two wheelers)",
+                "description": "Purchase Mahindra Neo+ Bolero Ac Ambulance at Dadpur Police station",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 14.2,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18353\/2024-2025\/138634-6.3 Construction of toilet blocks",
+                "description": "Construction of (Community) Girls Sanitary Complex at Ilsoba Mondali Girls High School (HS)",
+                "agency": "HOOGHLY(DISTRICT MAGISTRATE HOOGHLY_IDA)",
+                "amount_lakh": 3.09,
+                "date": "",
+                "letter_no": "LN\/MP18353\/2024-2025\/2"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Hooghly_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "Communist Party of India (Marxist)",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Provat Kar",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1967",
+                "member": "Bijoy Krishna Modak",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1971",
+                "member": "Bijoy Krishna Modak",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1977",
+                "member": "Bijoy Krishna Modak",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1980",
+                "member": "Rupchand Pal",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1984",
+                "member": "Indumati Bhattacharya",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Rupchand Pal",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1991",
+                "member": "Rupchand Pal",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1996",
+                "member": "Rupchand Pal",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1998",
+                "member": "Rupchand Pal",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1999",
+                "member": "Rupchand Pal",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2004",
+                "member": "Rupchand Pal",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2009",
+                "member": "Ratna De Nag",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Ratna De Nag",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Locket Chatterjee",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Rachna Banerjee",
+                "party": "Trinamool Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Rachana Banerjee",
+                "winner_party": "OTH",
+                "winner_votes": 702744,
+                "winner_pct": 46.31,
+                "runner_up": "Locket Chatterjee",
+                "runner_party": "BJP",
+                "runner_votes": 625891,
+                "runner_pct": 41.24,
+                "margin_votes": 76853,
+                "margin_pct": 5.07,
+                "nota_votes": 13352,
+                "nota_pct": 0.88,
+                "turnout_pct": 81.38
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Locket Chatterjee",
+                "winner_party": "BJP",
+                "winner_votes": 671448,
+                "winner_pct": 46.03,
+                "runner_up": "Ratna De Nag",
+                "runner_party": "AITC",
+                "runner_votes": 598086,
+                "runner_pct": 41,
+                "margin_votes": 73362,
+                "margin_pct": 5.03,
+                "nota_votes": 13525,
+                "nota_pct": 0.93,
+                "turnout_pct": 82.52
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Dr. Ratna De (Nag)",
+                "winner_party": "AITC",
+                "winner_votes": 614312,
+                "winner_pct": 45.54,
+                "runner_up": "Pradip Saha",
+                "runner_party": "CPI(M)",
+                "runner_votes": 425228,
+                "runner_pct": 31.52,
+                "margin_votes": 189084,
+                "margin_pct": 14.02,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 82.75
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Dr. Ratna De (Nag)",
+                "winner_party": "AITC",
+                "winner_votes": 574022,
+                "winner_pct": 52.37,
+                "runner_up": "Rupchand Pal",
+                "runner_party": "CPI(M)",
+                "runner_votes": 492499,
+                "runner_pct": 42.36,
+                "margin_votes": 81523,
+                "margin_pct": 7.01,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 82.71
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Rupchand Pal",
+                "winner_party": "CPI(M)",
+                "winner_votes": 496890,
+                "winner_pct": 54,
+                "runner_up": "Indrani Mukherjee",
+                "runner_party": "AITC",
+                "runner_votes": 329924,
+                "runner_pct": 35.9,
+                "margin_votes": 166966,
+                "margin_pct": 18.2,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 79.2
+            }
+        }
+    }
+}

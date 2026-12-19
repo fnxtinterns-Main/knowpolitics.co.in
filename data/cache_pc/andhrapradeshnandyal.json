@@ -1,0 +1,738 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 60
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 80
+            }
+        ],
+        "total_questions": 179,
+        "starred_count": 13,
+        "unstarred_count": 166,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Polavaram�Banakacherla Link Project for Rayalaseema",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Stoppages Of Express Trains At Koilakuntla And Panyam Railway Stations",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS350_3DeYvT.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Welfare of FCV Tobacco Farmers",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3773_eGzKxw.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Development of a Temple Tourism Circuit for Srisailam",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3613_0zLsf0.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Exclusive Special Courts under the PoA and PCR Acts",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3376_kyfDCP.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Projects and Schemes Financed by HUDCO",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3020_HeCcsN.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Companies Selected under SIGHT Programme",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2849_PMEfUA.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Operational Status of Garima Grehs for Transgender Persons",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2624_byt6wJ.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Adoption of New Technologies",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2150_DdaM2K.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Parivahan Checkpost Portal",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1867_5yvmi3.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Green Energy Corridor Phase-III Project in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1614_btbFv6.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Rail Connectivity between Nandyal Region and Chennai",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1767_k5Ipgb.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Funds to NFIES",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1435_UOFL5l.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "EPFO\/ESIC Coverage in Nandyal",
+                "type": "Starred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS101_23oNnE.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Progress of Mission Vatsalya",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU979_bteeiy.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "2,5,0,2,7",
+        "allocated_cr": 18.26,
+        "expenditure_cr": 5.91,
+        "works_recommended": 226,
+        "works_sanctioned": 202,
+        "works_completed": 76,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18351\/2024-2025\/158227-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Repair and restoration of road connectivity between Masapeta Village to 49-Bannur Village in Midthur Mandal to enhance transportation and improve accessibility for the residents of both villages",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 4.81,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2025-2026\/180198-2.6 Patrolling vehicles to Government institution for public conveniences, safety and security",
+                "description": "Patrolling Vehicles for Women Safety in Nandyal Patrolling vehicles improve women safety by ensuring quick law enforcement response and preventing crimes like harassment and assault. Equipped with GPS, CCTV, and emergenc",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 11.61,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2024-2025\/118"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2024-2025\/160330-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC Road along with Drains from Sudhakar Reddy (h) to Subba reddy (h) in Maddur  (v) of Panyam(m)",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 4.89,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2024-2025\/82"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2024-2025\/160328-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC Road along with Drains from Dongu rastha Laddu Basha(h) to Achari (H) in Panyam (v) of Panyam(m)",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2024-2025\/80"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2024-2025\/160329-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC Road along with Drains from Telugu peta to Shuri house Achari (H) in Panyam (v) of Panyam(m)",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2024-2025\/158125-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of a drainage system in Pusulur village, Nandyal Mandal, to resolve water stagnation issues and improve sanitation. Estimated cost: 5 lakhs",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 4.83,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2024-2025\/158432-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road along with drains in M. Krishnapuram Village of Gospadu Mandal to enhance road connectivity and establish an efficient drainage system, improving accessibility, hygiene, and overall living conditi",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2024-2025\/161804-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road with Drain from Veeraraghavaiah House to Seetharamaiah House in Rajanagaram Village (H\/O Gumparmandinne), Sirvel Mandal of Nandyal District\nEnhancing road connectivity and drainage infrastructure ",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2024-2025\/95"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2024-2025\/161805-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road with Drain from Gandhi Nagar to Kotyhapalli Road in Rajanagaram Village (H\/O Gumparmandinne), Sirvel Mandal of Nandyal District\nUpgrading rural road and drainage systems to improve mobility and th",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2024-2025\/96"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2025-2026\/215797-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell for water supply scheme near Kunta SC Colony, Bynapalli (Sankalapuram GP), Bethamcherla Mandal",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2025-2026\/128"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2025-2026\/216148-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell for water supply scheme near ST Colony.",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2025-2026\/129"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2025-2026\/216710-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell for water supply scheme near ST AREA",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2025-2026\/130"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2025-2026\/216717-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell for water supply scheme near SC Colony, Dharmavaram , Dhone Mandal",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2025-2026\/134"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2025-2026\/216727-9.5 Installing tube-wells and borewells",
+                "description": "7. Drilling of new borewell for water supply scheme near Chakirevu.Kochchervu Village, Dhone Mandal",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2025-2026\/136"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2025-2026\/216711-9.5 Installing tube-wells and borewells",
+                "description": "1. Drilling of new borewell for water supply scheme near Vaddegeri.",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2025-2026\/131"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2025-2026\/216712-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell for water supply scheme near Vanka.",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2025-2026\/132"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2025-2026\/216714-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell for water supply scheme near SC Colony.",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2025-2026\/133"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2025-2026\/216730-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell for water supply scheme near SC Colony.",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2025-2026\/137"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2025-2026\/216722-9.5 Installing tube-wells and borewells",
+                "description": "Drilling of new borewell for water supply scheme near MP Elementary School, Pedda Malkapuram Hamlet of Chinna Malkapuram GP, Dhone Mandalam",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2025-2026\/135"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18351\/2024-2025\/177303-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC road and drains from Perugu Venganna (H) to Perugu Ananthaiah (H) in SC Colony and other streets at Venkatapuram (V) of Dhone (M)",
+                "agency": "Nandyal(DISTRICT COLLECTOR NANDYAL_IDA)",
+                "amount_lakh": 4.81,
+                "date": "",
+                "letter_no": "LN\/MP18351\/2024-2025\/106"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Nandyal_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Pendekanti Venkatasubbaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Pendekanti Venkatasubbaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Pendekanti Venkatasubbaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Neelam Sanjiva Reddy",
+                "party": "Bharatiya Lok Dal"
+            },
+            {
+                "year": "1977",
+                "member": "Pendekanti Venkatasubbaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Pendekanti Venkatasubbaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Maddur Subba Reddy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1989",
+                "member": "B. Venkata Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Gangula Prathapa Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "P. V. Narasimha Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "P. V. Narasimha Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Bhuma Nagi Reddy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1998",
+                "member": "Bhuma Nagi Reddy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1999",
+                "member": "Bhuma Nagi Reddy",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2004",
+                "member": "S. P. Y. Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "S. P. Y. Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "S. P. Y. Reddy",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2019",
+                "member": "P. Bramhananda Reddy",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "Byreddy Shabari",
+                "party": "Telugu Desam Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Byreddy Shabari",
+                "winner_party": "TDP",
+                "winner_votes": 701131,
+                "winner_pct": 49.92,
+                "runner_up": "Pocha Brahmananda Reddy",
+                "runner_party": "YCP",
+                "runner_votes": 589156,
+                "runner_pct": 41.95,
+                "margin_votes": 111975,
+                "margin_pct": 7.97,
+                "nota_votes": 10697,
+                "nota_pct": 0.76,
+                "turnout_pct": 81.82
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Pocha Brahmananda Reddy",
+                "winner_party": "YSRCP",
+                "winner_votes": 720888,
+                "winner_pct": 55.49,
+                "runner_up": "Mandra Sivananda Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 470769,
+                "runner_pct": 36.24,
+                "margin_votes": 250119,
+                "margin_pct": 19.25,
+                "nota_votes": 9791,
+                "nota_pct": 0.75,
+                "turnout_pct": 81.07
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "S. P. Y. Reddy",
+                "winner_party": "YSRCP",
+                "winner_votes": 622411,
+                "winner_pct": 51.65,
+                "runner_up": "N. Md. Farooq",
+                "runner_party": "TDP",
+                "runner_votes": 516645,
+                "runner_pct": 42.88,
+                "margin_votes": 105766,
+                "margin_pct": 8.77,
+                "nota_votes": 7115,
+                "nota_pct": 0.59,
+                "turnout_pct": 76.71
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "S. P. Y. Reddy",
+                "winner_party": "INC",
+                "winner_votes": 400023,
+                "winner_pct": 40.21,
+                "runner_up": "N. Md. Farooq",
+                "runner_party": "TDP",
+                "runner_votes": 309176,
+                "runner_pct": 31.08,
+                "margin_votes": 90847,
+                "margin_pct": 9.13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.22
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "S. P. Y. Reddy",
+                "winner_party": "INC",
+                "winner_votes": 458526,
+                "winner_pct": 55.25,
+                "runner_up": "Shobha Nagi Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 346847,
+                "runner_pct": 41.79,
+                "margin_votes": 111679,
+                "margin_pct": 13.46,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.2
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Bhuma Nagi Reddy",
+                "winner_party": "TDP",
+                "winner_votes": 391655,
+                "winner_pct": 53.68,
+                "runner_up": "G. Prathap Reddy",
+                "runner_party": "INC",
+                "runner_votes": 319046,
+                "runner_pct": 43.73,
+                "margin_votes": 72609,
+                "margin_pct": 9.95,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.1
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Bhuma Nagi Reddy",
+                "winner_party": "TDP",
+                "winner_votes": 338100,
+                "winner_pct": 48.47,
+                "runner_up": "G. Prathap Reddy",
+                "runner_party": "INC",
+                "runner_votes": 333450,
+                "runner_pct": 47.8,
+                "margin_votes": 4650,
+                "margin_pct": 0.67,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.57
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "P. V. Narasimha Rao",
+                "winner_party": "INC",
+                "winner_votes": 366431,
+                "winner_pct": 50.42,
+                "runner_up": "Bhuma Nagi Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 267901,
+                "runner_pct": 36.86,
+                "margin_votes": 98530,
+                "margin_pct": 13.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.97
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "G. Prathap Reddy",
+                "winner_party": "INC",
+                "winner_votes": 377556,
+                "winner_pct": 60.1,
+                "runner_up": "Challa Rama Krishna Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 190790,
+                "runner_pct": 30.37,
+                "margin_votes": 186766,
+                "margin_pct": 29.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.06
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Bojja Venkata Reddy",
+                "winner_party": "INC",
+                "winner_votes": 370097,
+                "winner_pct": 53.63,
+                "runner_up": "Madduru Subba Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 313835,
+                "runner_pct": 45.48,
+                "margin_votes": 56262,
+                "margin_pct": 8.15,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.03
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Maddur Subba Reddy",
+                "winner_party": "TDP",
+                "winner_votes": 298420,
+                "winner_pct": 54.14,
+                "runner_up": "Pendekanti Venkata Subbaiah",
+                "runner_party": "INC",
+                "runner_votes": 248157,
+                "runner_pct": 45.02,
+                "margin_votes": 50263,
+                "margin_pct": 9.12,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.47
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "P. Venkata Subbaiah",
+                "winner_party": "INC(I)",
+                "winner_votes": 219606,
+                "winner_pct": 55.78,
+                "runner_up": "Asif Pasha",
+                "runner_party": "INC(U)",
+                "runner_votes": 141228,
+                "runner_pct": 35.87,
+                "margin_votes": 78378,
+                "margin_pct": 19.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.04
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Neelam Sanjeeva Reddy",
+                "winner_party": "JP",
+                "winner_votes": 258147,
+                "winner_pct": 53.19,
+                "runner_up": "Pendakanti Venkata Subbaiah",
+                "runner_party": "INC",
+                "runner_votes": 222404,
+                "runner_pct": 45.83,
+                "margin_votes": 35743,
+                "margin_pct": 7.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.47
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Rendekanti Venkata Subbaiah",
+                "winner_party": "INC",
+                "winner_votes": 225740,
+                "winner_pct": 66.18,
+                "runner_up": "Kanala Anki Reddy",
+                "runner_party": "INC(O)",
+                "runner_votes": 95284,
+                "runner_pct": 27.94,
+                "margin_votes": 130456,
+                "margin_pct": 38.24,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.05
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "P. V. Subbaiah",
+                "winner_party": "INC",
+                "winner_votes": 262256,
+                "winner_pct": 66.22,
+                "runner_up": "S. Reddy",
+                "runner_party": "CPI",
+                "runner_votes": 93431,
+                "runner_pct": 23.59,
+                "margin_votes": 168825,
+                "margin_pct": 42.63,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.35
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Pendekanti Venkata Subbaiah",
+                "winner_party": "INC",
+                "winner_votes": 136513,
+                "winner_pct": 56.88,
+                "runner_up": "Nayakanti Sankara Reddy",
+                "runner_party": "SWA",
+                "runner_votes": 103491,
+                "runner_pct": 43.12,
+                "margin_votes": 33022,
+                "margin_pct": 13.76,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.22
+            }
+        }
+    }
+}

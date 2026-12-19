@@ -1,0 +1,584 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "6,82,0,2,7",
+        "allocated_cr": 15.26,
+        "expenditure_cr": 6.96,
+        "works_recommended": 285,
+        "works_sanctioned": 258,
+        "works_completed": 211,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/169416-9.4 Installing hand pumps",
+                "description": "Installation of Hand Pump at common place in Village-Kushi (near the house of Smt. Muniya Devi) Panchayat-Dhab Chiraya, Block-Sherghati, Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/161"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/169401-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road with Nali in Kaler Road-2 (West) Gaya Nagar Nigam, Ward No. 29, Ekta Colony, Block-Nagar Chandauti (from the house of Shri Sanjay Kumar via Shri Madan Manjhi to the house of Shri Harendra Singh)",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 14.96,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/151"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/169402-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road in Islam Ganj, Gaya Nagar Nigam, Ward No. 28 (from the Khajana Super Market to the house of Shri T. H. Khan) District Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 14.92,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/152"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/169403-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road in Village Om Nagar, Nagar Prakhand Chandauti, Panchayat-Kujapi (from the Manokamna Mandir to the house of Shri Golden Sharma, District Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 14.93,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/153"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/168692-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of 350 Feet PCC in Ward No. 31 near Gaya Police Line and Sports Complex in District Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 5.91,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/168698-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction 600 Feet PCC Road in Village-Kenari Tola Sajanbigha, Panchayat-Teswar, Block-Mohanpur, District Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 8.91,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/175252-9.4 Installing hand pumps",
+                "description": "Installation of Hand pump at common place in Village-Bandegara (near the house of Shri Suresh Singh) Panchayat-Gopal Keda,Block-Mohanpur, District Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/180"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/168642-9.4 Installing hand pumps",
+                "description": "Installation hand pump at common place in Village-Kathiaudh Naya Tola, near the house of Shri Ranjan Manjhi son of Shri Sacho Manjhi, Panchayat-Lodhwe, Block-Fatehpur, District Gaya.",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/168663-9.4 Installing hand pumps",
+                "description": "Installation hand pump at common place in Village-Kesodi, near the house of Smt. Ruby Devi wife of Shri Rajesh Manjhi, Panchayat-Jaipur, Block-Fatehpur, District Gaya.",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/168646-9.4 Installing hand pumps",
+                "description": "Installation hand pump at common place in Village-Govardaha near the house of Shri Ramswaroop Manjhi son of Late Bajir Manjhi, Panchayat-Kathautiya Kewal, Block-Fatehpur, District Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/168669-9.4 Installing hand pumps",
+                "description": "Installation hand pump at common place in Village-Resir, near the house of Smt. Manju Devi wife of Shri Pramod Manjhi, Panchayat-Bhare, Block-Fatehpur, District Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/168644-9.4 Installing hand pumps",
+                "description": "Installation hand pump at common place in Village-Raisir, near the house of Smt. Priyanka Devi wife of Shri Uday Manjhi, Panchayat-Bhare, Block-Fatehpur, District Gaya.",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/168667-9.4 Installing hand pumps",
+                "description": "Installation hand pump at common place in Village-Village Naudiha Jhurang, near the house of Shri Rajdev Manjhi son of Shri Kali Manjhi, Panchayat-Naudiha, Block-Fatehpur, District Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/168670-9.4 Installing hand pumps",
+                "description": "Installation hand pump at common place in Village-Bohwa, near the house of Smt. Munni Devi wife of Shri Rampravesh Manjhi, Panchayat- Dakshin Lodhwe, Block-Fatehpur, District Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/169412-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road in Village Naili (Kusdihira), Panchyat-Naili, Block-Chandauti Nagar, from the house of Shri Shivnandan Manjhi upto Jind Baba, Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/157"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/168650-9.4 Installing hand pumps",
+                "description": "Installation hand pump at common place in Village-Luti, near the house of Shri Naresh Manjhi son of Ramfal Manjhi, Panchayat-Kathautiya Kewal, Block-Fatehpur, District Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/168647-9.4 Installing hand pumps",
+                "description": "Installation hand pump at common place in Village Sikri, near the house of Smt. Devanti Devi wife of Shri Vipin Manjhi, Panchayat-Charokhari, Block-Fatehpur, District Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/168689-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC in ward No. 32, Gaya from Road No. 4 (White House) to Road No. 5 (White House) in District Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 14.94,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/58"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/168702-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of 1000 Feet PCC in Village-Kormathu Tola Barwadih, Panchayat-Akauna, Block-Amas (from the residence of Kail Mushar to residence of Sawra Khatoon) in Amas, district Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 14.83,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18033\/2025-2026\/176778-9.4 Installing hand pumps",
+                "description": "Installation of Hand Pump at common place in Village-Bandegara (near the Prathmik Vidhyalaya) Panchyat-Gopalkeda, Block-Mohanpur, District Gaya",
+                "agency": "GAYA(DISTRICT PLANNING OFFICER GAYA_IDA)",
+                "amount_lakh": 0.75,
+                "date": "",
+                "letter_no": "LN\/MP18033\/2024-2025\/184"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Gaya_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Brajeshwar Prasad",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "R. Das",
+                "party": "INC"
+            },
+            {
+                "year": "1971",
+                "member": "Ishwar Choudhary",
+                "party": "ABJS"
+            },
+            {
+                "year": "1977",
+                "member": "Ishwar Chaudhry",
+                "party": "JP"
+            },
+            {
+                "year": "1980",
+                "member": "Ramswaroop Ram",
+                "party": "INC(I)"
+            },
+            {
+                "year": "1984",
+                "member": "Ram Swaroop Ram",
+                "party": "INC"
+            },
+            {
+                "year": "1989",
+                "member": "Inswar Chaudhary",
+                "party": "JD"
+            },
+            {
+                "year": "1991",
+                "member": "Rajesh Kumar",
+                "party": "JD"
+            },
+            {
+                "year": "1996",
+                "member": "Bhagwati Devi",
+                "party": "JD"
+            },
+            {
+                "year": "1998",
+                "member": "Krishna Kumar Chaudhary",
+                "party": "BJP"
+            },
+            {
+                "year": "1999",
+                "member": "Ramji Manjhi",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "Rajesh Kumar Manjhi",
+                "party": "RJD"
+            },
+            {
+                "year": "2009",
+                "member": "Hari Manjhi",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Hari Manjhi",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Vijay Manjhi",
+                "party": "JD(U)"
+            },
+            {
+                "year": "2024",
+                "member": "Jitan Ram Manjhi",
+                "party": "HAM(S)"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री जीतन राम माँझी (Jitan Ram Manjhi)",
+                "winner_party": "HAM(S)",
+                "winner_votes": 494960,
+                "winner_pct": 51.36,
+                "runner_up": "Kumar Sarvjeet",
+                "runner_party": "RJD",
+                "runner_votes": 393148,
+                "runner_pct": 40.8,
+                "margin_votes": 101812,
+                "margin_pct": 10.56,
+                "nota_votes": 17288,
+                "nota_pct": 1.79,
+                "turnout_pct": 52.76
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Vijay Manjhi",
+                "winner_party": "JD(U)",
+                "winner_votes": 467007,
+                "winner_pct": 48.79,
+                "runner_up": "Jitan Ram Manjhi",
+                "runner_party": "HAM(S)",
+                "runner_votes": 314581,
+                "runner_pct": 32.86,
+                "margin_votes": 152426,
+                "margin_pct": 15.93,
+                "nota_votes": 30030,
+                "nota_pct": 3.14,
+                "turnout_pct": 56.18
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Hari Manjhi",
+                "winner_party": "BJP",
+                "winner_votes": 326230,
+                "winner_pct": 40.3,
+                "runner_up": "Ramji Manjhi",
+                "runner_party": "RJD",
+                "runner_votes": 210726,
+                "runner_pct": 26.03,
+                "margin_votes": 115504,
+                "margin_pct": 14.27,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.92
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Hari Manjhi",
+                "winner_party": "BJP",
+                "winner_votes": 246255,
+                "winner_pct": 43.65,
+                "runner_up": "Ramji Manjhi",
+                "runner_party": "RJD",
+                "runner_votes": 183802,
+                "runner_pct": 32.58,
+                "margin_votes": 62453,
+                "margin_pct": 11.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Rajesh Kumar Manjhi",
+                "winner_party": "RJD",
+                "winner_votes": 464829,
+                "winner_pct": 52.62,
+                "runner_up": "Balbir Chand",
+                "runner_party": "BJP",
+                "runner_votes": 361895,
+                "runner_pct": 40.97,
+                "margin_votes": 102934,
+                "margin_pct": 11.65,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Ramji Manjhi",
+                "winner_party": "BJP",
+                "winner_votes": 319530,
+                "winner_pct": 50.21,
+                "runner_up": "Rajesh Kumar",
+                "runner_party": "RJD",
+                "runner_votes": 298747,
+                "runner_pct": 46.94,
+                "margin_votes": 20783,
+                "margin_pct": 3.27,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.33
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Krishna Kumar Chaudhary",
+                "winner_party": "BJP",
+                "winner_votes": 303225,
+                "winner_pct": 43.5,
+                "runner_up": "Bhagwati Devi",
+                "runner_party": "RJD",
+                "runner_votes": 265779,
+                "runner_pct": 38.13,
+                "margin_votes": 37446,
+                "margin_pct": 5.37,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.25
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Bhagwati Devi",
+                "winner_party": "JD",
+                "winner_votes": 294084,
+                "winner_pct": 46.61,
+                "runner_up": "Krishna Kumar Choudhary",
+                "runner_party": "BJP",
+                "runner_votes": 234461,
+                "runner_pct": 37.16,
+                "margin_votes": 59623,
+                "margin_pct": 9.45,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Rajesh Kumar",
+                "winner_party": "JD",
+                "winner_votes": 308077,
+                "winner_pct": 50.4,
+                "runner_up": "Jitan Ram Manjhi",
+                "runner_party": "INC",
+                "runner_votes": 254282,
+                "runner_pct": 41.6,
+                "margin_votes": 53795,
+                "margin_pct": 8.8,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Inswar Chaudhary",
+                "winner_party": "JD",
+                "winner_votes": 390200,
+                "winner_pct": 58.63,
+                "runner_up": "Janki Paswan",
+                "runner_party": "CPI",
+                "runner_votes": 137277,
+                "runner_pct": 20.63,
+                "margin_votes": 252923,
+                "margin_pct": 38,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Ram Swaroop Ram",
+                "winner_party": "INC",
+                "winner_votes": 234195,
+                "winner_pct": 43.98,
+                "runner_up": "Ishwar Chaudhary",
+                "runner_party": "BJP",
+                "runner_votes": 149760,
+                "runner_pct": 28.13,
+                "margin_votes": 84435,
+                "margin_pct": 15.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Ramswaroop Ram",
+                "winner_party": "INC(I)",
+                "winner_votes": 148208,
+                "winner_pct": 38.51,
+                "runner_up": "Ishwar Chaudhary",
+                "runner_party": "JP",
+                "runner_votes": 114281,
+                "runner_pct": 29.7,
+                "margin_votes": 33927,
+                "margin_pct": 8.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.05
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Ishwar Chaudhry",
+                "winner_party": "JP",
+                "winner_votes": 341000,
+                "winner_pct": 77.6,
+                "runner_up": "Mishri Sada",
+                "runner_party": "INC",
+                "runner_votes": 92682,
+                "runner_pct": 21.09,
+                "margin_votes": 248318,
+                "margin_pct": 56.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.29
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Ishwar Choudhary",
+                "winner_party": "ABJS",
+                "winner_votes": 111038,
+                "winner_pct": 44.85,
+                "runner_up": "Suresh Kumar",
+                "runner_party": "INC",
+                "runner_votes": 103939,
+                "runner_pct": 41.99,
+                "margin_votes": 7099,
+                "margin_pct": 2.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47.04
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "R. Das",
+                "winner_party": "INC",
+                "winner_votes": 70950,
+                "winner_pct": 34.7,
+                "runner_up": "S. Prasad",
+                "runner_party": "SSP",
+                "runner_votes": 36962,
+                "runner_pct": 18.08,
+                "margin_votes": 33988,
+                "margin_pct": 16.62,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 44.81
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Brajeshwar Prasad",
+                "winner_party": "INC",
+                "winner_votes": 69933,
+                "winner_pct": 43.49,
+                "runner_up": "K. Brijkishore Pd. Singh",
+                "runner_party": "SWA",
+                "runner_votes": 51135,
+                "runner_pct": 31.8,
+                "margin_votes": 18798,
+                "margin_pct": 11.69,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.96
+            }
+        }
+    }
+}

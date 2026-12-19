@@ -5,8 +5,8 @@ $uri = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 $uri = preg_replace('#/+#', '/', (string)$uri);
 $file = __DIR__ . $uri;
 
-// 0. Block direct access to sensitive files, citizen audit store, tests, and internal scripts
-if (preg_match('#^/(\.env|\.git|tests/|data/citizen_audits\.json|data/.*\.php|database/migrate_remote\.php)#i', $uri)) {
+// 0. Block direct access to sensitive files, SQL dumps, raw MP/MLA JSONs, citizen stores, includes, router, tests, and any PHP inside uploads/
+if (preg_match('#^/(\.env|\.ht|\.git|tests/|includes/|scripts/|router\.php|database/.*\.sql|data/backups/|data/mps_all_india\.json|data/mlas_all\.json|data/citizen_audits\.json|data/jan_mudda\.json|data/sync_log\.json|data/.*\.php|uploads/.*\.php)#i', $uri) || preg_match('#/(\.ht|\.env)#i', $uri)) {
     http_response_code(403);
     echo '403 Forbidden';
     exit;

@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 45
+            }
+        ],
+        "total_questions": 123,
+        "starred_count": 11,
+        "unstarred_count": 112,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Toll Collection through FASTag",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "South-West Monsoon Forecast",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4053_0Gwcng.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3719_pf6fwH.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Disinvestment and Asset Monetisation",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3577_F0vF7c.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Manufacturing of AYUSH Drugs",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3316_W3kEvP.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Integrated Cold Chain and Value Addition Infrastructure Projects",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3174_nUgYdG.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Calling Name Presentation (CNAP) System",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2851_WmyCdE.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Enrolment of Tribhuvan Sahkari University",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2586_620xuy.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Sanctioned and Vacant Teaching Posts in Kendriyas Vidyalayas and Central Universities",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2355_yBIdPO.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Nutrient Based Subsidy Scheme",
+                "type": "Starred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS195_Hw7xsX.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Implementation of AYUSH Quality Mark",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2078_U0V4DS.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Road Accidents and Cashless Treatment",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1965_G9acJB.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Radioactive Wastes",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1692_GKsOaF.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Elimination of Dog-Mediated Rabies",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU966_str077.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Airport Revenue Operations",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU790_RtFrci.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "14,134,0,2,7",
+        "allocated_cr": 15.98,
+        "expenditure_cr": 6.57,
+        "works_recommended": 295,
+        "works_sanctioned": 259,
+        "works_completed": 146,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP18064\/2024-2025\/166030-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction and repair of boundry wall, repair and renovation of Shri Bhagwat Bhakti Ashram Trust Society Rampura Rewari",
+                "agency": "REWARI(District Commissioner Rewari)",
+                "amount_lakh": 25,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/150855-1.5 Construction of community centers and community halls",
+                "description": "Construction of Additional Room\/hall in Ror Bhawan Umri",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 9.45,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/155124-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of street from h\/o Arun Panch to h\/o Mohan Lal",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 2.95,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/154959-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of street with paver block from Govt. School to bus stop",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 1.74,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/155136-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of street from Main Phirni to h\/o Sultan",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 1.69,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/154951-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of street from main firni to  h\/o Pawan Saini",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 0.99,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/154954-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of street from Main street to h\/o Guljar Singh s\/o Ram Sarup",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 0.97,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/154958-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Fixing paver block in Government School",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 1.95,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/155129-1.5 Construction of community centers and community halls",
+                "description": "Construction of Kitchen and Toilet in Community Centre",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 2.21,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/155127-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of Iron\/ Tin Shed in BC Chaupal",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 2.88,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/155138-1.5 Construction of community centers and community halls",
+                "description": "Fixting paver block in Vridh Ashram",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 1.79,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/155125-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of Shed Shamshan ghat",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 2.67,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/155128-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of street from Salarpur Road to h\/o Satnam Singh",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 1.81,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/155131-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Street from Dhand road to h\/o Puran Bairagi (SC)",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 1.41,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/155130-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Street from Giani Chakki to h\/o Nanhe Jogi (SC)",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 0.81,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/155132-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of street paver block from Mahavir Chakki to old Gadhu Patti Chaupal",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 3.76,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18064\/2024-2025\/154961-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Renovation (Flooring, tile tracing of class room, paint etc) in Government Middle school and Govt. Primary School AWC",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 12.58,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/155145-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of street h\/o Kala Ram to h\/o Sodagar in dera burjwala",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 0.89,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/154962-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of street from h\/o Raj Kumar Saini to h\/o Jage Ram",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 4.05,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18064\/2024-2025\/155126-6.3 Construction of toilet blocks",
+                "description": "Construction of Toilet in GPS Amargarh Majhara",
+                "agency": "KURUKSHETRA(DEPUTY COMMISSIONER KURUKSHETRA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18064\/2024-2025\/7"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kurukshetra_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Naveen Jindal",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Raj Kumar Saini",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Nayab Singh Saini",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Naveen Jindal",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Naveen Jindal",
+                "winner_party": "BJP",
+                "winner_votes": 542175,
+                "winner_pct": 44.96,
+                "runner_up": "Sushil Gupta",
+                "runner_party": "AAP",
+                "runner_votes": 513154,
+                "runner_pct": 42.55,
+                "margin_votes": 29021,
+                "margin_pct": 2.41,
+                "nota_votes": 2439,
+                "nota_pct": 0.2,
+                "turnout_pct": 67.06
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Nayab Singh Saini",
+                "winner_party": "BJP",
+                "winner_votes": 686588,
+                "winner_pct": 55.98,
+                "runner_up": "Nirmal Singh",
+                "runner_party": "INC",
+                "runner_votes": 303722,
+                "runner_pct": 24.71,
+                "margin_votes": 384591,
+                "margin_pct": 31.27,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.29
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Raj Kumar Saini",
+                "winner_party": "BJP",
+                "winner_votes": 418112,
+                "winner_pct": 36.81,
+                "runner_up": "Balbir Saini",
+                "runner_party": "INLD",
+                "runner_votes": 288376,
+                "runner_pct": 25.39,
+                "margin_votes": 129736,
+                "margin_pct": 11.42,
+                "nota_votes": 2482,
+                "nota_pct": 0.22,
+                "turnout_pct": 75.8
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Naveen Jindal",
+                "winner_party": "INC",
+                "winner_votes": 397204,
+                "winner_pct": 45.36,
+                "runner_up": "Ashok Kumar Arora",
+                "runner_party": "INLD",
+                "runner_votes": 278475,
+                "runner_pct": 31.8,
+                "margin_votes": 118729,
+                "margin_pct": 13.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.04
+            }
+        }
+    }
+}

@@ -1,0 +1,542 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 224,
+        "starred_count": 18,
+        "unstarred_count": 206,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Air Connectivity under RCS-UDAN",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Implementation of National Food Security Act",
+                "type": "Starred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS347_PelU4o.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Startup India Initiative in Karnataka",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3746_gzMvwh.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Role of PFMS in Strengthening Direct Benefit Transfer",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3465_soKxfm.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Allocation of Funds under PM-ABHIM",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS288_qhqNMZ.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Multimodal Logistics Parks under Bharatmala Pariyojana",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3005_Jocowh.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "DBT in Implementation of Scholarship Schemes for Tribals",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3091_8zhQNN.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Potable Water Supply under AMRUT 2 0",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3206_UsG0xb.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Onboarding of Legislatures onto the NeVA",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2769_2b0M6y.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Implementation of e-Jagriti Platform",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2781_hQOpR7.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Mission Karmayogi & iGOT Digital Capacity Building",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2896_AMZimb.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Gaganyaan Mission and Bharatiya Antariksh Station",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2933_YpBw0U.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayat Empowerment & Accountability Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2564_mGei5q.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Establishment of New KICs in Karnataka",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2491_BnzN6o.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Services at AAMs in Karnataka",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS200_DQsmny.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "18,171,0,2,7",
+        "allocated_cr": 14.71,
+        "expenditure_cr": 4.59,
+        "works_recommended": 198,
+        "works_sanctioned": 111,
+        "works_completed": 20,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2024-2025\/164555-10.2 Lighting of public spaces",
+                "description": "High-mast lighting Lighting of public spaces at Devanahalli (T) Gudla Muddenahalli GP",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2024-2025\/164568-10.2 Lighting of public spaces",
+                "description": "High-mast lighting Lighting of public spaces at Devanahalli (T) Harohalli GP Harohalli Grama",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2024-2025\/164570-10.2 Lighting of public spaces",
+                "description": "High-mast lighting Lighting of public spaces at Devanahalli (T) Harohalli GP, Chikkanahalli",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/157207-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "Construction of rooms and facilities for hospitals  at kadabagere health center Bangalore North Kadabagere GP",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/157206-1.5 Construction of community centers and community halls",
+                "description": "Strishakthi Bhavana Construction of community centers at Bangalore North Kadabagere GP",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/192640-10.2 Lighting of public spaces",
+                "description": "High-Must Lighting of public spaces at Doddaballapur (D) Hadonahalli GP Bachha Halli Grama SC Colony",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2025-2026\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/192646-10.2 Lighting of public spaces",
+                "description": "High-Must Lighting of public spaces at Doddaballapur (D) Kantanakunte GP Tapassihalli Grama",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2025-2026\/78"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/192644-10.2 Lighting of public spaces",
+                "description": "High-Must  Lighting of public spaces at Doddaballapur (D) Kantanakunte GP Allalasandra Grama",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2025-2026\/77"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/192643-10.2 Lighting of public spaces",
+                "description": "High-Must  Lighting of public spaces at Doddaballapur(D) Kantanakunte GP Anthara Halli SC Colony",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2025-2026\/76"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/164582-10.2 Lighting of public spaces",
+                "description": "High-mast lighting Lighting of public spaces at Doddaballapur (T) Dodda tumkur GP Doddatumkur Grama",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/64"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/164586-10.2 Lighting of public spaces",
+                "description": "High-mast lighting Lighting of public spaces at Doddaballapur (T) Kodigehalli GP Kodigehalli Grama",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/65"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/164578-10.2 Lighting of public spaces",
+                "description": "High-mast lighting Lighting of public spaces at Doddaballapur (T) Dargajogihalli GP Nagasandra Grama.",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/164580-10.2 Lighting of public spaces",
+                "description": "High-mast lighting Lighting of public spaces at Doddaballapur (T) Hulikunte GP  Hulikunte Grama",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/164553-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-stop at Devanahalli Town Vijayapura Cross ward No 10",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/164557-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-stop at Devanahalli (T) Bijjawara GP Holerahalli Gate",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/164565-9.3 Installing community drinking water plants",
+                "description": "Installing community drinking water plants at Devanahalli (T) Gudla Muddenahalli GP Venkatanahalli Grama",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/156857-1.5 Construction of community centers and community halls",
+                "description": "Construction of press club association building Chikkaballpur",
+                "agency": "CHIKKABALLAPURA(DEPUTY COMMISSIONER CHICKKABALLAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/157211-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction drainage slab at Hurali Chikkanahalli to Kodagi Tirumalapura Yelahanka Hurali Chikkanahalli GP",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/239407-10.2 Lighting of public spaces",
+                "description": "High Mast Lighting of public spaces at Doddaballapur (T) Doddabelavangala (G) Tippur Grama",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2025-2026\/92"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18081\/2025-2026\/239409-10.2 Lighting of public spaces",
+                "description": "High Mast Lighting of public spaces at Doddaballapur (T) Sasalu (G) Bhaktara Halli Grama",
+                "agency": "BENGALURU RURAL(DEPUTY COMMISSIONER BANGALORE RURAL SBM URBAN)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18081\/2025-2026\/93"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Chikballapur_Lok_Sabha_constituency",
+        "swing_count": 5,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "K. Chengalaraya Reddy",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "1967-77 : See Hoskote",
+                "party": "1967-77 : See Hoskote"
+            },
+            {
+                "year": "1977",
+                "member": "M. V. Krishnappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "S. N. Prasan Kumar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "V. Krishna Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "V. Krishna Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "V. Krishna Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "R. L. Jalappa",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1998",
+                "member": "R. L. Jalappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "R. L. Jalappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "R. L. Jalappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Veerappa Moily",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Veerappa Moily",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2019",
+                "member": "B. N. Bache Gowda",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "K. Sudhakar",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "K. Sudhakar",
+                "winner_party": "BJP",
+                "winner_votes": 822619,
+                "winner_pct": 53.74,
+                "runner_up": "Raksha Ramaiah",
+                "runner_party": "INC",
+                "runner_votes": 659159,
+                "runner_pct": 43.06,
+                "margin_votes": 163460,
+                "margin_pct": 10.68,
+                "nota_votes": 6596,
+                "nota_pct": 0.43,
+                "turnout_pct": 77.26
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "B. N. Bache Gowda",
+                "winner_party": "BJP",
+                "winner_votes": 745912,
+                "winner_pct": 53.78,
+                "runner_up": "M. Veerappa Moily",
+                "runner_party": "INC",
+                "runner_votes": 563802,
+                "runner_pct": 40.65,
+                "margin_votes": 182110,
+                "margin_pct": 13.13,
+                "nota_votes": 8025,
+                "nota_pct": 0.58,
+                "turnout_pct": 76.74
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "M. Veerappa Moily",
+                "winner_party": "INC",
+                "winner_votes": 424800,
+                "winner_pct": 33.61,
+                "runner_up": "B. N. Bache Gowda",
+                "runner_party": "BJP",
+                "runner_votes": 415280,
+                "runner_pct": 32.86,
+                "margin_votes": 9520,
+                "margin_pct": 0.75,
+                "nota_votes": 7682,
+                "nota_pct": 0.61,
+                "turnout_pct": 76.18
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "M. Veerappa Moily",
+                "winner_party": "INC",
+                "winner_votes": 390500,
+                "winner_pct": 39.9,
+                "runner_up": "C. Aswathanarayana",
+                "runner_party": "BJP",
+                "runner_votes": 339119,
+                "runner_pct": 34.65,
+                "margin_votes": 51381,
+                "margin_pct": 5.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.09
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "R. L. Jalappa",
+                "winner_party": "INC",
+                "winner_votes": 376204,
+                "winner_pct": 40.4,
+                "runner_up": "Shashi Kumar",
+                "runner_party": "JD(S)",
+                "runner_votes": 316182,
+                "runner_pct": 33.95,
+                "margin_votes": 60022,
+                "margin_pct": 6.45,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            }
+        }
+    }
+}

@@ -24,6 +24,15 @@ if (session_status() === PHP_SESSION_NONE) {
     if (is_dir($session_dir) && is_writable($session_dir)) {
         @session_save_path($session_dir);
     }
+    $is_https = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off');
+    @session_set_cookie_params([
+        'lifetime' => 0,
+        'path' => '/',
+        'secure' => $is_https,
+        'httponly' => true,
+        'samesite' => 'Lax',
+    ]);
+    @ini_set('session.use_strict_mode', '1');
     @session_start();
 }
 
@@ -48,11 +57,20 @@ function __t($key, $default = '') {
     return $translations[$key] ?? ($default ?: $key);
 }
 
-// Shared helper utilities
+// Security & shared helper utilities
+require_once __DIR__ . '/includes/security.php';
 require_once __DIR__ . '/includes/helpers.php';
+if (!defined('KP_EMBED_MODE')) {
+    kp_send_security_headers(false);
+}
 
 // App metadata
 define('APP_NAME', 'KNOW POLITICS');
 define('APP_TAGLINE_HI', 'भारतीय लोकतंत्र के प्रति जन-जागरूकता');
 define('APP_TAGLINE_EN', 'Educating Everyone About Indian Democracy');
 define('BASE_URL', '');
+
+if (strtolower((string)(getenv('APP_ENV') ?: 'local')) === 'production') {
+    @ini_set('display_errors', '0');
+    @ini_set('log_errors', '1');
+}

@@ -1,0 +1,515 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 77
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 71
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 47
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 62
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 43
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 46
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 60
+            }
+        ],
+        "total_questions": 23,
+        "starred_count": 2,
+        "unstarred_count": 21,
+        "recent_questions": [
+            {
+                "date": "11.08.2026",
+                "title": "Low Participation in Gram Sabha Meetings",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3856_tQjhqZ.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Protection and Monitoring of Saplings",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3554_cTbIyk.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Working of Doctors beyond Working Hours",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3293_sLHQHY.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expansion of CNG Stations in Bundelkhand",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3108_1oBzgI.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Rehabilitation of Tribals affected by Ken-Betwa Link Project",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3052_CSwKpw.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Strategies to Reduce Coal Import",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2873_gRQBBv.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "CSR in Hamirpur",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1205_rID7W9.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Allocation of Health Infrastructure Funds",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1101_GfaCmP.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Employment through Nano-Fertilizer",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1057_pwXpZx.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Anganwadi Services in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1011_06heat.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Social Security to Unorganized Workers",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU30_2Pgw5p.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Smart Classrooms and Atal Tinkering Labs in PM SHRI Schools",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU170_CtJPMy.pdf?source=lsapps"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Implementation of Various Schemes in Uttar Pradesh",
+                "type": "Starred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS505_Cl1lwZ.pdf?source=pqals"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Contractual Employees in DPSUs and Ordnance Factories",
+                "type": "Unstarred",
+                "ministry": "Defence",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5584_vtdBJN.pdf?source=pqals"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Implementation of PM-SHRI Scheme in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4843_FzYqHz.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,455,0,2,7",
+        "allocated_cr": 14.71,
+        "expenditure_cr": 7.47,
+        "works_recommended": 553,
+        "works_sanctioned": 462,
+        "works_completed": 320,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/144418-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CC ROAD AND DRAIN FROM MADARSA TOWARDS  RIYASAT ’S HOUSE IN THE VILLAGE OF AHMADPUR BLOCK SAIDNAGAR (I.A. RED Rampur)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 3.23,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/144419-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CC ROAD AND DRAIN FROM SULEMAN’S HOUSE TOWARDS  RIYASAT ’S HOUSE IN THE VILLAGE OF AHMADPUR BLOCK SAIDNAGAR (I.A. RED Rampur)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 5.86,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/144420-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CC ROAD AND DRAIN FROM MAIN ROAD TOWARDS  AKBAR ALI ’S HOUSE IN THE VILLAGE OF SINGNI BLOCK SAIDNAGAR (I.A. RED Rampur)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 5.86,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150210-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE CHHITAUNI MAI \nAMBEDKAR  PARK MAI HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150212-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE CHHITAUNI MAI \nCHORAHE PAR HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150213-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE SARAI MAHESH MAI SARKARI SCHOOL KE SAMNE\nQABRISTAN MAI HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150214-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE JAALPUR MAI \nJAMA MASJID KE CHORAHE PAR HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150215-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE GAGAN NAGLI MAI \nQABRISTAN MAI HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150218-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD (VILLAGE KASHIPUR MAI \nFIZA SCHOOL KE PAS MUNSHI QABRISTAN MAI HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150219-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE MUNDIYA RASOOLPUR MAI \nNAI MASJID KE PAS HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150220-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE CHAWKHADDI MAI \nGURUDWARA PAR HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150222-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE ALLAHPUR MAI \nJAMA MAJID KE PAS HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150223-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE JAMAL GANJ MAI \nUSMAN KE DHABE WALE MAIN ROAD PAR HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150224-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE DOONDAWALA MUSTAKAM MAI \nBARE PEER KI DARGAH WALE QABRISTAN MAI HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150225-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE DHARAMPUR MAI CHORAHE PAR \nHIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150226-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE DEVIPURA MAI \nJUMA MASJID KE PAS HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/150230-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE SURAJPUR MAI \nDARGAH WALI  MASJID KE PAS HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/152259-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE RASOOLPUR FARIDPUR MAI \nBUS STAND MASJID PAR  HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/152260-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE PAHARPUR MAI EIDGAH KE PAS\nQABRISTAN MAI HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18235\/2024-2025\/152261-10.2 Lighting of public spaces",
+                "description": "HIGH MAST LIGHT WITH SIX LED RECOMMENDED IN MY CONSTITUENCY RAMPUR BY IA UPSIC MORADABAD(VILLAGE SHIKARPUR MAI PRATHMIK VIDHALYA KE PAS\nQABRISTAN MAI HIGH MAST LIGHT)",
+                "agency": "RAMPUR(DISTRICT MAGISTRATE RAMPUR_IDA)",
+                "amount_lakh": 2.01,
+                "date": "",
+                "letter_no": "LN\/MP18235\/2024-2025\/4"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Hamirpur,_Uttar_Pradesh_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Manoolal Dwivedi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Swami Brahmanand",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Swami Brahmanand",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Tej Pratap Singh",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Doongar Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Swami Prasad Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Ganga Charan Rajput",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Vishwanath Sharma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Ganga Charan Rajput",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Ganga Charan Rajput",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Ashok Kumar Singh Chandel",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2004",
+                "member": "Rajnarayan Budholiya",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "Vijay Bahadur Singh",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2014",
+                "member": "Pushpendra Chandel",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Pushpendra Chandel",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Ajendra Singh Lodhi",
+                "party": "Samajwadi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Ajendra Singh Lodhi",
+                "winner_party": "SP",
+                "winner_votes": 490683,
+                "winner_pct": 44,
+                "runner_up": "Pushpendra Singh Chandel",
+                "runner_party": "BJP",
+                "runner_votes": 488054,
+                "runner_pct": 43.76,
+                "margin_votes": 2629,
+                "margin_pct": 0.24,
+                "nota_votes": 13453,
+                "nota_pct": 1.21,
+                "turnout_pct": 60.6
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Pushpendra Chandel",
+                "winner_party": "BJP",
+                "winner_votes": 575122,
+                "winner_pct": 52.77,
+                "runner_up": "Dilip Kumar Singh",
+                "runner_party": "BSP",
+                "runner_votes": 326470,
+                "runner_pct": 29.96,
+                "margin_votes": 248652,
+                "margin_pct": 22.82,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.32
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Pushpendra Chandel",
+                "winner_party": "BJP",
+                "winner_votes": 453884,
+                "winner_pct": 46.41,
+                "runner_up": "Vishambhar Prasad Nishad",
+                "runner_party": "SP",
+                "runner_votes": 187096,
+                "runner_pct": 19.13,
+                "margin_votes": 266788,
+                "margin_pct": 27.28,
+                "nota_votes": 10449,
+                "nota_pct": 1.07,
+                "turnout_pct": 56.27
+            }
+        }
+    }
+}

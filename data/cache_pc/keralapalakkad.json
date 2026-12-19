@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 68
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 40
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 165,
+        "starred_count": 12,
+        "unstarred_count": 153,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Recommendation of Geotechnical Experts on NHs",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Development Of High Speed Trains",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4025_ArGedu.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Advances in Agriculture Technology",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3837_wKsJBd.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Grant of Deemed University Status to NCERT",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3607_4WYJDx.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Indian Seafarers in Conflict Zones",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3247_EfNVkN.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Addressing Recommendations of Tribal Communities",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3064_HuNHEo.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Fire Incidents and Rail Safety Measures",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS258_H2BHc2.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Additional Land Ports",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2618_cEaYzc.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Ragularization of Status by exempted Provident Fund Trusts",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2401_OXlxp6.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Ethyl Alcohol in Drugs",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2151_c0WtRe.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Construction of Greenfield Highway",
+                "type": "Starred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS162_rqivBO.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Incentive Scheme for Quicker Operationalisation of Mines",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1704_HtwtTZ.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Community Certificates for DNTs",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1452_3tOz1S.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Launching an e-Portal for Old EPF Accounts",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1272_X4A01f.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Setting up of AIIMS in Kerala",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS96_KkBBu1.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "36,212,0,2,7",
+        "allocated_cr": 16.88,
+        "expenditure_cr": 5.88,
+        "works_recommended": 263,
+        "works_sanctioned": 187,
+        "works_completed": 139,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161193-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light  at Kamba Centre in Parali Grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/170"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161195-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light at Vazhukkappara in  Parali Grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/171"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161196-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light at Kuthuparambu  Vadukathara in  Parali Grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/172"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161198-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light at Kongad Kammalassery Sri Kurumba Kavu Junction in Kongad Grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/174"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161201-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light at Kongad CHC Kavalengal Junction in Kongad grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/175"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161203-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light at Kongad Pachani Laksham Veedu Colony in Kongad  grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/176"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161205-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light at Mucheeri Nellikunnu Vellappuram Junction.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/178"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161206-10.2 Lighting of public spaces",
+                "description": "High Mast Light at Mannur Centre in Mannur Grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 4.76,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/179"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161207-10.2 Lighting of public spaces",
+                "description": "Mini Mast  Light at Mannur Parayankad Centre in Mannur Grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/180"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161204-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light at Kongad Attakkad Canal Junction in Kongad grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.91,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/177"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161061-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light at Kozhikkottiri Angadipparambu Urappanangad Centre  Ward-5 in Muthuthala Grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.86,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/164"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161062-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light at Pallippuram Road Mill Centre  Ward-15 in Muthutala Grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.86,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/165"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161059-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light at Mammipadi Centre, Ward-8, in Muthuthala Grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.86,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/163"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/206191-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of 31 seater School Bus for G H S  Pottassery  Kanjirapuzha",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 22.64,
+                "date": "",
+                "letter_no": "LN\/MP440\/2025-2026\/269"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/206089-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of 31 seater School Bus for N S S K P T High School Ottappalam",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 22.64,
+                "date": "",
+                "letter_no": "LN\/MP440\/2025-2026\/268"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/206496-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of 31 seater School Bus for Govt  U P School   Kookkampalayam",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 22.64,
+                "date": "",
+                "letter_no": "LN\/MP440\/2025-2026\/274"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/206489-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchase of 31 seater School Bus for Govt. U P School  Karara",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 22.64,
+                "date": "",
+                "letter_no": "LN\/MP440\/2025-2026\/273"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/162025-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light at Koombaramkunnu area,Ward-24,in Ottappalam Municipality.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.96,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/242"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161883-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light at Nellaya Madrassa Parisaram in Nellaya Grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.95,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/199"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP440\/2025-2026\/161939-10.2 Lighting of public spaces",
+                "description": "Mini Mast Light near Bus stop in front of Village-II Office in Lakkidi Perur Grama Panchayath.",
+                "agency": "PALAKKAD(DISTRICT COLLECTOR PALAKKAD_IDA)",
+                "amount_lakh": 1.95,
+                "date": "",
+                "letter_no": "LN\/MP440\/2024-2025\/204"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Palakkad_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Communist Party of India (Marxist)",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "P. Kunhan",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1967",
+                "member": "E. K. Nayanar",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1971",
+                "member": "A. K. Gopalan",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1977",
+                "member": "A. Sunnasahib",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "V. S. Vijayaraghavan",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "V. S. Vijayaraghavan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Vijayaraghavan Alampadan",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1991",
+                "member": "V. S. Vijayaraghavan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "N. N. Krishnadas",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1998",
+                "member": "N. N. Krishnadas",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1999",
+                "member": "N. N. Krishnadas",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2004",
+                "member": "N. N. Krishnadas",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2009",
+                "member": "M. B. Rajesh",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2014",
+                "member": "M. B. Rajesh",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2019",
+                "member": "V. K. Sreekandan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2024",
+                "member": "V. K. Sreekandan",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "V. K. Sreekandan",
+                "winner_party": "INC",
+                "winner_votes": 421169,
+                "winner_pct": 40.66,
+                "runner_up": "A. Vijayaraghavan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 345886,
+                "runner_pct": 33.39,
+                "margin_votes": 75283,
+                "margin_pct": 7.27,
+                "nota_votes": 8793,
+                "nota_pct": 0.85,
+                "turnout_pct": 74.16
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "V. K. Sreekandan",
+                "winner_party": "INC",
+                "winner_votes": 399274,
+                "winner_pct": 39.17,
+                "runner_up": "M. B. Rajesh",
+                "runner_party": "CPI(M)",
+                "runner_votes": 387637,
+                "runner_pct": 38.03,
+                "margin_votes": 11637,
+                "margin_pct": 1.14,
+                "nota_votes": 6665,
+                "nota_pct": 0.65,
+                "turnout_pct": 77.77
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "M. B. Rajesh",
+                "winner_party": "CPI(M)",
+                "winner_votes": 412897,
+                "winner_pct": 45.36,
+                "runner_up": "M. P. Veerendra Kumar",
+                "runner_party": "SJ(D)",
+                "runner_votes": 307597,
+                "runner_pct": 33.79,
+                "margin_votes": 105300,
+                "margin_pct": 11.57,
+                "nota_votes": 11291,
+                "nota_pct": 1.24,
+                "turnout_pct": 75.33
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "M. B. Rajesh",
+                "winner_party": "CPI(M)",
+                "winner_votes": 338070,
+                "winner_pct": 42.81,
+                "runner_up": "Satheeshan Pacheni",
+                "runner_party": "INC",
+                "runner_votes": 336250,
+                "runner_pct": 42.58,
+                "margin_votes": 1820,
+                "margin_pct": 0.23,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.48
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "N. N. Krishnadas",
+                "winner_party": "CPI(M)",
+                "winner_votes": 375144,
+                "winner_pct": 45.7,
+                "runner_up": "V. S. Vijayaraghavan",
+                "runner_party": "INC",
+                "runner_votes": 276986,
+                "runner_pct": 33.74,
+                "margin_votes": 98158,
+                "margin_pct": 11.96,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.78
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "N. N. Krishnadas",
+                "winner_party": "CPI(M)",
+                "winner_votes": 372536,
+                "winner_pct": 46.19,
+                "runner_up": "M. T. Padma",
+                "runner_party": "INC",
+                "runner_votes": 341769,
+                "runner_pct": 42.37,
+                "margin_votes": 30767,
+                "margin_pct": 3.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.05
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "N. N. Krishnadas",
+                "winner_party": "CPI(M)",
+                "winner_votes": 345963,
+                "winner_pct": 46.99,
+                "runner_up": "V. S. Vijayaraghavan",
+                "runner_party": "INC",
+                "runner_votes": 320941,
+                "runner_pct": 43.59,
+                "margin_votes": 25022,
+                "margin_pct": 3.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.19
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "N. N. Krishnadas",
+                "winner_party": "CPI(M)",
+                "winner_votes": 343264,
+                "winner_pct": 47.77,
+                "runner_up": "V. S. Vijayaraghavan",
+                "runner_party": "INC",
+                "runner_votes": 319841,
+                "runner_pct": 44.51,
+                "margin_votes": 23423,
+                "margin_pct": 3.26,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.47
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "V. S. Vijayaraghavan",
+                "winner_party": "INC",
+                "winner_votes": 334913,
+                "winner_pct": 48.38,
+                "runner_up": "A. Vijayaraghavan",
+                "runner_party": "CPI(M)",
+                "runner_votes": 319145,
+                "runner_pct": 46.1,
+                "margin_votes": 15768,
+                "margin_pct": 2.28,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.56
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "A. Vijayaraghavan",
+                "winner_party": "CPI(M)",
+                "winner_votes": 348401,
+                "winner_pct": 47.42,
+                "runner_up": "V. S. Vijayaraghavan",
+                "runner_party": "INC",
+                "runner_votes": 347115,
+                "runner_pct": 47.24,
+                "margin_votes": 1286,
+                "margin_pct": 0.18,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.45
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "V. S. Vijayaraghavan",
+                "winner_party": "INC",
+                "winner_votes": 287170,
+                "winner_pct": 51.62,
+                "runner_up": "T. Sivadasa Menon",
+                "runner_party": "CPI(M)",
+                "runner_votes": 249017,
+                "runner_pct": 44.76,
+                "margin_votes": 38153,
+                "margin_pct": 6.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.09
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "V. S. Vijayaraghavan",
+                "winner_party": "INC(I)",
+                "winner_votes": 204355,
+                "winner_pct": 49.86,
+                "runner_up": "T. Sivadasa Menon",
+                "runner_party": "CPI(M)",
+                "runner_votes": 192267,
+                "runner_pct": 46.91,
+                "margin_votes": 12088,
+                "margin_pct": 2.95,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.95
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "A. Sunnasahib",
+                "winner_party": "INC",
+                "winner_votes": 207604,
+                "winner_pct": 49.7,
+                "runner_up": "T. Sivadasa Menon",
+                "runner_party": "CPI(M)",
+                "runner_votes": 192733,
+                "runner_pct": 46.14,
+                "margin_votes": 14871,
+                "margin_pct": 3.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.63
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "A. K. Gopalan",
+                "winner_party": "CPI(M)",
+                "winner_votes": 191089,
+                "winner_pct": 57.12,
+                "runner_up": "T. C. Govindan",
+                "runner_party": "Independent",
+                "runner_votes": 138823,
+                "runner_pct": 41.5,
+                "margin_votes": 52266,
+                "margin_pct": 15.62,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.45
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "E. K. Nayanar",
+                "winner_party": "CPI(M)",
+                "winner_votes": 158230,
+                "winner_pct": 59.14,
+                "runner_up": "C. S. Devan",
+                "runner_party": "INC",
+                "runner_votes": 90872,
+                "runner_pct": 33.97,
+                "margin_votes": 67358,
+                "margin_pct": 25.18,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.28
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Kunhan Patinjara Veetilpadi",
+                "winner_party": "CPI",
+                "winner_votes": 131688,
+                "winner_pct": 65.62,
+                "runner_up": "V. Eacharan",
+                "runner_party": "INC",
+                "runner_votes": 59353,
+                "runner_pct": 29.57,
+                "margin_votes": 72335,
+                "margin_pct": 36.04,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.55
+            }
+        }
+    }
+}

@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 167,
+        "starred_count": 7,
+        "unstarred_count": 160,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Casual Assignees Engaged By All India Radio And Prasar Bharati",
+                "type": "Unstarred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4023_rrVZJG.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Funds for VB-G RAM G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3812_MeSy7Q.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Pendency of Cases before NCLT",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3574_uob8nm.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Environmental Clearances for Balda and Serubandh Mining Projects",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3629_xKT7Af.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Average Disposal of Cases by FTSCs",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3399_nQgouv.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Construction of Tunnels on NH-326 and NH-26",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3034_h8QKCc.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Complaints of Food Quality in Trains",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS256_V14ahv.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Retention Rates in School Education",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2390_b2433r.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Digital Education in Schools",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2414_FNHQyI.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Trauma Care Facility",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2221_CJjkRG.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Upper Indravati Project",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1964_quh5aZ.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Gopalpur�Rayagada New Railway Line",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1809_fvfJ6B.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Pensioner under NSAP",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1454_oNom4f.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Factual Mistakes in Textbooks",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1245_ivNchp.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Nutritional Status of Women and Children",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU991_RdLVuH.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "25,319,0,2,7",
+        "allocated_cr": 27.2,
+        "expenditure_cr": 8.98,
+        "works_recommended": 603,
+        "works_sanctioned": 553,
+        "works_completed": 221,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/152906-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Jingilibadi to Penta Road of Penta GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 4.96,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/153885-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Sikerpadu of Badaalubadi GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.47,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/152810-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at 3rd Street Jangili Village of Piplaguda GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.97,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/153903-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Harijan Sahi, Village\/GP Nakiti under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/153893-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Kantu of Bairagihalua GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/153899-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Dumaguda of Baisingh GP Under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/152905-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Balapadu of Badairkubadi GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.48,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/152817-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Masani Road Mantrajhala village of Kuli GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 3.96,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/153902-11.1 Construction of culverts and bridges",
+                "description": "Construction of Culvert at Lochakana Village Road of Mirabali GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.98,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/152908-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Durgapadu Village of Durgapadu GP Under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.48,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/152903-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Kunjabadi Village of Kuli GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.97,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/153898-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Adpatiguda of Maligaon GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/153886-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Sanokespadu of Badaalubadi GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.48,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/153895-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Umarbali of Bairagihalua GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/153901-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Masani Road Bapuji Nagar of Karlakona GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.48,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/153892-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Sirikadugum of Baising GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.48,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/152816-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Kundam to Rusganda Village of Dangolodi GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.98,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/152904-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Hatpada Village, Gajigaon GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/152909-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at RD Road to Kanchamuhi masani of Badairkubadi GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.48,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP453\/2024-2025\/153894-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road at Kuti Street of Karubai GP under Rayagada Block",
+                "agency": "RAYAGADA(DISTRICT COLLECTOR RAYAGADA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP453\/2024-2025\/22"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Koraput_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJD",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Jayaram Pangi",
+                "party": "BJD"
+            },
+            {
+                "year": "2014",
+                "member": "Jhina Hikaka",
+                "party": "BJD"
+            },
+            {
+                "year": "2019",
+                "member": "Saptagiri Shankar Ulaka",
+                "party": "INC"
+            },
+            {
+                "year": "2024",
+                "member": "Saptagiri Sankar Ulaka",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Saptagiri Sankar Ulaka",
+                "winner_party": "INC",
+                "winner_votes": 471393,
+                "winner_pct": 41.03,
+                "runner_up": "Kausalya Hikaka",
+                "runner_party": "BJD",
+                "runner_votes": 323649,
+                "runner_pct": 28.17,
+                "margin_votes": 147744,
+                "margin_pct": 12.86,
+                "nota_votes": 37131,
+                "nota_pct": 3.23,
+                "turnout_pct": 77.53
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Saptagiri Shankar Ulaka",
+                "winner_party": "INC",
+                "winner_votes": 371129,
+                "winner_pct": 34.36,
+                "runner_up": "Kausalya Hikaka",
+                "runner_party": "BJD",
+                "runner_votes": 367516,
+                "runner_pct": 34.02,
+                "margin_votes": 3613,
+                "margin_pct": 0.34,
+                "nota_votes": 36561,
+                "nota_pct": 3.38,
+                "turnout_pct": 75.34
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Jhina Hikaka",
+                "winner_party": "BJD",
+                "winner_votes": 395109,
+                "winner_pct": 39.93,
+                "runner_up": "Giridhar Gamang",
+                "runner_party": "INC",
+                "runner_votes": 375781,
+                "runner_pct": 37.98,
+                "margin_votes": 19328,
+                "margin_pct": 1.95,
+                "nota_votes": 33232,
+                "nota_pct": 3.36,
+                "turnout_pct": 76.18
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Jayaram Pangi",
+                "winner_party": "BJD",
+                "winner_votes": 312776,
+                "winner_pct": 41,
+                "runner_up": "Giridhar Gamang",
+                "runner_party": "INC",
+                "runner_votes": 216416,
+                "runner_pct": 28.37,
+                "margin_votes": 96360,
+                "margin_pct": 12.63,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.64
+            }
+        }
+    }
+}

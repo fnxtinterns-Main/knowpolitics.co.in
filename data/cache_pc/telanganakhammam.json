@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 68
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 20
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 142,
+        "starred_count": 8,
+        "unstarred_count": 134,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Upgradation of State Roads as National Highway",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Broadband Connectivity Under Bharatnet In Telangana",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3945_JaNJ8g.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Industrial Corridors and Industrial Parks in Telangana",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3795_KwUvJp.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Impact of Stagnant Real Wages",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3503_KOQXoJ.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Advocates Protection Act",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3298_Gd8lrp.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Un-electrified Households under Saubhagya",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2997_v5uwGI.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Broadband Connectivity under BharatNet in Telangana",
+                "type": "Starred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS251_ulSbrH.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Sugamya Bharat Abhiyan",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2601_SXdT5v.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Conservation and Maintenance of Protected Monuments",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2331_JmA9TO.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Digital Education in Schools",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2414_FNHQyI.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Assessment of AYUSH Wellness Centres",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2200_uviA8A.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Monitoring of Air Fare Trends",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1934_xyu11H.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Universal Coverage under JJM",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1962_167lua.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Rooftop Solar Installations under PM-SGMBY",
+                "type": "Starred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS152_u4SoLD.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Grants to PRIs",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1437_E6Cgv1.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "129,403,0,2,7",
+        "allocated_cr": 16.17,
+        "expenditure_cr": 4.26,
+        "works_recommended": 261,
+        "works_sanctioned": 246,
+        "works_completed": 22,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/183984-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road From Garinepudi Samelu home  to Church, Chinthagudem, Penuballi Mandal",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/183986-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Constuction of CC road From Challa Jamalaiah home to Chirala Bhadraiah home, Chinthagudem village, Paneballi Mandal",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/183971-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Konakalla Naga Pentarao home to Konakalla Rambabu home",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 4.96,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/192781-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of Additional rooms at the premises of office of the ACP, Khammam Rural",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2025-2026\/69"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/184021-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road and Drainage  from Shanakayala Murali home to Pendyala Laxman Rao  Home 80 meters, Bheemavaram village,Vemsoor Mandal",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 4.61,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/184018-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Constriction of CC Road and Drainage from Gariganti Bhadraiah home to Chepuri Venkateswarlu Home 80 meters, Bheemavaram village, Vemsoor mandal",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 4.83,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/183990-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction CC road From Poornaiah home  to Anganwadi building, Sadhasivunipalem, Sathupally",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/183992-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road From Sadhu Venkaiah home  to Sadhu Babu home, Siddaram village, Sathupally Mandal",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/199148-9.5 Installing tube-wells and borewells",
+                "description": "Digging of borewell near Mother and Child Health center campus, Govt General Hospital, Khammam",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 0.79,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2025-2026\/71"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/199146-9.5 Installing tube-wells and borewells",
+                "description": "Digging of borewell near GGH and MCH Govt General Hospital Campus, Govt General Hospital Khammam",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 0.79,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2025-2026\/70"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/184814-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC  Road from  R and B Road to Sankaramulu home, Kamalapuram village of Singareni Mandal",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/183995-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Eruva Bhadraiah to Upperla Satyanarayana home 120 meters, Pinapaka village, Thallada",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/184773-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from Nallamothu Seethamma home to Thota Prakasham home, Nacharam, Enkoor Mandal",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/182902-9.4 Installing hand pumps",
+                "description": "Digging of  bore well near  Kanakadurga temple near Gunti Bebamma house, Eswaramadharam",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 0.74,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/182905-9.4 Installing hand pumps",
+                "description": "Digging of  bore well and installing hand pump at  Vangala Bhaskar house near Bodrayi, Mandati Narasayigudem, Eswaramadharam",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 0.7,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/182889-9.4 Installing hand pumps",
+                "description": "Digging of Bore well and installing Handpump at Bhukya Dharma house, Bhagathveedu thanda",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 0.73,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/182906-9.4 Installing hand pumps",
+                "description": "Digging of bore well and installing handpump at Cremitoria, Mangaligudem village, Khammam Rural",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 0.72,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/184789-9.4 Installing hand pumps",
+                "description": "Digging of bore well and installing handpump at  Talari Papaiah house, Pedda Munagala village of Konijerla mandal",
+                "agency": "KHAMMAM(DISTRICT COLLECTOR KHAMMAM_IDA)",
+                "amount_lakh": 0.72,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/230721-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC Road from R and B Road to ZP GPF office, 27th ward division, Kothagudem Munipality",
+                "agency": "BHADRADRI KOTHAGUDEM(District Collector Bhadradri Ktdm_IDA)",
+                "amount_lakh": 4.31,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2025-2026\/104"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18189\/2025-2026\/230722-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Cc Road from Velugu office to DPRE office at 27th Ward, Kothagudem",
+                "agency": "BHADRADRI KOTHAGUDEM(District Collector Bhadradri Ktdm_IDA)",
+                "amount_lakh": 4.2,
+                "date": "",
+                "letter_no": "LN\/MP18189\/2025-2026\/105"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Khammam_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "T. Lakshmi Kantamma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "T. Lakshmi Kantamma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "T. Lakshmi Kantamma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Jalagam Kondala Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Jalagam Kondala Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Jalagam Vengala Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Jalagam Vengala Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "P. V. Rangaiah Naidu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Tammineni Veerabhadram",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1998",
+                "member": "Nadendla Bhaskara Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Renuka Chowdhary",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Renuka Chowdhary",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Nama Nageswara Rao",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2014",
+                "member": "Ponguleti Srinivas Reddy",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2019",
+                "member": "Nama Nageswara Rao",
+                "party": "Telangana Rashtra Samithi"
+            },
+            {
+                "year": "2024",
+                "member": "Ramasahayam Raghuram Reddy",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "R. Raghuram Reddy",
+                "winner_party": "INC",
+                "winner_votes": 766929,
+                "winner_pct": 61.29,
+                "runner_up": "Nama Nageswara Rao",
+                "runner_party": "BRS",
+                "runner_votes": 299082,
+                "runner_pct": 23.9,
+                "margin_votes": 467847,
+                "margin_pct": 37.39,
+                "nota_votes": 6782,
+                "nota_pct": 0.54,
+                "turnout_pct": 76.09
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Nama Nageswara Rao",
+                "winner_party": "TRS",
+                "winner_votes": 567459,
+                "winner_pct": 49.78,
+                "runner_up": "Renuka Chowdhury",
+                "runner_party": "INC",
+                "runner_votes": 399397,
+                "runner_pct": 35.04,
+                "margin_votes": 168062,
+                "margin_pct": 14.74,
+                "nota_votes": 15832,
+                "nota_pct": 1.39,
+                "turnout_pct": 75.3
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ponguleti Srinivasa Reddy",
+                "winner_party": "YSRCP",
+                "winner_votes": 422434,
+                "winner_pct": 35.68,
+                "runner_up": "Nama Nageswara Rao",
+                "runner_party": "TDP",
+                "runner_votes": 410230,
+                "runner_pct": 34.65,
+                "margin_votes": 12204,
+                "margin_pct": 1.03,
+                "nota_votes": 4991,
+                "nota_pct": 0.42,
+                "turnout_pct": 82.2
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Nama Nageswara Rao",
+                "winner_party": "TDP",
+                "winner_votes": 469368,
+                "winner_pct": 45.39,
+                "runner_up": "Renuka Chowdhury",
+                "runner_party": "INC",
+                "runner_votes": 344920,
+                "runner_pct": 33.36,
+                "margin_votes": 124448,
+                "margin_pct": 12.03,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Renuka Chowdhury",
+                "winner_party": "INC",
+                "winner_votes": 518047,
+                "winner_pct": 50.63,
+                "runner_up": "Nama Nageswara Rao",
+                "runner_party": "TDP",
+                "runner_votes": 409159,
+                "runner_pct": 39.99,
+                "margin_votes": 108888,
+                "margin_pct": 10.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 78.79
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Renuka Chowdhury",
+                "winner_party": "INC",
+                "winner_votes": 328596,
+                "winner_pct": 35.85,
+                "runner_up": "Baby Swarna Kumari Maddineni",
+                "runner_party": "TDP",
+                "runner_votes": 320198,
+                "runner_pct": 34.93,
+                "margin_votes": 8398,
+                "margin_pct": 0.92,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.18
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "N. Bhaskara Rao",
+                "winner_party": "INC",
+                "winner_votes": 363747,
+                "winner_pct": 40.3,
+                "runner_up": "Tammineni Veerabhadram",
+                "runner_party": "CPI(M)",
+                "runner_votes": 352083,
+                "runner_pct": 39.01,
+                "margin_votes": 11664,
+                "margin_pct": 1.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.65
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Tammineni Veerabhadram",
+                "winner_party": "CPI(M)",
+                "winner_votes": 374675,
+                "winner_pct": 42.82,
+                "runner_up": "P. V. Rangayya Naidu",
+                "runner_party": "INC",
+                "runner_votes": 311384,
+                "runner_pct": 35.59,
+                "margin_votes": 63291,
+                "margin_pct": 7.23,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.64
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "P. V. Rangayya Naidu",
+                "winner_party": "INC",
+                "winner_votes": 316186,
+                "winner_pct": 44.2,
+                "runner_up": "Tammineni Veerabhadram",
+                "runner_party": "CPI(M)",
+                "runner_votes": 310268,
+                "runner_pct": 43.37,
+                "margin_votes": 5918,
+                "margin_pct": 0.83,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.18
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Jalagam Vengala Rao",
+                "winner_party": "INC",
+                "winner_votes": 388461,
+                "winner_pct": 49.68,
+                "runner_up": "Y. Radhakrishna Murthy",
+                "runner_party": "CPI(M)",
+                "runner_votes": 329209,
+                "runner_pct": 42.1,
+                "margin_votes": 59252,
+                "margin_pct": 7.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 78.38
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Jalagam Vengala Rao",
+                "winner_party": "INC",
+                "winner_votes": 261056,
+                "winner_pct": 44.7,
+                "runner_up": "Nallamala Prasad Rao",
+                "runner_party": "CPI",
+                "runner_votes": 169557,
+                "runner_pct": 29.04,
+                "margin_votes": 91499,
+                "margin_pct": 15.67,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.27
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Jalagam Kondala Rao",
+                "winner_party": "INC(I)",
+                "winner_votes": 201559,
+                "winner_pct": 42.13,
+                "runner_up": "Upendraiah Samineni",
+                "runner_party": "INC(U)",
+                "runner_votes": 106076,
+                "runner_pct": 22.17,
+                "margin_votes": 95483,
+                "margin_pct": 19.96,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.01
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Jalagam Kondala Rao",
+                "winner_party": "INC",
+                "winner_votes": 208617,
+                "winner_pct": 51.3,
+                "runner_up": "Y. Radhakrishna Murthy",
+                "runner_party": "CPI(M)",
+                "runner_votes": 122628,
+                "runner_pct": 30.16,
+                "margin_votes": 85989,
+                "margin_pct": 21.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.38
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Lakshmi Kantamma",
+                "winner_party": "INC",
+                "winner_votes": 137830,
+                "winner_pct": 36.94,
+                "runner_up": "Chekuri Kasaiah",
+                "runner_party": "TPS",
+                "runner_votes": 121369,
+                "runner_pct": 32.53,
+                "margin_votes": 16461,
+                "margin_pct": 4.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.14
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Lakshmi Kantamma",
+                "winner_party": "INC",
+                "winner_votes": 200534,
+                "winner_pct": 53.12,
+                "runner_up": "M. K. Rao",
+                "runner_party": "CPI(M)",
+                "runner_votes": 89206,
+                "runner_pct": 23.63,
+                "margin_votes": 111328,
+                "margin_pct": 29.49,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 78.86
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Lakshmi Kantamma",
+                "winner_party": "INC",
+                "winner_votes": 163806,
+                "winner_pct": 49.78,
+                "runner_up": "T. B. Vittal Rao",
+                "runner_party": "CPI",
+                "runner_votes": 151746,
+                "runner_pct": 46.11,
+                "margin_votes": 12060,
+                "margin_pct": 3.67,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.25
+            }
+        }
+    }
+}

@@ -1,0 +1,665 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 82
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 68
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 106,
+        "starred_count": 12,
+        "unstarred_count": 94,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Constraints faced by FPIs",
+                "type": "Starred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Nuclear Power Generation Under Atomic Energy Programme",
+                "type": "Starred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS360_7GaY3g.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Implementation of Schemes by PRIs",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3734_NiIAyf.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Development of Tourism Circuits and Destinations in Karnataka",
+                "type": "Starred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS302_PgdOzD.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Excessive Use of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3312_D8hQUr.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Groundwater Depletion, Water Conservation and Sustainable Water Management",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3103_mwozDU.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Regulation of Digital Media Platforms",
+                "type": "Unstarred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2928_93v65c.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Reducing Carbon Emissions",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2629_XwiPwD.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Achievements of Banks in Priority Sector Lending targets in Karnataka",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2372_3284xL.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Mental Health Challenges",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2119_yQU003.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Post-Harvest Losses, Food Processing Infrastructure and Farmers Income",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2012_xeUcQj.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Private Sector Participation in the Space Sector",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1686_2XgT69.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Review of Progress of Rooftop Solar Installations",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1698_2rIKl9.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Assessment of Competitiveness of Heavy Industries Sector",
+                "type": "Starred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS124_jYoMAs.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Khelo India Infrastructure in Karnataka",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1253_dKmWo0.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "18,186,0,2,7",
+        "allocated_cr": 15.55,
+        "expenditure_cr": 7.07,
+        "works_recommended": 104,
+        "works_sanctioned": 83,
+        "works_completed": 33,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2024-2025\/170697-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of  rooms in GHP School, Dindadahalli, Davanagere Talluk.",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2024-2025\/169407-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Khabarastan in Davanagere North Constituency near P.B. Road in Davanagere City",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 25,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2024-2025\/169438-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of Room in Karnataka public school in Nyamati",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/170675-10.6 Street lights",
+                "description": "Installation of Highmast lights near Sri Ramadevara temple and Sri vinayaka temple road in Vinayakanagara village of Kumbaluru Grampanchayat, Harihar taluk",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/176570-2.1 Construction of bus-sheds or bus-stops",
+                "description": "construction of bus stand in muginagundi village",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/176556-6.3 Construction of toilet blocks",
+                "description": "construction of Toilets blocks in Finearts college in davanagere",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 12,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/176569-6.4 Development of playground",
+                "description": "construction of school compound",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/176553-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "continuation work of Khabarastan in Davanagere North Constituency near P.B. Road in Davanagere City",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 25,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/169447-1.5 Construction of community centers and community halls",
+                "description": "Construction of Sri Gullamma Seva Trust Samudhaya Bhavana in Thyavanige village, Channagiri Talluk of Mayakonda Constituency.",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/176552-1.3 Construction of buildings for community cultural activities",
+                "description": "construction of cultural hall in goguddu village",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/169408-1.5 Construction of community centers and community halls",
+                "description": "Construction of samudaya Bhavana in Kamalapura village of Harihar Taluk, Davanagere District",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/188251-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of buildings for community cultural activities",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/188259-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of trus in ghps school sri rama badavane nittuvalli",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/178243-1.5 Construction of community centers and community halls",
+                "description": "Construction of room for dairy in holesirigere",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/188255-1.5 Construction of community centers and community halls",
+                "description": "Construction of milk dairy room in Navilehalu",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/188252-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-sheds or bus-stops in kukkuvada",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/188256-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus-sheds or bus-stops in kakkaragolla",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/188260-1.5 Construction of community centers and community halls",
+                "description": "Construction of dining hall in shadhimahal in honnali",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/188257-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of buildings for community cultural activities in anabur",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18084\/2025-2026\/188263-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "construction of Pacs room in kokkanur",
+                "agency": "Davanagere(DEPUTY COMMISSIONER DAUANAGERE_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18084\/2024-2025\/32"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Davanagere_Lok_Sabha_constituency",
+        "swing_count": 4,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1971",
+                "member": "Kondajji Basappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Kondajji Basappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "T. V. Chandrashekharappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Channaiah Odeyar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Channaiah Odeyar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Channaiah Odeyar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Gowdara Mallikarjunappa",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Shamanuru Shivashankarappa",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Gowdara Mallikarjunappa",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "G. M. Siddeshwara",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "G. M. Siddeshwara",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "G. M. Siddeshwara",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "G. M. Siddeshwara",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Prabha Mallikarjun",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Prabha Mallikarjun",
+                "winner_party": "INC",
+                "winner_votes": 633059,
+                "winner_pct": 47.95,
+                "runner_up": "Gayithri Siddeshwara",
+                "runner_party": "BJP",
+                "runner_votes": 606965,
+                "runner_pct": 45.97,
+                "margin_votes": 26094,
+                "margin_pct": 1.98,
+                "nota_votes": 3124,
+                "nota_pct": 0.24,
+                "turnout_pct": 77.27
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "G. M. Siddeshwara",
+                "winner_party": "BJP",
+                "winner_votes": 652996,
+                "winner_pct": 54.66,
+                "runner_up": "H.B. Manjappa",
+                "runner_party": "INC",
+                "runner_votes": 483294,
+                "runner_pct": 40.46,
+                "margin_votes": 169702,
+                "margin_pct": 14.2,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.19
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "G. M. Siddeshwara",
+                "winner_party": "BJP",
+                "winner_votes": 518894,
+                "winner_pct": 46.54,
+                "runner_up": "S. S. Mallikarjun",
+                "runner_party": "INC",
+                "runner_votes": 501287,
+                "runner_pct": 44.96,
+                "margin_votes": 17607,
+                "margin_pct": 1.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.23
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "G. M. Siddeswara",
+                "winner_party": "BJP",
+                "winner_votes": 423447,
+                "winner_pct": 46.67,
+                "runner_up": "S. S. Mallikarjuna",
+                "runner_party": "INC",
+                "runner_votes": 421423,
+                "runner_pct": 46.45,
+                "margin_votes": 2024,
+                "margin_pct": 0.22,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "G. M. Siddeswara",
+                "winner_party": "BJP",
+                "winner_votes": 370499,
+                "winner_pct": 40.7,
+                "runner_up": "S. S. Mallikarjun",
+                "runner_party": "INC",
+                "runner_votes": 337823,
+                "runner_pct": 37.11,
+                "margin_votes": 32676,
+                "margin_pct": 3.59,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "G. Mallikarjunappa",
+                "winner_party": "BJP",
+                "winner_votes": 398969,
+                "winner_pct": 46.93,
+                "runner_up": "Shamanur Shivashankarappa",
+                "runner_party": "INC",
+                "runner_votes": 382700,
+                "runner_pct": 45.02,
+                "margin_votes": 16269,
+                "margin_pct": 1.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.5
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Shamanur Shiva Shankarappa",
+                "winner_party": "INC",
+                "winner_votes": 343704,
+                "winner_pct": 42.21,
+                "runner_up": "G. Mallikarjunappa",
+                "runner_party": "BJP",
+                "runner_votes": 332372,
+                "runner_pct": 40.82,
+                "margin_votes": 11332,
+                "margin_pct": 1.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.06
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "G. Mallikarjunappa",
+                "winner_party": "BJP",
+                "winner_votes": 268962,
+                "winner_pct": 36.81,
+                "runner_up": "S. H. Patel",
+                "runner_party": "JD",
+                "runner_votes": 171875,
+                "runner_pct": 23.52,
+                "margin_votes": 97087,
+                "margin_pct": 13.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Channaiah Odeyar",
+                "winner_party": "INC",
+                "winner_votes": 237542,
+                "winner_pct": 39.85,
+                "runner_up": "S. A. Rabindranath",
+                "runner_party": "BJP",
+                "runner_votes": 237087,
+                "runner_pct": 39.78,
+                "margin_votes": 455,
+                "margin_pct": 0.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Channaiah Odeyar",
+                "winner_party": "INC",
+                "winner_votes": 369969,
+                "winner_pct": 52.31,
+                "runner_up": "K. G. Maheswarappa",
+                "runner_party": "JD",
+                "runner_votes": 293849,
+                "runner_pct": 41.55,
+                "margin_votes": 76120,
+                "margin_pct": 10.76,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.82
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Channaiah Odeyar",
+                "winner_party": "INC",
+                "winner_votes": 290003,
+                "winner_pct": 54.09,
+                "runner_up": "K. G. Maheswarappa",
+                "runner_party": "JP",
+                "runner_votes": 224262,
+                "runner_pct": 41.82,
+                "margin_votes": 65741,
+                "margin_pct": 12.27,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.67
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "T. V. Chandrashekharappa",
+                "winner_party": "INC(I)",
+                "winner_votes": 238506,
+                "winner_pct": 55.58,
+                "runner_up": "Kondajji Basappa",
+                "runner_party": "JP",
+                "runner_votes": 97510,
+                "runner_pct": 22.72,
+                "margin_votes": 140996,
+                "margin_pct": 32.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.15
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Kondajji Basappa",
+                "winner_party": "INC",
+                "winner_votes": 244200,
+                "winner_pct": 59.24,
+                "runner_up": "K. G. Maheswarappa",
+                "runner_party": "JP",
+                "runner_votes": 152078,
+                "runner_pct": 36.89,
+                "margin_votes": 92122,
+                "margin_pct": 22.35,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.33
+            }
+        }
+    }
+}

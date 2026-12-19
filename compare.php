@@ -1,97 +1,130 @@
 <?php
-// compare.php - Head-to-Head "Neta vs Neta" Comparison Engine
+// compare.php - Head-to-Head 2 or 3 Candidates Comparison Engine + CSV Export
 require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/includes/db.php';
 
 $all_mps = get_mps('all')['data'];
 $all_mlas = get_mlas('all')['data'];
 
-// Build unified selectable catalog
 $catalog = [];
 foreach ($all_mps as $m) {
+    $mc = $m['constituency_en'] ?? $m['constituency'];
     $catalog[] = [
-        'key' => 'mp:' . $m['name'],
+        'key' => 'mp:' . $m['name'] . '|' . $mc,
         'type' => 'mp',
-        'label' => $m['name'] . ' — ' . ($m['constituency_en'] ?? $m['constituency']) . ' (MP, ' . $m['state'] . ')',
+        'label' => $m['name'] . ' — ' . $mc . ' (MP, ' . $m['state'] . ')',
         'data' => $m
     ];
 }
 foreach ($all_mlas as $m) {
+    $mc = $m['constituency_en'] ?? $m['constituency'];
     $catalog[] = [
-        'key' => 'mla:' . $m['name'],
+        'key' => 'mla:' . $m['name'] . '|' . $mc,
         'type' => 'mla',
         'label' => $m['name'] . ' — ' . $m['constituency'] . ' (MLA, ' . $m['state'] . ')',
         'data' => $m
     ];
 }
 
+if (!function_exists('kp_find_in_catalog')) {
 function kp_find_in_catalog($catalog, $query_name, $query_type, $default_idx) {
     if ($query_name !== '') {
         $filtered = $query_type
             ? array_values(array_filter($catalog, fn($c) => $c['type'] === $query_type))
             : $catalog;
         $data_list = array_map(fn($c) => $c['data'], $filtered);
-        $matched = kp_find_representative($data_list, $query_name);
+        $qConst = '';
+        if (strpos($query_name, '|') !== false) {
+            list($query_name, $qConst) = explode('|', $query_name, 2);
+        }
+        $matched = kp_find_representative($data_list, $query_name, $qConst);
         if ($matched) {
             foreach ($filtered as $c) {
                 if ($c['data'] === $matched) return $c;
             }
         }
     }
-    return $catalog[$default_idx] ?? $catalog[0];
+    return ($default_idx !== null && isset($catalog[$default_idx])) ? $catalog[$default_idx] : null;
+}
 }
 
-// Parse GET params (supports either rep1=mp:Name or rep1=Name&rep1_type=mp)
 $r1_raw = trim($_GET['rep1'] ?? '');
 $r2_raw = trim($_GET['rep2'] ?? '');
+$r3_raw = trim($_GET['rep3'] ?? '');
 $r1_type = strtolower(trim($_GET['rep1_type'] ?? ''));
 $r2_type = strtolower(trim($_GET['rep2_type'] ?? ''));
+$r3_type = strtolower(trim($_GET['rep3_type'] ?? ''));
 
 if (strpos($r1_raw, ':') !== false) { list($r1_type, $r1_raw) = explode(':', $r1_raw, 2); }
 if (strpos($r2_raw, ':') !== false) { list($r2_type, $r2_raw) = explode(':', $r2_raw, 2); }
+if (strpos($r3_raw, ':') !== false) { list($r3_type, $r3_raw) = explode(':', $r3_raw, 2); }
 
-$rep1_item = kp_find_in_catalog($catalog, $r1_raw, $r1_type, 10); // Default: Chirag Paswan (Hajipur)
-$rep2_item = kp_find_in_catalog($catalog, $r2_raw, $r2_type, 27); // Default: Ravi Shankar Prasad (Patna Sahib)
+$rep1_item = kp_find_in_catalog($catalog, $r1_raw, $r1_type, 10) ?? $catalog[0];
+$rep2_item = kp_find_in_catalog($catalog, $r2_raw, $r2_type, 27) ?? $catalog[1];
+$rep3_item = ($r3_raw !== '') ? kp_find_in_catalog($catalog, $r3_raw, $r3_type, null) : null;
 
-$r1 = $rep1_item['data'];
-$r2 = $rep2_item['data'];
-$m1 = kp_rep_metrics($r1, $rep1_item['type'] === 'mp');
-$m2 = kp_rep_metrics($r2, $rep2_item['type'] === 'mp');
+$selected = [
+    ['item' => $rep1_item, 'color' => '#E3771C', 'border' => 'border-brandOrange', 'bg' => 'bg-brandOrange'],
+    ['item' => $rep2_item, 'color' => '#152B5D', 'border' => 'border-brandNavy', 'bg' => 'bg-brandNavy'],
+];
+if ($rep3_item) {
+    $selected[] = ['item' => $rep3_item, 'color' => '#2D643D', 'border' => 'border-brandGreen', 'bg' => 'bg-brandGreen'];
+}
 
+foreach ($selected as &$s) {
+    $s['metrics'] = kp_rep_metrics($s['item']['data'], $s['item']['type'] === 'mp');
+}
+unset($s);
+
+// 1-Click CSV Download
+if (isset($_GET['download']) && $_GET['download'] === 'csv') {
+    $csv_rows = [];
+    foreach ($selected as $s) {
+        $d = $s['item']['data'];
+        $m = $s['metrics'];
+        $csv_rows[] = [$d['name'], strtoupper($s['item']['type']), $d['state'], $d['constituency_en'] ?? $d['constituency'], $d['party'] ?? '', $m['score'], $m['grade'], $m['attendance'], $m['questions'], $m['debates'], $m['election_result']['winner_pct'] ?? '', $m['assets_cr'], $m['criminal_cases'], $m['education']];
+    }
+    kp_send_csv(
+        'knowpolitics-comparison.csv',
+        ['Name', 'House', 'State', 'Constituency', 'Party', 'Verified Score', 'Grade', 'Attendance %', 'Questions', 'Debates', 'Latest Vote %', 'Declared Assets (Cr)', 'Pending Criminal Cases', 'Education'],
+        $csv_rows
+    );
+}
+
+$page_title = 'Compare 2–3 Representatives (Assets, Cases, Education & Score) | KNOW POLITICS';
 include __DIR__ . '/includes/header.php';
 ?>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 
-<main class="flex-grow bg-offwhite py-10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<main class="flex-grow bg-offwhite py-8 sm:py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
 
         <!-- Header -->
-        <div class="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div>
                 <div class="flex items-center gap-2 text-xs text-textMuted font-bold uppercase tracking-wider mb-2">
                     <a href="./" class="hover:text-brandTeal"><?php echo __t('nav_home'); ?></a>
                     <span>/</span>
-                    <span class="text-slateNavy">⚔️ <?php echo ($current_lang === 'hi') ? 'नेता बनाम नेता तुलना' : 'Neta vs Neta Comparison'; ?></span>
+                    <span class="text-slateNavy">⚔️ <?php echo ($current_lang === 'hi') ? '2–3 नेताओं की तुलना' : 'Compare 2–3 Candidates'; ?></span>
                 </div>
-                <h1 class="text-3xl sm:text-4xl font-black text-slateNavy tracking-tight">
-                    ⚔️ <?php echo ($current_lang === 'hi') ? 'दो जनप्रतिनिधियों की सीधी तुलना करें' : 'Compare Representatives Head-to-Head'; ?>
+                <h1 class="text-2xl sm:text-4xl font-black text-slateNavy tracking-tight">
+                    ⚔️ <?php echo ($current_lang === 'hi') ? '2 या 3 जनप्रतिनिधियों की सीधी तुलना करें' : 'Compare 2–3 Representatives Side-by-Side'; ?>
                 </h1>
-                <p class="text-sm text-slate-600 mt-1">
-                    Compare Attendance, Parliamentary Questions, MPLADS/MLALADS Fund Utilization, Assets & Citizens Score side-by-side.
+                <p class="text-xs sm:text-sm text-slate-600 mt-1">
+                    Compare Assets, Criminal Cases, Education, Attendance, Questions, 2024 Vote Share &amp; Verified Score.
                 </p>
             </div>
-            <!-- Popular Matchups -->
             <div class="flex flex-wrap gap-2 text-xs">
-                <a href="compare?rep1=mp:चिराग&rep2=mp:रवि शंकर" class="px-3 py-1.5 rounded-xl bg-white border border-slate-300 hover:border-brandOrange font-bold text-slateNavy shadow-sm">Hajipur vs Patna Sahib</a>
-                <a href="compare?rep1=mp:संजय सेठ&rep2=mp:निशिकान्त" class="px-3 py-1.5 rounded-xl bg-white border border-slate-300 hover:border-brandOrange font-bold text-slateNavy shadow-sm">Ranchi vs Godda</a>
+                <a href="compare?rep1=mp:चिराग&rep2=mp:रवि शंकर&rep3=mp:मीसा" class="px-3 py-1.5 rounded-xl bg-white border border-slate-300 hover:border-brandOrange font-bold text-slateNavy shadow-sm">3-Way Bihar Matchup</a>
+                <a href="compare?rep1=<?php echo urlencode($rep1_item['key']); ?>&rep2=<?php echo urlencode($rep2_item['key']); ?><?php echo $rep3_item ? '&rep3=' . urlencode($rep3_item['key']) : ''; ?>&download=csv" class="px-3.5 py-1.5 rounded-xl bg-brandOrange text-white font-black shadow-sm">⬇ Export CSV</a>
             </div>
         </div>
 
-        <!-- Selector Form -->
-        <form method="GET" action="compare" class="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm mb-8 grid grid-cols-1 md:grid-cols-11 gap-4 items-end">
-            <div class="md:col-span-5">
-                <label class="block text-xs font-black uppercase text-brandOrange mb-1.5">Representative A</label>
-                <select name="rep1" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm font-bold text-slateNavy focus:outline-none focus:border-brandOrange">
+        <!-- 3-Slot Selector Form -->
+        <form method="GET" action="compare" class="bg-white border border-slate-200 rounded-3xl p-5 sm:p-6 shadow-sm grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
+            <div class="md:col-span-3">
+                <label class="block text-xs font-black uppercase text-brandOrange mb-1.5">Candidate A</label>
+                <select name="rep1" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-xs font-bold text-slateNavy">
                     <?php foreach ($catalog as $c): ?>
                         <option value="<?php echo htmlspecialchars($c['key']); ?>" <?php echo ($c['key'] === $rep1_item['key']) ? 'selected' : ''; ?>>
                             <?php echo htmlspecialchars($c['label']); ?>
@@ -100,53 +133,68 @@ include __DIR__ . '/includes/header.php';
                 </select>
             </div>
 
-            <div class="md:col-span-1 text-center font-black text-xl text-slate-400 pb-2">VS</div>
+            <div class="md:col-span-3">
+                <label class="block text-xs font-black uppercase text-brandNavy mb-1.5">Candidate B</label>
+                <select name="rep2" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-xs font-bold text-slateNavy">
+                    <?php foreach ($catalog as $c): ?>
+                        <option value="<?php echo htmlspecialchars($c['key']); ?>" <?php echo ($c['key'] === $rep2_item['key']) ? 'selected' : ''; ?>>
+                            <?php echo htmlspecialchars($c['label']); ?>
+                        </option>
+                    <?php endforeach; ?>
+                </select>
+            </div>
 
-            <div class="md:col-span-5 flex gap-3 items-end">
-                <div class="flex-1">
-                    <label class="block text-xs font-black uppercase text-brandNavy mb-1.5">Representative B</label>
-                    <select name="rep2" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 text-sm font-bold text-slateNavy focus:outline-none focus:border-brandNavy">
-                        <?php foreach ($catalog as $c): ?>
-                            <option value="<?php echo htmlspecialchars($c['key']); ?>" <?php echo ($c['key'] === $rep2_item['key']) ? 'selected' : ''; ?>>
-                                <?php echo htmlspecialchars($c['label']); ?>
-                            </option>
-                        <?php endforeach; ?>
-                    </select>
-                </div>
-                <button type="submit" class="bg-brandOrange hover:bg-brandOrangeDark text-white font-black text-sm px-6 py-3 rounded-xl shadow transition-all flex-shrink-0">
-                    Compare
+            <div class="md:col-span-4">
+                <label class="block text-xs font-black uppercase text-brandGreen mb-1.5">Candidate C (Optional 3rd)</label>
+                <select name="rep3" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-xs font-bold text-slateNavy">
+                    <option value="">-- None (2-Way Compare) --</option>
+                    <?php foreach ($catalog as $c): ?>
+                        <option value="<?php echo htmlspecialchars($c['key']); ?>" <?php echo ($rep3_item && $c['key'] === $rep3_item['key']) ? 'selected' : ''; ?>>
+                            <?php echo htmlspecialchars($c['label']); ?>
+                        </option>
+                    <?php endforeach; ?>
+                </select>
+            </div>
+
+            <div class="md:col-span-2">
+                <button type="submit" class="w-full bg-brandOrange hover:bg-brandOrangeDark text-white font-black text-sm py-2.5 rounded-xl shadow transition-all">
+                    Compare Now
                 </button>
             </div>
         </form>
 
         <!-- Head-to-Head Hero Cards -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
-            <?php foreach ([[$r1, $m1, $rep1_item['type'], 'border-brandOrange', 'bg-brandOrange'], [$r2, $m2, $rep2_item['type'], 'border-brandNavy', 'bg-brandNavy']] as $idx => $pair):
-                list($r, $m, $rtype, $bdr, $bg) = $pair;
-                $other_score = ($idx === 0) ? $m2['score'] : $m1['score'];
-                $is_winner = $m['score'] > $other_score;
+        <?php
+        $valid_scores = array_values(array_filter(array_map(fn($s) => $s['metrics']['score'], $selected), fn($v) => $v !== null));
+        $top_score = $valid_scores ? max($valid_scores) : null;
+        ?>
+        <div class="grid grid-cols-1 <?php echo count($selected) === 3 ? 'md:grid-cols-3' : 'md:grid-cols-2'; ?> gap-6">
+            <?php foreach ($selected as $s):
+                $r = $s['item']['data'];
+                $m = $s['metrics'];
+                $rtype = $s['item']['type'];
             ?>
-                <div class="bg-white border-2 <?php echo $bdr; ?> rounded-3xl p-6 shadow-sm flex items-center justify-between gap-4 relative">
-                    <?php if ($is_winner): ?>
-                        <span class="absolute -top-3 right-6 px-3 py-1 rounded-full bg-emerald-600 text-white text-[11px] font-black shadow">🏆 HIGHER CITIZENS SCORE</span>
+                <div class="bg-white border-2 <?php echo $s['border']; ?> rounded-3xl p-5 shadow-sm flex items-center justify-between gap-3 relative">
+                    <?php if ($m['score'] !== null && $m['score'] === $top_score): ?>
+                        <span class="absolute -top-3 right-5 px-2.5 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-black shadow">🏆 TOP SCORE</span>
                     <?php endif; ?>
-                    <div class="flex items-center gap-4 min-w-0">
+                    <div class="flex items-center gap-3 min-w-0">
                         <?php if (!empty($r['image'])): ?>
-                            <img src="<?php echo htmlspecialchars($r['image']); ?>" alt="" class="w-16 h-20 rounded-2xl object-cover border-2 border-slate-200 flex-shrink-0">
+                            <img src="<?php echo htmlspecialchars($r['image']); ?>" alt="" loading="lazy" class="w-14 h-16 rounded-2xl object-cover border-2 border-slate-200 flex-shrink-0">
                         <?php else: ?>
-                            <div class="w-16 h-20 rounded-2xl <?php echo $bg; ?> text-white font-black text-2xl flex items-center justify-center flex-shrink-0">
+                            <div class="w-14 h-16 rounded-2xl <?php echo $s['bg']; ?> text-white font-black text-xl flex items-center justify-center flex-shrink-0">
                                 <?php echo htmlspecialchars(kp_avatar_initials($r['name'])); ?>
                             </div>
                         <?php endif; ?>
                         <div class="min-w-0">
                             <span class="text-[10px] font-black uppercase px-2 py-0.5 rounded bg-slate-100 text-slate-700"><?php echo strtoupper($rtype); ?> • <?php echo htmlspecialchars($r['state']); ?></span>
-                            <h2 class="text-xl font-black text-slateNavy truncate mt-1"><?php echo htmlspecialchars($r['name']); ?></h2>
+                            <h2 class="text-base font-black text-slateNavy truncate mt-1"><?php echo htmlspecialchars($r['name']); ?></h2>
                             <div class="text-xs font-bold text-brandTeal truncate">📍 <?php echo htmlspecialchars($r['constituency_en'] ?? $r['constituency']); ?></div>
-                            <a href="report-card?type=<?php echo $rtype; ?>&name=<?php echo urlencode($r['name']); ?>" class="inline-block mt-2 text-xs font-bold text-brandNavy hover:underline">Full Report Card →</a>
+                            <a href="report-card?type=<?php echo $rtype; ?>&name=<?php echo urlencode($r['name']); ?>&const=<?php echo urlencode($r['constituency_en'] ?? $r['constituency']); ?>" class="inline-block mt-1 text-[11px] font-bold text-brandNavy hover:underline">Full Report Card →</a>
                         </div>
                     </div>
-                    <div class="text-center flex-shrink-0 bg-slate-50 px-4 py-3 rounded-2xl border border-slate-200">
-                        <div class="text-3xl font-black text-slateNavy"><?php echo $m['score']; ?></div>
+                    <div class="text-center flex-shrink-0 bg-slate-50 px-3 py-2 rounded-2xl border border-slate-200">
+                        <div class="text-2xl font-black text-slateNavy"><?php echo $m['score'] !== null ? $m['score'] : 'N/A'; ?></div>
                         <div class="text-[10px] font-black text-brandOrange uppercase">Grade <?php echo $m['grade']; ?></div>
                     </div>
                 </div>
@@ -156,37 +204,38 @@ include __DIR__ . '/includes/header.php';
         <!-- Comparison Table + Chart -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
             <div class="lg:col-span-7 bg-white border border-slate-200 rounded-3xl p-6 shadow-sm overflow-x-auto">
-                <h3 class="text-lg font-black text-slateNavy mb-4">📋 Metric-by-Metric Breakdown</h3>
-                <table class="w-full text-sm">
+                <h3 class="text-lg font-black text-slateNavy mb-4">📋 Parameter-by-Parameter Comparison</h3>
+                <table class="w-full text-xs sm:text-sm min-w-[540px]">
                     <thead>
-                        <tr class="border-b border-slate-200 text-xs uppercase text-slate-500">
+                        <tr class="border-b border-slate-200 text-[11px] uppercase text-slate-500">
                             <th class="text-left py-3">Parameter</th>
-                            <th class="text-center py-3 text-brandOrange"><?php echo htmlspecialchars($r1['name']); ?></th>
-                            <th class="text-center py-3 text-brandNavy"><?php echo htmlspecialchars($r2['name']); ?></th>
+                            <?php foreach ($selected as $s): ?>
+                                <th class="text-center py-3 text-slateNavy"><?php echo htmlspecialchars($s['item']['data']['name']); ?></th>
+                            <?php endforeach; ?>
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-slate-100 font-semibold">
                         <?php
-                        $rows = [
-                            ['Citizens Score', $m1['score'] . '/100', $m2['score'] . '/100', $m1['score'] <=> $m2['score']],
-                            ['Session Attendance', $m1['attendance'] . '%', $m2['attendance'] . '%', $m1['attendance'] <=> $m2['attendance']],
-                            ['Questions Asked', $m1['questions'], $m2['questions'], $m1['questions'] <=> $m2['questions']],
-                            ['Debates Participated', $m1['debates'], $m2['debates'], $m1['debates'] <=> $m2['debates']],
-                            ['Fund Utilization', $m1['util_pct'] . '% (₹' . $m1['spent_cr'] . ' Cr)', $m2['util_pct'] . '% (₹' . $m2['spent_cr'] . ' Cr)', $m1['util_pct'] <=> $m2['util_pct']],
-                            ['Pending Criminal Cases', $m1['criminal_cases'], $m2['criminal_cases'], $m2['criminal_cases'] <=> $m1['criminal_cases']],
-                            ['Declared Assets', '₹' . $m1['assets_cr'] . ' Cr', '₹' . $m2['assets_cr'] . ' Cr', 0],
-                            ['Education', $m1['education'], $m2['education'], 0],
+                        $affDetAll = kp_load_json_cached('data/affidavit_details.json');
+                        $params = [
+                            ['Verified Record Score', fn($s) => $s['metrics']['score'] !== null ? ($s['metrics']['score'] . '/100') : 'Pending Sync'],
+                            ['Latest Mandate Vote Share (ECI)', fn($s) => !empty($s['metrics']['election_result']['winner_pct']) ? ($s['metrics']['election_result']['winner_pct'] . '%') : 'Pending Sync'],
+                            ['Latest Victory Margin', fn($s) => !empty($s['metrics']['election_result']['margin_votes']) ? (number_format((int)$s['metrics']['election_result']['margin_votes']) . ' votes') : 'Pending Sync'],
+                            ['Questions Asked (PRS)', fn($s) => $s['metrics']['questions'] !== null ? $s['metrics']['questions'] : 'See Sansad / PRS'],
+                            ['MPLADS Expenditure (MoSPI)', fn($s) => $s['metrics']['fund_spent_cr'] !== null ? ('₹' . $s['metrics']['fund_spent_cr'] . ' Cr' . (!empty($s['metrics']['fund_allocated_cr']) ? ' / ₹' . $s['metrics']['fund_allocated_cr'] . ' Cr' : '')) : 'N/A'],
+                            ['Pending Criminal Cases (ECI)', fn($s) => $s['metrics']['criminal_cases'] === null ? 'Pending Sync' : ($s['metrics']['criminal_cases'] === 0 ? 'Clean (0)' : $s['metrics']['criminal_cases'] . ' Case(s)' . (!empty($s['metrics']['serious_crime']) ? ' [Serious]' : ''))],
+                            ['Declared Assets (MyNeta)', fn($s) => $s['metrics']['assets_cr'] !== null ? ('₹' . $s['metrics']['assets_cr'] . ' Cr') : 'Pending Sync'],
+                            ['Liabilities (MyNeta)', fn($s) => $s['metrics']['liabilities_cr'] !== null ? ('₹' . $s['metrics']['liabilities_cr'] . ' Cr') : 'Pending Sync'],
+                            ['Self Profession (Form-26)', fn($s) => ($affDetAll[$s['metrics']['myneta_url']]['profession'] ?? '') ?: '—'],
+                            ['Education (ECI Form-26)', fn($s) => $s['metrics']['education'] ?? 'Pending Sync'],
                         ];
-                        foreach ($rows as $row):
+                        foreach ($params as $p):
                         ?>
                             <tr class="hover:bg-slate-50">
-                                <td class="py-3 text-slate-600"><?php echo $row[0]; ?></td>
-                                <td class="py-3 text-center <?php echo $row[3] > 0 ? 'text-emerald-700 font-black bg-emerald-50/50 rounded-lg' : 'text-slateNavy'; ?>">
-                                    <?php echo htmlspecialchars((string)$row[1]); ?> <?php echo $row[3] > 0 ? '✓' : ''; ?>
-                                </td>
-                                <td class="py-3 text-center <?php echo $row[3] < 0 ? 'text-emerald-700 font-black bg-emerald-50/50 rounded-lg' : 'text-slateNavy'; ?>">
-                                    <?php echo htmlspecialchars((string)$row[2]); ?> <?php echo $row[3] < 0 ? '✓' : ''; ?>
-                                </td>
+                                <td class="py-3 text-slate-600"><?php echo $p[0]; ?></td>
+                                <?php foreach ($selected as $s): ?>
+                                    <td class="py-3 text-center text-slateNavy"><?php echo htmlspecialchars((string)$p[1]($s)); ?></td>
+                                <?php endforeach; ?>
                             </tr>
                         <?php endforeach; ?>
                     </tbody>
@@ -194,10 +243,8 @@ include __DIR__ . '/includes/header.php';
             </div>
 
             <div class="lg:col-span-5 bg-white border border-slate-200 rounded-3xl p-6 shadow-sm">
-                <h3 class="text-lg font-black text-slateNavy mb-4">📊 Visual Performance Radar</h3>
-                <div class="h-80">
-                    <canvas id="compareChart"></canvas>
-                </div>
+                <h3 class="text-lg font-black text-slateNavy mb-4">📊 Visual Performance Comparison</h3>
+                <div class="h-80"><canvas id="compareChart"></canvas></div>
             </div>
         </div>
 
@@ -211,31 +258,21 @@ document.addEventListener('DOMContentLoaded', () => {
         new Chart(ctx, {
             type: 'bar',
             data: {
-                labels: ['Citizens Score', 'Attendance %', 'Fund Util %', 'Questions', 'Debates'],
-                datasets: [
-                    {
-                        label: <?php echo json_encode($r1['name']); ?>,
-                        data: [<?php echo $m1['score']; ?>, <?php echo $m1['attendance']; ?>, <?php echo $m1['util_pct']; ?>, <?php echo min(100, $m1['questions']); ?>, <?php echo min(100, $m1['debates']); ?>],
-                        backgroundColor: '#E3771C',
-                        borderRadius: 6
-                    },
-                    {
-                        label: <?php echo json_encode($r2['name']); ?>,
-                        data: [<?php echo $m2['score']; ?>, <?php echo $m2['attendance']; ?>, <?php echo $m2['util_pct']; ?>, <?php echo min(100, $m2['questions']); ?>, <?php echo min(100, $m2['debates']); ?>],
-                        backgroundColor: '#152B5D',
-                        borderRadius: 6
-                    }
-                ]
+                labels: ['Verified Score', 'Vote Share %', 'Assets (Cr, capped 100)'],
+                datasets: <?php echo json_encode(array_map(function($s) {
+                    $m = $s['metrics'];
+                    $vp = (float)($m['election_result']['winner_pct'] ?? 0);
+                    return [
+                        'label' => $s['item']['data']['name'],
+                        'data' => [(int)($m['score'] ?? 0), $vp, min(100, (float)($m['assets_cr'] ?? 0))],
+                        'backgroundColor' => $s['color'],
+                        'borderRadius' => 6
+                    ];
+                }, $selected)); ?>
             },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: { legend: { position: 'bottom' } },
-                scales: { y: { beginAtZero: true, max: 100 } }
-            }
+            options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom' } }, scales: { y: { beginAtZero: true, max: 100 } } }
         });
     }
 });
 </script>
-
 <?php include __DIR__ . '/includes/footer.php'; ?>

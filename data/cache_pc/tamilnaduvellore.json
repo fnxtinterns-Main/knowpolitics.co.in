@@ -1,0 +1,702 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 35
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 163,
+        "starred_count": 14,
+        "unstarred_count": 149,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Citizen-centric Transport Services in Vellore District",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Railway Connectivity And Passenger Services In Vellore District",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4055_W7HCM0.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Strengthening of Cooperative Institutions in Vellore",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3845_DIJF9j.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Promotion of Cultural and Agro-Tourism in Vellore",
+                "type": "Starred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS307_J3vOuR.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Healthy Diets for Children",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3296_HBhEr3.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Integrated Water Governance and Sustainable Water Resource Management",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3030_wHjZGr.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Advancing Monsoon Science, Climate Research and Weather Forecasting",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2970_9cPrNw.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Sustainable Fisheries Management",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2587_OcWnyd.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Strengthening Higher Education for Emerging Technologies",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2458_813Yi1.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Strengthening Drug Safety and Regulation",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2186_7bn9iE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Water Sustainability and Feedstock Use in Ethanol Production",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2007_i4BNMV.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Roadmap for Creation of Robust Semiconductor Talent Pipeline",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1745_OLZ0vL.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Transgender Persons (Protection of Rights) Amendment Act, 2026",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1510_MkiVtM.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Eco-Tourism Development and Community-based Conservation in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1246_AZsv2I.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Safety Measures for Hazardous Chemicals",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU983_kfhYWV.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,365,0,2,7",
+        "allocated_cr": 16.16,
+        "expenditure_cr": 5.54,
+        "works_recommended": 101,
+        "works_sanctioned": 76,
+        "works_completed": 46,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200534-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter at Thenputhupattu Melpallipattu Panchyat Anaicut Union",
+                "agency": "VELLORE(DISTRICT COLLECTOR VELLORE_IDA)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200536-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter at Near Petrol Bunk Back Side asanampattu road Gururajapalayam Panchyat Anaicut Union",
+                "agency": "VELLORE(DISTRICT COLLECTOR VELLORE_IDA)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200572-5.2 Construction of public irrigation facilities",
+                "description": "Construction of Sewage Channel at PWD Nagar Vanjur village Katpadi Union.",
+                "agency": "VELLORE(DISTRICT COLLECTOR VELLORE_IDA)",
+                "amount_lakh": 15.98,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200535-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter at Near MGR Arts and Science College agram Panchyat Anaicut Union",
+                "agency": "VELLORE(DISTRICT COLLECTOR VELLORE_IDA)",
+                "amount_lakh": 10.99,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200559-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus Shelter at Thattimanapalli Village Gudiyatham Union.",
+                "agency": "VELLORE(DISTRICT COLLECTOR VELLORE_IDA)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200538-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter at kallaparai Goundar kottai bus stop asanampattu Panchyat Anaicut Union",
+                "agency": "VELLORE(DISTRICT COLLECTOR VELLORE_IDA)",
+                "amount_lakh": 10.99,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/209589-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus Shelter at Veppankuppam (Primary Health Centre) in Anaicut Union",
+                "agency": "VELLORE(DISTRICT COLLECTOR VELLORE_IDA)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200525-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter at Kodaiyanchi Panchyat Natrampalli union.",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 10.97,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200537-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter at Thollapalli Bus stop Thollapalli Panchyat Anaicut Union",
+                "agency": "VELLORE(DISTRICT COLLECTOR VELLORE_IDA)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200527-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter at Vadakkupattu Panchyat Natrampalli union.",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 10.36,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200568-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus Shelter at Lakshamanapuram Sevur Village Gudiyatham Union.",
+                "agency": "VELLORE(DISTRICT COLLECTOR VELLORE_IDA)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200526-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter at Avarangkuppam Panchyat Natrampalli union.",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 10.5,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200459-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus Shelter at Pallalakuppam Panchyat Pernambut Union.",
+                "agency": "VELLORE(DISTRICT COLLECTOR VELLORE_IDA)",
+                "amount_lakh": 10.99,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/209593-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus Shelter at Alasandapuram Bus Stop in Natrampalli Union.",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 10.96,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/211850-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of bus shelter at Vadacheri A Colony in Vadacheri village Madhanur Union",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 7.44,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200531-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter at near Auto Stand Melkuppam Panchyat Madhanur Union.",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 10.7,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200506-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter at Kailasakiri Road Near Suburayan Kovil Ward 4 Uthayendram Town.",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200505-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter at Kailasakiri Road Naidu Street, Ward 9 Uthayendram Town.",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/200451-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus Shelter at aithambattu Panchyat Madahnur Union.",
+                "agency": "Tirupathur(District Collector Tirupathur_IDA)",
+                "amount_lakh": 10.82,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP870\/2025-2026\/209588-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus Shelter at Chinna Palli Kuppam (Primary Health Centre) in Anaicut Union",
+                "agency": "VELLORE(DISTRICT COLLECTOR VELLORE_IDA)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP870\/2025-2026\/23"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Vellore_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "DMK",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "T Abdul Wahid",
+                "party": "INC"
+            },
+            {
+                "year": "1967",
+                "member": "Kuchelar",
+                "party": "DMK"
+            },
+            {
+                "year": "1971",
+                "member": "R. P. Ulaganambi",
+                "party": "DMK"
+            },
+            {
+                "year": "1977",
+                "member": "V. Dhandayuthapani",
+                "party": "INC(O)"
+            },
+            {
+                "year": "1980",
+                "member": "A. K. A. Abdul Samad",
+                "party": "Independent"
+            },
+            {
+                "year": "1984",
+                "member": "A. C. Shanmugam",
+                "party": "AIADMK"
+            },
+            {
+                "year": "1989",
+                "member": "A. K. A. Abdul Samad",
+                "party": "INC"
+            },
+            {
+                "year": "1991",
+                "member": "B. Akber Pasha",
+                "party": "INC"
+            },
+            {
+                "year": "1998",
+                "member": "N. T. Shanmugam",
+                "party": "PMK"
+            },
+            {
+                "year": "1999",
+                "member": "N. T. Shanmugam",
+                "party": "PMK"
+            },
+            {
+                "year": "2004",
+                "member": "K. M. Kader Mohideen",
+                "party": "DMK"
+            },
+            {
+                "year": "2009",
+                "member": "Abdul Rahman",
+                "party": "DMK"
+            },
+            {
+                "year": "2014",
+                "member": "B. Senguttuvan",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "Kathir Anand",
+                "party": "DMK"
+            },
+            {
+                "year": "2024",
+                "member": "Kathir Anand",
+                "party": "DMK"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "D.M.K. Anand",
+                "winner_party": "DMK",
+                "winner_votes": 568692,
+                "winner_pct": 50.35,
+                "runner_up": "A. C. Shanmugam",
+                "runner_party": "BJP",
+                "runner_votes": 352990,
+                "runner_pct": 31.25,
+                "margin_votes": 215702,
+                "margin_pct": 19.1,
+                "nota_votes": 8736,
+                "nota_pct": 0.77,
+                "turnout_pct": 73.53
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Kathir Anand",
+                "winner_party": "DMK",
+                "winner_votes": 485340,
+                "winner_pct": 47.21,
+                "runner_up": "A. C. Shanmugam",
+                "runner_party": "AIADMK",
+                "runner_votes": 477199,
+                "runner_pct": 46.42,
+                "margin_votes": 8141,
+                "margin_pct": 0.79,
+                "nota_votes": 9417,
+                "nota_pct": 0.92,
+                "turnout_pct": 71.46
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "B. Senguttuvan",
+                "winner_party": "AIADMK",
+                "winner_votes": 383719,
+                "winner_pct": 39.35,
+                "runner_up": "A. C. Shanmugam",
+                "runner_party": "BJP",
+                "runner_votes": 324326,
+                "runner_pct": 33.26,
+                "margin_votes": 59393,
+                "margin_pct": 6.09,
+                "nota_votes": 7100,
+                "nota_pct": 0.73,
+                "turnout_pct": 74.31
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Abdul Rahman",
+                "winner_party": "DMK",
+                "winner_votes": 360474,
+                "winner_pct": 49.84,
+                "runner_up": "L. K. M. B. Vasu",
+                "runner_party": "AIADMK",
+                "runner_votes": 253081,
+                "runner_pct": 34.99,
+                "margin_votes": 107393,
+                "margin_pct": 14.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.61
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "K. M. Kader Mohideen",
+                "winner_party": "DMK",
+                "winner_votes": 436642,
+                "winner_pct": 58.46,
+                "runner_up": "A. Santhanam",
+                "runner_party": "AIADMK",
+                "runner_votes": 258032,
+                "runner_pct": 34.55,
+                "margin_votes": 178610,
+                "margin_pct": 23.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.2
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "N. T. Shanmugam",
+                "winner_party": "PMK",
+                "winner_votes": 324547,
+                "winner_pct": 47.08,
+                "runner_up": "Mohamed Asif",
+                "runner_party": "AIADMK",
+                "runner_votes": 298862,
+                "runner_pct": 43.35,
+                "margin_votes": 25685,
+                "margin_pct": 3.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.97
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "N. T. Shanmugam",
+                "winner_party": "PMK",
+                "winner_votes": 331035,
+                "winner_pct": 49.12,
+                "runner_up": "T. A. Mohammed Saqhy",
+                "runner_party": "DMK",
+                "runner_votes": 304630,
+                "runner_pct": 45.2,
+                "margin_votes": 26405,
+                "margin_pct": 3.92,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.98
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "B. Akber Pasha",
+                "winner_party": "INC",
+                "winner_votes": 383177,
+                "winner_pct": 61.7,
+                "runner_up": "P. Shanmugam",
+                "runner_party": "DMK",
+                "runner_votes": 184008,
+                "runner_pct": 29.63,
+                "margin_votes": 199169,
+                "margin_pct": 32.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.07
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "A. K. A. Abdul Samad",
+                "winner_party": "INC",
+                "winner_votes": 356637,
+                "winner_pct": 54.2,
+                "runner_up": "M. Abdul Lathief",
+                "runner_party": "DMK",
+                "runner_votes": 195787,
+                "runner_pct": 29.75,
+                "margin_votes": 160850,
+                "margin_pct": 24.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.2
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "A. C. Shanmugam",
+                "winner_party": "AIADMK",
+                "winner_votes": 284416,
+                "winner_pct": 52.93,
+                "runner_up": "A. M. Ramalingam",
+                "runner_party": "DMK",
+                "runner_votes": 209693,
+                "runner_pct": 39.02,
+                "margin_votes": 74723,
+                "margin_pct": 13.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.97
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "A. K. A. Abdul Samad",
+                "winner_party": "Independent",
+                "winner_votes": 232567,
+                "winner_pct": 55.11,
+                "runner_up": "V. Dhandayuthapani",
+                "runner_party": "JP",
+                "runner_votes": 153021,
+                "runner_pct": 36.26,
+                "margin_votes": 79546,
+                "margin_pct": 18.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.82
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "V. Dhandayuthapani",
+                "winner_party": "INC(O)",
+                "winner_votes": 220994,
+                "winner_pct": 49.22,
+                "runner_up": "A. K. A. Abdul Samad",
+                "runner_party": "Independent",
+                "runner_votes": 217833,
+                "runner_pct": 48.51,
+                "margin_votes": 3161,
+                "margin_pct": 0.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.66
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "R. P. Ulaganambi",
+                "winner_party": "DMK",
+                "winner_votes": 221512,
+                "winner_pct": 57.13,
+                "runner_up": "T. Manavalan",
+                "runner_party": "INC(O)",
+                "runner_votes": 136191,
+                "runner_pct": 35.12,
+                "margin_votes": 85321,
+                "margin_pct": 22,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.57
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Kuchelar",
+                "winner_party": "DMK",
+                "winner_votes": 203887,
+                "winner_pct": 55.83,
+                "runner_up": "A. Jayaraman",
+                "runner_party": "INC",
+                "runner_votes": 134155,
+                "runner_pct": 36.74,
+                "margin_votes": 69732,
+                "margin_pct": 19.09,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.23
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "T Abdul Wahid",
+                "winner_party": "INC",
+                "winner_votes": 114872,
+                "winner_pct": 41.03,
+                "runner_up": "N. Sivaraj",
+                "runner_party": "RPI",
+                "runner_votes": 90906,
+                "runner_pct": 32.47,
+                "margin_votes": 23966,
+                "margin_pct": 8.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.06
+            }
+        }
+    }
+}

@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 84
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 143,
+        "starred_count": 8,
+        "unstarred_count": 135,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Freight Earnings of Railways",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4013_pACR37.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Impact Of Super El-Nino",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4088_TUja6N.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Pendency of Cases before NCLT",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3574_uob8nm.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Contaminated Drinking Water Sources",
+                "type": "Starred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS278_aTCV68.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Project under NEC",
+                "type": "Unstarred",
+                "ministry": "Development Of North Eastern Region",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2826_AyIH6Y.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Delay in Projects under PMGSY",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2548_8UGC5p.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Rise in Digital Payment Frauds",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2432_dgiqQb.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Wildlife Deaths Linked to Heatwaves",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2456_lOZbB3.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Poshan Tracker Compliance",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2235_oULDIf.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "HIV\/AIDS Prevention Programme",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2238_tHfb0p.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Udyam Assist Portal",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1892_Vlih8E.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Auction of Commercial Coal Mines",
+                "type": "Starred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS144_2RJqPo.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "GAIS for Fishermen",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1548_E9mQKx.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Artificial Intelligence and Skill India Initiatives",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1318_I3PVH1.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Increase in Airfare",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU712_L2QPdJ.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,262,0,2,7",
+        "allocated_cr": 19.86,
+        "expenditure_cr": 11.35,
+        "works_recommended": 206,
+        "works_sanctioned": 148,
+        "works_completed": 51,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2024-2025\/136994-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road and drain leading from Ambadas Kshirsagar's house to Shamraoji Pawar's house at khartalegaon ta. Bhatkuli dist amravati",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 7.95,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2024-2025\/136522-1.5 Construction of community centers and community halls",
+                "description": "CONSTRUCTION OF COMMUNITY HALL , AT RAMABAI AMBEDKAR NAGAR , DARYAPUR DIST AMRAVATI",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2024-2025\/136992-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction Of Boundry Wall Near Ekvira English School , Chandur Ta. Daryapur Dist Amravati",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 19.99,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2024-2025\/136993-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction Of Drain From Vishwanath Khope's house near Najma Patel Urdu School , ward no 8 daryapur dist amravati",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2024-2025\/164640-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "construction of drainage from shahadevrao ingle house to umari men rod at Wadalgavhan Ta. daryapur",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2024-2025\/136520-1.5 Construction of community centers and community halls",
+                "description": "CONSTRUCTION OF COMMUNITY HALL , AT GAGLANI NAGAR , PRABHAG NO 9 AMRAVATI CITY",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 19.99,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2024-2025\/178885-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Ward No 6 , Wadner Gangai , ta Daryapur",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2025-2026\/166840-10.2 Lighting of public spaces",
+                "description": "Prabhag  no. 4. To supply all in one integrated solar device to the playground at Jameel Colony , Under Amravati Municiple Corparation",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2025-2026\/166839-10.2 Lighting of public spaces",
+                "description": "Supply of all in one integrated solar device in the playground in Budh Vihar area in the open space of Anusya Colony, Shegaon Rahatgaon Road.Under Amravati Municiple Corporation",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2025-2026\/166838-10.2 Lighting of public spaces",
+                "description": "Prabhag  No. 11. Supply of all in one integrated solar device in the auditorium of Siddharth Sports Club, Fraserpura. Under Amravati Municiple Corporation",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2025-2026\/166836-10.2 Lighting of public spaces",
+                "description": "Prabhag  No. 11. Supply of all in one integrated solar device to the playground at Siddharth Sports Club, frejarpura , Under Municipal Corporation Amravati,",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2025-2026\/188956-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Installation of paving blocks in front of Gulab Rao Zodpe house at Faizpura under N. P. Achalpur.",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 6.87,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2025-2026\/71"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2024-2025\/136532-1.5 Construction of community centers and community halls",
+                "description": "CONSTRUCTION COMMUNITY HALL AT  WARD NO 9 WALMIKI NAGAR , DARYAPUR , DIST AMRAVATI",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2025-2026\/200115-6.11 Purchase of sports equipment, except consumable items",
+                "description": "Providing equipment in the gym at Janak Residency, Navi Wasti Badnera.",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2025-2026\/92"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2024-2025\/136716-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "CONSTRUCTION OF BOUNDRY WALL AT KOTAMI GRAAMPANCHAYAT DAHENDRI TAQ. CHIKHALDARA DIST AMRAVATI",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 9.94,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2025-2026\/217109-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of road at mominpura  from ismail bhai house to ibrahim bal hous at achalpur municiple corporation",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 6.93,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2025-2026\/103"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2025-2026\/189777-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of road at waki ta. bhatkuli",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 7.82,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2025-2026\/77"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2024-2025\/145331-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of road at Khartalegaon Ta.Bhatkuli From Gunwant Kuche Home To Dnyaneshvar Navare Home",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 6.94,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2024-2025\/180045-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of road at ard no 2 purnanagar ta bhatkuli",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18112\/2025-2026\/243544-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of wall compound at Banosa Memon Jamaat graveyard area under N.P. Daryapur.",
+                "agency": "AMRAVATI(DISTRICT COLLECTOR AMRAVATI_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18112\/2025-2026\/150"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Amravati_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "SS",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Anandrao Adsul",
+                "party": "SS"
+            },
+            {
+                "year": "2014",
+                "member": "Anandrao Adsul",
+                "party": "SS"
+            },
+            {
+                "year": "2019",
+                "member": "Navneet Kaur Rana",
+                "party": "Independent"
+            },
+            {
+                "year": "2024",
+                "member": "Balwant Baswant Wankhade",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Balwant Wankhade",
+                "winner_party": "INC",
+                "winner_votes": 526271,
+                "winner_pct": 44.8,
+                "runner_up": "Navneet Kaur Rana",
+                "runner_party": "BJP",
+                "runner_votes": 506540,
+                "runner_pct": 43.12,
+                "margin_votes": 19731,
+                "margin_pct": 1.68,
+                "nota_votes": 2544,
+                "nota_pct": 0.22,
+                "turnout_pct": 63.82
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Navneet Kaur Rana",
+                "winner_party": "Independent",
+                "winner_votes": 510947,
+                "winner_pct": 45.95,
+                "runner_up": "Anandrao Adsul",
+                "runner_party": "SS",
+                "runner_votes": 473996,
+                "runner_pct": 42.61,
+                "margin_votes": 36951,
+                "margin_pct": 3.32,
+                "nota_votes": 5322,
+                "nota_pct": 0.48,
+                "turnout_pct": 60.76
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Anandrao Adsul",
+                "winner_party": "SS",
+                "winner_votes": 467212,
+                "winner_pct": 46.72,
+                "runner_up": "Navneet Kaur Rana",
+                "runner_party": "NCP",
+                "runner_votes": 329280,
+                "runner_pct": 32.93,
+                "margin_votes": 137932,
+                "margin_pct": 13.79,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.29
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Anandrao Adsul",
+                "winner_party": "SS",
+                "winner_votes": 314286,
+                "winner_pct": 42.91,
+                "runner_up": "Rajendra Gavai",
+                "runner_party": "RPI(G)",
+                "runner_votes": 252570,
+                "runner_pct": 34.48,
+                "margin_votes": 61716,
+                "margin_pct": 8.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.45
+            }
+        }
+    }
+}

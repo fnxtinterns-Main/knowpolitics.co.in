@@ -1,0 +1,536 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 84
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 62
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 112,
+        "starred_count": 12,
+        "unstarred_count": 100,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Implementation Of Kavach 4 0 On South East Central Railway",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3929_oIZtTz.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Inter-State Trade",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3872_FfPrqP.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Cycling League of India under the Fit India Movement",
+                "type": "Starred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS306_kCVAgi.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Scientific and Technology-based Systems for Wildlife Conservation",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3508_LRNAsy.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Holistic Development of Tourist Destinations",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3515_Ymm7Sa.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of AMRUT 2 0",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3022_tT0QXq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of MAHA Water Mission",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3032_wL2qqT.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Recruitments in NMDC and NMDC Steel Limited",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2754_4Cr4mK.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Sickle Cell Anemia in Bastar",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2288_BZVzEt.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Rowghat-Jagdalpur Rail Project",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1836_6A7yZn.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Implementation of Schemes to promote Natural and Organic Farming",
+                "type": "Starred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS127_vkMD5k.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Development of Reservoirs and Amrit Sarovars",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1480_y6sIim.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Digital Skill Development Platform",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1187_FbDIpm.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "One Nation One Fertilizer Scheme",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU944_vor0Tn.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "8,92,0,2,7",
+        "allocated_cr": 15.7,
+        "expenditure_cr": 7.56,
+        "works_recommended": 261,
+        "works_sanctioned": 218,
+        "works_completed": 59,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/145571-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "gram panchayat gudra me 150 metre c.c.road nirman karya",
+                "agency": "SUKMA(Collector Sukma_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/145568-11.1 Construction of culverts and bridges",
+                "description": "gram panchayat gudra se ganjenar pahunch marg par 02 metre span puliya nirman karya",
+                "agency": "SUKMA(Collector Sukma_IDA)",
+                "amount_lakh": 6.93,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/145573-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "gram panchayat permaras ke litiras para me 150 metre c.c.road nirman karya",
+                "agency": "SUKMA(Collector Sukma_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18048\/2024-2025\/145569-6.2 Construction of rooms and halls in school and colleges",
+                "description": "chhindgarh higher secondary school bhavan marammat karya",
+                "agency": "SUKMA(Collector Sukma_IDA)",
+                "amount_lakh": 4.83,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/145575-11.1 Construction of culverts and bridges",
+                "description": "gram dhodra me 02 metre span puliya nirman karya",
+                "agency": "SUKMA(Collector Sukma_IDA)",
+                "amount_lakh": 6.74,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/145567-1.5 Construction of community centers and community halls",
+                "description": "gram panchayat budadi me rashan dukan hetu bhavan nirman karya",
+                "agency": "SUKMA(Collector Sukma_IDA)",
+                "amount_lakh": 4.86,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/149429-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "tarlaguda panchayat me 300 metre c.c.road nirman karya",
+                "agency": "BIJAPUR(Collector Bijapur_IDA)",
+                "amount_lakh": 8.91,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/147785-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "gram lendra bhataguda para me talaab se mitku para tak 300 metre c.c.road nirman karya",
+                "agency": "BASTAR(DISTRICT COLLECTOR BASTAR_IDA)",
+                "amount_lakh": 8.99,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/147650-11.1 Construction of culverts and bridges",
+                "description": "gram sonabeda me sagram ghar ke pas se devdongar marg me 03 metre puliya nirman karya",
+                "agency": "KONDAGAON(DISTRICT COLLECTOR KONDAGAON_IDA)",
+                "amount_lakh": 8.98,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/147649-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "primary school se ramdev ghar tak 300 metre c.c.road nirman karya",
+                "agency": "KONDAGAON(DISTRICT COLLECTOR KONDAGAON_IDA)",
+                "amount_lakh": 8.99,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/149427-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "ram mandir prangan ke samip shed nirman karya",
+                "agency": "BIJAPUR(Collector Bijapur_IDA)",
+                "amount_lakh": 4.52,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/149426-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "gram panchayat kotapalli me 300 metre c.c.road nirman karya",
+                "agency": "BIJAPUR(Collector Bijapur_IDA)",
+                "amount_lakh": 8.78,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2025-2026\/160981-1.3 Construction of buildings for community cultural activities",
+                "description": "gram puspal devgudi ke samip sanskritik bhavan nirman karya",
+                "agency": "SUKMA(Collector Sukma_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/147781-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "primary school ondarguda me boundary wall nirman karya",
+                "agency": "BASTAR(DISTRICT COLLECTOR BASTAR_IDA)",
+                "amount_lakh": 5.83,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/147774-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "alekh mahima narawand ke samip shed nirman karya",
+                "agency": "BASTAR(DISTRICT COLLECTOR BASTAR_IDA)",
+                "amount_lakh": 4.86,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2025-2026\/165599-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "gram turangur me prabhu ghar se jabbe para tak 200 metre c.c. sadak nirman karya",
+                "agency": "BASTAR(DISTRICT COLLECTOR BASTAR_IDA)",
+                "amount_lakh": 6.76,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2024-2025\/145556-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "gram duggabengal me fagnu ghar se mohan ghar tak 200 metre c.c.road nirman karya",
+                "agency": "NARAYANPUR(Collector Narayanpur_IDA)",
+                "amount_lakh": 6.86,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2025-2026\/165605-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "gram kurandi ke rashan dukan se bargad chauk tak 300 metre c.c. sadak nirman karya",
+                "agency": "BASTAR(DISTRICT COLLECTOR BASTAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2025-2026\/165602-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "gram garawand khurd ke negiguda para me sethiya para se khet tak 200 metre c.c. sadak nirman karya",
+                "agency": "BASTAR(DISTRICT COLLECTOR BASTAR_IDA)",
+                "amount_lakh": 6.97,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18048\/2025-2026\/195606-1.5 Construction of community centers and community halls",
+                "description": "saraswati shishu mandir school bhairamgarh ke samip samudayik bhavan ka jirnodhar karya",
+                "agency": "BIJAPUR(Collector Bijapur_IDA)",
+                "amount_lakh": 8.4,
+                "date": "",
+                "letter_no": "LN\/MP18048\/2025-2026\/18"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bastar_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Lakhmu Bhawani",
+                "party": "Independent"
+            },
+            {
+                "year": "1967",
+                "member": "Jhadoo Ram Sunder Lal",
+                "party": "Independent"
+            },
+            {
+                "year": "1971",
+                "member": "Lambodar Baliar",
+                "party": "Independent"
+            },
+            {
+                "year": "1977",
+                "member": "Drig Pal Shah",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Laxman Karma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Manku Ram Sodhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Manku Ram Sodhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Manku Ram Sodhi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Mahendra Karma",
+                "party": "Independent"
+            },
+            {
+                "year": "1998",
+                "member": "Baliram Kashyap",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Baliram Kashyap",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Baliram Kashyap",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Baliram Kashyap",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2011",
+                "member": "Dinesh Kashyap",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Dinesh Kashyap",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Deepak Baij",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2024",
+                "member": "Mahesh Kashyap",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Mahesh Kashyap",
+                "winner_party": "BJP",
+                "winner_votes": 458398,
+                "winner_pct": 45.5,
+                "runner_up": "Kawasi Lakhma",
+                "runner_party": "INC",
+                "runner_votes": 403153,
+                "runner_pct": 40.02,
+                "margin_votes": 55245,
+                "margin_pct": 5.48,
+                "nota_votes": 36758,
+                "nota_pct": 3.65,
+                "turnout_pct": 68.46
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Deepak Baij",
+                "winner_party": "INC",
+                "winner_votes": 402527,
+                "winner_pct": 44.1,
+                "runner_up": "Baiduram Kashyap",
+                "runner_party": "BJP",
+                "runner_votes": 363545,
+                "runner_pct": 39.83,
+                "margin_votes": 38982,
+                "margin_pct": 4.27,
+                "nota_votes": 41667,
+                "nota_pct": 4.56,
+                "turnout_pct": 66.26
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Dinesh Kashyap",
+                "winner_party": "BJP",
+                "winner_votes": 385829,
+                "winner_pct": 50.11,
+                "runner_up": "Deepak Karma (Bunty)",
+                "runner_party": "INC",
+                "runner_votes": 261470,
+                "runner_pct": 33.96,
+                "margin_votes": 124359,
+                "margin_pct": 16.15,
+                "nota_votes": 38772,
+                "nota_pct": 5.04,
+                "turnout_pct": 59.32
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Baliram Kashyap",
+                "winner_party": "BJP",
+                "winner_votes": 249373,
+                "winner_pct": 44.16,
+                "runner_up": "Shankar Sodi",
+                "runner_party": "INC",
+                "runner_votes": 149111,
+                "runner_pct": 26.4,
+                "margin_votes": 100262,
+                "margin_pct": 17.75,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 47.33
+            }
+        }
+    }
+}

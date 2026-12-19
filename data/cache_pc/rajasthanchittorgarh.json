@@ -1,0 +1,547 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 159,
+        "starred_count": 18,
+        "unstarred_count": 141,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Progress under PM-JANMAN",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Millet Procurement And Distribution Under The Public Distribution System",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3926_z9wZw4.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Training and Capacity Building of Cooperatives",
+                "type": "Starred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS325_OSIqg0.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "National Helpline for Senior Citizens",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3695_TkUjeS.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Indian Culture Portal Version 2 0",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3481_XwTTpM.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Ek Ped Maa Ke Naam Campaign",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3511_6JEFtj.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "One Nation One Fertilizer Initiative",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3259_lEmcMq.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Integrating AYUSH Systems with Modern Healthcare System",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3447_LXbQrP.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "PM Jan Dhan Yojana",
+                "type": "Starred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS111_DiaW9b.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Digital Skill Development Platform",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1187_FbDIpm.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Kala Sanskriti Vikas Yojana and Repertory Grants",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1190_R1RDtm.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Expansion of Healthcare Facilities by ESIC",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1330_L77lxX.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Universal Immunisation Programme",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU943_Szb5Hn.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "One Nation One Fertilizer Scheme",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU944_vor0Tn.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Monitoring of Flight Operations",
+                "type": "Starred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS66_hhm8GS.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "28,341,0,2,7",
+        "allocated_cr": 19.3,
+        "expenditure_cr": 0.58,
+        "works_recommended": 190,
+        "works_sanctioned": 94,
+        "works_completed": 13,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2024-2025\/153659-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "GAV KARSANA ME BHARUJI KE MANDRIA KE PASS DOMA NIRMAN KARYA",
+                "agency": "CHITTORGARH(DISTRICT COLLECTOR CHITTORGARH_IDA)",
+                "amount_lakh": 2.95,
+                "date": "",
+                "letter_no": "LN\/MP720\/2024-2025\/371"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2024-2025\/153662-10.2 Lighting of public spaces",
+                "description": "Gav Karsana Me Gati Vale Bavaji ke pass High Maska Light Karya",
+                "agency": "CHITTORGARH(DISTRICT COLLECTOR CHITTORGARH_IDA)",
+                "amount_lakh": 0.99,
+                "date": "",
+                "letter_no": "LN\/MP720\/2024-2025\/372"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2024-2025\/153663-10.2 Lighting of public spaces",
+                "description": "Gav Pirana Me Mataji Vale Raste Par High Maska Light Karya",
+                "agency": "CHITTORGARH(DISTRICT COLLECTOR CHITTORGARH_IDA)",
+                "amount_lakh": 0.99,
+                "date": "",
+                "letter_no": "LN\/MP720\/2024-2025\/373"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2024-2025\/142128-9.7 Providing garbage collection and disposal systems",
+                "description": "GARAM PANCHAYAT ME KACHARA SAGRNHAN HETU VAHAN\/MINI TAKTAR",
+                "agency": "UDAIPUR(DISTRICT COLLECTOR UDAIPUR_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP720\/2024-2025\/367"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2024-2025\/145390-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GAV BHAT KHERI ME C.C. SADKA MAY NALI NIRMAN KARYA BHAGVAN DAS JI KE MAKAN SE RAMLAL JI AHIR KE MAKAN TAK",
+                "agency": "CHITTORGARH(DISTRICT COLLECTOR CHITTORGARH_IDA)",
+                "amount_lakh": 2.98,
+                "date": "",
+                "letter_no": "LN\/MP720\/2024-2025\/368"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2024-2025\/145396-5.2 Construction of public irrigation facilities",
+                "description": "BHATVADA MAHADEV JANDOLYA ME GAT NIRMAN KARYA",
+                "agency": "CHITTORGARH(DISTRICT COLLECTOR CHITTORGARH_IDA)",
+                "amount_lakh": 4.55,
+                "date": "",
+                "letter_no": "LN\/MP720\/2024-2025\/369"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2025-2026\/195782-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "GAO DINDOLI MAI MOKSHDHAM KI CHAR DIWARI NIRMAN KARY",
+                "agency": "CHITTORGARH(DISTRICT COLLECTOR CHITTORGARH_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP720\/2025-2026\/376"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2025-2026\/214784-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Dom construction work near Khakal Dev ji place in village Binota",
+                "agency": "CHITTORGARH(DISTRICT COLLECTOR CHITTORGARH_IDA)",
+                "amount_lakh": 6.86,
+                "date": "",
+                "letter_no": "LN\/MP720\/2025-2026\/379"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2025-2026\/180072-10.2 Lighting of public spaces",
+                "description": "GAV KHERMALIYA ME HIGH MASK LIGHT NIRMA KARY",
+                "agency": "PRATAPGARH(DISTRICT COLLECTOR PRATAPGARH_IDA)",
+                "amount_lakh": 1.47,
+                "date": "",
+                "letter_no": "LN\/MP720\/2024-2025\/374"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2025-2026\/219473-1.5 Construction of community centers and community halls",
+                "description": "GAO MULIYAKHERA MAI RUPA BAVJI MANDIR KE PAS SAMUDAYIK BHAWAN NIRMAN KARY WORKING AGENCY GRAM PANCHYAT PADLIYA",
+                "agency": "PRATAPGARH(DISTRICT COLLECTOR PRATAPGARH_IDA)",
+                "amount_lakh": 3.98,
+                "date": "",
+                "letter_no": "LN\/MP720\/2025-2026\/380"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2026-2027\/313221-10.6 Street lights",
+                "description": "Gavn Karsana me Meghwalo ke mohalle me Pol ke sath led light karya.",
+                "agency": "CHITTORGARH(DISTRICT COLLECTOR CHITTORGARH_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP720\/2026-2027\/570"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2026-2027\/313223-10.6 Street lights",
+                "description": "Gavn Karsana me Gayri mohalle me Pol ke sath led light karya.",
+                "agency": "CHITTORGARH(DISTRICT COLLECTOR CHITTORGARH_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP720\/2026-2027\/571"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2026-2027\/313224-10.6 Street lights",
+                "description": "Gavn Karsana me Menariya ke mohalle me Pol ke sath led light karya.",
+                "agency": "CHITTORGARH(DISTRICT COLLECTOR CHITTORGARH_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP720\/2026-2027\/572"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2026-2027\/303510-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Gawn Salera Kalan Me Talab Mandi ke pass Tin Shed Karya",
+                "agency": "UDAIPUR(DISTRICT COLLECTOR UDAIPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "25-Sep-2026",
+                "letter_no": "LN\/MP720\/2026-2027\/522"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2026-2027\/303523-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Gavn Chamariya Kheda Bhojlai me Tin Shed Karya",
+                "agency": "UDAIPUR(DISTRICT COLLECTOR UDAIPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "30-Sep-2026",
+                "letter_no": "LN\/MP720\/2026-2027\/526"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2026-2027\/303586-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Gavn Mahuda me Piplaj Mataji Mandir ke pass tin shed karya",
+                "agency": "UDAIPUR(DISTRICT COLLECTOR UDAIPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "30-Sep-2026",
+                "letter_no": "LN\/MP720\/2026-2027\/537"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2026-2027\/303649-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Gavn Sagatpura me Khaniyakhet ke Tin Shed Karya",
+                "agency": "UDAIPUR(DISTRICT COLLECTOR UDAIPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "30-Sep-2026",
+                "letter_no": "LN\/MP720\/2026-2027\/553"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2026-2027\/303663-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Gavn Tarawat me Hanuman chowk me Tin Shed Karya",
+                "agency": "UDAIPUR(DISTRICT COLLECTOR UDAIPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "30-Sep-2026",
+                "letter_no": "LN\/MP720\/2026-2027\/556"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2026-2027\/303692-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Gavn Mal Ki Toos me Bhil Basti me Tin Shed Karya",
+                "agency": "UDAIPUR(DISTRICT COLLECTOR UDAIPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "30-Sep-2026",
+                "letter_no": "LN\/MP720\/2026-2027\/559"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP720\/2025-2026\/227687-10.2 Lighting of public spaces",
+                "description": "GAO BADGAON MAI VEER TAJAJI CIRCLE PER HIGH MASK LIGHT KARY",
+                "agency": "UDAIPUR(DISTRICT COLLECTOR UDAIPUR_IDA)",
+                "amount_lakh": 4,
+                "date": "14-Oct-2025",
+                "letter_no": "LN\/MP720\/2025-2026\/381"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Chittorgarh_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Manikya Lal Verma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Omkar Lal Bohra",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Bishwanath Jhunjhunwala",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1977",
+                "member": "Shyam Sunder Somani",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Nirmla Kumari Shaktawat",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Nirmla Kumari Shaktawat",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Mahendra Singh Mewar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Jaswant Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Jaswant Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Udai Lal Anjana",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Shrichand Kriplani",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Shrichand Kriplani",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Girija Vyas",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Chandra Prakash Joshi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Chandra Prakash Joshi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Chandra Prakash Joshi",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Chandra Prakash Joshi",
+                "winner_party": "BJP",
+                "winner_votes": 888202,
+                "winner_pct": 59.26,
+                "runner_up": "Udai Lal Anjana",
+                "runner_party": "INC",
+                "runner_votes": 498325,
+                "runner_pct": 33.25,
+                "margin_votes": 389877,
+                "margin_pct": 26.01,
+                "nota_votes": 5590,
+                "nota_pct": null,
+                "turnout_pct": 68.61
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Chandra Prakash Joshi",
+                "winner_party": "BJP",
+                "winner_votes": 982942,
+                "winner_pct": 67.38,
+                "runner_up": "Gopal Singh Shekhawat",
+                "runner_party": "INC",
+                "runner_votes": 406695,
+                "runner_pct": 27.88,
+                "margin_votes": 576247,
+                "margin_pct": 39.5,
+                "nota_votes": 17528,
+                "nota_pct": 1.2,
+                "turnout_pct": 72.39
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Chandra Prakash Joshi",
+                "winner_party": "BJP",
+                "winner_votes": 703236,
+                "winner_pct": 59.95,
+                "runner_up": "Girija Vyas",
+                "runner_party": "INC",
+                "runner_votes": 386379,
+                "runner_pct": 32.94,
+                "margin_votes": 316857,
+                "margin_pct": 27.01,
+                "nota_votes": 20034,
+                "nota_pct": 1.71,
+                "turnout_pct": 64.45
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Girija Vyas",
+                "winner_party": "INC",
+                "winner_votes": 399663,
+                "winner_pct": 50.25,
+                "runner_up": "Shrichand Kriplani",
+                "runner_party": "BJP",
+                "runner_votes": 326885,
+                "runner_pct": 41.1,
+                "margin_votes": 72778,
+                "margin_pct": 9.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.64
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Shrichand Kriplani",
+                "winner_party": "BJP",
+                "winner_votes": 375385,
+                "winner_pct": 55.82,
+                "runner_up": "Vishwa Vijay Singh",
+                "runner_party": "INC",
+                "runner_votes": 239615,
+                "runner_pct": 35.63,
+                "margin_votes": 135770,
+                "margin_pct": 20.19,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.54
+            }
+        }
+    }
+}

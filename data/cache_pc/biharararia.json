@@ -1,0 +1,513 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 235,
+        "starred_count": 1,
+        "unstarred_count": 234,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Air Connectivity under RCS-UDAN",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "FHTCs under Jal Jeevan Mission",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Operationalisation Of Auctioned Mineral Blocks",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3923_XJtAvc.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Millet Procurement And Distribution Under The Public Distribution System",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3926_z9wZw4.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Programme Implementation And Mplads Reforms",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4006_lcz5Wb.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Progress under SMILE Scheme",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3728_5w1bqx.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Role of PFMS in Strengthening Direct Benefit Transfer",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3465_soKxfm.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Namo Bharat Regional Rapid Transit System",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3000_xDlvcO.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of AMRUT 2 0",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3022_tT0QXq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of MAHA Water Mission",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3032_wL2qqT.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "MPLADS Funds",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2887_YqZH4s.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Fisheries Cooperatives",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2598_wx05z4.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo Bharat Niti and Grassroots Sports Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2336_tQOJ0B.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "6,44,0,2,7",
+        "allocated_cr": 14.75,
+        "expenditure_cr": 14.45,
+        "works_recommended": 102,
+        "works_sanctioned": 101,
+        "works_completed": 39,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/133409-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PCC Road from Permeshwar Bhagat house to Ramdev Master house at ward no 15, uder Forbesganj Block.",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 4.48,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/147613-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 UTKARMIT  MADHYAMIK VIDYALAY , SONAMANI GODAM",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/147612-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 UCHCH MADHYAMIK VIDYALYA, RAMPUR MOHANPUR WEST",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/147611-6.16 Setting up of laboratories",
+                "description": "Purchase of Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 +2 RAJKIYAKRIT HIGH SCHOOL KUARI",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/147614-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 UCHCH MADHYAMIK VIDYALYA, BELWA",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/147615-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1  AL-SHAMS MILLIA COLLEGE ARARIA",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/148555-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 +2  UCCH VIDYALAY NARPATGANJ",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/148554-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 UCHCH MADHYAMIK VIDYALAY , ANCHRA NARPATGANJ",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/148552-6.16 Setting up of laboratories",
+                "description": "Purchase of Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 UHS GOKHLAPUR BMC",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/148553-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 +2 PROJECT GIRLS HIGH SCHOOL, NARPATGANJ",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/148550-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 UHS BELA REFUGEE NARPATGANJ",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/148551-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 UCHCH MADHYAMIK VIDYALAY , MAHESHPATTI NARPATGANJ",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/153919-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 UCHCH MADHYAMIK VIDYALAY , KAROR DIGHLI",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/153918-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 +2 Girls High School  KALIYAGANJ Plasi",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/153937-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 U.M.S.BHAG PARWAHA fORBISGANJ",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/153939-6.16 Setting up of laboratories",
+                "description": "Purchase of Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 UCHCH MADHYAMIK VIDYALYA,  BATURBARI Araria",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/153938-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 +2 U.M.S. BARHARA  Raniganj",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/153944-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 +2 Mahatma Gandhi Smarak High Schoo ARARIA R.S",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/153943-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 +2 High School Araria",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP418\/2024-2025\/153942-6.16 Setting up of laboratories",
+                "description": "Purchase of  Equipment and furniture\/accessories for setting up Laboratories as per enclosed list in following schools\/institutions: 1 +2 Girls High School Araria",
+                "agency": "ARARIA(DISTRICT PLANNING OFFICER ARARIA_IDA)",
+                "amount_lakh": 24.75,
+                "date": "",
+                "letter_no": "LN\/MP418\/2024-2025\/31"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Araria_Lok_Sabha_constituency",
+        "swing_count": 3,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2004",
+                "member": "Sukdeo Paswan",
+                "party": "BJP"
+            },
+            {
+                "year": "2009",
+                "member": "Zakr Hussain Khan",
+                "party": "LJP"
+            },
+            {
+                "year": "2014",
+                "member": "Taslimuddin",
+                "party": "RJD"
+            },
+            {
+                "year": "2018",
+                "member": "Sarfaraz Alam",
+                "party": "RJD"
+            },
+            {
+                "year": "2019",
+                "member": "Pradeep Kumar Singh",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Pradeep Kumar Singh",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री प्रदीप कुमार सिंह (Pradeep Kumar Singh)",
+                "winner_party": "BJP",
+                "winner_votes": 600146,
+                "winner_pct": 47.91,
+                "runner_up": "Md. Shahnawaz Alam",
+                "runner_party": "RJD",
+                "runner_votes": 580052,
+                "runner_pct": 46.31,
+                "margin_votes": 20094,
+                "margin_pct": 1.6,
+                "nota_votes": 13504,
+                "nota_pct": 1.08,
+                "turnout_pct": 61.93
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Pradeep Kumar Singh",
+                "winner_party": "BJP",
+                "winner_votes": 618434,
+                "winner_pct": 52.87,
+                "runner_up": "Sarfaraz Alam",
+                "runner_party": "RJD",
+                "runner_votes": 481193,
+                "runner_pct": 41.14,
+                "margin_votes": 137241,
+                "margin_pct": 11.73,
+                "nota_votes": 20618,
+                "nota_pct": 1.76,
+                "turnout_pct": 64.79
+            },
+            "2018": {
+                "year": 2018,
+                "winner": "Sarfaraz Alam",
+                "winner_party": "RJD",
+                "winner_votes": 509334,
+                "winner_pct": 49.15,
+                "runner_up": "Pradeep Kumar Singh",
+                "runner_party": "BJP",
+                "runner_votes": 447546,
+                "runner_pct": 43.19,
+                "margin_votes": 61788,
+                "margin_pct": 5.96,
+                "nota_votes": 17607,
+                "nota_pct": 1.7,
+                "turnout_pct": 59.62
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Taslimuddin",
+                "winner_party": "RJD",
+                "winner_votes": 407978,
+                "winner_pct": 41.81,
+                "runner_up": "Pradeep Kumar Singh",
+                "runner_party": "BJP",
+                "runner_votes": 261474,
+                "runner_pct": 26.8,
+                "margin_votes": 146504,
+                "margin_pct": 15.01,
+                "nota_votes": 16608,
+                "nota_pct": 1.7,
+                "turnout_pct": 61.48
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Zakr Hussain Khan",
+                "winner_party": "LJP",
+                "winner_votes": 260240,
+                "winner_pct": 19.85,
+                "runner_up": "Pradeep Kumar Singh",
+                "runner_party": "BJP",
+                "runner_votes": 202702,
+                "runner_pct": 21.58,
+                "margin_votes": 22502,
+                "margin_pct": 1.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.71
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Sukdeo Paswan",
+                "winner_party": "BJP",
+                "winner_votes": 216677,
+                "winner_pct": null,
+                "runner_up": "Rarji Das Rishideo",
+                "runner_party": "SP",
+                "runner_votes": 188933,
+                "runner_pct": null,
+                "margin_votes": 27744,
+                "margin_pct": null,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 652439
+            }
+        }
+    }
+}

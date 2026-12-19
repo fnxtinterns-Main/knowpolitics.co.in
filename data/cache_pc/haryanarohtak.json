@@ -1,0 +1,733 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 82
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 86,
+        "starred_count": 6,
+        "unstarred_count": 80,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Implementation of GOBARdhan and CBG Projects in Haryana",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Job Creation in Manufacturing and Services Sectors",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3739_rJTbB5.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Loans to Farmers and Corporates",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3516_NHLY9U.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Farrukhnagar-Jhajjar-Charkhi Dadri-Loharu Railway Line",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2923_TggKY0.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Interstate Narcotics Trafficking",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2674_MjQNnM.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Migration of Skilled Students and Professionals",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2421_u2OpZa.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Funds for Indian National Defence University",
+                "type": "Unstarred",
+                "ministry": "Defence",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2102_Py2v4q.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Development of Maharaja Agrasen Airport",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1877_xrljIw.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Pending Government Projects in Rohtak, Haryana",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1783_4VldeP.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cyber Crime Mitigation Centre",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1431_aEhUf7.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Merchandise Trade Deficit in India",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1493_jUCUY5.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Availability of Fertilizers in Haryana",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU976_nnS9nV.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Revision of MPLADS Funds",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU484_XMOGnF.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Legal MSP Framework",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU349_knNSUn.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Allocation of Sports Development Funds",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU51_fiH2YO.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "14,142,0,2,7",
+        "allocated_cr": 16.07,
+        "expenditure_cr": 7.31,
+        "works_recommended": 214,
+        "works_sanctioned": 173,
+        "works_completed": 75,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/135806-1.5 Construction of community centers and community halls",
+                "description": "Const. of Hall in Dada Buda Comittee",
+                "agency": "JHAJJAR(DEPUTY COMMISSIONER cum NODAL OFFICER MPLADS JHAJJAR)",
+                "amount_lakh": 5.46,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/135792-1.5 Construction of community centers and community halls",
+                "description": "Const. of Room near Shiv Mandir",
+                "agency": "JHAJJAR(DEPUTY COMMISSIONER cum NODAL OFFICER MPLADS JHAJJAR)",
+                "amount_lakh": 4.62,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/165525-4.4 Construction of shelters for animals",
+                "description": "Const. of Shed in Gau Shala",
+                "agency": "JHAJJAR(DEPUTY COMMISSIONER cum NODAL OFFICER MPLADS JHAJJAR)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/135807-1.5 Construction of community centers and community halls",
+                "description": "Const.\/Comp. of Kusti Hall",
+                "agency": "JHAJJAR(DEPUTY COMMISSIONER cum NODAL OFFICER MPLADS JHAJJAR)",
+                "amount_lakh": 10.95,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/135799-1.5 Construction of community centers and community halls",
+                "description": "Development works in Harijan Choupal",
+                "agency": "JHAJJAR(DEPUTY COMMISSIONER cum NODAL OFFICER MPLADS JHAJJAR)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/159332-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Cosnt. of IPB Street H\/o Sombir to H\/o Jassi Pandit",
+                "agency": "ROHTAK(DEPUTY COMMISSIONER ROHTAK_IDA)",
+                "amount_lakh": 1.94,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/134434-1.3 Construction of buildings for community cultural activities",
+                "description": "Const. of Chabutra Kadyan Khop and Repair of Boundry wall in Gram Panchayat Chimni",
+                "agency": "JHAJJAR(DEPUTY COMMISSIONER cum NODAL OFFICER MPLADS JHAJJAR)",
+                "amount_lakh": 4.94,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/134737-10.5 Setting up public non-conventional energy plants",
+                "description": "Installation of Solar System at Jat Dharamshala",
+                "agency": "REWARI(District Commissioner Rewari)",
+                "amount_lakh": 7.19,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/135232-1.5 Construction of community centers and community halls",
+                "description": "Const. Shed in Punjabi Dharamshala",
+                "agency": "ROHTAK(DEPUTY COMMISSIONER ROHTAK_IDA)",
+                "amount_lakh": 9.69,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2025-2026\/175975-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Const. of Bwall of Panchayat Land in Harijan Basti",
+                "agency": "JHAJJAR(DEPUTY COMMISSIONER cum NODAL OFFICER MPLADS JHAJJAR)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/169946-13.5 Development of playfields and sports grounds",
+                "description": "Comp. of Choturam Vyayamshala",
+                "agency": "JHAJJAR(DEPUTY COMMISSIONER cum NODAL OFFICER MPLADS JHAJJAR)",
+                "amount_lakh": 1.99,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/167254-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Const. of Shed in Front of Community Centre near Shiv Mandir",
+                "agency": "ROHTAK(DEPUTY COMMISSIONER ROHTAK_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/135587-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Const. of Shed in Jat Dharamshala Rewari",
+                "agency": "REWARI(District Commissioner Rewari)",
+                "amount_lakh": 2.63,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/135797-1.5 Construction of community centers and community halls",
+                "description": "Development Works in Balmiki Choupal",
+                "agency": "JHAJJAR(DEPUTY COMMISSIONER cum NODAL OFFICER MPLADS JHAJJAR)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2025-2026\/171796-1.5 Construction of community centers and community halls",
+                "description": "Development works in Brahaman Choupal",
+                "agency": "JHAJJAR(DEPUTY COMMISSIONER cum NODAL OFFICER MPLADS JHAJJAR)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/135794-1.5 Construction of community centers and community halls",
+                "description": "17 Village Prajapat Choupal Construction",
+                "agency": "JHAJJAR(DEPUTY COMMISSIONER cum NODAL OFFICER MPLADS JHAJJAR)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2024-2025\/169947-1.5 Construction of community centers and community halls",
+                "description": "Const. of Hall near Triveni Dham",
+                "agency": "REWARI(District Commissioner Rewari)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2025-2026\/175980-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Const. of Shed, flooring other works",
+                "agency": "ROHTAK(DEPUTY COMMISSIONER ROHTAK_IDA)",
+                "amount_lakh": 5.65,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2025-2026\/197013-12.2 Creation of new ponds",
+                "description": "Const. of Gau Ghat on Bhedi wala pond",
+                "agency": "ROHTAK(DEPUTY COMMISSIONER ROHTAK_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2025-2026\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18065\/2025-2026\/169948-1.5 Construction of community centers and community halls",
+                "description": "Const. of Gasushala Hall near Mandir Parisor",
+                "agency": "JHAJJAR(DEPUTY COMMISSIONER cum NODAL OFFICER MPLADS JHAJJAR)",
+                "amount_lakh": 10.74,
+                "date": "",
+                "letter_no": "LN\/MP18065\/2024-2025\/20"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Rohtak_Lok_Sabha_constituency",
+        "swing_count": 12,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Ch. Ramandeep",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1967",
+                "member": "Chaudhary Randhir Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Ch. Mukhtiar Singh Malik",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1977",
+                "member": "Prof. Sher Singh Kadyan",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Swami Indrevesh",
+                "party": "Janata Party (Secular)"
+            },
+            {
+                "year": "1984",
+                "member": "Ch. Hardwari Lal Dalal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1987",
+                "member": "Ch. Hardwari Lal Dalal",
+                "party": "Lokdal"
+            },
+            {
+                "year": "1989",
+                "member": "Ch. Devi Lal",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Ch. Bhupinder Singh Hooda",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Ch. Bhupinder Singh Hooda",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Ch. Bhupinder Singh Hooda",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Capt. Inder Singh",
+                "party": "Indian National Lok Dal"
+            },
+            {
+                "year": "2004",
+                "member": "Ch. Bhupinder Singh Hooda",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2005",
+                "member": "Deepender Singh Hooda",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Deepender Singh Hooda",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Deepender Singh Hooda",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Arvind Sharma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Deepender Singh Hooda",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Deepender Singh Hooda",
+                "winner_party": "INC",
+                "winner_votes": 783578,
+                "winner_pct": 62.76,
+                "runner_up": "Arvind Kumar Sharma",
+                "runner_party": "BJP",
+                "runner_votes": 438280,
+                "runner_pct": 35.11,
+                "margin_votes": 345298,
+                "margin_pct": 27.65,
+                "nota_votes": 2362,
+                "nota_pct": 0.19,
+                "turnout_pct": 65.53
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Arvind Kumar Sharma",
+                "winner_party": "BJP",
+                "winner_votes": 573845,
+                "winner_pct": 47.01,
+                "runner_up": "Deepender Singh Hooda",
+                "runner_party": "INC",
+                "runner_votes": 566342,
+                "runner_pct": 46.4,
+                "margin_votes": 7503,
+                "margin_pct": 0.61,
+                "nota_votes": 3001,
+                "nota_pct": 0.25,
+                "turnout_pct": 70.52
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Deepender Singh Hooda",
+                "winner_party": "INC",
+                "winner_votes": 490063,
+                "winner_pct": 46.86,
+                "runner_up": "Om Prakash Dhankar",
+                "runner_party": "BJP",
+                "runner_votes": 319436,
+                "runner_pct": 30.55,
+                "margin_votes": 170627,
+                "margin_pct": 16.34,
+                "nota_votes": 4932,
+                "nota_pct": 0.47,
+                "turnout_pct": 66.71
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Deepender Singh Hooda",
+                "winner_party": "INC",
+                "winner_votes": 585016,
+                "winner_pct": 69.98,
+                "runner_up": "Nafe Singh Rathee",
+                "runner_party": "INLD",
+                "runner_votes": 139280,
+                "runner_pct": 16.66,
+                "margin_votes": 445736,
+                "margin_pct": 53.32,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.56
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Bhupinder Singh",
+                "winner_party": "INC",
+                "winner_votes": 324235,
+                "winner_pct": 48.97,
+                "runner_up": "Abhimanyu",
+                "runner_party": "BJP",
+                "runner_votes": 173800,
+                "runner_pct": 26.25,
+                "margin_votes": 150435,
+                "margin_pct": 22.72,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Inder Singh",
+                "winner_party": "INLD",
+                "winner_votes": 366926,
+                "winner_pct": 57.93,
+                "runner_up": "Bhupinder Singh",
+                "runner_party": "INC",
+                "runner_votes": 222233,
+                "runner_pct": 35.09,
+                "margin_votes": 144693,
+                "margin_pct": 22.84,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Bhupinder Singh",
+                "winner_party": "INC",
+                "winner_votes": 254951,
+                "winner_pct": 38.66,
+                "runner_up": "Devi Lal",
+                "runner_party": "INLD",
+                "runner_votes": 254568,
+                "runner_pct": 38.61,
+                "margin_votes": 383,
+                "margin_pct": 0.05,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Bhupender",
+                "winner_party": "INC",
+                "winner_votes": 198154,
+                "winner_pct": 31.71,
+                "runner_up": "Devi Lal",
+                "runner_party": "SAP",
+                "runner_votes": 195490,
+                "runner_pct": 31.28,
+                "margin_votes": 2664,
+                "margin_pct": 0.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Bhupender Singh",
+                "winner_party": "INC",
+                "winner_votes": 241235,
+                "winner_pct": 44,
+                "runner_up": "Devi Lal",
+                "runner_party": "JP",
+                "runner_votes": 210662,
+                "runner_pct": 38.43,
+                "margin_votes": 30573,
+                "margin_pct": 5.57,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Devi Lal",
+                "winner_party": "JD",
+                "winner_votes": 390243,
+                "winner_pct": 64.21,
+                "runner_up": "Hardwari Lal",
+                "runner_party": "INC",
+                "runner_votes": 201238,
+                "runner_pct": 33.11,
+                "margin_votes": 189005,
+                "margin_pct": 31.1,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Hardwari Lal",
+                "winner_party": "INC",
+                "winner_votes": 216294,
+                "winner_pct": 49.27,
+                "runner_up": "Sarup Singh",
+                "runner_party": "LKD",
+                "runner_votes": 185363,
+                "runner_pct": 42.22,
+                "margin_votes": 30931,
+                "margin_pct": 7.05,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Inder Vesh",
+                "winner_party": "JP(S)",
+                "winner_votes": 219004,
+                "winner_pct": 52.13,
+                "runner_up": "Sher Singh",
+                "runner_party": "JP",
+                "runner_votes": 97564,
+                "runner_pct": 23.22,
+                "margin_votes": 121440,
+                "margin_pct": 28.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Sher Singh",
+                "winner_party": "JP",
+                "winner_votes": 320550,
+                "winner_pct": 81.59,
+                "runner_up": "Munphool Singh",
+                "runner_party": "INC",
+                "runner_votes": 60905,
+                "runner_pct": 15.5,
+                "margin_votes": 259645,
+                "margin_pct": 66.09,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.97
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Mukhtiar Singh",
+                "winner_party": "ABJS",
+                "winner_votes": 143409,
+                "winner_pct": 44.46,
+                "runner_up": "Randhir Singh",
+                "runner_party": "INC",
+                "runner_votes": 138738,
+                "runner_pct": 43.01,
+                "margin_votes": 4671,
+                "margin_pct": 1.45,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.04
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "R. Singh",
+                "winner_party": "INC",
+                "winner_votes": 176258,
+                "winner_pct": 50.26,
+                "runner_up": "R. Sarup",
+                "runner_party": "ABJS",
+                "runner_votes": 120662,
+                "runner_pct": 34.41,
+                "margin_votes": 55596,
+                "margin_pct": 15.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.98
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Lehri Singh",
+                "winner_party": "ABJS",
+                "winner_votes": 155618,
+                "winner_pct": 46.1,
+                "runner_up": "Randhir Singh",
+                "runner_party": "INC",
+                "runner_votes": 135511,
+                "runner_pct": 40.14,
+                "margin_votes": 20107,
+                "margin_pct": 5.96,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.98
+            }
+        }
+    }
+}

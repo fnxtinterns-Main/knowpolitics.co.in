@@ -1,0 +1,430 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "14,140,0,2,7",
+        "allocated_cr": 15.38,
+        "expenditure_cr": 3.38,
+        "works_recommended": 101,
+        "works_sanctioned": 72,
+        "works_completed": 6,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP591\/2025-2026\/214616-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Purchase of Furniture for GSSS, Sector 3 Ballabgardh Faridabad",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP591\/2025-2026\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP591\/2025-2026\/197047-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Boundary wall and Gate",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP591\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP591\/2025-2026\/259504-1.5 Construction of community centers and community halls",
+                "description": "Repair of Chaupal",
+                "agency": "PALWAL(CEO DRDA MPLADS PALWAL)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP591\/2025-2026\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP591\/2025-2026\/198789-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Const of IPB Street from Water Supply booster to Bharat Bhushan Farm, Ward 5 Hathin",
+                "agency": "PALWAL(CEO DRDA MPLADS PALWAL)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP591\/2025-2026\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP591\/2025-2026\/225114-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Dhani Connection nearby Ravi Prakash Village Dehkola",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 2.58,
+                "date": "",
+                "letter_no": "LN\/MP591\/2025-2026\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP591\/2025-2026\/240549-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Electrification work for Bhagmal wali dhani Bhainsrawali",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 3.98,
+                "date": "",
+                "letter_no": "LN\/MP591\/2025-2026\/42"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP591\/2025-2026\/209388-1.5 Construction of community centers and community halls",
+                "description": "Construction of Hall at Kood Community Centre",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 20,
+                "date": "04-Sep-2025",
+                "letter_no": "LN\/MP591\/2025-2026\/37"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP591\/2026-2027\/258829-1.5 Construction of community centers and community halls",
+                "description": "Interlocking of tiles in open area of barat ghar",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 14,
+                "date": "01-Apr-2026",
+                "letter_no": "LN\/MP591\/2025-2026\/51"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Trust and Society",
+                "activity": "WS\/MP591\/2026-2027\/303126-1.5 Construction of community centers and community halls",
+                "description": "Construction of Additional Hall",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 11,
+                "date": "21-Sep-2026",
+                "letter_no": "LN\/MP591\/2026-2027\/68"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Trust and Society",
+                "activity": "WS\/MP591\/2026-2027\/303470-1.5 Construction of community centers and community halls",
+                "description": "Construction of Hall in SWAMI VIVAKANANDA ASSOCIATION Sec 29 Faridabad",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 5,
+                "date": "21-Sep-2026",
+                "letter_no": "LN\/MP591\/2026-2027\/69"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Trust and Society",
+                "activity": "WS\/MP591\/2026-2027\/206401-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of additional hall",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 11,
+                "date": "03-Aug-2026",
+                "letter_no": "LN\/MP591\/2025-2026\/36"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Trust and Society",
+                "activity": "WS\/MP591\/2026-2027\/278786-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of Additional Hall",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 10.75,
+                "date": "29-Jul-2026",
+                "letter_no": "LN\/MP591\/2026-2027\/62"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Trust and Society",
+                "activity": "WS\/MP591\/2026-2027\/279659-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of additional Hall",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 9,
+                "date": "15-Sep-2026",
+                "letter_no": "LN\/MP591\/2026-2027\/64"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP591\/2026-2027\/278794-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Gantha mohalla Anganwari consatruction of boundary wall and Interlocking of tiles",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 4,
+                "date": "27-May-2026",
+                "letter_no": "LN\/MP591\/2026-2027\/62"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP591\/2026-2027\/232842-9.5 Installing tube-wells and borewells",
+                "description": "Installation of new tubewell for H No 1100-1250 Sec 28 Faridabad",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 11,
+                "date": "01-Apr-2026",
+                "letter_no": "LN\/MP591\/2025-2026\/41"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP591\/2026-2027\/278793-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Interlocking of tiles from house of Naveen to House of Tekchand",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 7,
+                "date": "27-May-2026",
+                "letter_no": "LN\/MP591\/2026-2027\/62"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP591\/2026-2027\/302022-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Interlocking of tiles from House of Vinod to House of Dilip Gali no 3",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 5.6,
+                "date": "02-Sep-2026",
+                "letter_no": "LN\/MP591\/2026-2027\/67"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP591\/2026-2027\/302025-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Interlockig of tiles from main road  house of Jaggi to House of Santram Bhadana house",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 9.9,
+                "date": "02-Sep-2026",
+                "letter_no": "LN\/MP591\/2026-2027\/67"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP591\/2026-2027\/254687-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "interlocking of tiles from h no 1499 to 1508",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 4.8,
+                "date": "25-Jun-2026",
+                "letter_no": "LN\/MP591\/2025-2026\/50"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP591\/2026-2027\/258828-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "interlocking of tiles from PWD road to Kheda Dewat, Sikrona",
+                "agency": "FARIDABAD(DEPUTY COMMISSIONER FARIDABAD_IDA)",
+                "amount_lakh": 6.25,
+                "date": "01-Apr-2026",
+                "letter_no": "LN\/MP591\/2025-2026\/51"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Faridabad_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1977",
+                "member": "Dharam Vir Vasisht",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Tayyab Husain",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Rahim Khan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1988",
+                "member": "Chaudhary Khurshid Ahmed",
+                "party": "Lokdal"
+            },
+            {
+                "year": "1989",
+                "member": "Bhajan Lal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Avtar Singh Bhadana",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Ram Chander Bainda",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Ram Chander Bainda",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Ram Chander Bainda",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Avtar Singh Bhadana",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Avtar Singh Bhadana",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Krishan Pal Gurjar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Krishan Pal Gurjar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Krishan Pal Gurjar",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Krishan Pal Gurjar",
+                "winner_party": "BJP",
+                "winner_votes": 788569,
+                "winner_pct": 53.6,
+                "runner_up": "Mahender Pratap Singh",
+                "runner_party": "INC",
+                "runner_votes": 615655,
+                "runner_pct": 41.84,
+                "margin_votes": 172914,
+                "margin_pct": 11.76,
+                "nota_votes": 6821,
+                "nota_pct": 0.46,
+                "turnout_pct": 60.48
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Krishan Pal Gurjar",
+                "winner_party": "BJP",
+                "winner_votes": 913222,
+                "winner_pct": 68.68,
+                "runner_up": "Avtar Singh Bhadana",
+                "runner_party": "INC",
+                "runner_votes": 268327,
+                "runner_pct": 20.85,
+                "margin_votes": 644895,
+                "margin_pct": 47.83,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.1
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Krishan Pal Gurjar",
+                "winner_party": "BJP",
+                "winner_votes": 652516,
+                "winner_pct": 57.7,
+                "runner_up": "Avtar Singh Bhadana",
+                "runner_party": "INC",
+                "runner_votes": 185643,
+                "runner_pct": 16.42,
+                "margin_votes": 466873,
+                "margin_pct": 41.28,
+                "nota_votes": 3328,
+                "nota_pct": 0.29,
+                "turnout_pct": 64.97
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Avtar Singh Bhadana",
+                "winner_party": "INC",
+                "winner_votes": 257864,
+                "winner_pct": 41.26,
+                "runner_up": "Ramchander Bainda",
+                "runner_party": "BJP",
+                "runner_votes": 189663,
+                "runner_pct": 30.35,
+                "margin_votes": 68201,
+                "margin_pct": 10.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.66
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Avtar Singh Bhadana",
+                "winner_party": "INC",
+                "winner_votes": 357284,
+                "winner_pct": 42.29,
+                "runner_up": "Chaudhary Mohammad Ilyas",
+                "runner_party": "INLD",
+                "runner_votes": 205355,
+                "runner_pct": 24.31,
+                "margin_votes": 151929,
+                "margin_pct": 17.98,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.66
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Bhajan Lal",
+                "winner_party": "INC",
+                "winner_votes": 404646,
+                "winner_pct": 57.81,
+                "runner_up": "Khursid Ahmad Chaudhry",
+                "runner_party": "JD",
+                "runner_votes": 273419,
+                "runner_pct": 39.06,
+                "margin_votes": 131227,
+                "margin_pct": 18.75,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.81
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Chaudhary Rahim Khan",
+                "winner_party": "INC",
+                "winner_votes": 285214,
+                "winner_pct": 54.01,
+                "runner_up": "Tayyab Husain",
+                "runner_party": "INC(J)",
+                "runner_votes": 150843,
+                "runner_pct": 28.57,
+                "margin_votes": 134371,
+                "margin_pct": 25.4,
+                "nota_votes": 27004,
+                "nota_pct": 5.11,
+                "turnout_pct": 60.7
+            }
+        }
+    }
+}

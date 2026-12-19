@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 42
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 33
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 131,
+        "starred_count": 9,
+        "unstarred_count": 122,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Millet-based FPIs in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Ai Centres Of Excellence",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4080_Dyoox6.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Contribution of Manufacturing Sector to GDP",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3740_Uw9syO.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Protection of Cultural Heritage and Traditional Artists under KSVY",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3530_OBzZvI.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Progress Achieved under Swadesh Darshan Scheme",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3612_CschGg.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "PSKs and RPOs in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3338_e5OR34.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Impact of Bharatmala Pariyojana Projects",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3088_S9Ydx3.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Bharat Gaurav Trains",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2967_qpbPjr.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Rashtriya Gokul Mission",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2699_1C4Hfn.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Loans Sanctioned under Pradhan Mantri Mudra Yojana",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2415_6LDSf5.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Kisan Credit Cards in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2423_A2wS9c.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Logistics Infrastructure Development at Ports",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2220_NqkU34.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Scientific Solid Waste Management Practices in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1903_uWtEDJ.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Projects Sanctioned under Digital Bharat Nidhi in Tamil Nadu",
+                "type": "Starred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS156_HTs4Ys.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Development of Fisheries and Aquaculture Infrastructure in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1580_5ntR0N.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,383,0,2,7",
+        "allocated_cr": 16.84,
+        "expenditure_cr": 12.09,
+        "works_recommended": 311,
+        "works_sanctioned": 263,
+        "works_completed": 222,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137920-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Pavement at Kunjanthangal Pillaiyar Koil Street at 5-Puthur Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137447-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Pavement near Vadavandai Street in Ariyathur Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/139194-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Pavement at Madha Koil Street at Nagathur Panchayat",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137449-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Pavement Opposite Mariyamman Koil in Karam Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/139197-9.6 Providing drains and gutters for public drainage",
+                "description": "Providing Side Drainage in Ward No.9 at Arani Municipality",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137918-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Pavement at Pattankulam Vasantham 2nd Street at Athimalaipattu Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137452-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Pavement near Ponniyamman Koil in Chitharukavur Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137458-1.5 Construction of community centers and community halls",
+                "description": "Construction Threshing Floor at Kothandaram Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137453-11.1 Construction of culverts and bridges",
+                "description": "Construction of RCC Slab Culvet @ Asthinapuram Junction",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137460-8.5 Purchase of hospital equipment",
+                "description": "Providing Radiant Warmer at Primary Health Centre (PHC) in Nallur",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 0.61,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137461-8.5 Purchase of hospital equipment",
+                "description": "Providing Radiant Warmer at Primary Health Centre (PHC) in Desur",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 0.61,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137445-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Pavement near Chettiyar Street in Eramalur Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137446-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Pavement near Velalar Street in Kilkodungalore Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/139196-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Pavement at ADC Mariyamman Koil Street at Purangarai Panchayat",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 3.5,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137919-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Pavement at Valluvar ADC at Vinnamangalam Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137451-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Pavement Mariyamman Koil East Street in Sembur Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137450-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of Side Drainage at Savadi Street in Thennagoor Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/139190-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC Pavement at Koralur village perumal koil street at Tennalapakkam panchayat",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137911-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Pavement Kammala Street in Alathur Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 5.99,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18173\/2024-2025\/137921-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing Cement Concrete Pavement at Munieswarar Street in Randham Panchayat",
+                "agency": "TIRUVANNAMALAI(DISTRICT COLLECTOR TIRUVANNAMALAI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18173\/2024-2025\/2"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Arani_Lok_Sabha_constituency",
+        "swing_count": 3,
+        "dominant_party": "INC",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "M. Krishnasamy",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "V. Elumalai",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "M. K. Vishnu Prasad",
+                "party": "INC"
+            },
+            {
+                "year": "2024",
+                "member": "M. S. Tharanivendhan",
+                "party": "DMK"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "M.S. Tharanivendhan",
+                "winner_party": "DMK",
+                "winner_votes": 500099,
+                "winner_pct": 43.86,
+                "runner_up": "G. V. Gajendran",
+                "runner_party": "ADMK",
+                "runner_votes": 291333,
+                "runner_pct": 25.55,
+                "margin_votes": 208766,
+                "margin_pct": 18.31,
+                "nota_votes": 9188,
+                "nota_pct": 0.81,
+                "turnout_pct": 75.76
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "M. K. Vishnu Prasad",
+                "winner_party": "INC",
+                "winner_votes": 617760,
+                "winner_pct": 54.32,
+                "runner_up": "V. Elumalai",
+                "runner_party": "AIADMK",
+                "runner_votes": 386954,
+                "runner_pct": 34.03,
+                "margin_votes": 230806,
+                "margin_pct": 20.3,
+                "nota_votes": 16921,
+                "nota_pct": 1.49,
+                "turnout_pct": 79.01
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "V. Elumalai",
+                "winner_party": "AIADMK",
+                "winner_votes": 502721,
+                "winner_pct": 46.26,
+                "runner_up": "R. Sivanandam",
+                "runner_party": "DMK",
+                "runner_votes": 258877,
+                "runner_pct": 23.82,
+                "margin_votes": 243844,
+                "margin_pct": 22.44,
+                "nota_votes": 9304,
+                "nota_pct": 0.86,
+                "turnout_pct": 80.06
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "M. Krishnasamy",
+                "winner_party": "INC",
+                "winner_votes": 396728,
+                "winner_pct": 47.27,
+                "runner_up": "Mukkur N. Subramanian",
+                "runner_party": "AIADMK",
+                "runner_votes": 289898,
+                "runner_pct": 34.54,
+                "margin_votes": 106830,
+                "margin_pct": 12.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.62
+            }
+        }
+    }
+}

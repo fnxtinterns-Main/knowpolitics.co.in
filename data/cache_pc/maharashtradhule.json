@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 150,
+        "starred_count": 6,
+        "unstarred_count": 144,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Air Connectivity under UDAN Scheme in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Involvement Of Public Representatives In Review Of Pm-Kusum",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3953_7Mi7Rt.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Depletion Of Price Stabilisation Fund Corpus",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4007_5f0wQW.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Prevention of Cruelty to Animals",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3794_IgZl6l.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Access to Sports Infrastructure and Training",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3483_UWohrR.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Rising Caesarean Deliveries",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3390_3GyLm5.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Credit Access and Support for Women Entrepreneurs in MSMEs",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3043_dXQLbE.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Girdawari Survey",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2772_oXLicm.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Quantity of Minerals Processed in Dhule�Nardana Railway Project",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2819_O3ZN4M.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayati Raj Devolution and Grassroots Governance",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2615_Pdn328.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "High-Speed EV Charging Infrastructure on National Highways",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2648_Ocfvb2.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Decline of Government Schools in Maharashtra",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2427_fQHH1o.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Rising Rates of Caesarean Deliveries",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2132_VpjAUF.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Financial Assistance for Maharashtra under SBM-U 2 0",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2043_bq891n.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Irregularities in Implementation of PM-VIKAS Scheme",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1701_yosW6o.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,248,0,2,7",
+        "allocated_cr": 15.03,
+        "expenditure_cr": 2.47,
+        "works_recommended": 94,
+        "works_sanctioned": 54,
+        "works_completed": 20,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2024-2025\/142022-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Supply interactive board , computer , vc camera (for two class room) at priyadarshani indira gandhi madhymik vidhyalay v kanisth mahavidhyaly betavad tal shindhkheda",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2024-2025\/142021-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Supply interactive board , computer , vc camera (for two class room)  at   shri kapileshwar madhymik vidhyalay mudavad tal shindkheda",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2025-2026\/168713-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Digital 2 classroom of utkarsh primary school dayane tal. malegaon 65inch. interactive board, Computer, VC Camera",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2025-2026\/168715-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Digitalization of 2 Classrooms of kino urdu primary school ramzanpura tal. malegaon dist. nashik",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2024-2025\/170214-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Digitalis 2 classrooms at shri. Annasaheb D.V. Patil Secondary and Higher Secondary School Nagaon tal.Dist. Dhule",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/60"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2025-2026\/166251-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Concreting the road from jaywant patil house to nagai kirana in chandrodaya colony near borse nagar in ward no. 1",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 9.85,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2025-2026\/166253-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction Of Closed Sewer in ward no. 1 chandrodaya colony",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 4.93,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2025-2026\/166250-9.5 Installing tube-wells and borewells",
+                "description": "Boring At Various Location in Dhule City",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 8.79,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2025-2026\/164512-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Concrete road at mauje Kauthal Dist. Dhule",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 9.89,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2025-2026\/164364-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Concret road at  Warood road,  at warud tel. Shindkheda Dist. Dhule",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 9.88,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2025-2026\/164520-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Concrete Road and Sewerage at anchade tada",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 8.99,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/47"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2026-2027\/164340-13.7 Installation of fixed garden gym equipment",
+                "description": "Installation of green gym at ward no 5 , sr.no.  138 3 a a in Satana Municipal Council",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 9.89,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2026-2027\/164338-13.7 Installation of fixed garden gym equipment",
+                "description": "Installation of green gym at ward no .4, sr.no. 124 2 a a in Satana MC Tel satana  dist nashik",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 9.89,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2025-2026\/164385-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Concrete road Ward no.18 at Lokre Nagar tel dist dhule",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 9.93,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2025-2026\/164393-1.5 Construction of community centers and community halls",
+                "description": "Construction of Assembly hall at Ekta Nagar, Biladi Road Devpur. Tel dist dhule",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 9.88,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2025-2026\/164391-1.5 Construction of community centers and community halls",
+                "description": "Construction of Assembly Hall Ward no. 17 survey no. 532",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 14.89,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2026-2027\/290949-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "S M High school ward no 32 malegaon dist nashik to digitize 1 classroom",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2026-2027\/135"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2026-2027\/290945-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "saraswati mata shikshan prasarak sanstha malegaon camp tal malegaon dist nashik operated primary ashram school wadner khakurdi tal malegaon dist nashik 1 classroom of this school in nashik",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2026-2027\/134"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2026-2027\/290936-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "digitalization of 1 classroom of bhatke vimuktam jati primary ashram school galne tal malegaon dist nashik",
+                "agency": "NASHIK(DISTRICT COLLECTOR NASHIK_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2026-2027\/133"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18117\/2025-2026\/249897-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community hall at Bendrpada Tal Dist. Dhule",
+                "agency": "DHULE(DISTRICT COLLECTOR DHULE_IDA)",
+                "amount_lakh": 9.84,
+                "date": "",
+                "letter_no": "LN\/MP18117\/2025-2026\/91"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Dhule_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Pratap Narayanrao Sonawane",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Dr. Subhash Ramrao Bhamre",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Subhash Ramrao Bhamre",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Bachhav Shobha Dinesh",
+                "party": "INC"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Bachhav Shobha Dinesh",
+                "winner_party": "INC",
+                "winner_votes": 583866,
+                "winner_pct": 47.78,
+                "runner_up": "Subhash Bhamre",
+                "runner_party": "BJP",
+                "runner_votes": 580035,
+                "runner_pct": 47.47,
+                "margin_votes": 3831,
+                "margin_pct": 0.31,
+                "nota_votes": 4693,
+                "nota_pct": 0.38,
+                "turnout_pct": 60.2
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Subhash Ramrao Bhamre",
+                "winner_party": "BJP",
+                "winner_votes": 613533,
+                "winner_pct": 56.54,
+                "runner_up": "Kunal Rohidas Patil",
+                "runner_party": "INC",
+                "runner_votes": 384290,
+                "runner_pct": 35.42,
+                "margin_votes": 229243,
+                "margin_pct": 21.12,
+                "nota_votes": 2475,
+                "nota_pct": 0.23,
+                "turnout_pct": 57.05
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Dr. Subhash Ramrao Bhamre",
+                "winner_party": "BJP",
+                "winner_votes": 529450,
+                "winner_pct": 53.85,
+                "runner_up": "Amarishbhai Rasiklal Patel",
+                "runner_party": "INC",
+                "runner_votes": 398727,
+                "runner_pct": 40.56,
+                "margin_votes": 130723,
+                "margin_pct": 13.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.68
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Pratap Narayanrao Sonawane",
+                "winner_party": "BJP",
+                "winner_votes": 263260,
+                "winner_pct": 39.3,
+                "runner_up": "Amarishbhai Rasiklal Patel",
+                "runner_party": "INC",
+                "runner_votes": 243841,
+                "runner_pct": 36.4,
+                "margin_votes": 19419,
+                "margin_pct": 2.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 42.53
+            }
+        }
+    }
+}

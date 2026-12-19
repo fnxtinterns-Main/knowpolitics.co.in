@@ -1,0 +1,492 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 149,
+        "starred_count": 2,
+        "unstarred_count": 147,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Data on Transmission and Distribution Losses",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Application Of Radiation Technologies For Agriculture And Food Security",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3919_jfNIAh.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Programme Implementation And Mplads Reforms",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4006_lcz5Wb.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Promotion of Steel usage in Rural Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3718_UPq4pz.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Progress under SMILE Scheme",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3728_5w1bqx.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Ek Ped Maa Ke Naam Campaign",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3511_6JEFtj.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Employer and Employee facilitation Framework under ELI Scheme",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3553_LcTcg9.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expansion of National Gas Grid and CGD Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3002_WgvZci.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Progress achieved under PMDDKY",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2656_BDyKPN.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Features and Objectives of PM-VBRY",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2329_ekAVLu.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Implementation of AYUSH Quality Mark",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2078_U0V4DS.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Carbon Capture Outlay & Climate-Resilient Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1842_1Kfan0.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Capacity Enhancement in the Food Processing Sector",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1850_ClkDun.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Uninterrupted and Adequate availability of Petroleum Fuels",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1863_MSyn5e.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "27,130,0,2,7",
+        "allocated_cr": 15.05,
+        "expenditure_cr": 7.09,
+        "works_recommended": 450,
+        "works_sanctioned": 400,
+        "works_completed": 171,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184949-1.3 Construction of buildings for community cultural activities",
+                "description": "Work of Samaj Ghar",
+                "agency": "CHHOTAUDEPUR(DISTRICT COLLECTOR CHHOTA UDEPUR_IDA)",
+                "amount_lakh": 4.91,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/188858-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Work of Shed",
+                "agency": "CHHOTAUDEPUR(DISTRICT COLLECTOR CHHOTA UDEPUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184966-11.1 Construction of culverts and bridges",
+                "description": "Work of Kozve",
+                "agency": "CHHOTAUDEPUR(DISTRICT COLLECTOR CHHOTA UDEPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP18276\/2025-2026\/193694-6.3 Construction of toilet blocks",
+                "description": "Construction work of the toilet block",
+                "agency": "PANCH MAHALS(DISTRICT COLLECTOR PANCHMAHALS_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2025-2026\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP18276\/2025-2026\/193685-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction work of room in the school",
+                "agency": "PANCH MAHALS(DISTRICT COLLECTOR PANCHMAHALS_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2025-2026\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184985-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Work of Paver block",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 3.74,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184984-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Work of R.C.C. Road",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 3.25,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184943-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Work of Paver block",
+                "agency": "PANCH MAHALS(DISTRICT COLLECTOR PANCHMAHALS_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184975-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Work of Shed",
+                "agency": "CHHOTAUDEPUR(DISTRICT COLLECTOR CHHOTA UDEPUR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184969-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Work of Paver block",
+                "agency": "CHHOTAUDEPUR(DISTRICT COLLECTOR CHHOTA UDEPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184946-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Work of C.C.Road",
+                "agency": "PANCH MAHALS(DISTRICT COLLECTOR PANCHMAHALS_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/188860-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Work of Sanrakshan Dival",
+                "agency": "CHHOTAUDEPUR(DISTRICT COLLECTOR CHHOTA UDEPUR_IDA)",
+                "amount_lakh": 2.49,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2025-2026\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184942-11.1 Construction of culverts and bridges",
+                "description": "Work of Nala",
+                "agency": "PANCH MAHALS(DISTRICT COLLECTOR PANCHMAHALS_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184961-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Work of C.C.Road",
+                "agency": "CHHOTAUDEPUR(DISTRICT COLLECTOR CHHOTA UDEPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/188854-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Work of C.C.Road",
+                "agency": "CHHOTAUDEPUR(DISTRICT COLLECTOR CHHOTA UDEPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2025-2026\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184952-9.5 Installing tube-wells and borewells",
+                "description": "Work of Bore motor",
+                "agency": "CHHOTAUDEPUR(DISTRICT COLLECTOR CHHOTA UDEPUR_IDA)",
+                "amount_lakh": 1.25,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/185064-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Work of C.C.Road",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 4.5,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184996-11.3 Construction of footpaths and pedestrian ways",
+                "description": "Work of Paver block",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 3.5,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184972-9.5 Installing tube-wells and borewells",
+                "description": "Work of Bore motor",
+                "agency": "CHHOTAUDEPUR(DISTRICT COLLECTOR CHHOTA UDEPUR_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18276\/2025-2026\/184997-9.6 Providing drains and gutters for public drainage",
+                "description": "work of Drainage line",
+                "agency": "VADODARA(DISTRICT COLLECTOR VADODARA_IDA)",
+                "amount_lakh": 3.7,
+                "date": "",
+                "letter_no": "LN\/MP18276\/2024-2025\/12"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Chhota_Udaipur_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2004",
+                "member": "Naranbhai Rathwa",
+                "party": "INC"
+            },
+            {
+                "year": "2009",
+                "member": "Ramsinh Rathwa",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Ramsinh Rathwa",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Gitaben Rathva",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Jashubhai Rathva",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Jashubhai Rathva",
+                "winner_party": "BJP",
+                "winner_votes": 796589,
+                "winner_pct": 62.75,
+                "runner_up": "Sukhrambhai Rathwa",
+                "runner_party": "INC",
+                "runner_votes": 397812,
+                "runner_pct": 31.34,
+                "margin_votes": 398777,
+                "margin_pct": 31.41,
+                "nota_votes": 29655,
+                "nota_pct": 2.34,
+                "turnout_pct": 69.65
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Gitaben Rathva",
+                "winner_party": "BJP",
+                "winner_votes": 764445,
+                "winner_pct": 62.03,
+                "runner_up": "Rathava Ranjitsinh Mohansinh",
+                "runner_party": "INC",
+                "runner_votes": 386502,
+                "runner_pct": 31.36,
+                "margin_votes": 377943,
+                "margin_pct": 30.67,
+                "nota_votes": 32868,
+                "nota_pct": 2.67,
+                "turnout_pct": 73.9
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ramsinh Rathwa",
+                "winner_party": "BJP",
+                "winner_votes": 607916,
+                "winner_pct": 55.24,
+                "runner_up": "Naranbhai Rathwa",
+                "runner_party": "INC",
+                "runner_votes": 428187,
+                "runner_pct": 38.91,
+                "margin_votes": 179729,
+                "margin_pct": 16.33,
+                "nota_votes": 28815,
+                "nota_pct": 2.62,
+                "turnout_pct": 71.71
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Ramsinh Rathwa",
+                "winner_party": "BJP",
+                "winner_votes": 353526,
+                "winner_pct": 46.2,
+                "runner_up": "Naranbhai Rathwa",
+                "runner_party": "INC",
+                "runner_votes": 326522,
+                "runner_pct": 42.67,
+                "margin_votes": 26998,
+                "margin_pct": 3.53,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.19
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Naranbhai Rathwa",
+                "winner_party": "INC",
+                "winner_votes": 246855,
+                "winner_pct": 44.35,
+                "runner_up": "Ramsinh Rathwa",
+                "runner_party": "BJP",
+                "runner_votes": 210616,
+                "runner_pct": 37.84,
+                "margin_votes": 36239,
+                "margin_pct": 6.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.24
+            }
+        }
+    }
+}

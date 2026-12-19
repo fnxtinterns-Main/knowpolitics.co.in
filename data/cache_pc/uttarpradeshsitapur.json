@@ -1,0 +1,515 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Budget Session 2026",
+                "pct": 68
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 15
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            },
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            }
+        ],
+        "total_questions": 55,
+        "starred_count": 1,
+        "unstarred_count": 54,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Power Supply disruption in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Railway Lines From Sitapur To Nepal Border",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4003_XG6g2m.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Remunerative Price for Milk",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2558_mYemSR.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Mitigating Rainfall Deficiency",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1581_5dS7Vc.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Withdrawals by FPIs from the Indian Stock Markets",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1317_PBXtwX.pdf?source=lsapps"
+            },
+            {
+                "date": "24.03.2026",
+                "title": "Exclusion of Disadvantaged Sections",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5129_fRwLB1.pdf?source=pqals"
+            },
+            {
+                "date": "23.03.2026",
+                "title": "Lack of Employment Opportunities",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4887_VD80jr.pdf?source=pqals"
+            },
+            {
+                "date": "20.03.2026",
+                "title": "Denial of Treatment to Ayushman Card Holders",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4691_KxinzB.pdf?source=pqals"
+            },
+            {
+                "date": "17.03.2026",
+                "title": "PM-YASASVI and SHRESHTA",
+                "type": "Unstarred",
+                "ministry": "Social Justice And Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU4056_f1GH6L.pdf?source=pqals"
+            },
+            {
+                "date": "16.03.2026",
+                "title": "Conservation of Historical and Cultural Heritage of Sitapur",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU3776_a2dbG6.pdf?source=pqals"
+            },
+            {
+                "date": "10.03.2026",
+                "title": "Central Agricultural University in Sitapur",
+                "type": "Starred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AS252_72Wt58.pdf?source=pqals"
+            },
+            {
+                "date": "13.02.2026",
+                "title": "Condition of Sitapur District Hospital",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2437_QVCmdO.pdf?source=pqals"
+            },
+            {
+                "date": "12.02.2026",
+                "title": "Villages without Electricity in Sitapur",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2146_Q7vAcF.pdf?source=pqals"
+            },
+            {
+                "date": "11.02.2026",
+                "title": "National Commission for Minorities",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1858_sOFH9U.pdf?source=pqals"
+            },
+            {
+                "date": "10.02.2026",
+                "title": "Traditional Dari Industry",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1734_MMzvVd.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,456,0,2,7",
+        "allocated_cr": 14.71,
+        "expenditure_cr": 10.38,
+        "works_recommended": 73,
+        "works_sanctioned": 70,
+        "works_completed": 23,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145275-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "KARIYAMAU K PIPRI MAI AASHARAM K MAKAN SE DURJANLAL K MAKAN TAK 151.50 METER INTERLOCKIN WA NALI NIRMAN KARYA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 17.96,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145276-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "HUMAYUNPUR MAI BRAJKISHOR K MAKAN SE SUBHASH MISRA K MAKAN TAK 105 METER CC WA NALI NIRMAN KARYA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145279-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "NAGARPALIKA SITAPUR WARD NO 20 MAI RAIFAL CLUB K PASS TARANTAL GET SE HABIB ASHRAF MASZID K PASS TAK 105 METER CC NIRMAN KARYA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 12.44,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/160142-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram reusha me CHC se gunjan gupta ke makan tak 180M CC va nali nirman karya.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 24.11,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/160141-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gudruwa Deoria me guddu ke maakan tak 120M CC road nirman karya.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 15.89,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145270-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM PANCHAYAT AJJEPUR KE NAJJUPURWA MAI DAMAR ROAD SE CC ROAD TAK 150 METER KHADANJA NIRMAN KARYA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 5.94,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145278-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "MACHLIMANDDI SADIKAPURWA MAI AMIT K MAKAN SE RAMESH KUMAR KE MAKAN TAK 82 METER INTERLOCKING WA NALI NIRMAN KARYA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 11.87,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145273-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM HABIBPUR MAI SURENDRA RATHORE K MAKAN SE VINOD BAJPEI K MAKAN TAK 135 METER INTERLOCKIN WA NALI NIRMAN KARYA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 15.14,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145271-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "NASIMUDDIN K MAKAN SE CHEDIPURWA GAON MAI DOCTOR DESHARAJ K MAKAN TAK 189 METER INTERLOCKING AND NALI NIRMAN KARYA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 17.69,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145269-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "LODHANPURWA KHADANJA SE SULTANAPURWA GOAN TAK 199 METER INTERLOCKING WA NALI NIRMAN KRYA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 19.57,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/160143-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Rajiv kumar saha ke makan se abhinav sahu ke makan tak 155M khadanja va nali nirman karya.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 17.55,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145268-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "SIPATPUR MAI BANDHA RAIMP PAR 60 METER INTERLOCKING NIRMAN KAYRA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 6.14,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145272-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM HABIBPUR MAI RAMLOTAN K MAKAN SE RAJU MISTRI K MAKAN TAK 100 METER INTERLOCKING WA NALI NIRMAN KARYA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 12.07,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145277-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "MOHALLA GWALMANDI MAI CHOTAKE MISTRI K MAKAN SE BRIJESH SRIWASTAWA K MAKAN TAK 45 MITTTER CC WA NALI NIRMAN KARYA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 6.92,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145266-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GULALPURWA DAMAR ROAD SE GULALPURWA GAON KE KACHE RASTE PAR 160 METER KHADANJA AND 02 DAR KI PULIYA NIRMAN KARYA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 13.17,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145267-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "MAHMOODABAD REUSA MARG SE PIPRI GRAM PANCHAYAT KI SIMA TAK 175 INTERLOCKING NIRMAN KAYA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 20.24,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/145274-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM LALTANAGAR MAI DAMAR ROAD SE DEVRAJ YADAV K MAKAN TAK 200 MITTER INTERLOCKING WA NALI NIRMAN KARYA.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 16.44,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2025-2026\/173904-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram biraicha me bhaugti maharani dev sthaan se Shri yusuf ke makan tak 112 M CC road nirman karya.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2025-2026\/173905-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram biraicha me khirabad damar road se Shri Nattha prasad ke kheat tak104M  CC road nirman karya.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18241\/2024-2025\/167486-10.2 Lighting of public spaces",
+                "description": "Installation of 10 six way 200 watt electric high mast lights on diffrent places.",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 17.46,
+                "date": "",
+                "letter_no": "LN\/MP18241\/2024-2025\/4"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Sitapur_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Suraj Lal Verma",
+                "party": "Jana Sangh"
+            },
+            {
+                "year": "1967",
+                "member": "Sharda Nand",
+                "party": "Jana Sangh"
+            },
+            {
+                "year": "1971",
+                "member": "Jagdish Chandra Dikshit",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Har Govind Verma",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Rajendra Kumari Bajpai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Rajendra Kumari Bajpai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Rajendra Kumari Bajpai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Janardan Prasad Mishra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Mukhtar Anees",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "1998",
+                "member": "Janardan Prasad Mishra",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Rajesh Verma",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2004",
+                "member": "Rajesh Verma",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2009",
+                "member": "Kaisar Jahan",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2014",
+                "member": "Rajesh Verma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Rajesh Verma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Rakesh Rathore",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Rakesh Rathore",
+                "winner_party": "INC",
+                "winner_votes": 531138,
+                "winner_pct": 48.2,
+                "runner_up": "Rajesh Verma",
+                "runner_party": "BJP",
+                "runner_votes": 441497,
+                "runner_pct": 40.06,
+                "margin_votes": 89641,
+                "margin_pct": 8.14,
+                "nota_votes": 6958,
+                "nota_pct": 0.63,
+                "turnout_pct": 62.54
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Rajesh Verma",
+                "winner_party": "BJP",
+                "winner_votes": 514528,
+                "winner_pct": 48.33,
+                "runner_up": "Nakul Dubey",
+                "runner_party": "BSP",
+                "runner_votes": 413695,
+                "runner_pct": 38.86,
+                "margin_votes": 100833,
+                "margin_pct": 9.47,
+                "nota_votes": 8873,
+                "nota_pct": 0.83,
+                "turnout_pct": 63.93
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Rajesh Verma",
+                "winner_party": "BJP",
+                "winner_votes": 417546,
+                "winner_pct": 40.66,
+                "runner_up": "Kaiser Jahan",
+                "runner_party": "BSP",
+                "runner_votes": 366519,
+                "runner_pct": 35.69,
+                "margin_votes": 51027,
+                "margin_pct": 4.97,
+                "nota_votes": 12682,
+                "nota_pct": 1.23,
+                "turnout_pct": 66.25
+            }
+        }
+    }
+}

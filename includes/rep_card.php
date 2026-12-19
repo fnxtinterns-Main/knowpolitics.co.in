@@ -14,6 +14,7 @@ $c_party = $card_rep['party_code'] ?? $card_rep['party'] ?? '';
 $c_report_url = 'report-card?type=' . ($c_is_mp ? 'mp' : 'mla')
     . '&name=' . urlencode($card_rep['name'] ?? '')
     . '&const=' . urlencode($c_const_en);
+$c_metrics = kp_rep_metrics($card_rep, $c_is_mp);
 ?>
 <div class="card-hover-effect bg-white border border-slate-200 rounded-2xl p-5 shadow-sm flex flex-col justify-between transition-all">
     <div>
@@ -80,6 +81,23 @@ $c_report_url = 'report-card?type=' . ($c_is_mp ? 'mp' : 'mla')
                 <?php endif; ?>
             </div>
         <?php endif; ?>
+
+        <div class="mt-2.5 pt-2 border-t border-slate-100 flex flex-wrap items-center gap-1.5 text-[10px] font-bold">
+            <?php if ($c_metrics['score'] !== null): ?>
+                <span class="px-2 py-0.5 rounded bg-brandNavy text-white font-black"><?php echo $c_metrics['score']; ?>/100</span>
+            <?php endif; ?>
+            <?php if ($c_metrics['assets_cr'] !== null): ?>
+                <span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700">₹<?php echo $c_metrics['assets_cr']; ?> Cr</span>
+            <?php endif; ?>
+            <?php if ($c_metrics['criminal_cases'] !== null): ?>
+                <span class="px-2 py-0.5 rounded <?php echo $c_metrics['criminal_cases'] === 0 ? 'bg-emerald-50 text-emerald-800' : 'bg-rose-50 text-rose-800'; ?>">
+                    <?php echo $c_metrics['criminal_cases'] === 0 ? '0 Cases' : $c_metrics['criminal_cases'] . ' Case(s)'; ?>
+                </span>
+            <?php endif; ?>
+            <?php if ($c_is_mp && $c_metrics['fund_spent_cr'] !== null): ?>
+                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900">MPLADS ₹<?php echo $c_metrics['fund_spent_cr']; ?> Cr</span>
+            <?php endif; ?>
+        </div>
     </div>
 
     <div class="mt-4 pt-3 border-t border-slate-100 flex items-center gap-2">

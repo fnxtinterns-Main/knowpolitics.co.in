@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 84
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 23,
+        "starred_count": 2,
+        "unstarred_count": 21,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Development of Ghuwara Airstrip",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Inclusion of Gondi Language in Eighth Schedule",
+                "type": "Starred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS328_BfHXg0.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Conservation and Restoration of Motilal Begum Mahal and Rai Bahadur Fort",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3671_4SmrdW.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Forest Conservation in Tribal-Dominated Areas",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1357_FbBCfO.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Disposal of Cases under Forest Rights Act, 2006",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU756_yijOS0.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "e-Gram Swaraj Portal in Scheduled Tribe-dominated Areas",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU412_iJtUqV.pdf?source=lsapps"
+            },
+            {
+                "date": "12.02.2026",
+                "title": "Implementation of DAJGUA",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2286_LsRqaI.pdf?source=pqals"
+            },
+            {
+                "date": "09.02.2026",
+                "title": "DoPT Guidelines for Reservation in Promotion in IITs",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1581_ScGPv5.pdf?source=pqals"
+            },
+            {
+                "date": "05.02.2026",
+                "title": "EMRSs in Rural and Remote Tribal Areas",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1110_3jQM5V.pdf?source=pqals"
+            },
+            {
+                "date": "05.02.2026",
+                "title": "Black Spots on NHs",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU978_pyTUIm.pdf?source=pqals"
+            },
+            {
+                "date": "04.02.2026",
+                "title": "All India Radio Stations in Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU902_RfkCrS.pdf?source=pqals"
+            },
+            {
+                "date": "03.02.2026",
+                "title": "Agricultural Subsidies and Employment Generation Schemes",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU641_J6lw0z.pdf?source=pqals"
+            },
+            {
+                "date": "02.02.2026",
+                "title": "Vacant Post of Associate Professors in Education Institutions",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU414_EvHGT6.pdf?source=pqals"
+            },
+            {
+                "date": "04.08.2025",
+                "title": "Plan for Repair and Strengthening the identified Sites",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AU2353_RytpwX.pdf?source=pqals"
+            },
+            {
+                "date": "29.07.2025",
+                "title": "Homeless Families under PMAY-G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AU1603_h4Yc9k.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "20,232,0,2,7",
+        "allocated_cr": 15.19,
+        "expenditure_cr": 6.6,
+        "works_recommended": 298,
+        "works_sanctioned": 253,
+        "works_completed": 40,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/149326-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of grewal road from bareli to Kadawi Thawri",
+                "agency": "SEONI(District Collector Seoni_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/149327-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of grewal road from Jhalwani to Kadawi Thawri",
+                "agency": "SEONI(District Collector Seoni_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/149325-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Boundary wall & Maharana pratap samudayik bhawan deori road, chhapara",
+                "agency": "SEONI(District Collector Seoni_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/157589-11.1 Construction of culverts and bridges",
+                "description": "Janpad Panchayat Lakhanadon antargat gram panchayat aamai (bataka) ke gram pahargarh me pulia nirman.",
+                "agency": "SEONI(District Collector Seoni_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/157591-11.1 Construction of culverts and bridges",
+                "description": "Gram arauli ke tadta nala me pulia nirman karya.",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/158766-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "sukal ke ghar se muktidham (Stap Dem) tak CC road nirman.",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/47"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/158762-11.1 Construction of culverts and bridges",
+                "description": "gram panchayat khohri , janpad panchyat mandla ke gram khohri me Chhatar ke ghar se sukhlal ke ghar tak cc road .",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/158761-11.1 Construction of culverts and bridges",
+                "description": "Gram Salhe Danda me puliya nirman.",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/164846-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Kosamghat Maheshwar ke ghar se Muktidham tak CC road nirman karya.",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/163623-11.1 Construction of culverts and bridges",
+                "description": "Gram Panchayat Chatuamal, janpad panchayat mandla ke gram gazipur me tulsiram vishwakarma ke ghar ke pas puliya nirman.",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/163621-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Panchayat Kindri, Janpad Panchayat Mandla, me gram simariya me murari ke ghar se puliya tak CC road ka nirman",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 3.12,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/164831-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Panchayat Kanskheda me mukhyamarg se Jinda Maravi ke ghar tak CC Road ka nirman",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/164833-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Panchayat Banji  me Gram Bakrawah Basti ke Ander CC Road ka nirman",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/163622-11.1 Construction of culverts and bridges",
+                "description": "Gram Patpara Singarpur ke singhara tola evm khairi ke sarhadi ke madhya puliya nirman",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 4.91,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/165668-11.1 Construction of culverts and bridges",
+                "description": "Gram Panchayat Madogarh janpad Panchayat narayanganj me ek puliya ka nirman karya",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/164832-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Panchayat Manikpur Mal me Baigatola me Shyamlal Maravi ke ghar ke age CC Road ka nirman",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/165547-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Kherapati mandir ke pas shed nirman",
+                "agency": "Narsimhapur(DISTRICT COLLECTOR NARSINGHPUR_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2024-2025\/165582-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Gram Panchayat Kamti me gram panchayat Bhawan ke pas chabutara",
+                "agency": "Narsimhapur(DISTRICT COLLECTOR NARSINGHPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2025-2026\/163624-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram panchayat kudamaili janpad panchayat narayanganj ke gram chargoan me shankar maravi ke ghar se yadav mohalla ki or 250 meter cc road nirman",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP640\/2025-2026\/175401-1.3 Construction of buildings for community cultural activities",
+                "description": "Gram Tindini me khel suvidhao ke liye bhawan nirman karya",
+                "agency": "MANDLA(DISTRICT COLLECTOR MANDLA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP640\/2024-2025\/56"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Mandla_Lok_Sabha_constituency",
+        "swing_count": 5,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Mangru Ganu Uikey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Mangru Ganu Uikey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Mangru Ganu Uikey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Shyamlal Dhurve",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Chhotelal Sonu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Mohan Lal Jhikram",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Mohan Lal Jhikram",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Mohan Lal Jhikram",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Faggan Singh Kulaste",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Faggan Singh Kulaste",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Faggan Singh Kulaste",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Faggan Singh Kulaste",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Basori Singh Masram",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Faggan Singh Kulaste",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Faggan Singh Kulaste",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Faggan Singh Kulaste",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Faggan Singh Kulaste",
+                "winner_party": "BJP",
+                "winner_votes": 751375,
+                "winner_pct": 48.93,
+                "runner_up": "Omkar Singh Markam",
+                "runner_party": "INC",
+                "runner_votes": 647529,
+                "runner_pct": 42.17,
+                "margin_votes": 103846,
+                "margin_pct": 6.76,
+                "nota_votes": 18921,
+                "nota_pct": 1.23,
+                "turnout_pct": 72.84
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Faggan Singh Kulaste",
+                "winner_party": "BJP",
+                "winner_votes": 737266,
+                "winner_pct": 48.59,
+                "runner_up": "Kamal Singh Marawi",
+                "runner_party": "INC",
+                "runner_votes": 639592,
+                "runner_pct": 42.15,
+                "margin_votes": 97674,
+                "margin_pct": 6.44,
+                "nota_votes": 32240,
+                "nota_pct": 2.12,
+                "turnout_pct": 77.79
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Faggan Singh Kulaste",
+                "winner_party": "BJP",
+                "winner_votes": 585720,
+                "winner_pct": 48.06,
+                "runner_up": "Omkar Singh Markam",
+                "runner_party": "INC",
+                "runner_votes": 475251,
+                "runner_pct": 39,
+                "margin_votes": 110469,
+                "margin_pct": 9.06,
+                "nota_votes": 28306,
+                "nota_pct": 2.32,
+                "turnout_pct": 66.79
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Basori Singh Masram",
+                "winner_party": "INC",
+                "winner_votes": 391133,
+                "winner_pct": 45.5,
+                "runner_up": "Faggan Singh Kulaste",
+                "runner_party": "BJP",
+                "runner_votes": 326080,
+                "runner_pct": 37.93,
+                "margin_votes": 65053,
+                "margin_pct": 7.57,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.25
+            }
+        }
+    }
+}

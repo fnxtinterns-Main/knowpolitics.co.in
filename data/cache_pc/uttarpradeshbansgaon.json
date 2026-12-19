@@ -1,0 +1,392 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "33,423,0,2,7",
+        "allocated_cr": 14.75,
+        "expenditure_cr": 6,
+        "works_recommended": 127,
+        "works_sanctioned": 120,
+        "works_completed": 2,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2024-2025\/165157-10.2 Lighting of public spaces",
+                "description": "Installation of 01 number (20 meters) high mast light at public place in front of Panchayat Bhawan in village Jungle Kshatradhari (Shahpur) of Gorakhpur development block Chargawa.",
+                "agency": "GORAKHPUR(DISTRICT MAGISTRATE GORAKHPUR_IDA)",
+                "amount_lakh": 16,
+                "date": "",
+                "letter_no": "LN\/MP793\/2024-2025\/206"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/189850-10.2 Lighting of public spaces",
+                "description": "Janpad gorakhpur vikas khand chargaon ke gram jungle kshatradhari shahpur mein shri phagu nishad ke ghar ke samne sarvajnik sthal par 20 meter ka heigh mast light ki sthapana 01 number",
+                "agency": "GORAKHPUR(DISTRICT MAGISTRATE GORAKHPUR_IDA)",
+                "amount_lakh": 15.84,
+                "date": "",
+                "letter_no": "LN\/MP793\/2025-2026\/207"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252097-1.5 Construction of community centers and community halls",
+                "description": "Construction of a community hall in Village Belaspur, Bhalwani.",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.8,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/306"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/259847-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "100 meter CC road and drain from Mohan Paswan house to Harilal Paswan house in village Lahchua (Pasi Tola) of development block Barhaj.",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 10.76,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/326"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252099-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of CC road from the paved road towards Sukhari Chauhan house in Block-Bhaluani, Village-Karamtar Sher Khan (Bhaluani-Barhaj). (Length 150 m)",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.8,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/307"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252100-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of CC road from Ramsevak Singh house towards Maa Kali Temple in Block-Bhaluani, Village-Sonari (length 170 m).",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.8,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/308"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252101-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of CC road from the paved road (Sonughat-Barhaj) towards the house of Rambharosa Gupta in Block-Bhaluani, Village-Bairiya Tiwari. (Length 160 m)",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.79,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/309"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252103-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of CC road from pitch road towards interlocking road in Block-Bhaluani, Village-Karaundi. (Length 154 m)",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.79,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/310"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252109-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of CC road from pitch road in Village-Devasia, Block-Bhagalpur. (Length 154 m)",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.8,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/311"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252110-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from Ramnagad Paswan house towards Umendra Kushwaha house in Village Kahav, Block-Bhagalpur. (Length 154 m)",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.8,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/312"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252112-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from the paved road towards Bharosa Chauhan house in Village Akhandpura, Block-Deoria Sadar. (Length 150 m)",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.8,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/313"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252115-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of CC road from the pitch road to Siddhpeeth Temple in Block-Deoria Sadar, Village-Baripur. (Length 128 m)",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.79,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/314"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252068-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of CC road from Bandha Pitch Road towards Kali Temple in Development Block- Rudrapur, Village- Nagwa Khas.",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.79,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/284"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252069-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of CC road from pitch road to Durga Temple in Development Block- Rudrapur, Village- Kodar (Pasi Tola).",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.78,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/285"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252070-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from Shivchand house to Ravindra Pandey house in Rudrapur village, Baida (length 160 m).",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.79,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/286"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252071-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of a CC road from the pitch road to Rajkumar Gupta house in Village Vishnupur Baghi, Development Block Rudrapur (length 152 m)",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.79,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/287"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252072-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from Dhruv Narayan Sharma farm to Kamlesh Prasad house in Village Korwa, Development Block Rudrapur (Length 90 m).",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 6.65,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/288"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252073-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction work of CC road from Pitch Road Panchayat in Village-Jamira, Development Block-Rudrapur. (Length 162 m)",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.79,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/289"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252074-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from near SN School towards Satyendra Singh house in Village-Indupur, Development Block-Gauri Bazar. (Length 151 m)",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 11.79,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/290"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP793\/2025-2026\/252075-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from interlocking road to Jaichandra Patel house in Village-Diwan Pokhara, Development Block-Gauri Bazar (length 70 m).",
+                "agency": "DEORIA(DISTRICT MAGISTRATE DEORIA)",
+                "amount_lakh": 5.7,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP793\/2025-2026\/291"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bansgaon_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Mahadeo Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Mohlu Prasad",
+                "party": "Samyukta Socialist Party"
+            },
+            {
+                "year": "1971",
+                "member": "Ram Surat Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Visharad Phirangi Prasad",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Mahabir Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Mahabir Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Mahabir Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Raj Narain Passi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Subhawati Paswan",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "1998",
+                "member": "Raj Narain Passi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Raj Narain Passi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Mahabir Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Kamlesh Paswan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Kamlesh Paswan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Kamlesh Paswan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Kamlesh Paswan",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Kamlesh Paswan",
+                "winner_party": "BJP",
+                "winner_votes": 428693,
+                "winner_pct": 45.38,
+                "runner_up": "Sadal Prasad",
+                "runner_party": "INC",
+                "runner_votes": 425543,
+                "runner_pct": 45.04,
+                "margin_votes": 3150,
+                "margin_pct": 0.34,
+                "nota_votes": 9021,
+                "nota_pct": 0.95,
+                "turnout_pct": 51.79
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Kamlesh Paswan",
+                "winner_party": "BJP",
+                "winner_votes": 546673,
+                "winner_pct": 56.41,
+                "runner_up": "Sadal Prasad",
+                "runner_party": "BSP",
+                "runner_votes": 393205,
+                "runner_pct": 40.57,
+                "margin_votes": 153468,
+                "margin_pct": 15.88,
+                "nota_votes": 14093,
+                "nota_pct": 1.45,
+                "turnout_pct": 55.38
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Kamlesh Paswan",
+                "winner_party": "BJP",
+                "winner_votes": 417959,
+                "winner_pct": 47.61,
+                "runner_up": "Sadal Prasad",
+                "runner_party": "BSP",
+                "runner_votes": 228443,
+                "runner_pct": 26.02,
+                "margin_votes": 189516,
+                "margin_pct": 21.59,
+                "nota_votes": 13495,
+                "nota_pct": 1.54,
+                "turnout_pct": 49.88
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Kamlesh Paswan",
+                "winner_party": "BJP",
+                "winner_votes": 223011,
+                "winner_pct": 34.35,
+                "runner_up": "Shree Nath Ji",
+                "runner_party": "BSP",
+                "runner_votes": 170224,
+                "runner_pct": 26.22,
+                "margin_votes": 52787,
+                "margin_pct": 8.13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 39.07
+            }
+        }
+    }
+}

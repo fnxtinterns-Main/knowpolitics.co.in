@@ -1,0 +1,702 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 82
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 35
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 170,
+        "starred_count": 9,
+        "unstarred_count": 161,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Education and Housing Schemes for STs in Kerala",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Freight Earnings of Railways",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4013_pACR37.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Handloom Producer Companies",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3786_CB0JUd.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Increasing the Salary Limit for Medical Treatment in ESI Hospitals",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3512_xsCBKD.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Allocation of Funds to Health Programmes",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3359_bzdK0Z.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Electrification of Tribal Households",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3113_FMWNuV.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "3A Notification for NH-183",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3131_pucNNL.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Difficulty in Obtaining Land for Cemetery for Burial Purpose",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2910_ljJvym.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Retention Rates in School Education",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2390_b2433r.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Wildlife Deaths Linked to Heatwaves",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2456_lOZbB3.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Development of Chabahar Port",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2080_0HOHCk.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "TRIFED Procurement of MFP",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1846_6Vkscg.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Loss of Jobs in IT Sector",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1759_5wXjTd.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Removal of Panchayats under NMMS",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1556_unmtxH.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Apportionment and Settlement of IGST Revenue",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1178_jJ9R2I.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "36,213,0,2,7",
+        "allocated_cr": 14.95,
+        "expenditure_cr": 6.12,
+        "works_recommended": 211,
+        "works_sanctioned": 142,
+        "works_completed": 109,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/143935-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Concreting of Moolamattom- Cherady-Ashramam road in  Arakkulam Grama Panchayath, Idukki Block .(ST category )",
+                "agency": "IDUKKI(DISTRICT COLLECTOR IDUKKI_IDA)",
+                "amount_lakh": 0,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/144152-10.2 Lighting of public spaces",
+                "description": "Installation of Minimast light (8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s) at Malapparambil colony road jn.,ward 18, Thodupuzha Muncipality",
+                "agency": "IDUKKI(DISTRICT COLLECTOR IDUKKI_IDA)",
+                "amount_lakh": 2.08,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/144749-10.2 Lighting of public spaces",
+                "description": "Installation of minimast light    (8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s) at Kavum Bhagam, Kozhippilly in Palakkuzha G.P, Pampakkuda Block",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 2.15,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/88"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/144750-10.2 Lighting of public spaces",
+                "description": "Installation of minimast light (8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s) at Kuttikkavala, Marika in Palakkuzha G.P, Pampakkuda Block",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 2.15,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/89"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/144155-10.2 Lighting of public spaces",
+                "description": "Minimast light (8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s) at Amayapra Govt.U.P School Jn.,Udumbannoor GP, Elamdesam Block",
+                "agency": "IDUKKI(DISTRICT COLLECTOR IDUKKI_IDA)",
+                "amount_lakh": 2.15,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/144141-10.2 Lighting of public spaces",
+                "description": "Installation of Minimast light (8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s) at Vellamchira Masjid Jn. in Kodikulam GP, Elamdesham Block",
+                "agency": "IDUKKI(DISTRICT COLLECTOR IDUKKI_IDA)",
+                "amount_lakh": 2.08,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/144150-10.2 Lighting of public spaces",
+                "description": "Installation of Minimast light (8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s) at Thennathoor junction, Kodikkulam Panchayath, Elamdesham Block",
+                "agency": "IDUKKI(DISTRICT COLLECTOR IDUKKI_IDA)",
+                "amount_lakh": 2.08,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/144154-10.2 Lighting of public spaces",
+                "description": "Installation of Minimast light(8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s) at 70 Acre – S Valavu Jn,Vannappuram GP, Elamdesham Block",
+                "agency": "IDUKKI(DISTRICT COLLECTOR IDUKKI_IDA)",
+                "amount_lakh": 2.08,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/144140-10.2 Lighting of public spaces",
+                "description": "Installation of Mini mast light ( 8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s) at Pannoor Ambalam Jn. ,Ward 09 ,Karimannoor Panchayathu in  Elamdesham Block",
+                "agency": "IDUKKI(DISTRICT COLLECTOR IDUKKI_IDA)",
+                "amount_lakh": 2.15,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/144149-10.2 Lighting of public spaces",
+                "description": "Installation of Minimast light (8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s) at Ezhalloor Temple Junction, Kumaramangalam Panchayath, Thodupuzha Block .",
+                "agency": "IDUKKI(DISTRICT COLLECTOR IDUKKI_IDA)",
+                "amount_lakh": 2.08,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2025-2026\/196108-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Purchasing of school bus  for Govt.H.W .U.P.School-Neriamangalam,Maniyampara in ward 9th of Kavalangadu Grama Panchayathu in Kothamangalam block",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 16.57,
+                "date": "",
+                "letter_no": "LN\/MP353\/2025-2026\/290"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/147637-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Concreating of Punnayar -Aarukandom - Erakuthippady road in ward 12 th of   Idukki-Kanjikkuzhy Panchayathu in Idukki BlocK, Kanjikkuzhy village (ST Category)",
+                "agency": "IDUKKI(DISTRICT COLLECTOR IDUKKI_IDA)",
+                "amount_lakh": 17.49,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/116"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/153143-10.2 Lighting of public spaces",
+                "description": "Installation of Highmast light ( 10 Meter Octogonal Pole , Led flood light 180w X 6nos)   at Rajakumary Devamatha Church Jn.,   in ward  10 of Rajakumary    grama panchayathu ,Nedumkandom  Block .",
+                "agency": "IDUKKI(DISTRICT COLLECTOR IDUKKI_IDA)",
+                "amount_lakh": 4.77,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/131"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/145306-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "2 lap tops for Panchayathu U.P School- Vellaramkallu, Kalloorkkadu G.P, Muvatupuzha Block",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 0.7,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/99"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/145308-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Concreting of Mannarkkunnu- Achilamkunnu road in Palakkuzha G.P,Pampakkuda Block",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 4.36,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/145753-10.2 Lighting of public spaces",
+                "description": "Installation of minimast light    (8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s)  at Elamkavu Bhagavathy Temple  Jn.,in ward 14th  Elamkavu of  Kothamangalam Municipality",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 2.15,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/103"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/145772-10.2 Lighting of public spaces",
+                "description": "Installation of minimast light    (8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s) at Cheladu- Pallithazham Jn, in ward 5 Cheladu of Kothamangalam Municipality",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 2.15,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/108"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/145773-10.2 Lighting of public spaces",
+                "description": "Installation of minimast light    ( 8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s)  at Moolottu Chira Jn. in ward 14 Elamkavu of \nKothamangalam Municipality",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 2.15,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/109"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/145774-10.2 Lighting of public spaces",
+                "description": "Installation of minimast light    (8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s)  at Maramangalam colony palam.,in ward 13 Maramangalam of  Kothamangalam Municipality",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 2.15,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/110"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP353\/2024-2025\/145768-10.2 Lighting of public spaces",
+                "description": "Installation of minimast light    (8Mtr,Octogonal  pole LED Flood Light 150 Wx5 no.s)  at Marthoma- Cheriya Palli, in ward 18 Kollikkadu of Kothamangalam Municipality",
+                "agency": "ERNAKULAM(DISTRICT COLLECTOR ERNAKULAM_IDA)",
+                "amount_lakh": 2.08,
+                "date": "",
+                "letter_no": "LN\/MP353\/2024-2025\/107"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Idukki_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1967",
+                "member": "P. K. Vasudevan Nair",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1971",
+                "member": "M. M. Joseph",
+                "party": "Kerala Congress"
+            },
+            {
+                "year": "1977",
+                "member": "C. M. Stephen",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "M. M. Lawrence",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1984",
+                "member": "P. J. Kurien",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Pala K. M. Matthew",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Pala K. M. Matthew",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "A. C. Jose",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "P. C. Chacko",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "K. Francis George",
+                "party": "Kerala Congress"
+            },
+            {
+                "year": "2004",
+                "member": "K. Francis George",
+                "party": "Kerala Congress"
+            },
+            {
+                "year": "2009",
+                "member": "P. T. Thomas",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Joice George",
+                "party": "Independent politician"
+            },
+            {
+                "year": "2019",
+                "member": "Dean Kuriakose",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2024",
+                "member": "Dean Kuriakose",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Dean Kuriakose",
+                "winner_party": "INC",
+                "winner_votes": 432372,
+                "winner_pct": 51.43,
+                "runner_up": "Joice George",
+                "runner_party": "CPI(M)",
+                "runner_votes": 298645,
+                "runner_pct": 35.53,
+                "margin_votes": 133727,
+                "margin_pct": 15.9,
+                "nota_votes": 9519,
+                "nota_pct": 1.15,
+                "turnout_pct": 67.24
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Adv. Dean Kuriakose",
+                "winner_party": "INC",
+                "winner_votes": 498493,
+                "winner_pct": 54.21,
+                "runner_up": "Adv. Joice George",
+                "runner_party": "IND",
+                "runner_votes": 327440,
+                "runner_pct": 35.61,
+                "margin_votes": 171053,
+                "margin_pct": 18.6,
+                "nota_votes": 5317,
+                "nota_pct": 0.58,
+                "turnout_pct": 76.34
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Adv. Joice George",
+                "winner_party": "IND",
+                "winner_votes": 382019,
+                "winner_pct": 46.6,
+                "runner_up": "Adv. Dean Kuriakose",
+                "runner_party": "INC",
+                "runner_votes": 331477,
+                "runner_pct": 40.44,
+                "margin_votes": 50542,
+                "margin_pct": 6.16,
+                "nota_votes": 12338,
+                "nota_pct": 1.51,
+                "turnout_pct": 70.75
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Adv. P. T. Thomas",
+                "winner_party": "INC",
+                "winner_votes": 408484,
+                "winner_pct": 51.98,
+                "runner_up": "Adv. K. Francis George",
+                "runner_party": "KEC",
+                "runner_votes": 333688,
+                "runner_pct": 42.46,
+                "margin_votes": 74796,
+                "margin_pct": 9.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.94
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "K. Francis George",
+                "winner_party": "KEC",
+                "winner_votes": 353905,
+                "winner_pct": 48.52,
+                "runner_up": "Benny Behanan",
+                "runner_party": "INC",
+                "runner_votes": 284521,
+                "runner_pct": 39.01,
+                "margin_votes": 69384,
+                "margin_pct": 9.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 729
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "K. Francis George",
+                "winner_party": "KEC",
+                "winner_votes": 365313,
+                "winner_pct": 47.2,
+                "runner_up": "Prof. P. J. Kurian",
+                "runner_party": "INC",
+                "runner_votes": 356015,
+                "runner_pct": 46,
+                "margin_votes": 9298,
+                "margin_pct": 1.2,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.46
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "P. C. Chacko",
+                "winner_party": "INC",
+                "winner_votes": 333999,
+                "winner_pct": 46.76,
+                "runner_up": "K. Francis George",
+                "runner_party": "KEC",
+                "runner_votes": 327649,
+                "runner_pct": 45.87,
+                "margin_votes": 6350,
+                "margin_pct": 0.89,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.27
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "A. C. Jose",
+                "winner_party": "INC",
+                "winner_votes": 350679,
+                "winner_pct": 48.84,
+                "runner_up": "K. Francis George",
+                "runner_party": "KEC",
+                "runner_votes": 320539,
+                "runner_pct": 44.64,
+                "margin_votes": 30140,
+                "margin_pct": 4.2,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.56
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Palai K. M. Mathew",
+                "winner_party": "INC",
+                "winner_votes": 345139,
+                "winner_pct": 48.88,
+                "runner_up": "P. J. Joseph",
+                "runner_party": "KEC",
+                "runner_votes": 319933,
+                "runner_pct": 45.31,
+                "margin_votes": 25206,
+                "margin_pct": 3.57,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.58
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Palai K. M. Mathew",
+                "winner_party": "INC",
+                "winner_votes": 398516,
+                "winner_pct": 53.62,
+                "runner_up": "M. C. Josephine",
+                "runner_party": "CPI(M)",
+                "runner_votes": 307037,
+                "runner_pct": 41.31,
+                "margin_votes": 91479,
+                "margin_pct": 12.31,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.77
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "P. J. Kurian",
+                "winner_party": "INC",
+                "winner_votes": 308056,
+                "winner_pct": 57.67,
+                "runner_up": "C. A. Kurian",
+                "runner_party": "CPI",
+                "runner_votes": 177432,
+                "runner_pct": 33.22,
+                "margin_votes": 130624,
+                "margin_pct": 24.45,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 75.4
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "M. M. Lawrence",
+                "winner_party": "CPI(M)",
+                "winner_votes": 184919,
+                "winner_pct": 49.44,
+                "runner_up": "T. S. John",
+                "runner_party": "IND",
+                "runner_votes": 177886,
+                "runner_pct": 47.56,
+                "margin_votes": 7033,
+                "margin_pct": 1.88,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.12
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "C. M. Stephen",
+                "winner_party": "INC",
+                "winner_votes": 228035,
+                "winner_pct": 54.84,
+                "runner_up": "M. M. Joseph",
+                "runner_party": "KC(B)",
+                "runner_votes": 148778,
+                "runner_pct": 35.78,
+                "margin_votes": 79257,
+                "margin_pct": 19.06,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.8
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "M. M. Joseph",
+                "winner_party": "KEC",
+                "winner_votes": 162428,
+                "winner_pct": 60.65,
+                "runner_up": "V. I. Thomas",
+                "runner_party": "IND",
+                "runner_votes": 87804,
+                "runner_pct": 32.78,
+                "margin_votes": 74624,
+                "margin_pct": 27.87,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.96
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "P. K. Vasudevan Nair",
+                "winner_party": "CPI",
+                "winner_votes": 142089,
+                "winner_pct": 46.37,
+                "runner_up": "P. D. Thommen",
+                "runner_party": "SWA",
+                "runner_votes": 99623,
+                "runner_pct": 32.51,
+                "margin_votes": 42466,
+                "margin_pct": 13.86,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.41
+            }
+        }
+    }
+}

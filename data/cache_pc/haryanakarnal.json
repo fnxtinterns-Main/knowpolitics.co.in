@@ -1,0 +1,321 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "14,136,0,2,7",
+        "allocated_cr": 15.36,
+        "expenditure_cr": 2.15,
+        "works_recommended": 19,
+        "works_sanctioned": 19,
+        "works_completed": 1,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2026-2027\/278661-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Street road from PWD road to house of Pirthu",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 4.96,
+                "date": "",
+                "letter_no": "LN\/MP18063\/2026-2027\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/245784-1.5 Construction of community centers and community halls",
+                "description": "Construction of Conference Room  (Bhut Purv Sainik Uthan Samiti)",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 5,
+                "date": "30-Jan-2026",
+                "letter_no": "LN\/MP18063\/2025-2026\/5"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/197912-1.8 Construction of public libraries and reading rooms",
+                "description": "Construction of E- Library in Old ITI",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 13.54,
+                "date": "26-Jun-2025",
+                "letter_no": "LN\/MP18063\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2026-2027\/278662-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of boundary wall of Ch. Devi Lal Memorial Girls P G College",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 14.95,
+                "date": "03-Jul-2026",
+                "letter_no": "LN\/MP18063\/2026-2027\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/254292-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of Shed  ( 50 by 80) in Rajkiya Varisth Madhyamik Vidyalay",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 7,
+                "date": "14-Jan-2026",
+                "letter_no": "LN\/MP18063\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/254294-6.11 Purchase of sports equipment, except consumable items",
+                "description": "Construction of Open Air Gym in Rajkiya Middle school",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 5,
+                "date": "14-Jan-2026",
+                "letter_no": "LN\/MP18063\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/254293-9.3 Installing community drinking water plants",
+                "description": "Installation of RO with water cooler near Hande Ali Chaupal",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 1.19,
+                "date": "14-Jan-2026",
+                "letter_no": "LN\/MP18063\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/232273-9.6 Providing drains and gutters for public drainage",
+                "description": "Construction of drainage from Ishwar Singh Saini house to Main Adda of Village",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 22.26,
+                "date": "25-Sep-2025",
+                "letter_no": "LN\/MP18063\/2025-2026\/3"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/246454-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of interlocking in Khadanja between Road from Kutani to PWD road",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 93.87,
+                "date": "19-Dec-2025",
+                "letter_no": "LN\/MP18063\/2025-2026\/6"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/197913-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from Phirni to Canel",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 15,
+                "date": "05-Jun-2025",
+                "letter_no": "LN\/MP18063\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/197914-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of gali from culvert near sumit house to Chowk",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 5,
+                "date": "05-Jun-2025",
+                "letter_no": "LN\/MP18063\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/197918-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from Neelkanth pede wala to Maharjeswari Public school Hathwala",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 8.98,
+                "date": "17-Dec-2025",
+                "letter_no": "LN\/MP18063\/2025-2026\/2"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/254291-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of street road from Vijendra (son of Satpal) house to Jaswant (Tekchand) house",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 10,
+                "date": "14-Jan-2026",
+                "letter_no": "LN\/MP18063\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/254295-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Street road from Dr lilu to Lakhi lauhar",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 5,
+                "date": "14-Jan-2026",
+                "letter_no": "LN\/MP18063\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/254296-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Street road from Ved Prakash house to Rajkiya Prathmik Vidyalay",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 8.47,
+                "date": "09-Mar-2026",
+                "letter_no": "LN\/MP18063\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2026-2027\/278660-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road from Raksehra turn to fields of Bhagatram and Ratiram",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 17.58,
+                "date": "15-May-2026",
+                "letter_no": "LN\/MP18063\/2026-2027\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/254289-12.5 Renovation of ponds and lakes",
+                "description": "rejuvenation of pond",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 13.5,
+                "date": "14-Jan-2026",
+                "letter_no": "LN\/MP18063\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/175040-10.2 Lighting of public spaces",
+                "description": "installation of Tower Lights",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 48.71,
+                "date": "28-Apr-2025",
+                "letter_no": "LN\/MP18063\/2024-2025\/1"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18063\/2025-2026\/244503-10.6 Street lights",
+                "description": "12 Watt based Solar Street Light",
+                "agency": "PANIPAT(DC CUM NODAL OFFICER MPLADS)",
+                "amount_lakh": 5.18,
+                "date": "26-Dec-2025",
+                "letter_no": "LN\/MP18063\/2025-2026\/4"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Karnal_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Arvind Kumar Sharma",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Ashwini Kumar Chopra",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Sanjay Bhatia",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Manohar Lal Khattar",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Manohar Lal Khattar",
+                "winner_party": "BJP",
+                "winner_votes": 739285,
+                "winner_pct": 54.93,
+                "runner_up": "Divyanshu Budhiraja",
+                "runner_party": "INC",
+                "runner_votes": 506708,
+                "runner_pct": 37.65,
+                "margin_votes": 232577,
+                "margin_pct": 17.28,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.83
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sanjay Bhatia",
+                "winner_party": "BJP",
+                "winner_votes": 911594,
+                "winner_pct": 70.08,
+                "runner_up": "Kuldip Sharma",
+                "runner_party": "INC",
+                "runner_votes": 255452,
+                "runner_pct": 19.63,
+                "margin_votes": 656142,
+                "margin_pct": 50.45,
+                "nota_votes": 5463,
+                "nota_pct": 0.48,
+                "turnout_pct": 68.35
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ashwini Kumar Chopra",
+                "winner_party": "BJP",
+                "winner_votes": 594817,
+                "winner_pct": 49.84,
+                "runner_up": "Arvind Kumar Sharma",
+                "runner_party": "INC",
+                "runner_votes": 234670,
+                "runner_pct": 19.66,
+                "margin_votes": 360147,
+                "margin_pct": 30.18,
+                "nota_votes": 2929,
+                "nota_pct": 0.25,
+                "turnout_pct": 70.86
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Arvind Kumar Sharma",
+                "winner_party": "INC",
+                "winner_votes": 304698,
+                "winner_pct": 37.57,
+                "runner_up": "Virender Maratha",
+                "runner_party": "BSP",
+                "runner_votes": 228352,
+                "runner_pct": 28.15,
+                "margin_votes": 76346,
+                "margin_pct": 9.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.64
+            }
+        }
+    }
+}

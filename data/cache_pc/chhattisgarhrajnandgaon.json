@@ -1,0 +1,568 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 22,
+        "starred_count": 0,
+        "unstarred_count": 22,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Construction of Vehicle Underpass",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Status of Greenfield Project",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3045_y5mP3s.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Katghora�Dongargarh New Rail Line Project",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2828_nL0gPG.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "National Technical Textiles Commission",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2609_iiE3xs.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Establishment of Navodaya Vidyalayas and Kendriya Vidyalayas in Rajnandgaon",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2310_TbpDzH.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Saksham Anganwadi in Chhattisgarh",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2234_gOKoNY.pdf?source=lsapps"
+            },
+            {
+                "date": "09.02.2026",
+                "title": "Status of Implementation of PM SHRI Scheme",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU1574_b0yifr.pdf?source=pqals"
+            },
+            {
+                "date": "06.08.2025",
+                "title": "Bhoramdev Sahakari Sugar Factory",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AU2945_uCmjka.pdf?source=pqals"
+            },
+            {
+                "date": "04.08.2025",
+                "title": "Establishment of Schools under PM-SHRI Scheme in Chhattisgarh and Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AU2486_Py3fqD.pdf?source=pqals"
+            },
+            {
+                "date": "01.08.2025",
+                "title": "Healthcare Professionals and Beds in AIIMS Raipur",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/185\/AU2160_OhcIPy.pdf?source=pqals"
+            },
+            {
+                "date": "28.03.2025",
+                "title": "Women beneficiaries of PMMV Yojana",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/184\/AU4712_SgDIla.pdf?source=pqals"
+            },
+            {
+                "date": "28.03.2025",
+                "title": "National Ambulance Services under National Health Mission",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/184\/AU4686_kRU99Z.pdf?source=pqals"
+            },
+            {
+                "date": "27.03.2025",
+                "title": "PM-PVTG Development Mission",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/184\/AU4383_ocxTEI.pdf?source=pqals"
+            },
+            {
+                "date": "21.03.2025",
+                "title": "Maintenance of Life Support Ambulances",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/184\/AU3581_47cOYP.pdf?source=pqals"
+            },
+            {
+                "date": "21.03.2025",
+                "title": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/184\/AU3544_1WLehZ.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "8,94,0,2,7",
+        "allocated_cr": 15.2,
+        "expenditure_cr": 7.51,
+        "works_recommended": 216,
+        "works_sanctioned": 208,
+        "works_completed": 80,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2024-2025\/149050-1.5 Construction of community centers and community halls",
+                "description": "Samudayik Bhavan Nirman (Shitlapara)",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2024-2025\/149049-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Tin Shed Nirman Kary (sahupara ke samudayik bhavan)",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP428\/2024-2025\/154929-1.5 Construction of community centers and community halls",
+                "description": "Samudayik Bhavan Nirman (Adiwasi para) Tiles Work",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2024-2025\/154928-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Sadak Nirman",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 2.97,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2024-2025\/156723-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Cc Road Gram Dumardeeh Gram Panchayat Ghoghre",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2024-2025\/156722-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road Nirman",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2024-2025\/156721-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road Nirman Gram Baniyatola Gram Panchayat Kallutola",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 4.93,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP428\/2024-2025\/149048-12.1 Construction of artificial reef",
+                "description": "manch ka renovation (tikra para ke pas)",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2024-2025\/157694-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Murmikaran sadak (main road se nadi dharsa tak) kirgi Ratapayli",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2024-2025\/157692-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Sadak Nirman (mukhya marg se vikram malekar ghar tak)",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2024-2025\/157693-9.6 Providing drains and gutters for public drainage",
+                "description": "Nali nirman",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2024-2025\/160500-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Samudayik Manch me shed nirman",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2024-2025\/160501-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road Nirman",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2024-2025\/143950-6.5 Purchase of books and periodicals for libraries \/ digitization of library books",
+                "description": "Book Supply in 25 Govt. School of MMC District",
+                "agency": "Mohla-Manpur-Ambagarh Chouki(Collector MMC_IDA)",
+                "amount_lakh": 24.99,
+                "date": "",
+                "letter_no": "LN\/MP428\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2025-2026\/205933-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Main Road se Muktidham tak Murmikaran Sadak Nirman Gram Panchayat Magar Ghokara",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP428\/2025-2026\/59"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2025-2026\/206107-9.12 Purchase of mobile water tankers",
+                "description": "Pani Tanker Supply Gram Panchayat Kohka (mo)",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP428\/2025-2026\/60"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2025-2026\/206108-9.12 Purchase of mobile water tankers",
+                "description": "Pani Tanker Supply Gram Panchayat  Bagdai",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP428\/2025-2026\/60"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2025-2026\/211458-6.5 Purchase of books and periodicals for libraries \/ digitization of library books",
+                "description": "Books supply in 25 Govt. School of  Khairagarh block 1 lakh for each School",
+                "agency": "Khairagarh-Chhuikhadan-Gandai(District Collector Khairagarh_IDA)",
+                "amount_lakh": 25,
+                "date": "",
+                "letter_no": "LN\/MP428\/2025-2026\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2025-2026\/239171-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Road",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP428\/2025-2026\/69"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP428\/2025-2026\/239145-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC Roads",
+                "agency": "RAJNANDGAON(DISTRICT COLLECTOR RAJNANDGAON_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP428\/2025-2026\/67"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Rajnandgaon_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Raja Bahadur Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Padmawati Devi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Ramsahai Pandey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Madan Tiwary",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Shivendra Bahadur Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Shivendra Bahadur Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Dharmpal Singh Gupta",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Shivendra Bahadur Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Ashok Sharma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Motilal Vora",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Raman Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Pradeep Gandhi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2007",
+                "member": "Devwrat Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Madhusudan Yadav",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Abhishek Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Santosh Pandey",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Santosh Pandey",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Santosh Pandey",
+                "winner_party": "BJP",
+                "winner_votes": 712057,
+                "winner_pct": 49.25,
+                "runner_up": "Bhupesh Baghel",
+                "runner_party": "INC",
+                "runner_votes": 667646,
+                "runner_pct": 46.18,
+                "margin_votes": 44411,
+                "margin_pct": 3.07,
+                "nota_votes": 9553,
+                "nota_pct": 0.66,
+                "turnout_pct": 77.46
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Santosh Pandey",
+                "winner_party": "BJP",
+                "winner_votes": 662387,
+                "winner_pct": 50.68,
+                "runner_up": "Bhola Ram Sahu",
+                "runner_party": "INC",
+                "runner_votes": 550421,
+                "runner_pct": 42.11,
+                "margin_votes": 111966,
+                "margin_pct": 8.57,
+                "nota_votes": 19436,
+                "nota_pct": 1.49,
+                "turnout_pct": 76.2
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Abhishek Singh",
+                "winner_party": "BJP",
+                "winner_votes": 643473,
+                "winner_pct": 54.61,
+                "runner_up": "Kamleshwar Verma",
+                "runner_party": "INC",
+                "runner_votes": 407562,
+                "runner_pct": 34.59,
+                "margin_votes": 235911,
+                "margin_pct": 20.02,
+                "nota_votes": 32385,
+                "nota_pct": 2.75,
+                "turnout_pct": 74.04
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Madhusudan Yadav",
+                "winner_party": "BJP",
+                "winner_votes": 437721,
+                "winner_pct": 52.7,
+                "runner_up": "Devwrat Singh",
+                "runner_party": "INC",
+                "runner_votes": 318647,
+                "runner_pct": 38.36,
+                "margin_votes": 119074,
+                "margin_pct": 14.34,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.86
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Raman Singh",
+                "winner_party": "BJP",
+                "winner_votes": 304611,
+                "winner_pct": 51.46,
+                "runner_up": "Motilal Vora",
+                "runner_party": "INC",
+                "runner_votes": 277896,
+                "runner_pct": 46.94,
+                "margin_votes": 26715,
+                "margin_pct": 4.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.37
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Motilal Vora",
+                "winner_party": "INC",
+                "winner_votes": 304709,
+                "winner_pct": 49.19,
+                "runner_up": "Ashok Sharma",
+                "runner_party": "BJP",
+                "runner_votes": 252468,
+                "runner_pct": 40.76,
+                "margin_votes": 52241,
+                "margin_pct": 8.43,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 6
+            }
+        }
+    }
+}

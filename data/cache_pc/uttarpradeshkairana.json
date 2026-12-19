@@ -1,0 +1,568 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 94
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 147,
+        "starred_count": 11,
+        "unstarred_count": 136,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Expansion of CGD Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Funds for Source Sustainability under JJM in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Incorrect Demarcation of Land",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3777_kMKYc6.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Student-Teacher Ratio in Rural Schools of Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3602_Loaffc.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of Cashless Treatment Scheme",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3077_hHaMmx.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Pradhan Mantri Jan Vikas Karyakram",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2912_V7rJab.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Fibre-to-Home Connections in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2986_OdRlYx.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Cooperative Godowns",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2568_qNYtR9.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Construction of Roads with FDR and Conventional Technology",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2623_8CgDEM.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Grievance Redressal Mechanism under PMFBY",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2671_L4FgDu.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Kisan Credit Card Loans",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2301_MrsgjF.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Pradhan Mantri Jan Dhan Yojana",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2304_cHAJW8.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Declining Enrolment of Students in Government Schools in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2445_SjCYU3.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Allocation of Funds under POSHAN 2 0",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2192_6r47cf.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Quality of Construction of New AIIMS in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2267_WuBUf7.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,483,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 6.32,
+        "works_recommended": 124,
+        "works_sanctioned": 86,
+        "works_completed": 55,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/195633-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Gram kiwana me kabristan ki char diwari nirman",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 11.29,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/195634-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Gram mimla me kabristan ki char diwari nirman",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 12.89,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/195631-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "gram kudana me vidhya samshan ki chardiwari aur shed nirman",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 13.9,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/195630-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Makhmulpur me Jagpal ke makan se sudesh ke makan tak cc road nirman",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 20.09,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/195628-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Bahawadi me devi putr kabool singh ke makan se manful ke makan tak aur side galiyo me cc road nirman",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 13.86,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/198772-10.6 Street lights",
+                "description": "gram brahmkheda me puliya ke par chorahe ke pas semi high mask street light",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 1.79,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/198771-10.6 Street lights",
+                "description": "gram mimla me mandir ke pas semi high mask street light",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 1.79,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/198770-10.6 Street lights",
+                "description": "gram mimla me vinas pardhan ji ke ghar ke pas vale tirahe par semi high mask street light",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 1.79,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/198769-10.6 Street lights",
+                "description": "gram rasoolpur me mandir ke pas kone par semi highmask street light",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 1.79,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/198778-10.6 Street lights",
+                "description": "gram panjokhara me mata mandir ke pas semi high mask street light",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 1.79,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/198777-10.6 Street lights",
+                "description": "gram lohripur me pardhan ji ke ghar ke pas vale tirahe par semi high mask street light",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 1.79,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/198776-10.6 Street lights",
+                "description": "gram jasala me chetram ke ghar ke pas semi high mask street light",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 1.79,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/198775-10.6 Street lights",
+                "description": "gram jasala me society ke pas semi high mask street light",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 1.79,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/198774-10.6 Street lights",
+                "description": "gram jasala me choti mata mandir ke pas semi high mask street light",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 1.79,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/198773-10.6 Street lights",
+                "description": "gram jasala me gal valo ke khet ke pas semi high mask street light",
+                "agency": "SHAMLI(DISTRICT MAGISTRATE SHAMLI_IDA)",
+                "amount_lakh": 1.79,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/191081-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Nasrulla garh Hakam Singh ki dukan se Jasmer Rana ke ghar tak C.C road va nali nirman karya.  105 meter",
+                "agency": "SAHARANPUR(DISTRICT MAGISTRAE SAHARANPUR_IDA)",
+                "amount_lakh": 6.75,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/191080-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Tabar mein Bhopal ke ghar se Ranjhor Singh ke ghar tak C.C road va nali nirman karya.  140 meter",
+                "agency": "SAHARANPUR(DISTRICT MAGISTRAE SAHARANPUR_IDA)",
+                "amount_lakh": 13.82,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/191074-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Haiderpur mein main road se Masroof ke makan tak C.C road va nali nirman karya. 73 meter",
+                "agency": "SAHARANPUR(DISTRICT MAGISTRAE SAHARANPUR_IDA)",
+                "amount_lakh": 4.19,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/191084-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Rawanpur Khurd mein Pawan ke ghar se Mahipal ke ghar tak evam Gulshan Saini ke ghar tak C.C road nirman karya.  75 meter",
+                "agency": "SAHARANPUR(DISTRICT MAGISTRAE SAHARANPUR_IDA)",
+                "amount_lakh": 5.03,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18223\/2025-2026\/191099-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Gram Lakhnauti mein Salim Mirza ke ghar se Farzand Ali ke ghar tak C.C road va nali nirman karya. 90 meter",
+                "agency": "SAHARANPUR(DISTRICT MAGISTRAE SAHARANPUR_IDA)",
+                "amount_lakh": 9.61,
+                "date": "",
+                "letter_no": "LN\/MP18223\/2025-2026\/30"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kairana_Lok_Sabha_constituency",
+        "swing_count": 14,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Yashpal Singh",
+                "party": "Independent"
+            },
+            {
+                "year": "1967",
+                "member": "Ghayoor Ali Khan",
+                "party": "Samyukta Socialist Party"
+            },
+            {
+                "year": "1971",
+                "member": "Shafquat Jung",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Chandan Singh",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Gayatri Devi",
+                "party": "Janata Party (Secular)"
+            },
+            {
+                "year": "1984",
+                "member": "Akhtar Hasan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Harpal Singh Panwar",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Harpal Singh Panwar",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1996",
+                "member": "Munawwar Hasan",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "1998",
+                "member": "Virendra Verma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Amir Alam Khan",
+                "party": "Rashtriya Lok Dal"
+            },
+            {
+                "year": "2004",
+                "member": "Anuradha Choudhary",
+                "party": "Rashtriya Lok Dal"
+            },
+            {
+                "year": "2009",
+                "member": "Tabassum Hasan",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2014",
+                "member": "Hukum Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2018",
+                "member": "Tabassum Hasan",
+                "party": "Rashtriya Lok Dal"
+            },
+            {
+                "year": "2019",
+                "member": "Pradeep Chaudhary",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Iqra Choudhary",
+                "party": "Samajwadi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Iqra Choudhary",
+                "winner_party": "SP",
+                "winner_votes": 528013,
+                "winner_pct": 48.9,
+                "runner_up": "Pradeep Chaudhary",
+                "runner_party": "BJP",
+                "runner_votes": 458897,
+                "runner_pct": 42.5,
+                "margin_votes": 69116,
+                "margin_pct": 6.4,
+                "nota_votes": 3249,
+                "nota_pct": 0.3,
+                "turnout_pct": 62.46
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Pradeep Choudhary",
+                "winner_party": "BJP",
+                "winner_votes": 566961,
+                "winner_pct": 50.43,
+                "runner_up": "Tabassum Hasan",
+                "runner_party": "SP",
+                "runner_votes": 474801,
+                "runner_pct": 42.23,
+                "margin_votes": 92160,
+                "margin_pct": 8.2,
+                "nota_votes": 3542,
+                "nota_pct": 0.32,
+                "turnout_pct": 67.44
+            },
+            "2018": {
+                "year": 2018,
+                "winner": "Tabassum Hasan",
+                "winner_party": "RLD",
+                "winner_votes": 481181,
+                "winner_pct": 51.26,
+                "runner_up": "Mriganka Hukum Singh",
+                "runner_party": "BJP",
+                "runner_votes": 436564,
+                "runner_pct": 46.51,
+                "margin_votes": 44618,
+                "margin_pct": 4.75,
+                "nota_votes": 4389,
+                "nota_pct": 0.47,
+                "turnout_pct": 58.2
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Hukum Singh",
+                "winner_party": "BJP",
+                "winner_votes": 565909,
+                "winner_pct": 50.54,
+                "runner_up": "Nahid Hasan",
+                "runner_party": "SP",
+                "runner_votes": 329081,
+                "runner_pct": 29.49,
+                "margin_votes": 236628,
+                "margin_pct": 21.15,
+                "nota_votes": 3903,
+                "nota_pct": 0.35,
+                "turnout_pct": 73.08
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Anuradha Choudhary",
+                "winner_party": "RLD",
+                "winner_votes": 523923,
+                "winner_pct": 64.15,
+                "runner_up": "Shah Nawaz",
+                "runner_party": "BSP",
+                "runner_votes": 181509,
+                "runner_pct": 22.22,
+                "margin_votes": 342414,
+                "margin_pct": 41.93,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.9
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Munawwar Hasan",
+                "winner_party": "SP",
+                "winner_votes": 184636,
+                "winner_pct": 32.75,
+                "runner_up": "Udayveer Singh",
+                "runner_party": "BJP",
+                "runner_votes": 174614,
+                "runner_pct": 30.97,
+                "margin_votes": 10028,
+                "margin_pct": 1.55,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.99
+            }
+        }
+    }
+}

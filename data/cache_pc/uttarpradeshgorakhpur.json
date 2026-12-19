@@ -1,0 +1,532 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 82
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 74
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 40
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 13
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 277,
+        "starred_count": 19,
+        "unstarred_count": 258,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Air Connectivity under RCS-UDAN",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Data on Transmission and Distribution Losses",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Foodgrain Stock Position And Procurement",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3935_03Luxd.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Operationalisation Of Coal Blocks In Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3961_udVvj9.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "National Helpline for Senior Citizens",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3695_TkUjeS.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Fish Promotion",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3756_1z9Q5g.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Ek Ped Maa Ke Naam Campaign",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3511_6JEFtj.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Tourism at Lighthouses",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3233_R4EsOl.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Multimodal Logistics Parks under Bharatmala Pariyojana",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3005_Jocowh.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of AMRUT 2 0",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3022_tT0QXq.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Onboarding of Legislatures onto the NeVA",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2769_2b0M6y.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Status of Steel Scrap Recycling Policy",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2571_OJ0Gk2.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Grants to Startups in Technical Textiles",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2605_MkfMGz.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Green Credit Programme",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2328_aGqfFi.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Key Performance Indicators for Sustainable Tourism Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2348_LIqDf2.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,424,0,2,7",
+        "allocated_cr": 15.37,
+        "expenditure_cr": 1.54,
+        "works_recommended": 116,
+        "works_sanctioned": 9,
+        "works_completed": 7,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP806\/2024-2025\/166529-10.2 Lighting of public spaces",
+                "description": "VIKAS KHAND CHARGAWA JUNGLE CHHATRADHARI ME INFRONT OF HIRALAL BHARTI HOUSE 01 NO HIGHMAST LIGHT",
+                "agency": "GORAKHPUR(DISTRICT MAGISTRATE GORAKHPUR_IDA)",
+                "amount_lakh": 15.98,
+                "date": "",
+                "letter_no": "LN\/MP806\/2024-2025\/80"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP806\/2025-2026\/196796-8.5 Purchase of hospital equipment",
+                "description": "07 ICU BEDS WITH REMOTE CONTROL IN LNM CENTRAL RAILWAY HOSPITAL NE RAILWAY GORAKHPUR",
+                "agency": "GORAKHPUR(DISTRICT MAGISTRATE GORAKHPUR_IDA)",
+                "amount_lakh": 25.9,
+                "date": "",
+                "letter_no": "LN\/MP806\/2025-2026\/106"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP806\/2025-2026\/196795-8.5 Purchase of hospital equipment",
+                "description": "06 ICU BEDS WITH REMOTE CONTROL IN LNM CENTRAL RAILWAY HOSPITAL NE RAILWAY GORAKHPUR",
+                "agency": "GORAKHPUR(DISTRICT MAGISTRATE GORAKHPUR_IDA)",
+                "amount_lakh": 22.2,
+                "date": "",
+                "letter_no": "LN\/MP806\/2025-2026\/105"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP806\/2025-2026\/162940-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "HANUMANT NAGAR COLONY SECTOR 2 LANE NO 7 ME PRABHAT SINHA HOUSE SE BHANU PRATAP SINHA HOSE HOTE HUA ABHISHEK MISHRA HOUSE TAK 115 METER CC ROAD AND NALI",
+                "agency": "GORAKHPUR(DISTRICT MAGISTRATE GORAKHPUR_IDA)",
+                "amount_lakh": 24.78,
+                "date": "",
+                "letter_no": "LN\/MP806\/2024-2025\/77"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP806\/2025-2026\/197640-8.5 Purchase of hospital equipment",
+                "description": "10 ICU BED WITH REMOTE CONTROLS IN AIIMS GORAKHPUR",
+                "agency": "GORAKHPUR(DISTRICT MAGISTRATE GORAKHPUR_IDA)",
+                "amount_lakh": 35.99,
+                "date": "",
+                "letter_no": "LN\/MP806\/2025-2026\/109"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP806\/2025-2026\/197641-8.5 Purchase of hospital equipment",
+                "description": "05 ICU BED WITH REMOTE CONTROLS IN AIIMS GORAKHPUR",
+                "agency": "GORAKHPUR(DISTRICT MAGISTRATE GORAKHPUR_IDA)",
+                "amount_lakh": 17.5,
+                "date": "",
+                "letter_no": "LN\/MP806\/2025-2026\/110"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP806\/2025-2026\/177054-6.2 Construction of rooms and halls in school and colleges",
+                "description": "HALL IN ALAKNANDA HOSTEL DDU GORAKHPUR UNIVERSITY GORAKHPUR",
+                "agency": "GORAKHPUR(DISTRICT MAGISTRATE GORAKHPUR_IDA)",
+                "amount_lakh": 4.35,
+                "date": "",
+                "letter_no": "LN\/MP806\/2024-2025\/95"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Time Estimation",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP806\/2025-2026\/177052-9.3 Installing community drinking water plants",
+                "description": "02 WATER FILTER IN DDU GORAKHPUR UNIVERSITY GORAKHPUR",
+                "agency": "GORAKHPUR(DISTRICT MAGISTRATE GORAKHPUR_IDA)",
+                "amount_lakh": 13.61,
+                "date": "17-Apr-2025",
+                "letter_no": "LN\/MP806\/2024-2025\/94"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP806\/2025-2026\/177050-9.1 Construction of public toilets and bathrooms",
+                "description": "04 PINK TOILET IN DDU GORAKHPUR UNIVERSITY GORAKHPUR",
+                "agency": "GORAKHPUR(DISTRICT MAGISTRATE GORAKHPUR_IDA)",
+                "amount_lakh": 43.55,
+                "date": "17-Apr-2025",
+                "letter_no": "LN\/MP806\/2024-2025\/93"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Gorakhpur_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Sinhasan Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Mahant Digvijaynath",
+                "party": "Independent"
+            },
+            {
+                "year": "1970",
+                "member": "Mahant Digvijaynath",
+                "party": "Independent"
+            },
+            {
+                "year": "1971",
+                "member": "Narsingh Narain Pandey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Harikesh Bahadur",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Harikesh Bahadur",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Madan Pandey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Mahant Avaidyanath",
+                "party": "Akhil Bharatiya Hindu Mahasabha"
+            },
+            {
+                "year": "1991",
+                "member": "Mahant Avaidyanath",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Mahant Avaidyanath",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Yogi Adityanath",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Yogi Adityanath",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Yogi Adityanath",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Yogi Adityanath",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Yogi Adityanath",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2018",
+                "member": "Praveen Nishad",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2019",
+                "member": "Ravi Kishan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Ravi Kishan",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Ravi Kishan",
+                "winner_party": "BJP",
+                "winner_votes": 584512,
+                "winner_pct": 50.75,
+                "runner_up": "Kajal Nishad",
+                "runner_party": "SP",
+                "runner_votes": 482308,
+                "runner_pct": 41.78,
+                "margin_votes": 103526,
+                "margin_pct": 8.97,
+                "nota_votes": 7681,
+                "nota_pct": 0.67,
+                "turnout_pct": 54.93
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ravi Kishan",
+                "winner_party": "BJP",
+                "winner_votes": 717122,
+                "winner_pct": 60.54,
+                "runner_up": "Rambhual Nishad",
+                "runner_party": "SP",
+                "runner_votes": 415458,
+                "runner_pct": 35.07,
+                "margin_votes": 301664,
+                "margin_pct": 25.47,
+                "nota_votes": 7688,
+                "nota_pct": 0.65,
+                "turnout_pct": 59.79
+            },
+            "2018": {
+                "year": 2018,
+                "winner": "Praveen Kumar Nishad",
+                "winner_party": "SP",
+                "winner_votes": 456589,
+                "winner_pct": 48.86,
+                "runner_up": "Upendra Dutt Shukla",
+                "runner_party": "BJP",
+                "runner_votes": 434788,
+                "runner_pct": 46.53,
+                "margin_votes": 21801,
+                "margin_pct": 2.33,
+                "nota_votes": 8331,
+                "nota_pct": 0.89,
+                "turnout_pct": 47.79
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Yogi Adityanath",
+                "winner_party": "BJP",
+                "winner_votes": 539127,
+                "winner_pct": 51.83,
+                "runner_up": "Rajmati Nishad",
+                "runner_party": "SP",
+                "runner_votes": 226344,
+                "runner_pct": 21.76,
+                "margin_votes": 312783,
+                "margin_pct": 30.07,
+                "nota_votes": 8153,
+                "nota_pct": 0.78,
+                "turnout_pct": 54.63
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Yogi Adityanath",
+                "winner_party": "BJP",
+                "winner_votes": 403156,
+                "winner_pct": 53.85,
+                "runner_up": "Vinay Shankar Tiwari",
+                "runner_party": "BSP",
+                "runner_votes": 182885,
+                "runner_pct": 24.43,
+                "margin_votes": 220271,
+                "margin_pct": 29.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 44.13
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Yogi Adityanath",
+                "winner_party": "BJP",
+                "winner_votes": 353647,
+                "winner_pct": 51.31,
+                "runner_up": "Jamuna Prasad Nishad",
+                "runner_party": "SP",
+                "runner_votes": 211608,
+                "runner_pct": 30.7,
+                "margin_votes": 142309,
+                "margin_pct": 20.61,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.13
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Yogi Adityanath",
+                "winner_party": "BJP",
+                "winner_votes": 267382,
+                "winner_pct": 41.1,
+                "runner_up": "Jamuna Prasad Nishad",
+                "runner_party": "SP",
+                "runner_votes": 260043,
+                "runner_pct": 39.97,
+                "margin_votes": 7339,
+                "margin_pct": 1.13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.58
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Yogi Adityanath",
+                "winner_party": "BJP",
+                "winner_votes": 268428,
+                "winner_pct": 42.62,
+                "runner_up": "Jamuna Prasad Nishad",
+                "runner_party": "SP",
+                "runner_votes": 242222,
+                "runner_pct": 38.46,
+                "margin_votes": 26206,
+                "margin_pct": 4.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.53
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Mahant Avaidyanath",
+                "winner_party": "BJP",
+                "winner_votes": 236369,
+                "winner_pct": 42.23,
+                "runner_up": "Virender Pratap Shahi",
+                "runner_party": "SP",
+                "runner_votes": 179489,
+                "runner_pct": 32.07,
+                "margin_votes": 56880,
+                "margin_pct": 10.16,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 45.69
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Mahant Avaidyanath",
+                "winner_party": "BJP",
+                "winner_votes": 228736,
+                "winner_pct": 49.7,
+                "runner_up": "Sharda Prasad Rawat",
+                "runner_party": "JD",
+                "runner_votes": 137377,
+                "runner_pct": 29.85,
+                "margin_votes": 91359,
+                "margin_pct": 19.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 50.95
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Mahant Avaidyanath",
+                "winner_party": "HM",
+                "winner_votes": 193821,
+                "winner_pct": 42.75,
+                "runner_up": "Rampal Singh",
+                "runner_party": "JD",
+                "runner_votes": 147984,
+                "runner_pct": 32.64,
+                "margin_votes": 45837,
+                "margin_pct": 10.11,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.77
+            }
+        }
+    }
+}

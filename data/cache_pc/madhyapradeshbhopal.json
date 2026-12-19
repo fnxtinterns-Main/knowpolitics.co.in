@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 71
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 245,
+        "starred_count": 8,
+        "unstarred_count": 237,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Foodgrain Stock Position And Procurement",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3935_03Luxd.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Msp Of Shree Anna",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3969_Cei09E.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "National Helpline for Senior Citizens",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3695_TkUjeS.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Role of PFMS in Strengthening Direct Benefit Transfer",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3465_soKxfm.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Scientific and Technology-based Systems for Wildlife Conservation",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3508_LRNAsy.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "One Nation One Fertilizer Initiative",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3259_lEmcMq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of AMRUT 2 0",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3022_tT0QXq.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Policy Reforms in Coal Sector",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2883_g8q7gh.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Gyan Bharatam Mission and Preservation of Manuscript Heritage",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2307_AmrxnK.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Tourism Competitiveness and Global Promotion of India",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2315_M4e16B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Private Investment in National Highway Projects",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1852_jhVzjq.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Implementation and Impact of Atal Bhujal Yojana",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1855_hPMjoC.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "20,218,0,2,7",
+        "allocated_cr": 14.73,
+        "expenditure_cr": 7.9,
+        "works_recommended": 92,
+        "works_sanctioned": 85,
+        "works_completed": 27,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2025-2026\/175745-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "construction of Cremation",
+                "agency": "BHOPAL(DISTRICT COLLECTOR BHOPAL_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP18099\/2025-2026\/193406-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of 2 Additional Room at Tulsi Manas Pratishtan",
+                "agency": "BHOPAL(DISTRICT COLLECTOR BHOPAL_IDA)",
+                "amount_lakh": 11,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2025-2026\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2025-2026\/233295-8.3 Purchase of ambulances (Four, Three and Two wheelers)",
+                "description": "purchase of ambulance for medication in ward 47",
+                "agency": "BHOPAL(DISTRICT COLLECTOR BHOPAL_IDA)",
+                "amount_lakh": 9.1,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2025-2026\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP18099\/2025-2026\/229968-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of Room in Sarswati Vidhya Mandir awasiy Higher secondary School in Mata Vedri Shahpur",
+                "agency": "BHOPAL(DISTRICT COLLECTOR BHOPAL_IDA)",
+                "amount_lakh": 9,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2025-2026\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2025-2026\/175735-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of cremation",
+                "agency": "SEHORE(DISTRICT COLLECTOR SEHORE_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2025-2026\/175738-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of cremation in Shahjhanpur and Bhoj",
+                "agency": "SEHORE(DISTRICT COLLECTOR SEHORE_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2025-2026\/175736-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of cremation in Haliyabhil and Satpon",
+                "agency": "SEHORE(DISTRICT COLLECTOR SEHORE_IDA)",
+                "amount_lakh": 9.95,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2025-2026\/219004-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Road in Gram Panchyat Khamkheda From Kalyanpura to Cremation ground",
+                "agency": "BHOPAL(DISTRICT COLLECTOR BHOPAL_IDA)",
+                "amount_lakh": 7.67,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2025-2026\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2025-2026\/225206-6.3 Construction of toilet blocks",
+                "description": "Construction of toilet in Cambridge School in eidgah hills",
+                "agency": "BHOPAL(DISTRICT COLLECTOR BHOPAL_IDA)",
+                "amount_lakh": 9.74,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2025-2026\/25"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2025-2026\/219007-1.5 Construction of community centers and community halls",
+                "description": "Construction of hall In Gurunanak Tekri",
+                "agency": "BHOPAL(DISTRICT COLLECTOR BHOPAL_IDA)",
+                "amount_lakh": 3.45,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2025-2026\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2025-2026\/221394-1.5 Construction of community centers and community halls",
+                "description": "Construction of Room in Gurunanak Tekri Eidgah Hills",
+                "agency": "BHOPAL(DISTRICT COLLECTOR BHOPAL_IDA)",
+                "amount_lakh": 3.53,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2025-2026\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2025-2026\/218950-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "construction of Room in halwa Halwi samaj ward no. 29 kotra Sultanabad",
+                "agency": "BHOPAL(DISTRICT COLLECTOR BHOPAL_IDA)",
+                "amount_lakh": 4.33,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2025-2026\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2026-2027\/273623-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of Cremation in Dupadiya Kalan Gram Panchyat Semradangi",
+                "agency": "SEHORE(DISTRICT COLLECTOR SEHORE_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2025-2026\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2026-2027\/285034-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of Shed in Crematorium ghat at Ram Nagar Colony",
+                "agency": "SEHORE(DISTRICT COLLECTOR SEHORE_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18099\/2026-2027\/71"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2026-2027\/225815-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall  in Ward 15 sehore",
+                "agency": "SEHORE(DISTRICT COLLECTOR SEHORE_IDA)",
+                "amount_lakh": 20,
+                "date": "17-Jul-2026",
+                "letter_no": "LN\/MP18099\/2025-2026\/26"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2025-2026\/255494-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Road in Gulkhedi",
+                "agency": "SEHORE(DISTRICT COLLECTOR SEHORE_IDA)",
+                "amount_lakh": 10,
+                "date": "23-Feb-2026",
+                "letter_no": "LN\/MP18099\/2025-2026\/44"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2025-2026\/255518-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of boundary wall in Chatarpura Community hall",
+                "agency": "SEHORE(DISTRICT COLLECTOR SEHORE_IDA)",
+                "amount_lakh": 15,
+                "date": "04-Feb-2026",
+                "letter_no": "LN\/MP18099\/2025-2026\/46"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2026-2027\/305051-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Road in Gram Naihedi from Main Road to Pirpatan",
+                "agency": "SEHORE(DISTRICT COLLECTOR SEHORE_IDA)",
+                "amount_lakh": 10,
+                "date": "13-Oct-2026",
+                "letter_no": "LN\/MP18099\/2026-2027\/83"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2026-2027\/305052-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Road in Gram Barnavad from Karan Singh House to Manikhedi main Road",
+                "agency": "SEHORE(DISTRICT COLLECTOR SEHORE_IDA)",
+                "amount_lakh": 10,
+                "date": "13-Oct-2026",
+                "letter_no": "LN\/MP18099\/2026-2027\/83"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18099\/2026-2027\/269942-13.5 Development of playfields and sports grounds",
+                "description": "Construction of Boundrywall in Kadampur",
+                "agency": "SEHORE(DISTRICT COLLECTOR SEHORE_IDA)",
+                "amount_lakh": 5,
+                "date": "08-Apr-2026",
+                "letter_no": "LN\/MP18099\/2025-2026\/52"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bhopal_Lok_Sabha_constituency",
+        "swing_count": 5,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Maimoona Sultan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Jagannathrao Joshi",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1971",
+                "member": "Shankar Dayal Sharma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Arif Beg",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Shankar Dayal Sharma",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "K. N. Pradhan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Sushil Chandra Varma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Sushil Chandra Varma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Sushil Chandra Varma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Sushil Chandra Varma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Uma Bharti",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Kailash Joshi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Kailash Joshi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Alok Sanjar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Pragya Thakur",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Alok Sharma",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Alok Sharma",
+                "winner_party": "BJP",
+                "winner_votes": 981109,
+                "winner_pct": 65.48,
+                "runner_up": "Advocate Arun Shrivastava",
+                "runner_party": "INC",
+                "runner_votes": 479610,
+                "runner_pct": 32.01,
+                "margin_votes": 501499,
+                "margin_pct": 33.47,
+                "nota_votes": 6621,
+                "nota_pct": 0.44,
+                "turnout_pct": 64.06
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Sadhvi Pragya Singh Thakur",
+                "winner_party": "BJP",
+                "winner_votes": 866482,
+                "winner_pct": 61.54,
+                "runner_up": "Digvijaya Singh",
+                "runner_party": "INC",
+                "runner_votes": 501660,
+                "runner_pct": 35.63,
+                "margin_votes": 364822,
+                "margin_pct": 25.91,
+                "nota_votes": 5430,
+                "nota_pct": 0.39,
+                "turnout_pct": 65.74
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Alok Sanjar",
+                "winner_party": "BJP",
+                "winner_votes": 714178,
+                "winner_pct": 63.19,
+                "runner_up": "P. C. Sharma",
+                "runner_party": "INC",
+                "runner_votes": 343482,
+                "runner_pct": 30.39,
+                "margin_votes": 370696,
+                "margin_pct": 32.8,
+                "nota_votes": 5181,
+                "nota_pct": 0.46,
+                "turnout_pct": 57.75
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Kailash Joshi",
+                "winner_party": "BJP",
+                "winner_votes": 335678,
+                "winner_pct": 50.95,
+                "runner_up": "Surendra Singh Thakur",
+                "runner_party": "INC",
+                "runner_votes": 270521,
+                "runner_pct": 41.06,
+                "margin_votes": 65157,
+                "margin_pct": 9.89,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 45.07
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Kailash Joshi",
+                "winner_party": "BJP",
+                "winner_votes": 561563,
+                "winner_pct": 65.41,
+                "runner_up": "Sajid Ali",
+                "runner_party": "INC",
+                "runner_votes": 255558,
+                "runner_pct": 29.77,
+                "margin_votes": 306005,
+                "margin_pct": 35.64,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.47
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Uma Bharti",
+                "winner_party": "BJP",
+                "winner_votes": 537905,
+                "winner_pct": 55.09,
+                "runner_up": "Suresh Pachori",
+                "runner_party": "INC",
+                "runner_votes": 369041,
+                "runner_pct": 37.79,
+                "margin_votes": 168864,
+                "margin_pct": 17.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.88
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Dr. Sushil Chandra Varma",
+                "winner_party": "BJP",
+                "winner_votes": 494481,
+                "winner_pct": 57.44,
+                "runner_up": "Arif Baig",
+                "runner_party": "INC",
+                "runner_votes": 300549,
+                "runner_pct": 34.91,
+                "margin_votes": 193932,
+                "margin_pct": 22.53,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.03
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Dr. Sushil Chandra Varma",
+                "winner_party": "BJP",
+                "winner_votes": 353427,
+                "winner_pct": 49.27,
+                "runner_up": "Kailash Agnihotri",
+                "runner_party": "INC",
+                "runner_votes": 202533,
+                "runner_pct": 28.24,
+                "margin_votes": 150894,
+                "margin_pct": 21.03,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.26
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Dr. Sushil Chandra Varma",
+                "winner_party": "BJP",
+                "winner_votes": 308946,
+                "winner_pct": 53.61,
+                "runner_up": "Mansoor Ali Khan Pataudi",
+                "runner_party": "INC",
+                "runner_votes": 206738,
+                "runner_pct": 35.88,
+                "margin_votes": 102208,
+                "margin_pct": 17.73,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.67
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Dr. Sushil Chandra Varma",
+                "winner_party": "BJP",
+                "winner_votes": 281169,
+                "winner_pct": 46.48,
+                "runner_up": "K. N. Pradhan",
+                "runner_party": "INC",
+                "runner_votes": 177515,
+                "runner_pct": 29.35,
+                "margin_votes": 103654,
+                "margin_pct": 17.13,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 53.97
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "K. N. Pradhan",
+                "winner_party": "INC",
+                "winner_votes": 240717,
+                "winner_pct": 61.73,
+                "runner_up": "Laxminarayan Sharma",
+                "runner_party": "BJP",
+                "runner_votes": 112053,
+                "runner_pct": 28.74,
+                "margin_votes": 128664,
+                "margin_pct": 32.99,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.89
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Shankardayal Sharma",
+                "winner_party": "INC(I)",
+                "winner_votes": 168059,
+                "winner_pct": 43.53,
+                "runner_up": "Arif Beg",
+                "runner_party": "JP",
+                "runner_votes": 154457,
+                "runner_pct": 40.01,
+                "margin_votes": 13602,
+                "margin_pct": 3.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.7
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Arif Beg",
+                "winner_party": "JP",
+                "winner_votes": 231023,
+                "winner_pct": 63.35,
+                "runner_up": "Shankar Dayal Sharma",
+                "runner_party": "INC",
+                "runner_votes": 122497,
+                "runner_pct": 33.59,
+                "margin_votes": 108526,
+                "margin_pct": 29.76,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.76
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Shankar Dayal Sharma",
+                "winner_party": "INC",
+                "winner_votes": 158805,
+                "winner_pct": 50.88,
+                "runner_up": "Bhanu Prakash Singh",
+                "runner_party": "ABJS",
+                "runner_votes": 127393,
+                "runner_pct": 40.81,
+                "margin_votes": 31412,
+                "margin_pct": 10.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.18
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "J. R. Joshi",
+                "winner_party": "ABJS",
+                "winner_votes": 138698,
+                "winner_pct": 48.81,
+                "runner_up": "M. Sultan",
+                "runner_party": "INC",
+                "runner_votes": 94767,
+                "runner_pct": 33.35,
+                "margin_votes": 43931,
+                "margin_pct": 15.46,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.88
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Maimoona Sultan",
+                "winner_party": "INC",
+                "winner_votes": 83204,
+                "winner_pct": 36.61,
+                "runner_up": "Om Parkash",
+                "runner_party": "HM",
+                "runner_votes": 63898,
+                "runner_pct": 28.11,
+                "margin_votes": 19306,
+                "margin_pct": 8.5,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 46.52
+            }
+        }
+    }
+}

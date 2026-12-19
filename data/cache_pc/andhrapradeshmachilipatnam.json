@@ -1,0 +1,627 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 40
+            }
+        ],
+        "total_questions": 156,
+        "starred_count": 10,
+        "unstarred_count": 146,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Sujal Gaon ID under JJM",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Laterite As Minor Mineral",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4042_gwy1XU.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Average Monthly Income of Agricultural Household",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3732_Q8CI8G.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Expected Years of Schooling",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3565_Zj9hDn.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "PM-JANMAN",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3232_LbodBE.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "National Overseas Scholarship for STs",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3057_IAj3jj.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Pirated Films",
+                "type": "Unstarred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2835_KAjSDp.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Aims and Objects of Agricultural Schemes",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2638_mandJf.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Budget of PM Internship Scheme",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2474_yKH9lZ.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Alternative Sources of Export of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2211_ii9hCz.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Krishna-Pennar River Link",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1911_OYp0SE.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Postal Services Exempt from GST",
+                "type": "Unstarred",
+                "ministry": "Communications",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1644_A9De5t.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Toys Import",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1449_v94L23.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Pradhan Mantri Internship Scheme in Andhra Pradesh",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1213_c9JedJ.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Hike in Passport Fees",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU938_YyJNPG.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "2,22,0,2,7",
+        "allocated_cr": 16.89,
+        "expenditure_cr": 1.7,
+        "works_recommended": 69,
+        "works_sanctioned": 55,
+        "works_completed": 9,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2024-2025\/140236-9.9 Providing supply pipelines for drinking water",
+                "description": "Providing supply pipelines and motor for drinking water at Dantaguntla GP of Bapulapadu Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP405\/2024-2025\/109"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2025-2026\/149689-9.3 Installing community drinking water plants",
+                "description": "Installing community drinking water plant at Fransalian Vidyajyothi hostel, Nidadavolue, West Godavari District",
+                "agency": "EAST GODAVARI(DISTRICT COLLECTOR, EAST GODAVARI)",
+                "amount_lakh": 2.43,
+                "date": "",
+                "letter_no": "LN\/MP405\/2024-2025\/110"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2024-2025\/149697-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC road from Murari Raghavulu field to Iyanampudi drain (reach-1) in Pedamuttevi village, Movva Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 4.83,
+                "date": "",
+                "letter_no": "LN\/MP405\/2024-2025\/111"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2024-2025\/149698-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC road from Murari Raghavulu field to Iyanampudi drain (reach-2) in Pedamuttevi village, Movva Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 4.83,
+                "date": "",
+                "letter_no": "LN\/MP405\/2024-2025\/111"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2024-2025\/149699-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC road from Murari Raghavulu field to Iyanampudi drain (reach-3) in Pedamuttevi village, Movva Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 2.87,
+                "date": "",
+                "letter_no": "LN\/MP405\/2024-2025\/111"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2024-2025\/149700-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC road from Dhikollu Punnaiah house to Kurapati Ramarao house in Pedamuttevi village, Movva Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 3.1,
+                "date": "",
+                "letter_no": "LN\/MP405\/2024-2025\/111"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2024-2025\/149701-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC road from  Govada Atchamma house to Nada Kameswara Rao house in Pedamuttevi village, Movva Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 3.48,
+                "date": "",
+                "letter_no": "LN\/MP405\/2024-2025\/111"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2024-2025\/149702-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC road from  Chikulavari cheruvu to Kuthada Siva house in Pedamuttevi village, Movva Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 3.49,
+                "date": "",
+                "letter_no": "LN\/MP405\/2024-2025\/111"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2024-2025\/140143-8.1 Construction of rooms and facilities for hospitals, FWC, PHC and ANM centers",
+                "description": "Construction of waiting shelter for patients at Primary Health Centre of China Pandraka of Kruthivennu Mandal",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP405\/2024-2025\/106"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2026-2027\/258000-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC road with one side drain from Pratti Mariyadas house to Erramsetti Srinivas site in Mutluru village of Vatticherukur Mandal in Guntur District",
+                "agency": "GUNTUR(DISTRICT COLLECTOR GUNTUR_IDA)",
+                "amount_lakh": 2,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP405\/2025-2026\/133"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2025-2026\/275522-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from Garikapati Veera bhaktudu house to Garikapati Venkateswara rao house in Bhogireddipalle village Machilipatnam Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 5,
+                "date": "29-Mar-2026",
+                "letter_no": "LN\/MP405\/2025-2026\/140"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2025-2026\/275523-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of internal CC roads in Bhogireddipalle village Machilipatnam Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 5,
+                "date": "29-Mar-2026",
+                "letter_no": "LN\/MP405\/2025-2026\/141"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2025-2026\/275524-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from R and B road to Mudineni Ratnarao plot in Bhogireddipalle village Machilipatnam Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 5,
+                "date": "29-Mar-2026",
+                "letter_no": "LN\/MP405\/2025-2026\/142"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2025-2026\/275525-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from R and B road to Talupula Venkateswara rao house in Bhogireddipalle village Machilipatnam Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 5,
+                "date": "29-Mar-2026",
+                "letter_no": "LN\/MP405\/2025-2026\/143"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2026-2027\/286596-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC road from Konakalla Bujji house to Konakalla Lokesh house in Kollapalem, H\/o. Paddarayudi thota GP, Kaza village of Movva Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 5,
+                "date": "16-Jul-2026",
+                "letter_no": "LN\/MP405\/2026-2027\/155"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2026-2027\/286597-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC road from Yarlagadda Sitaramaiah site to Yarlagadda Srinivasa rao house in Kaza village of Movva Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 5,
+                "date": "16-Jul-2026",
+                "letter_no": "LN\/MP405\/2026-2027\/156"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2026-2027\/286598-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Providing CC road from Cherukumilli bridge to Sivalayam area in Cherukumilli Village of Kruthivennu Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 10,
+                "date": "31-Jul-2026",
+                "letter_no": "LN\/MP405\/2026-2027\/157"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2026-2027\/278119-13.5 Development of playfields and sports grounds",
+                "description": "Development of common site in layout near Poranki-Nidamanuru road in Poranki circle, ward no.5, Tadigadapa municipality, Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 4,
+                "date": "20-May-2026",
+                "letter_no": "LN\/MP405\/2026-2027\/146"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2024-2025\/140141-10.1 Improvement of electricity distribution infrastructure",
+                "description": "mprovement of electrical distribution infrastructure at Ullipalem of Koduru Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 2.97,
+                "date": "20-Jan-2025",
+                "letter_no": "LN\/MP405\/2024-2025\/104"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP405\/2025-2026\/140142-10.1 Improvement of electricity distribution infrastructure",
+                "description": "mprovement of electrical distribution infrastructure at Pedayadara of Machilipatnam Mandal in Krishna District",
+                "agency": "KRISHNA(DISTRICT COLLECTOR KRISHNA_IDA)",
+                "amount_lakh": 3.81,
+                "date": "06-Feb-2026",
+                "letter_no": "LN\/MP405\/2024-2025\/105"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Machilipatnam_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Mandala Venkata Swamy Naidu",
+                "party": "Independent"
+            },
+            {
+                "year": "1967",
+                "member": "Y. Ankineedu Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Nageswararao Meduri",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Maganti Ankineedu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Maganti Ankineedu",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Kavuri Samba Siva Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Kavuri Samba Siva Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Kolusu Peda Reddaiah",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1996",
+                "member": "Kaikala Satyanarayana",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "1998",
+                "member": "Kavuri Samba Siva Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Ambati Brahmanaiah",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2004",
+                "member": "Badiga Ramakrishna",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Konakalla Narayana Rao",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2014",
+                "member": "Konakalla Narayana Rao",
+                "party": "Telugu Desam Party"
+            },
+            {
+                "year": "2019",
+                "member": "Vallabhaneni Balashowry",
+                "party": "YSR Congress Party"
+            },
+            {
+                "year": "2024",
+                "member": "Vallabhaneni Balashowry",
+                "party": "Janasena Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Vallabhaneni Balashowry",
+                "winner_party": "JSP",
+                "winner_votes": 724439,
+                "winner_pct": 55.22,
+                "runner_up": "Simhadri Chandrasekhar Rao",
+                "runner_party": "YCP",
+                "runner_votes": 501260,
+                "runner_pct": 38.21,
+                "margin_votes": 223179,
+                "margin_pct": 17.01,
+                "nota_votes": 12126,
+                "nota_pct": 0.92,
+                "turnout_pct": 85.42
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Vallabhaneni Balashowry",
+                "winner_party": "YSRCP",
+                "winner_votes": 571436,
+                "winner_pct": 46.02,
+                "runner_up": "Konakalla Narayana Rao",
+                "runner_party": "TDP",
+                "runner_votes": 511295,
+                "runner_pct": 41.18,
+                "margin_votes": 60141,
+                "margin_pct": 4.84,
+                "nota_votes": 14077,
+                "nota_pct": 1.13,
+                "turnout_pct": 84.54
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Konakalla Narayana Rao",
+                "winner_party": "TDP",
+                "winner_votes": 587280,
+                "winner_pct": 51.47,
+                "runner_up": "Kolusu Parthasarathy",
+                "runner_party": "YSRCP",
+                "runner_votes": 506223,
+                "runner_pct": 44.36,
+                "margin_votes": 81057,
+                "margin_pct": 7.11,
+                "nota_votes": 8171,
+                "nota_pct": 0.72,
+                "turnout_pct": 83.33
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Konakalla Narayana Rao",
+                "winner_party": "TDP",
+                "winner_votes": 409936,
+                "winner_pct": 39.19,
+                "runner_up": "Badiga Ramakrishna",
+                "runner_party": "INC",
+                "runner_votes": 397480,
+                "runner_pct": 38,
+                "margin_votes": 12456,
+                "margin_pct": 1.19,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 83.6
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Badiga Ramakrishna",
+                "winner_party": "INC",
+                "winner_votes": 387127,
+                "winner_pct": 51.25,
+                "runner_up": "Ambati Brahmanaiah",
+                "runner_party": "TDP",
+                "runner_votes": 336786,
+                "runner_pct": 44.59,
+                "margin_votes": 50341,
+                "margin_pct": 6.66,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.06
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Ambati Brahmanaiah",
+                "winner_party": "TDP",
+                "winner_votes": 387533,
+                "winner_pct": 54.44,
+                "runner_up": "Kavuri Samba Siva Rao",
+                "runner_party": "INC",
+                "runner_votes": 304537,
+                "runner_pct": 42.78,
+                "margin_votes": 82096,
+                "margin_pct": 11.66,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.73
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Kavuri Samba Siva Rao",
+                "winner_party": "INC",
+                "winner_votes": 355030,
+                "winner_pct": 51.28,
+                "runner_up": "Kaikala Satyanarayana",
+                "runner_party": "TDP",
+                "runner_votes": 273938,
+                "runner_pct": 39.57,
+                "margin_votes": 81092,
+                "margin_pct": 11.71,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.69
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Kaikala Satyanarayana",
+                "winner_party": "TDP",
+                "winner_votes": 275713,
+                "winner_pct": 39.57,
+                "runner_up": "Kolusu Peda Reddaiah Yadav",
+                "runner_party": "INC",
+                "runner_votes": 194206,
+                "runner_pct": 27.87,
+                "margin_votes": 81507,
+                "margin_pct": 11.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.5
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Kolusu Peda Reddaiah Yadav",
+                "winner_party": "TDP",
+                "winner_votes": 298348,
+                "winner_pct": 49.02,
+                "runner_up": "Kavuri Samba Siva Rao",
+                "runner_party": "INC",
+                "runner_votes": 271026,
+                "runner_pct": 44.53,
+                "margin_votes": 27322,
+                "margin_pct": 4.49,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.99
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Kavuri Samba Siva Rao",
+                "winner_party": "INC",
+                "winner_votes": 354533,
+                "winner_pct": 52.06,
+                "runner_up": "Bopanna Gangadhara Chaudury",
+                "runner_party": "TDP",
+                "runner_votes": 311044,
+                "runner_pct": 45.67,
+                "margin_votes": 43489,
+                "margin_pct": 6.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.99
+            }
+        }
+    }
+}

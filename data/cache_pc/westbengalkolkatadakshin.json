@@ -1,0 +1,717 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Budget Session 2026",
+                "pct": 13
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 53
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 43
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 43
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 0
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 31
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 20
+            },
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 41
+            }
+        ],
+        "total_questions": 135,
+        "starred_count": 4,
+        "unstarred_count": 131,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Approved Railway Projects In West Bengal",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4040_eIUuPE.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Free Trade Agreement",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3713_lPrcax.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Revenue Collected on Gold, Silver and Precious Metal",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3472_2onQkV.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Visa for Retired Government Employees",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3353_KouQ1x.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Supply of E-20 Petrol to Bhutan",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3216_VHsqsS.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Railway Stations identified under ABSS in West Bengal",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2929_tQ85PC.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Issuance of Kisan Credit Cards",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2302_i8pF8Z.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Import Price of Urea",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2140_20P02t.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Development of Airport in West Bengal",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2050_zfLP07.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Digital Ration Cards",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1641_mkmIsF.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Pending Funds under MGNREGS",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1505_2q0wE0.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Migration of IIT Graduates",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1206_4BWI7y.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Constitution Amendment Bills",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU988_FcAHlM.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Supply of LPG Cylinders by OMCs",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU772_m3Qixl.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Hacking of Social Media Accounts",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU546_GCsmtr.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "34,528,0,2,7",
+        "allocated_cr": 15.01,
+        "expenditure_cr": 6.25,
+        "works_recommended": 78,
+        "works_sanctioned": 75,
+        "works_completed": 32,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/155949-10.6 Street lights",
+                "description": "INSTALLATION OF STREET LIGHTING SYSTEM BY LED FITTINGS WITH POLES AT JAMES LONG SARANI IN WARD 123.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 4.94,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/71"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/155956-10.6 Street lights",
+                "description": "INSTALLATION OF STREET LIGHTING SYSTEM BY LED FITTINGS WITH POLES AT SANTOSH ROY ROAD AND MOTILAL GUPTA ROAD IN WARD 123.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 4.95,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/72"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/166837-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "SUPPLY AND INSTALLATION OF NEW GUARD RAIL AT BOTH SIDE OF KALI TEMPLE ROAD IN WARD NO 083, BOROUGH-VIII",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 18.7,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/145680-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "DEVELOPMENT OF IP PASSAGES BY PROVIDING CEMENT CONCRETE & ALLIED WORKS, FROM 275 K G ROAD TO 20 KALI LANE, MAHAMAYA LANE, 1\/1, J B LANE TO 114\/6\/1A, HAZRA ROAD ETC IN WARD NO 83 UNDER BOROUGH - VIII.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 14.99,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/145676-10.2 Lighting of public spaces",
+                "description": "IMPROVEMENT OF STREET LIGHTING SYSTEM WITH LED FITTINGS AT RAJDANGA MAIN ROAD, RAJDANGA SCHOOL ROAD, PRANTICPALLY DHANMATH IN WARD NO 107, BR - XII.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 6.38,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/149555-10.2 Lighting of public spaces",
+                "description": "IMPROVEMENT OF STREET LIGHTING ARRANGEMENT AT MADURDAHA, CHOWBAGHA, HOSSENPUR, ANANDAPUR ETC AREAS IN WARD NO 108, BR-XII.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 12.94,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/145623-1.5 Construction of community centers and community halls",
+                "description": "SUPPLY AND INSTALLATION OF AIR-CONDITION MACHINES AT NEWLY CONSTRUCTED BOROUGH - VII OFFICE CUM COMMUNITY HALL IN WARD 63, BR - VII.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/149553-11.3 Construction of footpaths and pedestrian ways",
+                "description": "IMPROVEMENT OF PASSAGE BY LAYING PAVER BLOCK AND OTHER ANCILLARY CIVIL WORKS AT 9, BAKUL TALA LANE AND ITS SURROUNDING AREAS IN WARD 67.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 14.49,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/155341-11.3 Construction of footpaths and pedestrian ways",
+                "description": "IMPROVEMENT OF FOOTPATH BY PROVIDING PAVER BLOCK AT THE EASTERN FLANK OF JHOWTOLA ROAD IN WARD NO. 65 UNDER BOROUGH VII.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 11.11,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/65"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/154204-10.6 Street lights",
+                "description": "DEVELOPMENT OF STREET LIGHTING ARRANGEMENT AT PARUI PAKKA ROAD, BECHARAM CHATTERJEE ROAD, L.N. MOTILAL ROAD, AND ADJACENT AREAS IN WARD NO. 128.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/145617-10.6 Street lights",
+                "description": "IMPROVEMENT OF STREET LIGHTING SYSTEM BY POLE WITH ECO-FRIENDLY LED FITTINGS AT ANANDANAGAR, SOBUJ PARK, NETAJI NAGAR ETC AREAS IN WARD NO. 125.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 9.53,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/145675-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "CONSTRUCTION OF LIFT WELL AT DAKSHINAYAN COMMUNITY HALL AT 56\/2 PRATAPADITYA ROAD IN WARD NO. 88, BOROUGH - VIII.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 8.25,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/51"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/145610-10.2 Lighting of public spaces",
+                "description": "DEVELOPMENT OF LIGHTING SYSTEM AT S.P.MUKHERJEE ROAD AND ADJACENT AREAS IN WARD 84.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 9.83,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/155963-10.2 Lighting of public spaces",
+                "description": "DEVELOPMENT OF LIGHTING ARRANGEMENT AT MEGHNAD SAHA SARANI (SOUTHERN AVENUE) AND ADJACENT AREAS IN K.M.C. WARD 86.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 4.34,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/73"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/145616-9.1 Construction of public toilets and bathrooms",
+                "description": "DEVELOPMENT OF LADIES BATHROOM AT 11, 4A, 4B, 3A, JAGANNATH GHOSH ROAD BUSTEES AND 63, 25, 22, KUMAR PARA LANE BUSTEES IN K.M.C. WARD NO. 91, BR - X.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 13.33,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/149506-10.2 Lighting of public spaces",
+                "description": "INSTALLATION OF STREET LIGHTING SYSTEM AT A.J.C. BOSE ROAD FROM PTS MORE TO HARISH MUKHERJEE ROAD CROSSING IN WARD NO-71 UNDER BR-IX.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/149534-10.2 Lighting of public spaces",
+                "description": "IMPROVEMENT OF STREET LIGHTING SYSTEM AT A.T.M. ROAD AND OTHER AREAS IN WARD NO-71 UNDER BR-IX.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 7.94,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2025-2026\/176853-10.2 Lighting of public spaces",
+                "description": "INSTALLATION AND COMMISSIONING OF TWO NOS. MINI MAST WITH LED FITTINGS AND OTHER ACCESSORIES AT SHAHNAGAR WOODEN PYRE CREMATORIUM, IN WARD NO 88",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 1.86,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/84"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2025-2026\/176854-10.2 Lighting of public spaces",
+                "description": "INSTALLATION AND COMMISSIONING OF MINI MAST WITH LED FITTINGS AND OTHER ACCESSORIES AT SHAHNAGAR ELECTRIC CREMATORIUM, IN WARD NO. 88.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 0.93,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/85"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP484\/2024-2025\/155918-9.6 Providing drains and gutters for public drainage",
+                "description": "DEVELOPMENT OF DRAINAGE SYSTEM (EXTENSION PART) AND OTHER ANCILLARY WORKS AT SICK LYN BUSTEE IN WARD NO. 80 UNDER BR-IX, K.M.C.",
+                "agency": "KOLKATA(COMMISSIONER KOLKATA MUNICIPAL CORPORATION_IDA)",
+                "amount_lakh": 5.6,
+                "date": "",
+                "letter_no": "LN\/MP484\/2024-2025\/67"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kolkata_Dakshin_Lok_Sabha_constituency",
+        "swing_count": 10,
+        "dominant_party": "Trinamool Congress",
+        "timeline": [
+            {
+                "year": "1967",
+                "member": "Calcutta South (1967 - 2009)",
+                "party": "Calcutta South (1967 - 2009)"
+            },
+            {
+                "year": "1967",
+                "member": "Ganesh Ghosh",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1971",
+                "member": "Priya Ranjan Dasmunsi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Dilip Chakravarty",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Satya Sadhan Chakrabarty",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1984",
+                "member": "Bholanath Sen",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Biplab Dasgupta",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1991",
+                "member": "Mamata Banerjee",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Mamata Banerjee",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Mamata Banerjee",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Mamata Banerjee",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Mamata Banerjee",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Kolkata Dakshin (since 2009)",
+                "party": "Kolkata Dakshin (since 2009)"
+            },
+            {
+                "year": "2009",
+                "member": "Mamata Banerjee",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2011",
+                "member": "Subrata Bakshi",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Subrata Bakshi",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Mala Roy",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2024",
+                "member": "Mala Roy",
+                "party": "Trinamool Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Mala Roy",
+                "winner_party": "OTH",
+                "winner_votes": 615274,
+                "winner_pct": 49.48,
+                "runner_up": "Debasree Chaudhuri",
+                "runner_party": "BJP",
+                "runner_votes": 428043,
+                "runner_pct": 34.42,
+                "margin_votes": 187231,
+                "margin_pct": 15.06,
+                "nota_votes": 6423,
+                "nota_pct": 0.52,
+                "turnout_pct": 66.95
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Mala Roy",
+                "winner_party": "AITC",
+                "winner_votes": 573119,
+                "winner_pct": 47.48,
+                "runner_up": "Chandra Kumar Bose",
+                "runner_party": "BJP",
+                "runner_votes": 417927,
+                "runner_pct": 34.62,
+                "margin_votes": 155192,
+                "margin_pct": 12.86,
+                "nota_votes": 14824,
+                "nota_pct": 1.23,
+                "turnout_pct": 69.79
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Subrata Bakshi",
+                "winner_party": "AITC",
+                "winner_votes": 431715,
+                "winner_pct": 36.95,
+                "runner_up": "Tathagata Roy",
+                "runner_party": "BJP",
+                "runner_votes": 295376,
+                "runner_pct": 25.28,
+                "margin_votes": 136339,
+                "margin_pct": 11.67,
+                "nota_votes": 19511,
+                "nota_pct": 1.67,
+                "turnout_pct": 69.3
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Mamata Banerjee",
+                "winner_party": "AITC",
+                "winner_votes": 576045,
+                "winner_pct": 57.19,
+                "runner_up": "Rabin Deb",
+                "runner_party": "CPI(M)",
+                "runner_votes": 356474,
+                "runner_pct": 35.39,
+                "margin_votes": 219571,
+                "margin_pct": 21.8,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.9
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Mamata Banerjee",
+                "winner_party": "AITC",
+                "winner_votes": 393561,
+                "winner_pct": 50.93,
+                "runner_up": "Rabin Deb",
+                "runner_party": "CPI(M)",
+                "runner_votes": 295132,
+                "runner_pct": 38.19,
+                "margin_votes": 98429,
+                "margin_pct": 12.74,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 70.3
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Mamata Banerjee",
+                "winner_party": "AITC",
+                "winner_votes": 469103,
+                "winner_pct": 58.26,
+                "runner_up": "Subhankar Chakraborty",
+                "runner_party": "CPI(M)",
+                "runner_votes": 255095,
+                "runner_pct": 31.68,
+                "margin_votes": 214008,
+                "margin_pct": 26.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 66.96
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Mamata Banerjee",
+                "winner_party": "AITC",
+                "winner_votes": 503551,
+                "winner_pct": 59.37,
+                "runner_up": "Prasanta Sur",
+                "runner_party": "CPI(M)",
+                "runner_votes": 279470,
+                "runner_pct": 32.95,
+                "margin_votes": 224081,
+                "margin_pct": 26.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.44
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Mamata Banerjee",
+                "winner_party": "INC",
+                "winner_votes": 438252,
+                "winner_pct": 52.51,
+                "runner_up": "Bharati Mukherjee",
+                "runner_party": "CPI(M)",
+                "runner_votes": 334991,
+                "runner_pct": 40.14,
+                "margin_votes": 103261,
+                "margin_pct": 12.37,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.02
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Mamata Banerjee",
+                "winner_party": "INC",
+                "winner_votes": 367896,
+                "winner_pct": 52.46,
+                "runner_up": "Biplab Das Gupta",
+                "runner_party": "CPI(M)",
+                "runner_votes": 274233,
+                "runner_pct": 39.1,
+                "margin_votes": 93663,
+                "margin_pct": 13.36,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.5
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Biplab Dasgupta",
+                "winner_party": "CPI(M)",
+                "winner_votes": 363674,
+                "winner_pct": 50.07,
+                "runner_up": "Bholanath Sen",
+                "runner_party": "INC",
+                "runner_votes": 338518,
+                "runner_pct": 46.61,
+                "margin_votes": 25156,
+                "margin_pct": 3.46,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.02
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Bhola Nath Sen",
+                "winner_party": "INC",
+                "winner_votes": 324823,
+                "winner_pct": 56.93,
+                "runner_up": "Satyasadhan Chakraborty",
+                "runner_party": "CPI(M)",
+                "runner_votes": 235884,
+                "runner_pct": 41.34,
+                "margin_votes": 88939,
+                "margin_pct": 15.59,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.52
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Satya Sadhan Chakrabarty",
+                "winner_party": "CPI(M)",
+                "winner_votes": 213441,
+                "winner_pct": 46.09,
+                "runner_up": "Bholanath Sen",
+                "runner_party": "INC(I)",
+                "runner_votes": 176432,
+                "runner_pct": 38.09,
+                "margin_votes": 37009,
+                "margin_pct": 8,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 61.54
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Dilip Chakravarty",
+                "winner_party": "JP",
+                "winner_votes": 225556,
+                "winner_pct": 58.08,
+                "runner_up": "Priya Ranjan Dasmunsi",
+                "runner_party": "INC",
+                "runner_votes": 157616,
+                "runner_pct": 40.59,
+                "margin_votes": 67940,
+                "margin_pct": 17.49,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.92
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Priya Ranjan Dasmunsi",
+                "winner_party": "INC",
+                "winner_votes": 144952,
+                "winner_pct": 50.65,
+                "runner_up": "Ganesh Ghosh",
+                "runner_party": "CPI(M)",
+                "runner_votes": 122913,
+                "runner_pct": 42.95,
+                "margin_votes": 22039,
+                "margin_pct": 7.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "Ganesh Ghosh",
+                "winner_party": "CPI(M)",
+                "winner_votes": 155574,
+                "winner_pct": 50.28,
+                "runner_up": "B. B. Ghosh",
+                "runner_party": "INC",
+                "runner_votes": 116287,
+                "runner_pct": 37.58,
+                "margin_votes": 39287,
+                "margin_pct": 12.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 62.6
+            }
+        }
+    }
+}

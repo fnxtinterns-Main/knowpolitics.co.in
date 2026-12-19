@@ -1,0 +1,723 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Budget Session 2026",
+                "pct": 94
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 71
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 65
+            },
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            }
+        ],
+        "total_questions": 148,
+        "starred_count": 10,
+        "unstarred_count": 138,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Mous Signed For Solar Power Plants",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4130_Uqr031.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Population of Nomadic Castes",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3727_R0o4ye.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Tourism Development of Shekhawati Region",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3584_PutxGg.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Requirement of Chemical Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3283_Hi8As4.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Drainage Framework of Sikar",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3135_cm4cbj.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Land Acquisition by SECL in Kusmunda Area",
+                "type": "Starred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS244_FbusCT.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "MSP Procurement Centres",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2727_U07dnp.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Benefit of Social Security Schemes to the Workers",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2370_9zrfmn.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Timely Availability of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2177_sY1qEG.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Work Orders for JJM in Sikar and Jhunjhunu Districts",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2039_mchS1W.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Collection and Use of Personal Data by Foreign Digital\/Technologies Companies",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1805_tQGSj9.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Remunerative Price for Milk",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1461_7eZ5De.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Expenditure incurred on Tree Plantation in Rajasthan",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1295_tas4CZ.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Honorarium to AWWs and AWHs",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU947_QlJ5mU.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Construction of New High-capacity Power Transmission Lines",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU696_ACxxFY.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "28,346,0,2,7",
+        "allocated_cr": 16.58,
+        "expenditure_cr": 4.75,
+        "works_recommended": 181,
+        "works_sanctioned": 155,
+        "works_completed": 57,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/151378-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of drain with interlock from main road towards Sitaram house in village Rajas Panchayat Samiti Laxmangarh",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 3.84,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/151379-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC interlock construction work Shahid Surja Ram Government Higher Secondary School Deeppura Raja Ji Panchayat Samiti Dhod",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 5.99,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/168152-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construcation CC BLOCKS Shree Gopiram farms  to Sh. Madan chabarwal house ki or Pewa",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/164673-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Class room construction work Government Higher Secondary School Mukandpura",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 5.25,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/151381-9.5 Installing tube-wells and borewells",
+                "description": "Construction of tube well for drinking water in village Dhigpur Panchayat Samiti Palsana",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/164675-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C C block construction work main road Nani",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 5.98,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/161870-10.2 Lighting of public spaces",
+                "description": "Installation of high mask lights in the public square of Doogolivillage",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 4.94,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/161851-9.5 Installing tube-wells and borewells",
+                "description": "Construction work of single phase tube well with electrical connection for drinking water in Kanwarpura",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 5.99,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/161866-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Interlok Main Drain Construction Work Public Chowk Muslim Mohalla Rajas",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/159251-9.5 Installing tube-wells and borewells",
+                "description": "Construction of tube well for drinking water, opposite Dade Raj Deri, Road Side, Subhash Colony, Devipura, Sikar",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 5.24,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/161855-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC block construction work from Shri Ratan Balai's Dhani to Kishori Lal Sharma's Dhani in village Sawaipura",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/168068-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction work of tin shed with pit near main bus stand sujanpura",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/168069-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction work of tin shed with pit near  public well sujanpura",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/156349-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of boundary wall cremation ground Rajpura(bhirana)",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/164680-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Drain and block construction work from Navrang house to main square Sihot Choti",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 6.31,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/156352-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Tin shed construction work Government Higher Secondary School Bheema",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 5.99,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/164671-6.4 Development of playground",
+                "description": "Basketball ground construction work in Government Higher Secondary School Mandota",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/158139-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "CC block construction crematorium Tapipalya GP Tapipalya Ps Khandela",
+                "agency": "Neem Ka Thana(DISTRICT COLLECTOR Neem Ka Thana_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/164672-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC block construction work from main road to Regar Basti Karad",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 6.98,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18170\/2024-2025\/161859-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC block road with drain construction work from Mohanlal Nayak's house towards the road in village Surera",
+                "agency": "SIKAR(DISTRICT COLLECTOR SIKAR_IDA)",
+                "amount_lakh": 5.89,
+                "date": "",
+                "letter_no": "LN\/MP18170\/2024-2025\/11"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Sikar_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Rameshwar Tantia",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Gopal Saboo",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1971",
+                "member": "Shrikrishan Modi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Jagdish Prasad Mathur",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Kumbha Ram Arya",
+                "party": "Janata Party (Secular)"
+            },
+            {
+                "year": "1984",
+                "member": "Balram Jakhar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Choudhary Devi Lal",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Balram Jakhar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Dr. Hari Singh Choudhary",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Subhash Maharia",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Subhash Maharia",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Subhash Maharia",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Mahadeo Singh Khandela",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Sumedhanand Saraswati",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Sumedhanand Saraswati",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Amra Ram",
+                "party": "Communist Party of India (Marxist)"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Amra Ram",
+                "winner_party": "CPI(M)",
+                "winner_votes": 659300,
+                "winner_pct": 50.68,
+                "runner_up": "S. Saraswati",
+                "runner_party": "BJP",
+                "runner_votes": 586404,
+                "runner_pct": 45.08,
+                "margin_votes": 72896,
+                "margin_pct": 5.6,
+                "nota_votes": 7266,
+                "nota_pct": 0.56,
+                "turnout_pct": 57.53
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Swami Sumedhanand Saraswati",
+                "winner_party": "BJP",
+                "winner_votes": 772104,
+                "winner_pct": 58.19,
+                "runner_up": "Subhash Maharia",
+                "runner_party": "INC",
+                "runner_votes": 474948,
+                "runner_pct": 35.79,
+                "margin_votes": 297156,
+                "margin_pct": 22.4,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.18
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Swami Sumedhanand Saraswati",
+                "winner_party": "BJP",
+                "winner_votes": 499428,
+                "winner_pct": 47.12,
+                "runner_up": "Pratap Singh Jat",
+                "runner_party": "INC",
+                "runner_votes": 260232,
+                "runner_pct": 24.55,
+                "margin_votes": 239196,
+                "margin_pct": 22.57,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 60.31
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Mahadeo Singh Khandela",
+                "winner_party": "INC",
+                "winner_votes": 324832,
+                "winner_pct": 44.78,
+                "runner_up": "Subhash Maharia",
+                "runner_party": "BJP",
+                "runner_votes": 175386,
+                "runner_pct": 24.18,
+                "margin_votes": 149426,
+                "margin_pct": 20.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.1
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Subhash Maharia",
+                "winner_party": "BJP",
+                "winner_votes": 367546,
+                "winner_pct": 47.15,
+                "runner_up": "Narayan Singh",
+                "runner_party": "INC",
+                "runner_votes": 312863,
+                "runner_pct": 40.14,
+                "margin_votes": 54683,
+                "margin_pct": 7.01,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.84
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Subhash Maharia",
+                "winner_party": "BJP",
+                "winner_votes": 341445,
+                "winner_pct": 45.56,
+                "runner_up": "Balram",
+                "runner_party": "INC",
+                "runner_votes": 313272,
+                "runner_pct": 41.8,
+                "margin_votes": 28173,
+                "margin_pct": 3.76,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.53
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Subhash Mahariya",
+                "winner_party": "BJP",
+                "winner_votes": 293502,
+                "winner_pct": 37.24,
+                "runner_up": "Hari Singh",
+                "runner_party": "INC",
+                "runner_votes": 252180,
+                "runner_pct": 32,
+                "margin_votes": 41322,
+                "margin_pct": 5.24,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.07
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Hari Singh",
+                "winner_party": "INC",
+                "winner_votes": 264523,
+                "winner_pct": 43.71,
+                "runner_up": "Subhash Maharia",
+                "runner_party": "BJP",
+                "runner_votes": 226514,
+                "runner_pct": 37.43,
+                "margin_votes": 38009,
+                "margin_pct": 6.28,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Balram",
+                "winner_party": "INC",
+                "winner_votes": 323153,
+                "winner_pct": 52.3,
+                "runner_up": "Harlal Singh Kharra",
+                "runner_party": "BJP",
+                "runner_votes": 212468,
+                "runner_pct": 34.39,
+                "margin_votes": 110685,
+                "margin_pct": 17.91,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Devi Lal",
+                "winner_party": "JD",
+                "winner_votes": 375855,
+                "winner_pct": 51.84,
+                "runner_up": "Balram",
+                "runner_party": "INC",
+                "runner_votes": 329099,
+                "runner_pct": 45.39,
+                "margin_votes": 46756,
+                "margin_pct": 6.45,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Bal Ram",
+                "winner_party": "INC",
+                "winner_votes": 292132,
+                "winner_pct": 52.46,
+                "runner_up": "Ghanshyam Tiwari",
+                "runner_party": "BJP",
+                "runner_votes": 112573,
+                "runner_pct": 20.22,
+                "margin_votes": 179559,
+                "margin_pct": 32.24,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Kumbha Ram Arya",
+                "winner_party": "JP(S)",
+                "winner_votes": 153218,
+                "winner_pct": 34.42,
+                "runner_up": "Shrikishna",
+                "runner_party": "INC(I)",
+                "runner_votes": 119086,
+                "runner_pct": 26.75,
+                "margin_votes": 34132,
+                "margin_pct": 7.67,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "Jagdish Prasad Mathur",
+                "winner_party": "JP",
+                "winner_votes": 256672,
+                "winner_pct": 66.16,
+                "runner_up": "Shri Kishan",
+                "runner_party": "INC",
+                "runner_votes": 99479,
+                "runner_pct": 25.64,
+                "margin_votes": 157193,
+                "margin_pct": 40.52,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.99
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "Shrikishan",
+                "winner_party": "INC",
+                "winner_votes": 212263,
+                "winner_pct": 55.84,
+                "runner_up": "Surendra Kumar Taparia",
+                "runner_party": "ABJS",
+                "runner_votes": 78354,
+                "runner_pct": 20.61,
+                "margin_votes": 133909,
+                "margin_pct": 35.23,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "S. Saboo",
+                "winner_party": "ABJS",
+                "winner_votes": 130945,
+                "winner_pct": 35.91,
+                "runner_up": "T. Rameshwar",
+                "runner_party": "INC",
+                "runner_votes": 110837,
+                "runner_pct": 30.4,
+                "margin_votes": 20108,
+                "margin_pct": 5.51,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Rameshwarlal Tantia",
+                "winner_party": "INC",
+                "winner_votes": 88826,
+                "winner_pct": 34.94,
+                "runner_up": "Sagar Mal",
+                "runner_party": "ABJS",
+                "runner_votes": 55719,
+                "runner_pct": 21.92,
+                "margin_votes": 33107,
+                "margin_pct": 13.02,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.11
+            }
+        }
+    }
+}

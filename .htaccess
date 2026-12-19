@@ -3,8 +3,9 @@
     RewriteEngine On
     RewriteBase /
 
-    # Security: Block access to .env, .git, tests/, citizen_audits.json, and internal PHP scripts in /data/
-    RewriteRule ^(\.env|\.git|tests/|data/citizen_audits\.json|data/.*\.php|database/migrate_remote\.php) - [F,L,NC]
+    # Security: Block access to .env, .ht*, .git, includes/, router, tests/, SQL dumps, raw MP/MLA JSONs, citizen data stores, and any PHP in data/ or uploads/
+    RewriteRule (^|/)(\.env|\.ht|\.git) - [F,L,NC]
+    RewriteRule ^(tests/|includes/|scripts/|router\.php|database/.*\.sql|data/backups/|data/mps_all_india\.json|data/mlas_all\.json|data/citizen_audits\.json|data/jan_mudda\.json|data/sync_log\.json|data/.*\.php|uploads/.*\.php) - [F,L,NC]
 
     # 1. API & Sitemap routes
     RewriteRule ^sitemap\.xml$ sitemap.php [L]

@@ -1,0 +1,358 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "33,454,0,2,7",
+        "allocated_cr": 15.44,
+        "expenditure_cr": 5.32,
+        "works_recommended": 17,
+        "works_sanctioned": 17,
+        "works_completed": 0,
+        "works": [
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2026-2027\/312959-6.2 Construction of rooms and halls in school and colleges",
+                "description": "rooms and verandah in om sai janta janardan inter college kalwari khurd madihan mirzapur vide letter no 249 dated 05 september 2026",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "18-Dec-2026",
+                "letter_no": "LN\/MP817\/2026-2027\/33"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2026-2027\/324358-6.2 Construction of rooms and halls in school and colleges",
+                "description": "class room with varandah in om memorial public school baghaura rajgarh",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "28-Nov-2026",
+                "letter_no": "LN\/MP817\/2026-2027\/37"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2026-2027\/312967-9.4 Installing hand pumps",
+                "description": "HANDPUMP installation in several places OF block RAJGARH,LALAGANJ,JAMALPUR,SIKHAD,PAHADI,CITY,HALIA,MAJHAWA AND PATEHARA  of district mirzapur vide letter number 900 DATED 25 AUGUST 2026 of PD DRDA Mirzapur",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 15.72,
+                "date": "15-Sep-2026",
+                "letter_no": "LN\/MP817\/2026-2027\/35"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2026-2027\/312972-9.4 Installing hand pumps",
+                "description": "HANDPUMP installation in several places OF block LALAGANJ,PAHADI,CITY,HALIA, AND PATEHARA  of district mirzapur vide letter number 900 DATED 25 AUGUST 2026 of PD DRDA Mirzapur",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 24.3,
+                "date": "15-Sep-2026",
+                "letter_no": "LN\/MP817\/2026-2027\/36"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2025-2026\/184919-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "SERIAL NUMBER 03 WORK OF LETTER NUMBER 1609 DATED 17 FEB 2025 OF PD DRDA MIRZAPUR",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 36.36,
+                "date": "02-May-2025",
+                "letter_no": "LN\/MP817\/2024-2025\/23"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2026-2027\/184920-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "SERIAL NUMBER 09 OF LETTER NUMBER 1609 DATED 17 FEB 2025 OF PD DRDA MIRZAPUR",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 39.07,
+                "date": "06-Nov-2026",
+                "letter_no": "LN\/MP817\/2024-2025\/24"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2025-2026\/229414-10.2 Lighting of public spaces",
+                "description": "works recomonded in letter no 217 for Sikhar block",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 115.76,
+                "date": "17-Sep-2025",
+                "letter_no": "LN\/MP817\/2025-2026\/25"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2025-2026\/229416-10.2 Lighting of public spaces",
+                "description": "works recomonded in letter no 216 for jamalpur block",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 221.31,
+                "date": "11-Sep-2025",
+                "letter_no": "LN\/MP817\/2025-2026\/26"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2025-2026\/229418-10.2 Lighting of public spaces",
+                "description": "recommended work in letter number 215 for narayanpur block",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 197.47,
+                "date": "11-Sep-2025",
+                "letter_no": "LN\/MP817\/2025-2026\/27"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2025-2026\/229419-10.2 Lighting of public spaces",
+                "description": "works recommended in letter no 218 for majhawa block",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 27.24,
+                "date": "11-Sep-2025",
+                "letter_no": "LN\/MP817\/2025-2026\/28"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2025-2026\/229420-10.2 Lighting of public spaces",
+                "description": "works recommended in letter no 219 for kon block",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 71.5,
+                "date": "11-Sep-2025",
+                "letter_no": "LN\/MP817\/2025-2026\/29"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2025-2026\/229638-10.2 Lighting of public spaces",
+                "description": "supply and installation of solar high mast in PHC at village negura ribai singh of kishunpur gram panchayat",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 1.19,
+                "date": "08-Oct-2025",
+                "letter_no": "LN\/MP817\/2025-2026\/30"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2025-2026\/229639-10.2 Lighting of public spaces",
+                "description": "supply and installation of solar high mast near shiv mandir complex at village negura ribai singh of kishunpur gram panchayat",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 1.19,
+                "date": "08-Oct-2025",
+                "letter_no": "LN\/MP817\/2025-2026\/31"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Physical Inspection",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2025-2026\/229640-10.2 Lighting of public spaces",
+                "description": "supply and installation of solar high mast near primari school at  village negura ribai singh of kishunpur gram panchayat",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 1.19,
+                "date": "08-Oct-2025",
+                "letter_no": "LN\/MP817\/2025-2026\/32"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2026-2027\/312966-10.2 Lighting of public spaces",
+                "description": "semi high mast installation in several places chhanbe block of district mirzapur vide letter number 900 DATED 25 AUGUST 2026 of PD DRDA Mirzapur",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 265.57,
+                "date": "15-Sep-2026",
+                "letter_no": "LN\/MP817\/2026-2027\/34"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2026-2027\/329244-9.14 Installing solar-powered water pumps for community drinking water supply schemes",
+                "description": "work mentioned in letter number 1405 dated 14 november 2026 of PD DRADA MIRZAPUR",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 103.68,
+                "date": "25-Nov-2026",
+                "letter_no": "LN\/MP817\/2026-2027\/38"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP817\/2026-2027\/329245-9.14 Installing solar-powered water pumps for community drinking water supply schemes",
+                "description": "WORK MENTIONED IN LETTER NUMBER 1405 OF PD DRDA",
+                "agency": "MIRZAPUR(DISTRICT MAGISTRATE MIRZAPUR_IDA)",
+                "amount_lakh": 254.92,
+                "date": "25-Nov-2026",
+                "letter_no": "LN\/MP817\/2026-2027\/39"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Mirzapur_Lok_Sabha_constituency",
+        "swing_count": 14,
+        "dominant_party": "Samajwadi Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Shyam Dhar Mishra",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Bansh Narain Singh",
+                "party": "Bharatiya Jana Sangh"
+            },
+            {
+                "year": "1971",
+                "member": "Aziz Imam",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Faquir Ali Ansari",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Aziz Imam",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1981",
+                "member": "Umakant Mishra",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Umakant Mishra",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Yusuf Beg",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Virendra Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Phoolan Devi",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "1998",
+                "member": "Virendra Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Phoolan Devi",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2002",
+                "member": "Ram Rati Bind",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2004",
+                "member": "Narendra Kushwaha",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2007",
+                "member": "Ramesh Dube",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2009",
+                "member": "Bal Kumar Patel",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2014",
+                "member": "Anupriya Patel",
+                "party": "Apna Dal"
+            },
+            {
+                "year": "2019",
+                "member": "Anupriya Patel",
+                "party": "Apna Dal (Soneylal)"
+            },
+            {
+                "year": "2024",
+                "member": "Anupriya Patel",
+                "party": "Apna Dal (Soneylal)"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Anupriya Patel",
+                "winner_party": "OTH",
+                "winner_votes": 471631,
+                "winner_pct": 42.67,
+                "runner_up": "Ramesh Chand Bind",
+                "runner_party": "SP",
+                "runner_votes": 433821,
+                "runner_pct": 39.25,
+                "margin_votes": 37810,
+                "margin_pct": 3.42,
+                "nota_votes": 15049,
+                "nota_pct": 1.36,
+                "turnout_pct": 57.92
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Anupriya Singh Patel",
+                "winner_party": "AD(S)",
+                "winner_votes": 591564,
+                "winner_pct": 53.34,
+                "runner_up": "Ram Charitra Nishad",
+                "runner_party": "SP",
+                "runner_votes": 359556,
+                "runner_pct": 32.42,
+                "margin_votes": 232008,
+                "margin_pct": 20.92,
+                "nota_votes": 15353,
+                "nota_pct": 1.38,
+                "turnout_pct": 60.11
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Anupriya Singh Patel",
+                "winner_party": "AD(K)",
+                "winner_votes": 436536,
+                "winner_pct": 43.32,
+                "runner_up": "Samudra Bind",
+                "runner_party": "BSP",
+                "runner_votes": 217457,
+                "runner_pct": 21.58,
+                "margin_votes": 219079,
+                "margin_pct": 21.74,
+                "nota_votes": 4539,
+                "nota_pct": 0.45,
+                "turnout_pct": 58.56
+            }
+        }
+    }
+}

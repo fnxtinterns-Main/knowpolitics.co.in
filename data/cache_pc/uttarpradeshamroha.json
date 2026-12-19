@@ -1,0 +1,520 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 167,
+        "starred_count": 11,
+        "unstarred_count": 156,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "AI-based Projects in Power Sector",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Comprehensive Review Of Statistical System",
+                "type": "Starred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS351_NNawjU.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Implementation of the Rights of Persons with Disabilities Act, 2016",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3779_TNdaGt.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Ek Ped Maa Ke Naam Campaign",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3511_6JEFtj.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Employer and Employee facilitation Framework under ELI Scheme",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3553_LcTcg9.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Electrification of Transport and other Sectors",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3199_K55MXU.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Environmentally Sustainable Expansion of AI Infrastructure and Data Centres",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2990_SqOT7j.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Tourism Competitiveness and Global Promotion of India",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2315_M4e16B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Digital Transformation of Museums and Cultural Institutions",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2351_nr3jZW.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Status of Small Companies",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2422_jsnrPN.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Strengthening Cooperative Movement",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1508_ccrGxi.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Development of Tourism in Amroha",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1235_izFmHo.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Use of Domestic Coal in Thermal Power Plants",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU649_dtgHnW.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,432,0,2,7",
+        "allocated_cr": 14.73,
+        "expenditure_cr": 9.21,
+        "works_recommended": 124,
+        "works_sanctioned": 113,
+        "works_completed": 64,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146581-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block garhmukteshwar ke Nayagaon Inayatpur mein Krishna Pal Pradhan Ji ki dukan se Horam ke Makan ki or 121 meter CC road evam nali Nirman (RED Hapur)",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 8.97,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146579-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Simbhaoli ke gram Dayanagar mein mukhya Marg se Omkar Singh ke Makan ki or 65 meter CC road evam nali Nirman (RED Hapur)",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 4.62,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146577-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Simbhaoli ke gram Dhanpura mein Sunil ke Makan se Brahampal ke Makan ki or 93 meter CC road evam Nali Nirman (RED Hapur)",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 6.2,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146578-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Simbhaoli ke gram High court mein mukhya Marg per Kailash ke Makan se Naresh ke Makan ki or 79 meter CC road evam Nali Nirman (RED Hapur)",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 7.48,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146580-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Simbhaoli ke gram Mukteshwara mein Bhagat Singh ke Makan se Dhiraj ke Makan ki or 114 meter CC road evam  nali Nirman (RED Hapur)",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 8.18,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146980-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Vikaskhand Joya ke gram Manjhauli mein Jagdish ke Makan se Kiran Pal ke  manak ki aor CC road evam nali Nirman (Impliment Agency PCCD Amroha)",
+                "agency": "AMROHA(DISTRICT MAGISTRATE JYOTIBAPHULE NAGAR_IDA)",
+                "amount_lakh": 12.33,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146979-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Vikaskhand Gajroula ke gram Sultanther mein Mevaram ke Makan se Chhote ke Makan ki aor CC road evam nali Nirman (Impliment Agency PCCD Amroha)",
+                "agency": "AMROHA(DISTRICT MAGISTRATE JYOTIBAPHULE NAGAR_IDA)",
+                "amount_lakh": 14.91,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146978-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Vikaskhand Gajroula ke gram Dagarpuri mein Sunil ke Makan se Chandi Lal ke Makan ki aor road evam nali Nirman (Impliment Agency PCCD Amroha)",
+                "agency": "AMROHA(DISTRICT MAGISTRATE JYOTIBAPHULE NAGAR_IDA)",
+                "amount_lakh": 10.46,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146977-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Vikaskhand Gajroula ke gram Khuganwali mein ballu ke Makan se sompal ke Makan ki aor CC road evam nali Nirman (Impliment Agency PCCD Amroha)",
+                "agency": "AMROHA(DISTRICT MAGISTRATE JYOTIBAPHULE NAGAR_IDA)",
+                "amount_lakh": 8.89,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146976-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Vikaskhand Gangeshwari ke gram Augarpur mein  Ankit ke Makan se Satish ke Makan per hote hue Amarjeet ke Makan ki aor CC road evam nali Nirman (Impliment Agency PCCD Amroha)",
+                "agency": "AMROHA(DISTRICT MAGISTRATE JYOTIBAPHULE NAGAR_IDA)",
+                "amount_lakh": 11.8,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146975-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Vikaskhand Gangeshwari ke gram Nanai Lisra mein Savita Pradhan ke Makan se Devendra ki dukaan, Sanjiv ke Makan per hote hue mukhya Marg ki aor CC road evam nali Nirman (Impliment Agency PCCD Amroha)",
+                "agency": "AMROHA(DISTRICT MAGISTRATE JYOTIBAPHULE NAGAR_IDA)",
+                "amount_lakh": 13.89,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146985-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Vikaskhand Hasanpur ke gram Bijnoura mein Ramkesh ki dukaan se khajaan ke Makan ki aor CC road evam nali Nirman (Impliment Agency PCCD Amroha)",
+                "agency": "AMROHA(DISTRICT MAGISTRATE JYOTIBAPHULE NAGAR_IDA)",
+                "amount_lakh": 14.93,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146984-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Vikaskhand Hasanpur ke gram Bhekanpur sarki mein mukhya Marg per Omdatt Gurjar ke makan se Mohit ke makan ki aor CC road evam nari Nirman (Impliment Agency PCCD Amroha)",
+                "agency": "AMROHA(DISTRICT MAGISTRATE JYOTIBAPHULE NAGAR_IDA)",
+                "amount_lakh": 10.72,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146983-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Vikaskhand Hasanpur ke gram Mirzapur mein Gaurav Sharma ke Makan se chauk per hote hue chandrasen ke Makan ki aor CC road evam nali Nirman (Impliment Agency PCCD Amroha)",
+                "agency": "AMROHA(DISTRICT MAGISTRATE JYOTIBAPHULE NAGAR_IDA)",
+                "amount_lakh": 13.59,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146982-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Vikaskhand Hasanpur ke gram Heskhera me Kamal Kasana ke Makan se Satpal ke Makan per hote hue talab ki aor CC road evam nari Nirman (Impliment Agency PCCD Amroha)",
+                "agency": "AMROHA(DISTRICT MAGISTRATE JYOTIBAPHULE NAGAR_IDA)",
+                "amount_lakh": 13.59,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/146981-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Vikaskhand Joya ke gram Umar Mohammadpur Majra Manak Jodi mein Satveer ki chakki se Gajendra ke ghar hote hue Anil ke gher ki aor CC road nali Nirman (Impliment Agency PCCD Amroha)",
+                "agency": "AMROHA(DISTRICT MAGISTRATE JYOTIBAPHULE NAGAR_IDA)",
+                "amount_lakh": 8.55,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/169600-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Garhmukteshwar ke gram Hiranpura mein Jalim Singh ke Makan se saudan Singh ke Makan ki aur 109 meter CC road evam nali Nirman (Implement Agency RED Hapur)",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 8.37,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/169601-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Simbhawali ke gram Chhatanora mein mukhya Marg se Vikram Pradhan Ji ke Makan ki aur 63 meter CC road evam nali Nirman (Implement Agency RED Hapur)",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 4.89,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/169604-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Simbhawali ke gram Birsinghpur mein Satyendra ke Makan Se Rajvahe ki aur 70 meter CC road evam nali Nirman",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 7.95,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18359\/2024-2025\/169605-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Simbhawali ke gram Birsinghpur mein Rajvahe se Mata Mandir ki aur 50 meter CC road evam nali Nirman (Implement Agency RED Hapur)",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 7.85,
+                "date": "",
+                "letter_no": "LN\/MP18359\/2024-2025\/6"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Amroha_Lok_Sabha_constituency",
+        "swing_count": 15,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Hifzur Rahman Seoharwi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1963",
+                "member": "J. B. Kripalani",
+                "party": "Independent"
+            },
+            {
+                "year": "1967",
+                "member": "Ishaq Sambhali",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1971",
+                "member": "Ishaq Sambhali",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1977",
+                "member": "Chaudhary Chandrapal Singh",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Chaudhary Chandrapal Singh",
+                "party": "Janata Party (Secular)"
+            },
+            {
+                "year": "1984",
+                "member": "Ram Pal Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Har Govind Singh",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Chetan Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Pratap Singh Saini",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "1998",
+                "member": "Chetan Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Rashid Alvi",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2004",
+                "member": "Harish Nagpal",
+                "party": "Independent"
+            },
+            {
+                "year": "2009",
+                "member": "Devendra Nagpal",
+                "party": "Rashtriya Lok Dal"
+            },
+            {
+                "year": "2014",
+                "member": "Kanwar Singh Tanwar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Kunwar Danish Ali",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2024",
+                "member": "Kanwar Singh Tanwar",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Kanwar Singh Tanwar",
+                "winner_party": "BJP",
+                "winner_votes": 476506,
+                "winner_pct": 42.9,
+                "runner_up": "Danish Ali",
+                "runner_party": "INC",
+                "runner_votes": 447836,
+                "runner_pct": 40.32,
+                "margin_votes": 28670,
+                "margin_pct": 2.58,
+                "nota_votes": 5900,
+                "nota_pct": 0.53,
+                "turnout_pct": 64.58
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Kunwar Danish Ali",
+                "winner_party": "BSP",
+                "winner_votes": 601082,
+                "winner_pct": 51.41,
+                "runner_up": "Kanwar Singh Tanwar",
+                "runner_party": "BJP",
+                "runner_votes": 537834,
+                "runner_pct": 46,
+                "margin_votes": 63248,
+                "margin_pct": 5.41,
+                "nota_votes": 6617,
+                "nota_pct": 0.57,
+                "turnout_pct": 71.05
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Kanwar Singh Tanwar",
+                "winner_party": "BJP",
+                "winner_votes": 528880,
+                "winner_pct": 48.26,
+                "runner_up": "Humera Akhtar",
+                "runner_party": "SP",
+                "runner_votes": 370666,
+                "runner_pct": 33.82,
+                "margin_votes": 158214,
+                "margin_pct": 14.44,
+                "nota_votes": 7779,
+                "nota_pct": 0.71,
+                "turnout_pct": 70.97
+            }
+        }
+    }
+}

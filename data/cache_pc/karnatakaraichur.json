@@ -1,0 +1,520 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 82
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 88,
+        "starred_count": 9,
+        "unstarred_count": 79,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "ODOP Initiative for Chilli-based Products in Raichur",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Mining Surveillance System",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3946_anflWB.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Development of Single-location Integrated Steel Plants",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3900_o3ChkU.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Fund Utilisation under ICDS",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3408_jxXB5u.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Mission for Cotton Productivity",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2741_VpasF2.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Compensation to Chilli Growers",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1589_l3yTrh.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Proposals\/Applications received by RRRLF",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1339_q5lsH6.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Coal Allocation for Thermal Power Projects",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU919_MdsAWm.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Minority concentrated Area Development in Raichur :",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU636_YQ0qTx.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Selection Methodology under PM-DDKY",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU404_ByrXHv.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Market Study by Competition Commission of India",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU222_BMOSC9.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Fund Utilisation under PMAY-U",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6417_fTm20t.pdf?source=pqals"
+            },
+            {
+                "date": "01.04.2026",
+                "title": "Data of Wagon Turnaround Time",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6179_ovITcI.pdf?source=pqals"
+            },
+            {
+                "date": "30.03.2026",
+                "title": "Issuance of APAAR ID for Board Examination",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5971_N2qH1w.pdf?source=pqals"
+            },
+            {
+                "date": "27.03.2026",
+                "title": "Operational National Waterways",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU5708_ZuRBAV.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "18,168,0,2,7",
+        "allocated_cr": 14.78,
+        "expenditure_cr": 3.2,
+        "works_recommended": 220,
+        "works_sanctioned": 78,
+        "works_completed": 23,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18092\/2025-2026\/178104-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "Renovation to SP Office and supply of furnitures",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/178263-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Supply of 40 desks, 01 computer system, 01 computer desk to Sri Sangameshwara  shikshana samste (R) school of Anabi village",
+                "agency": "YADGIR(Deputy Commsioner Yadgir_ida)",
+                "amount_lakh": 4.9,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/178262-6.8 Purchase of IT systems, including hardware and software for educational purposes",
+                "description": "Supply of 40 desks, 01 computer system, 01 computer desk to Sri Rachanagouda smaaka shikshana samste (R) school of Madriki village",
+                "agency": "YADGIR(Deputy Commsioner Yadgir_ida)",
+                "amount_lakh": 4.9,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/188683-5.2 Construction of public irrigation facilities",
+                "description": "Fencing to pubalic  Drinking water lake near veeresh house at  kallur village",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Trust and Society",
+                "activity": "WS\/MP18092\/2025-2026\/196169-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of one additional collage room to Jyothibha pule PU collage in Devadurga town",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/196142-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Road improvrment from Gunderveli village to Meedadinni village",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/196175-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Road improvement from Singnodi tanda  to Bapuru village in Raichur taluk",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/196174-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Road improvement from Kanyadoddi tanda  to Bapuru village in Raichur taluk",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/188682-5.2 Construction of public irrigation facilities",
+                "description": "Fencing to pubalic  Drinking water lake at kallur village",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/246952-10.2 Lighting of public spaces",
+                "description": "Installataion  Of High Mast Light at ward NO 1 Karadakal Lingasugur Taluk",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 4.84,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/246950-10.2 Lighting of public spaces",
+                "description": "Installation Of High Mast Light at Ward no 12 Bhovi vaddaer Area Lingasugur Taluk",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 4.88,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/246949-10.2 Lighting of public spaces",
+                "description": "Installation Of High Mast Light at Ward no12 Gowalipur Lingasugur Taluk",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 4.86,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2026-2027\/246938-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of road Near Durgamma Temple In Tondihal Village Lingasugur Taluk",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 3.75,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/196148-2.1 Construction of bus-sheds or bus-stops",
+                "description": "The ongoing work of the bus stand in mallata village of sirwar taluk",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 3.75,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/196144-1.5 Construction of community centers and community halls",
+                "description": "Construction work of samudaya bhavan near Sri Siddarameshwar mat",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 3.75,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2026-2027\/196146-1.5 Construction of community centers and community halls",
+                "description": "Construction of samudaya bhavan near Anjaneyya temple in Chimlapur village",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 3.75,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/246935-11.1 Construction of culverts and bridges",
+                "description": "Construction of  CD on the way To Rudrabhoomi Cemetery in Jaldurga Village Lingasugur Taluk",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 3.75,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/246917-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C C road At Jaladurga main road to Amarappa Master House In jaldurga Village Lingasugur Taluk",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 3.75,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/246905-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction Road Work Near Huligemma Temple Halbhavi  Village Lingasugur",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 3.75,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18092\/2025-2026\/246904-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Road work From Amathappa Land To Yallappa Land in Halbhavi Village Lingasugur",
+                "agency": "RAICHUR(DEPUTY COMMISSIONER RAICHUR_IDA)",
+                "amount_lakh": 3.75,
+                "date": "",
+                "letter_no": "LN\/MP18092\/2025-2026\/20"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Raichur_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Jagannath Rao Chandriki",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Raja Venkatappa Naik",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1971",
+                "member": "Pampan Gowda",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Rajshekhar Kolur",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "B. V. Desai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "B. V. Desai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1986",
+                "member": "M. Y. Ghorpade",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Raja Ambanna Nayak Dore",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Venkatesh Nayak",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Raja Rangappa Naik",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1998",
+                "member": "Venkatesh Nayak",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Venkatesh Nayak",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Venkatesh Nayak",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Sanna Pakirappa",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "B. V. Nayak",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Raja Amareshwara Naik",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "G Kumar Naik",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "G Kumar Naik",
+                "winner_party": "INC",
+                "winner_votes": 670966,
+                "winner_pct": 51.63,
+                "runner_up": "Raja Amareshwara Naik",
+                "runner_party": "BJP",
+                "runner_votes": 591185,
+                "runner_pct": 45.49,
+                "margin_votes": 79781,
+                "margin_pct": 6.14,
+                "nota_votes": 9850,
+                "nota_pct": 0.76,
+                "turnout_pct": 64.9
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Raja Amareshwara Naik",
+                "winner_party": "BJP",
+                "winner_votes": 598337,
+                "winner_pct": 53.21,
+                "runner_up": "B. V. Nayak",
+                "runner_party": "INC",
+                "runner_votes": 480621,
+                "runner_pct": 42.75,
+                "margin_votes": 117716,
+                "margin_pct": 10.46,
+                "nota_votes": 14921,
+                "nota_pct": 1.33,
+                "turnout_pct": 58.34
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "B. V. Nayak",
+                "winner_party": "INC",
+                "winner_votes": 443659,
+                "winner_pct": 45.78,
+                "runner_up": "K. Shivanagouda Naik",
+                "runner_party": "BJP",
+                "runner_votes": 442160,
+                "runner_pct": 45.63,
+                "margin_votes": 1499,
+                "margin_pct": 0.15,
+                "nota_votes": 13176,
+                "nota_pct": 1.36,
+                "turnout_pct": 58.32
+            }
+        }
+    }
+}

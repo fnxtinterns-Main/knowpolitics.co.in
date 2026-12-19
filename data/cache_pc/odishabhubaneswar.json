@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 84
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 60
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 80
+            }
+        ],
+        "total_questions": 185,
+        "starred_count": 14,
+        "unstarred_count": 171,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Utilisation Of Treated Mine Water",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3962_FeVaQi.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Digital Attendance System in Tea Board Canteens",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3700_aa5V5d.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Status of Employment in Bhubaneswar Lok Sabha Constituency",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3562_r0yLCU.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Stunting, Wasting and Anaemia among Children",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3398_Mq59aj.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Villages Certified as ODF Plus Model in Odisha",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3112_D88Hwf.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Star Rating Policy for Coal and Lignite Mines",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2789_uqRRgb.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Frameworks to Track and Monitor Mineral Block",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2814_vUBjng.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Implementation of FAME-III Scheme",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2590_XzjNhZ.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Global Sports Platforms",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2463_sJOKJS.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Complaints on AYUSH Suraksha Portal",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2160_gfK2WV.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Expansion of BharatNet",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1860_vj1dwi.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "PM-KUSUM in Odisha",
+                "type": "Starred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS143_6X9Vcb.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Universal Immunisation Programme",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU943_Szb5Hn.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Operationalisation of Auctioned Coal Blocks",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU467_BZf16K.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Nuclear Energy Mission for Viksit Bharat",
+                "type": "Unstarred",
+                "ministry": "Prime Minister'S Office",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU528_j0xhTB.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "25,317,0,2,7",
+        "allocated_cr": 14.74,
+        "expenditure_cr": 4.09,
+        "works_recommended": 498,
+        "works_sanctioned": 231,
+        "works_completed": 47,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/171026-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of Vending Pindis for Vegetable Market (Part-3 Southwest) at TLC Road In front of Model Crematorium under Khordha Municipality, Ward No.-12",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/171025-1.1 Construction of additional rooms and halls in the existing public and community building",
+                "description": "Construction of Vending Pindis for Vegetable Market (Part-3 Southeast) at TLC Road In front of Model Crematorium under Khordha Municipality, Ward No.-12",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2025-2026\/195460-1.5 Construction of community centers and community halls",
+                "description": "Construction of Cultural Centre at 4th Phase Housing Board Colony, Dumduma, Ward No-65, Bhubaneswar Block",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP300\/2025-2026\/47"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/159956-9.3 Installing community drinking water plants",
+                "description": "Block-Bhubaneswar, Installation of Cold Drinking Water at Shree Radha Krushna Temple of Area Unit-6, Ward No.46",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/160004-9.3 Installing community drinking water plants",
+                "description": "Block-Bhubaneswar, Installation of Cold Drinking Water at Shiridi Sai Temple Premises, Ward No.-42",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/159960-9.3 Installing community drinking water plants",
+                "description": "Block Bhubaneswar, Installation of Cold Drinking Water at Shree Ram Mandir, Laxmisagar, BDA Colony, Ward No.-32",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/159996-9.3 Installing community drinking water plants",
+                "description": "Block-Bhubaneswar, Installation of Cold Drinking Water at Budheswari Temple Premises, Budheswari Colony, Ward No.42",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2025-2026\/160884-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block-Khordha, Construction of CC Road from Bijay Routray house to Anda UP School of Village Anda",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/160881-1.5 Construction of community centers and community halls",
+                "description": "Block-Bhubaneswar, Construction of Cultural Centre at IRC Village, Jayadev Vihar for Shree Rameswar Baristha Nagarika Sangha, Ward No.27",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/160269-9.3 Installing community drinking water plants",
+                "description": "Block-Bhubaneswar, Installation of Cold Drinking Water at Sani Temple, Ward No.-29",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/160010-9.3 Installing community drinking water plants",
+                "description": "Block-Bhubaneswar, Installation of Cold Drinking Water at Laxmi Narayan Temple, Unit-4, Ward No.-36",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2025-2026\/179299-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Block-Khordha, Construction of Rest Shed in PM SHIR JAWAHAR NAVODAYA VIDYALAYA, Gurujang, Khordha, Ward No.16",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2025-2026\/187668-6.3 Construction of toilet blocks",
+                "description": "Block-Khordha, Construction of Toilet Room in PM SHIR JAWAHAR NAVODAYA VIDYALAYA, Gurujang, Khordha, Ward No.16",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/160129-9.3 Installing community drinking water plants",
+                "description": "Block-Bhubaneswar, Installation of Cold Drinking Water at Bhagabat Tungi, Village-Gadakana, Ward No.-9",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/160144-9.3 Installing community drinking water plants",
+                "description": "Block-Bhubaneswar, Installation of Cold Drinking Water at Gadeswar Mandira, Ward No.9",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/160248-9.3 Installing community drinking water plants",
+                "description": "Block-Bhubaneswar, Installation of Cold Drinking Water at Office of the Senior, Citizen, Shree Jagannath Baristha Nagarika Sangha, Ward No.-16",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/160816-9.3 Installing community drinking water plants",
+                "description": "Block-Bhubaneswar, Installation of Cold Drinking Water at Village Temple, GP-Ransinghpur",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/160817-9.3 Installing community drinking water plants",
+                "description": "Block-Bhubaneswar, Installation of Cold Drinking Water at Hanuman Temple, GP-Ransinghpur",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/160009-9.3 Installing community drinking water plants",
+                "description": "Block-Bhubaneswar, Installation of Cold Drinking Water at Shiridi Sai Temple & Bhubaneswari Temple, Ward No.-28",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP300\/2024-2025\/160153-9.3 Installing community drinking water plants",
+                "description": "Block-Bhubaneswar,  Installation of Cold Drinking Water at Beleswar Temple, GP-Sisupalgarh",
+                "agency": "KHORDHA(DISTRICT COLLECTOR KHORDHA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP300\/2024-2025\/37"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bhubaneswar_Lok_Sabha_constituency",
+        "swing_count": 6,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Raja Purna Chandra Bhanja Deo",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Chintamani Panigrahi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Chintamani Panigrahi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Sivaji Patnaik",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1980",
+                "member": "Chintamani Panigrahi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Chintamani Panigrahi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Sivaji Patnaik",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1991",
+                "member": "Sivaji Patnaik",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1996",
+                "member": "Soumya Ranjan Patnaik",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Prasanna Kumar Patasani",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "1999",
+                "member": "Prasanna Kumar Patasani",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2004",
+                "member": "Prasanna Kumar Patasani",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2009",
+                "member": "Prasanna Kumar Patasani",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2014",
+                "member": "Prasanna Kumar Patasani",
+                "party": "Biju Janata Dal"
+            },
+            {
+                "year": "2019",
+                "member": "Aparajita Sarangi",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Aparajita Sarangi",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Aparajita Sarangi",
+                "winner_party": "BJP",
+                "winner_votes": 512519,
+                "winner_pct": 47.36,
+                "runner_up": "Manmath Routray",
+                "runner_party": "BJD",
+                "runner_votes": 477367,
+                "runner_pct": 44.11,
+                "margin_votes": 35152,
+                "margin_pct": 3.25,
+                "nota_votes": 8302,
+                "nota_pct": 0.77,
+                "turnout_pct": 64.49
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Aparajita Sarangi",
+                "winner_party": "BJP",
+                "winner_votes": 486991,
+                "winner_pct": 48.45,
+                "runner_up": "Arup Mohan Patnaik",
+                "runner_party": "BJD",
+                "runner_votes": 463152,
+                "runner_pct": 46.07,
+                "margin_votes": 23839,
+                "margin_pct": 2.38,
+                "nota_votes": 6156,
+                "nota_pct": 0.61,
+                "turnout_pct": 59.17
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Prasanna Kumar Patasani",
+                "winner_party": "BJD",
+                "winner_votes": 439252,
+                "winner_pct": 49.25,
+                "runner_up": "Prithviraj Harichandan",
+                "runner_party": "BJP",
+                "runner_votes": 249775,
+                "runner_pct": 28,
+                "margin_votes": 189477,
+                "margin_pct": 21.25,
+                "nota_votes": 8140,
+                "nota_pct": 0.91,
+                "turnout_pct": 58.38
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Prasanna Kumar Patasani",
+                "winner_party": "BJD",
+                "winner_votes": 400472,
+                "winner_pct": 56.31,
+                "runner_up": "Santosh Mohanty",
+                "runner_party": "INC",
+                "runner_votes": 147712,
+                "runner_pct": 20.77,
+                "margin_votes": 252760,
+                "margin_pct": 35.55,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.14
+            }
+        }
+    }
+}

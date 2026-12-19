@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 90
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 293,
+        "starred_count": 24,
+        "unstarred_count": 269,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Trade Receivables Discounting System",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Krishi Nivesh Portal",
+                "type": "Starred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS326_P2cESZ.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Data related Obligations",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3520_u4WpZv.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Implementation and Impact of the National Credit Framework (NCrF)",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3643_lAgjWk.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Construction of Jetties and Passenger Terminals under Sagarmala Programme",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3280_XMlPD1.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Setting Up of New Urban Primary Health Centres",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3424_59UsGR.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Extension of Jal Jeevan Mission",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3018_bkuplC.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Cap on Airfare",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3200_GpnVYL.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Rail Tech Policy",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2784_P3UQoc.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayat Development Index",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2627_4MGrYp.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "AI-based Athlete Assessment",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2360_NM9U27.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Recognition of Prior Learning Certificate",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2523_KZWquZ.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Digitization of Court Proceedings",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2169_722Uu6.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Establishment of AIIMS Under PMSSY",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2285_C833W2.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Mental Health Assessment of Pilots",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2015_UsBmys.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "21,253,0,2,7",
+        "allocated_cr": 15.08,
+        "expenditure_cr": 4.77,
+        "works_recommended": 117,
+        "works_sanctioned": 68,
+        "works_completed": 32,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2024-2025\/143366-13.10 Providing sports equipment, except consumable items",
+                "description": "Installing Open Jim At Nigdi Sec 24 In Dada Dadi Park Garden Pcmc",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP685\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2024-2025\/143367-13.10 Providing sports equipment, except consumable items",
+                "description": "Installing Open Jim Nigdi Sec 24 Near chintamani Mandir Nigdi",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP685\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2024-2025\/143368-13.10 Providing sports equipment, except consumable items",
+                "description": "Installing Open Jim At Ravet Mhaske Vasti Near DP Road",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 9.97,
+                "date": "",
+                "letter_no": "LN\/MP685\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2024-2025\/143370-13.10 Providing sports equipment, except consumable items",
+                "description": "Installing Open Jim At Near SB Patil School Ravet Pcmc",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP685\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2024-2025\/143369-13.10 Providing sports equipment, except consumable items",
+                "description": "Installing Open Jim At Vikas Nagar Kiwale On Foot Path PCMC",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP685\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2024-2025\/143363-13.10 Providing sports equipment, except consumable items",
+                "description": "Installing Open Jim At Kivle Mamurdi Near PCMC Water Tank",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP685\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2024-2025\/143365-13.10 Providing sports equipment, except consumable items",
+                "description": "Installing Open Jim At Ravaet BRT Road Near Ghoravdeshvar Pratishthan",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP685\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2025-2026\/143374-13.10 Providing sports equipment, except consumable items",
+                "description": "Installing Open Jim At Bophkhel Near Armi Public School",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 9.96,
+                "date": "",
+                "letter_no": "LN\/MP685\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2025-2026\/196341-10.6 Street lights",
+                "description": "Fixing A Solar High Mast Lamp And Solar Lamp Pol  In  At Salumbre Grampanchayt Tal Maval Dist Pune",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP685\/2025-2026\/77"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2025-2026\/196314-10.6 Street lights",
+                "description": "Fixing 2 Solar High Mast Lamp In  At Jambhavde  Grampanchayt Tal Maval Dist Pune",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP685\/2025-2026\/76"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2025-2026\/196313-10.6 Street lights",
+                "description": "Fixing A 10 Solar  Lamp In At Khandshi  Grampanchayt Tal Maval Dist Pune",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP685\/2025-2026\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2025-2026\/196312-10.6 Street lights",
+                "description": "Fixing A  2 Solar High Mast Lamp In  At Sate Shivne Tal Maval Dist Pune",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP685\/2025-2026\/74"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2025-2026\/196308-10.6 Street lights",
+                "description": "Fixing A Solar High Mast Lamp In Pimploli Road near Jadhav House  At Pachane  Grampanchayt Tal Maval Dist Pune",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP685\/2025-2026\/72"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2025-2026\/196310-10.6 Street lights",
+                "description": "Fixing A Solar High Mast Lamp In Paiba chouk  At Pachane  Grampanchayt Tal Maval Dist Pune",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP685\/2025-2026\/73"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2025-2026\/196307-10.6 Street lights",
+                "description": "Fixing A 6 Solar Lamp pol  Towrds Kalubai  Road  At Kusgav P M  Grampanchayt Tal Maval Dist Pune",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP685\/2025-2026\/71"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2025-2026\/196305-10.6 Street lights",
+                "description": "Fixing A Solar High Mast Lamp In Chandekar Wadi And Ghotkule Vadi  At Adhale Kh Grampanchayt Tal Maval Dist Pune",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP685\/2025-2026\/70"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2025-2026\/196303-10.6 Street lights",
+                "description": "Fixing A Solar High Mast Lamp In waghmare Vastii At Shivli Grampanchayt Tal Maval Dist Pune",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP685\/2025-2026\/69"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2025-2026\/196302-10.6 Street lights",
+                "description": "Fixing A Solar High Mast Lamp In Swami Samarth Nagar  AtTakve Bk Grampanchayt Tal Maval Dist Pune",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP685\/2025-2026\/68"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2025-2026\/196301-10.6 Street lights",
+                "description": "Fixing A Solar High Mast Lamp In Dahibhate Vasti At Karunj  Grampanchayt Tal Maval Dist Pune",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP685\/2025-2026\/67"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP685\/2025-2026\/196299-10.6 Street lights",
+                "description": "Fixing A Solar High Mast Lamp In Javan 3 Umabarkar tupe vasti  At Ajivali Grampanchayt Tal Maval Dist Pune",
+                "agency": "PUNE(DISTRICT COLLECTOR PUNE_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP685\/2025-2026\/66"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Maval_Lok_Sabha_constituency",
+        "swing_count": 0,
+        "dominant_party": "SS",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Gajanan Babar",
+                "party": "SS"
+            },
+            {
+                "year": "2014",
+                "member": "Shrirang Chandu Barne (Appa)",
+                "party": "SS"
+            },
+            {
+                "year": "2019",
+                "member": "Shrirang Barne",
+                "party": "SS"
+            },
+            {
+                "year": "2024",
+                "member": "Shrirang Barne",
+                "party": "SS"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Shrirang Barne",
+                "winner_party": "SHS",
+                "winner_votes": 692832,
+                "winner_pct": 48.78,
+                "runner_up": "Sanjog Waghere Patil",
+                "runner_party": "SS(UBT)",
+                "runner_votes": 596217,
+                "runner_pct": 41.98,
+                "margin_votes": 96615,
+                "margin_pct": 6.8,
+                "nota_votes": 16760,
+                "nota_pct": 1.18,
+                "turnout_pct": 54.89
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Shrirang Barne",
+                "winner_party": "SS",
+                "winner_votes": 720663,
+                "winner_pct": 52.65,
+                "runner_up": "Parth Ajit Pawar",
+                "runner_party": "NCP",
+                "runner_votes": 504750,
+                "runner_pct": 36.87,
+                "margin_votes": 215913,
+                "margin_pct": 15.77,
+                "nota_votes": 15779,
+                "nota_pct": 1.15,
+                "turnout_pct": 59.59
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Shrirang Chandu Barne (Appa)",
+                "winner_party": "SS",
+                "winner_votes": 512223,
+                "winner_pct": 43.62,
+                "runner_up": "Laxman Pandurang Jagtap",
+                "runner_party": "PWPI",
+                "runner_votes": 354829,
+                "runner_pct": 30.22,
+                "margin_votes": 157394,
+                "margin_pct": 13.4,
+                "nota_votes": 11186,
+                "nota_pct": 0.95,
+                "turnout_pct": 60.11
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Gajanan Babar",
+                "winner_party": "SS",
+                "winner_votes": 364857,
+                "winner_pct": 50.84,
+                "runner_up": "Azam Pansare",
+                "runner_party": "NCP",
+                "runner_votes": 284238,
+                "runner_pct": 39.61,
+                "margin_votes": 80619,
+                "margin_pct": 11.23,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 44.71
+            }
+        }
+    }
+}

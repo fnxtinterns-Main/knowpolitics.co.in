@@ -1,0 +1,541 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 76,
+        "starred_count": 3,
+        "unstarred_count": 73,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Increase In Subsidy Amount Under Pm-Sgmby",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4119_SH0LqK.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Dependence On Foreign Ai Models",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3966_OJFygc.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Student-Teacher Ratio in Rural Schools of Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3602_Loaffc.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Low Employment Rate under PMKVY",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3547_5KBNSu.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Budget Allocation for ABDM and U-WIN Platform",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3355_ho1qDA.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Compressed Bio-Gas Plants under SATAT Scheme",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3203_xInnHQ.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Delays in Laying Drinking Water Supply Pipelines",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3140_ukcpCA.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Construction of Roads with FDR and Conventional Technology",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2623_8CgDEM.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Cooperative Godowns",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2568_qNYtR9.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Agricultural schemes and Digital Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2573_HsanO0.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Grievance Redressal Mechanism under PMFBY",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2671_L4FgDu.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Pradhan Mantri Jan Dhan Yojana",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2304_cHAJW8.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Kisan Credit Card Loans",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2301_MrsgjF.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Quality of Construction of New AIIMS in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2267_WuBUf7.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Sub-Standard Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2216_8HxfMp.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,492,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 8.68,
+        "works_recommended": 287,
+        "works_sanctioned": 247,
+        "works_completed": 62,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135905-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM PANCHAYAT HARDI KOTWA SADAK SE NATRATALIYA ROAD TAK KHADANJA KARYA DURI 120M",
+                "agency": "AYODHYA(DISTRICT MAGISTRAE FAIZABAD_IDA)",
+                "amount_lakh": 2.69,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135902-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM PANCHAYAT JARAHI ME KALI CHAURA SE PRATHMIK VIDDYALAYA TA INTERLOCKING KARYA DURU 170M",
+                "agency": "AYODHYA(DISTRICT MAGISTRAE FAIZABAD_IDA)",
+                "amount_lakh": 9.88,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135903-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GANESHPUR PAKKI SADAK SE KHDANJA SE KEVTAHIYA TAK KHADANJA KARYA DURU 450M",
+                "agency": "AYODHYA(DISTRICT MAGISTRAE FAIZABAD_IDA)",
+                "amount_lakh": 8.96,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135904-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "BAREHATA KHALWAIYA KHADANJA SE RIWARA TAK KHADANJA KARYA DURU 370M",
+                "agency": "AYODHYA(DISTRICT MAGISTRAE FAIZABAD_IDA)",
+                "amount_lakh": 8.61,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135907-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "DAFFARPUR PAKKI SADAK SE TRANSFARMAR TAK NAHAR PATARI PAR KHADANJA KARYA DURI 400M",
+                "agency": "AYODHYA(DISTRICT MAGISTRAE FAIZABAD_IDA)",
+                "amount_lakh": 8.56,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135918-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "HAIDAR GANJ FULAUNA MARG PAR PACHGAWAN PATEL NAGAR SE BANDHAN PURWA TAK KHADAJA KARYA DURI 420M",
+                "agency": "AYODHYA(DISTRICT MAGISTRAE FAIZABAD_IDA)",
+                "amount_lakh": 7.68,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135919-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM SABHA KAKOLI DIHWA ME PAKKI SADAK MEWALAL VERMA KHET SE RANJEET VERMA KE GHAR TAK CC KARYA DURI 170M",
+                "agency": "AYODHYA(DISTRICT MAGISTRAE FAIZABAD_IDA)",
+                "amount_lakh": 9.91,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135921-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "TARAPUR KHADANJA SE VEDA PUR BORDAR TAK KHADANJA KARYA DURI 180M",
+                "agency": "AYODHYA(DISTRICT MAGISTRAE FAIZABAD_IDA)",
+                "amount_lakh": 3.96,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135901-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PAKKIN SADAK SHIVKALI INTER COLLEGE SE NANDNAWA GAON TAK KHADANJA KARYA DURI 330M",
+                "agency": "AYODHYA(DISTRICT MAGISTRAE FAIZABAD_IDA)",
+                "amount_lakh": 7.65,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135899-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "SHIVTAR GUMAN KA PURA PAKKI SADAK SE PAAL BASTI TAK INTERLOCKING KARYA DURI 130M",
+                "agency": "AYODHYA(DISTRICT MAGISTRAE FAIZABAD_IDA)",
+                "amount_lakh": 5.66,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135923-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "HILALPUR VISHNU KE GHA SE HAR DAYAL KE GHAR TAK CC KARYA DURI 140M",
+                "agency": "AMBEDKAR NAGAR(DISTRICT MAGISTRATE AMBEDKAR NAGAR_IDA)",
+                "amount_lakh": 9.97,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135924-9.6 Providing drains and gutters for public drainage",
+                "description": "GRAM PANCHAYAT MUKUNDPUR ME KOLHUWA MAJARE SHRI VINOD VERMA KE GHAR SE GUDAIYA TALAB TAK NALI NIRMAN KARYA DURI 225M",
+                "agency": "AMBEDKAR NAGAR(DISTRICT MAGISTRATE AMBEDKAR NAGAR_IDA)",
+                "amount_lakh": 10.46,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135932-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM SARANGPUR BALINWA RAJAITRAM SHARMA KE GHAR SE SHIVRAM VERMA KE GHAR TAK INTERLOCKING KARYA 70M",
+                "agency": "AMBEDKAR NAGAR(DISTRICT MAGISTRATE AMBEDKAR NAGAR_IDA)",
+                "amount_lakh": 3.35,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135928-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "PRATAVIPUR-SRAVAN CHHETRA PICH MARG SE BAHORIKPUR SARHAD TAK MITTI AND KHADANJA KARYA DURI 600M",
+                "agency": "AMBEDKAR NAGAR(DISTRICT MAGISTRATE AMBEDKAR NAGAR_IDA)",
+                "amount_lakh": 13.44,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135929-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "RAM NAGAR JAMDARA HAMID KE GHAR SE AAS MOHAMMAD KE KHET TAK CC KARYA DURI 150M",
+                "agency": "AMBEDKAR NAGAR(DISTRICT MAGISTRATE AMBEDKAR NAGAR_IDA)",
+                "amount_lakh": 9.83,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/135927-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "BAHORIKPUR SABANA PICH MARG SE RAM CHANDAR YADAV ENT BHATTA TAK KHADANJA KARYA DURI 400M",
+                "agency": "AMBEDKAR NAGAR(DISTRICT MAGISTRATE AMBEDKAR NAGAR_IDA)",
+                "amount_lakh": 8.17,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/140408-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GAUHANIYA- AKBARPUR MARG SE MARTHUA SARAIYA ME SHRI RAM MURAT TIWARI KE GHAR TAK MITTI AND KHADANJA KARYA DURI 371M",
+                "agency": "AMBEDKAR NAGAR(DISTRICT MAGISTRATE AMBEDKAR NAGAR_IDA)",
+                "amount_lakh": 7.3,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/136938-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "BADAGAON IBRAHIMPUR DAKSHIN KA PURA ME SHRI TULSIRAM KE TUBEL SE SHRI VARUN VERMA KE GHAR TAK KHADANJA KARY DURI 200M",
+                "agency": "AMBEDKAR NAGAR(DISTRICT MAGISTRATE AMBEDKAR NAGAR_IDA)",
+                "amount_lakh": 4.36,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/136952-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM PACHAYAT CHKOORA ME SHRI RAJITRAM VERMA KE GHAR SE SHRI DEVENDRA VERMA KE GHAR SE HOTE HUE DALIT BASTI TAK INTERLOCKING KARYA DURI 150M",
+                "agency": "AMBEDKAR NAGAR(DISTRICT MAGISTRATE AMBEDKAR NAGAR_IDA)",
+                "amount_lakh": 8.31,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18199\/2024-2025\/136957-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GARAM PANCHAYAT KALEPUR MAHUWAL SHRI JEETA BAHADUR KE KHET SE SHRI SARVJEET VERMA KE KHET TAK INTERLOCKING KARYA DURI 200M",
+                "agency": "AMBEDKAR NAGAR(DISTRICT MAGISTRATE AMBEDKAR NAGAR_IDA)",
+                "amount_lakh": 9.92,
+                "date": "",
+                "letter_no": "LN\/MP18199\/2024-2025\/26"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Ambedkar_Nagar_Lok_Sabha_constituency",
+        "swing_count": 12,
+        "dominant_party": "Bahujan Samaj Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Panna Lal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Ramji Ram",
+                "party": "Republican Party of India"
+            },
+            {
+                "year": "1971",
+                "member": "Ramji Ram",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Mangal Dev Visharad",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Ram Avadh",
+                "party": "Janata Party (Secular)"
+            },
+            {
+                "year": "1984",
+                "member": "Ram Pyare Suman",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Ram Avadh",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Ram Avadh",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1996",
+                "member": "Ghanshyam Kharwar",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "1998",
+                "member": "Mayawati",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "1999",
+                "member": "Mayawati",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2002",
+                "member": "Tribhuvan Dutt",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2004",
+                "member": "Mayawati",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2004",
+                "member": "Shankhlal Majhi",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "Rakesh Pandey",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2014",
+                "member": "Hari Om Pandey",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Ritesh Pandey",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2024",
+                "member": "Lalji Verma",
+                "party": "Samajwadi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Lalji Verma",
+                "winner_party": "SP",
+                "winner_votes": 544959,
+                "winner_pct": 46.3,
+                "runner_up": "Ritesh Pandey",
+                "runner_party": "BJP",
+                "runner_votes": 407712,
+                "runner_pct": 34.64,
+                "margin_votes": 137247,
+                "margin_pct": 11.66,
+                "nota_votes": 7448,
+                "nota_pct": 0.63,
+                "turnout_pct": 61.58
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Ritesh Pandey",
+                "winner_party": "BSP",
+                "winner_votes": 564118,
+                "winner_pct": 51.75,
+                "runner_up": "Mukut Bihari",
+                "runner_party": "BJP",
+                "runner_votes": 468238,
+                "runner_pct": 42.95,
+                "margin_votes": 95880,
+                "margin_pct": 8.8,
+                "nota_votes": 11344,
+                "nota_pct": 1.04,
+                "turnout_pct": 61.08
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Hari Om Pandey",
+                "winner_party": "BJP",
+                "winner_votes": 432104,
+                "winner_pct": 41.77,
+                "runner_up": "Rakesh Pandey",
+                "runner_party": "BSP",
+                "runner_votes": 292675,
+                "runner_pct": 28.29,
+                "margin_votes": 139429,
+                "margin_pct": 13.48,
+                "nota_votes": 7422,
+                "nota_pct": 0.72,
+                "turnout_pct": 60.18
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Rakesh Pandey",
+                "winner_party": "BSP",
+                "winner_votes": 259487,
+                "winner_pct": 32,
+                "runner_up": "Shankhlal Majhi",
+                "runner_party": "SP",
+                "runner_votes": 236751,
+                "runner_pct": 29.2,
+                "margin_votes": 22736,
+                "margin_pct": 2.8,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.24
+            }
+        }
+    }
+}

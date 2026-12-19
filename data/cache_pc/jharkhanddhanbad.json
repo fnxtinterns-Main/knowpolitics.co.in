@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 74
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 60
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 81
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 214,
+        "starred_count": 10,
+        "unstarred_count": 204,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Garbage Free Cities and Solid Waste Management",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Construction of Six-Lane Bypass on NH-19",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Inland Container Depot' By Concor In Dhanbad-Bokaro Industrial Area",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4024_vTKwJ7.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Implementation of Industrial Relations Code 2026 in SAIL",
+                "type": "Starred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS338_7Spq5H.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Employer and Employee facilitation Framework under ELI Scheme",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3553_LcTcg9.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Development of Tourism and Heritage Circuit in Dhanbad",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3575_1negdy.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Bhoomi Rashi Portal for Land Acquisition",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3006_jMQaRJ.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Black Spots on Rajganj-Govindpur NH Stretch in Dhanbad",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3116_spRYZr.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Regularisation of Yesvantpur�Dhanbad Express Special",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2802_toxMIg.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Rehabilitation of Persons displaced by Steel PSUs",
+                "type": "Starred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS237_BQXACY.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Key Performance Indicators for Sustainable Tourism Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2348_LIqDf2.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Digital Transformation of Museums and Cultural Institutions",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2351_nr3jZW.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Setting up of state-of-the-art Software Park in Dhanbad",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2530_esJXGy.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Expenditure on Evacuation Operations",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2081_RTvirB.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "17,154,0,2,7",
+        "allocated_cr": 14.71,
+        "expenditure_cr": 7.1,
+        "works_recommended": 420,
+        "works_sanctioned": 352,
+        "works_completed": 57,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/204359-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Ganesh Hansda house to Hemlal Hansda house in Dumurya Panchayat",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/204360-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from primary school to Kanta Saw house in Dumarkunda Dakshin Panchayat",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/204341-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Kali Mandir to Subhash Shah  house",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/204340-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Subhash Verma house to Bimlesh Singh house via Chandan Agarwal house",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/204339-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from front of Benagoria Panchayat official fax to Benagoria Path",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/201093-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road on both sides of the main road of Chhath Pond",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/201095-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Gandhinagar sabji Bagan shishi godown to Bambam Ojha  house to Sanjay Sahu house",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/203172-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Damodar river main road to Jagdish Mahto house",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/58"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/201051-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of pcc road from Barari coke Naya Centre Road  Main Path To Kali Mandir",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/203170-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Nirmal Chandra Jha house to Mrinali Nursing Home in Vikas Nagar under Jagjivan Nagar.",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/58"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/203173-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Jatudih Chowk to Bablu Rajak  house",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/58"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/200057-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Ashok Manjhi house to Vinod Sharma house in Pathrakulhi Manjhi Basti",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/201052-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Chanchal Gorai house in Anila Nagar Kolakusma to Rajiv Singh house",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/201053-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Virendra Singh house in Thakur Kulhi to Jitu Rana house",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 3.5,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/200058-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Balram Apartment to Kali Mandir near Manitand Chhath Talab",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/200056-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Sonu Singh house in Police Line Myra Pada under Dhanbad Constituency to Trivedi Ji house via Raju Yadav house",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/201055-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Bhuli E Block Baban Singh house to C type quarter",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/201054-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Bhuli Ganesh Puja site to Situ house via Prasad ji  house via Bauri block",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/56"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/201096-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road from Manitand Purana Taneja House Krishnapuri house to Kaushik Konark house",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/57"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18072\/2025-2026\/201094-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of PCC road via Sujeet Das house just behind the municipal corporation wedding venue",
+                "agency": "DHANBAD(DEPUTY COMMISSIONER DHANBAD_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18072\/2025-2026\/57"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Dhanbad_Lok_Sabha_constituency",
+        "swing_count": 0,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Pashupati Nath Singh",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Pashupati Nath Singh",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Pashupati Nath Singh",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Dulu Mahato",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "श्री दुलू महतो (Dulu Mahato)",
+                "winner_party": "BJP",
+                "winner_votes": 151379,
+                "winner_pct": 58.96,
+                "runner_up": "Anupama Singh",
+                "runner_party": "INC",
+                "runner_votes": 89412,
+                "runner_pct": 34.82,
+                "margin_votes": 61967,
+                "margin_pct": 24.14,
+                "nota_votes": 7354,
+                "nota_pct": 0.51,
+                "turnout_pct": 62.52
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Pashupati Nath Singh",
+                "winner_party": "BJP",
+                "winner_votes": 827234,
+                "winner_pct": 66.03,
+                "runner_up": "Kirti Azad",
+                "runner_party": "INC",
+                "runner_votes": 341040,
+                "runner_pct": 27.22,
+                "margin_votes": 486194,
+                "margin_pct": 38.81,
+                "nota_votes": 4345,
+                "nota_pct": 0.38,
+                "turnout_pct": 60.47
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Pashupati Nath Singh",
+                "winner_party": "BJP",
+                "winner_votes": 543491,
+                "winner_pct": 47.51,
+                "runner_up": "Ajay Kumar Dubey",
+                "runner_party": "INC",
+                "runner_votes": 250537,
+                "runner_pct": 21.9,
+                "margin_votes": 292954,
+                "margin_pct": 25.61,
+                "nota_votes": 7675,
+                "nota_pct": 0.67,
+                "turnout_pct": 60.53
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Pashupati Nath Singh",
+                "winner_party": "BJP",
+                "winner_votes": 260521,
+                "winner_pct": 31.99,
+                "runner_up": "Chandra Shekhar Dubey",
+                "runner_party": "INC",
+                "runner_votes": 202474,
+                "runner_pct": 24.86,
+                "margin_votes": 58047,
+                "margin_pct": 7.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 45.07
+            }
+        }
+    }
+}

@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 73
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 35
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 20
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 76
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 40
+            }
+        ],
+        "total_questions": 130,
+        "starred_count": 14,
+        "unstarred_count": 116,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Skill Development Programmes for Tribals",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Career Progression For Women Researchers",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4099_RUQCcd.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Impact of El Nino on Agricultural Production",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3891_XSY5Il.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "RTE Admission",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3653_Z4iQDp.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Impact of El Nino on Health",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3426_cuU5D3.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Electrification Broad-Gauge Network of Railways",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2862_rgJjLp.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Malnutrition and Anaemia among Children",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2271_0MXkXw.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Zone-wise Installation of Kavach",
+                "type": "Starred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS155_oqhkn6.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cyber Crime Reporting Portal",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1603_6Nenau.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Waiver of Loans",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1375_6n3jt7.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Indicators in NFHS-4 and NFHS-5",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1141_PttsH6.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Facilities for Cognitive Differently Abled Persons at Airports",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU896_YURCAz.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Cyber Frauds",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU674_3jTmOI.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Eradication of Manual Scavenging",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU443_3mHhhd.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Student Suicides in Higher Educational Institutions",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU172_HscJfe.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,373,0,2,7",
+        "allocated_cr": 19.76,
+        "expenditure_cr": 11.26,
+        "works_recommended": 317,
+        "works_sanctioned": 296,
+        "works_completed": 224,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178774-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room Equipment at Government Higher Secondary School, Sangeethamangalam.",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178775-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Girls Higher Secondary School, Thiruvennainallur",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178777-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Girls Higher Secondary School, Kedar",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178778-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Higher Secondary School, Koliyanur",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178776-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Boys Higher Secondary School, Kedar",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178785-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Higher Secondary School, Alampadi",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178784-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at AGR Government Higher Secondary School, Kandachipuram",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178781-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Thiru.Kamarajar Municipal Higher Secondary School, Viluppuram",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178783-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Higher Secondary School, Koonimedu",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178773-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Government Higher Secondary School, Athiyur Thirukkai",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178782-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Higher Secondary School, Nadukkuppam, Marakkanam",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178780-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Municipal Higher Secondary School, B N Thope, Viluppuram",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178779-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Higher Secondary School, Keezhperumbakkam.",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178789-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Higher Secondary School, Kiliyanur.",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178788-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Higher Secondary School, Manakuppam, Thiruvennainallur",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178787-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Higher Secondary School, Sithalingamadam, Thiruvennainallur",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178786-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Higher Secondary School, Avanipur, Olakkur",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178796-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Higher Secondary School, Endiyur, Marakkanam.",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178793-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Higher Secondary School, Panayapuram, Vikravandi",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP457\/2024-2025\/178792-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Smart Class Room equipment at Government Higher Secondary School, Mudaliarkuppam, Koonimedu",
+                "agency": "Viluppuram(DISTRICT COLLECTOR VILLUPURAM_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP457\/2024-2025\/32"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Viluppuram_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "AIADMK",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "K. Murugesan Anandan",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2014",
+                "member": "S. Rajendran",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "D. Ravikumar",
+                "party": "DMK"
+            },
+            {
+                "year": "2024",
+                "member": "D. Ravikumar",
+                "party": "VCK"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Durai Ravikumar",
+                "winner_party": "VCK",
+                "winner_votes": 477033,
+                "winner_pct": 41.39,
+                "runner_up": "J. Bakkiyaraj",
+                "runner_party": "ADMK",
+                "runner_votes": 406330,
+                "runner_pct": 35.25,
+                "margin_votes": 70703,
+                "margin_pct": 6.14,
+                "nota_votes": 8966,
+                "nota_pct": 0.78,
+                "turnout_pct": 76.52
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "D. Ravikumar",
+                "winner_party": "DMK",
+                "winner_votes": 559585,
+                "winner_pct": 49.49,
+                "runner_up": "S. Vadivel Ravanan",
+                "runner_party": "PMK",
+                "runner_votes": 431517,
+                "runner_pct": 38.16,
+                "margin_votes": 128068,
+                "margin_pct": 11.33,
+                "nota_votes": 11943,
+                "nota_pct": 1.06,
+                "turnout_pct": 78.66
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "S. Rajendran",
+                "winner_party": "AIADMK",
+                "winner_votes": 482704,
+                "winner_pct": 45.7,
+                "runner_up": "Dr. K. Muthaiyan",
+                "runner_party": "DMK",
+                "runner_votes": 289337,
+                "runner_pct": 27.39,
+                "margin_votes": 193367,
+                "margin_pct": 18.31,
+                "nota_votes": 11440,
+                "nota_pct": 1.08,
+                "turnout_pct": 77.01
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "K. Murugesan Anandan",
+                "winner_party": "AIADMK",
+                "winner_votes": 306826,
+                "winner_pct": 38.56,
+                "runner_up": "K. Swamidurai",
+                "runner_party": "VCK",
+                "runner_votes": 304029,
+                "runner_pct": 38.21,
+                "margin_votes": 2797,
+                "margin_pct": 0.35,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.56
+            }
+        }
+    }
+}

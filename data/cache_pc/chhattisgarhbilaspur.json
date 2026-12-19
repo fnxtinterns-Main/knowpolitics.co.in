@@ -1,0 +1,332 @@
+{
+    "questions": {
+        "sessions": [],
+        "total_questions": 0,
+        "starred_count": 0,
+        "unstarred_count": 0,
+        "recent_questions": []
+    },
+    "mplads": {
+        "combo": "8,91,0,2,7",
+        "allocated_cr": 15.21,
+        "expenditure_cr": 5.91,
+        "works_recommended": 134,
+        "works_sanctioned": 125,
+        "works_completed": 51,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152240-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Conkritikaran Yagya Sthal ke sameep Bhalapur",
+                "agency": "MUNGELI(Collector Mungeli_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152241-1.3 Construction of buildings for community cultural activities",
+                "description": "Mahamaya para me Sanskritik Bhawan Nirman Kary Khedha",
+                "agency": "MUNGELI(Collector Mungeli_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152239-1.3 Construction of buildings for community cultural activities",
+                "description": "Sanskritik Bhawan Nirman Kary (Karma Mandir ke paas) Chhatan",
+                "agency": "MUNGELI(Collector Mungeli_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152242-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C C Road from Govt. Godam to Gauthan. Hathnikala",
+                "agency": "MUNGELI(Collector Mungeli_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152235-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Aagar Nadi me Amlighat me Pachri and Pitching Nirman Kary Koilari",
+                "agency": "MUNGELI(Collector Mungeli_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152233-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C C Road From Satbihaniya to Pond, Village Amlidih, Village Panchayat Surajpura",
+                "agency": "MUNGELI(Collector Mungeli_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152234-10.6 Street lights",
+                "description": "High Mask Light (Prakash Facility) From Kapil House to Koilari Tigadda, Dindouri",
+                "agency": "MUNGELI(Collector Mungeli_IDA)",
+                "amount_lakh": 6,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152238-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Aagar Nadi Chikhaldah me Pachri and Pitching Nirman Kary",
+                "agency": "MUNGELI(Collector Mungeli_IDA)",
+                "amount_lakh": 1.99,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152167-1.3 Construction of buildings for community cultural activities",
+                "description": "Sanskritik Bhawan Nirman Shitla Mandir ke Paas",
+                "agency": "BILASPUR(DISTRICT COLLECTOR BILASPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152178-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C C Road From Gauthan to Ravishankar Tubewell Bahurta",
+                "agency": "BILASPUR(DISTRICT COLLECTOR BILASPUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152237-13.8 Installation of multi-gym equipment",
+                "description": "Vyayam Upkaran (Open Gym) Mahant Jagannath Das Govt. English Medium School Parisar Lormi",
+                "agency": "MUNGELI(Collector Mungeli_IDA)",
+                "amount_lakh": 4.94,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152236-13.8 Installation of multi-gym equipment",
+                "description": "Vyayam Upkaran (Open Gym) Govt. High School Salheghori",
+                "agency": "MUNGELI(Collector Mungeli_IDA)",
+                "amount_lakh": 4.94,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152162-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Shed Nirman Durga Pandal ke Paas, Bardwar",
+                "agency": "BILASPUR(DISTRICT COLLECTOR BILASPUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2024-2025\/152161-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Shed Nirman Govt.H.S.S. Banabel",
+                "agency": "BILASPUR(DISTRICT COLLECTOR BILASPUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2025-2026\/187569-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C C Road (Main Road to Rakesh Sahu, Durga Kachhi house) GORAKHPUR",
+                "agency": "Gaurela-Pendra-Marwahi(Collector GPM_IDA)",
+                "amount_lakh": 9.94,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2025-2026\/181650-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C C ROAD NIRMAN ANICUT SE PANCHAYAT BHAWAN TAK 400M.",
+                "agency": "BILASPUR(DISTRICT COLLECTOR BILASPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2025-2026\/181646-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Premlal Sondre ke Ghar Se Ramratan Ke Ghar Ke Paas C C Road Nirman Sarseni",
+                "agency": "BILASPUR(DISTRICT COLLECTOR BILASPUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2025-2026\/181651-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ARTI DAS KE GHAR SE RAJA NAL KE GHAR KI OER C C ROAD NIRMAN KISAN PARSADA",
+                "agency": "BILASPUR(DISTRICT COLLECTOR BILASPUR_IDA)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2025-2026\/181781-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "GRAM LAKHRAM ME BUS STAND MATA CHAURA SE SHIVGHAT HOTE HUYE MUKHYMARG TAK C C ROAD NIRMAN KARY 600M.",
+                "agency": "BILASPUR(DISTRICT COLLECTOR BILASPUR_IDA)",
+                "amount_lakh": 14.99,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18049\/2025-2026\/181695-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF C C ROAD MAHAMAYA ROAD GRAM PANCHAYAT DODA",
+                "agency": "MUNGELI(Collector Mungeli_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18049\/2024-2025\/6"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bilaspur_Lok_Sabha_constituency",
+        "swing_count": 0,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Dilip Singh Judeo",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Lakhan Lal Sahu",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Arun Sao",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Tokhan Sahu",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Tokhan Sahu",
+                "winner_party": "BJP",
+                "winner_votes": 724937,
+                "winner_pct": 53.25,
+                "runner_up": "Devender Yadav",
+                "runner_party": "INC",
+                "runner_votes": 560379,
+                "runner_pct": 41.16,
+                "margin_votes": 164558,
+                "margin_pct": 12.09,
+                "nota_votes": 2849,
+                "nota_pct": 0.21,
+                "turnout_pct": 64.88
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Arun Sao",
+                "winner_party": "BJP",
+                "winner_votes": 634559,
+                "winner_pct": 52.47,
+                "runner_up": "Atal Shrivastav",
+                "runner_party": "INC",
+                "runner_votes": 492796,
+                "runner_pct": 40.75,
+                "margin_votes": 141763,
+                "margin_pct": 12.72,
+                "nota_votes": 4365,
+                "nota_pct": 0.36,
+                "turnout_pct": 64.48
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Lakhan Lal Sahu",
+                "winner_party": "BJP",
+                "winner_votes": 561387,
+                "winner_pct": 51.48,
+                "runner_up": "Karuna Shukla",
+                "runner_party": "INC",
+                "runner_votes": 384951,
+                "runner_pct": 35.3,
+                "margin_votes": 176436,
+                "margin_pct": 16.18,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.07
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Dilip Singh Judeo",
+                "winner_party": "BJP",
+                "winner_votes": 347930,
+                "winner_pct": 45.18,
+                "runner_up": "Dr. Renu Jogi",
+                "runner_party": "INC",
+                "runner_votes": 327791,
+                "runner_pct": 42.57,
+                "margin_votes": 20139,
+                "margin_pct": 2.62,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.28
+            }
+        }
+    }
+}

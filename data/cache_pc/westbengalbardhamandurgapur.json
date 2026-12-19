@@ -1,0 +1,476 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 68
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 94
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 92
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 125,
+        "starred_count": 9,
+        "unstarred_count": 116,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Drinking water supply disruptions",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Gva Share Of The Manufacturing Sector",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3990_1oPr88.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Incidents of Theft in Durgapur Steel Plant",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3750_47azgu.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "EPFO Withdrawal Amendments",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3567_pAv2JI.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "CGHS Wellness Centre in Durgapur",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3340_4vH1Xc.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Maintenance of Highway Sanitation",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3021_dEb79K.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Cost-benefit Evaluation of Zoho's Software Suite",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2808_nAtjRB.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Foreign Direct Investment",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2696_pBqZKp.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Nutrition Equivalence in PM POSHAN Substitutions",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2454_EA3VNl.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Regulation of Overseas Recruitment Agents",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2190_NjP8nJ.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Reconciliation of Toll Plaza Records",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1889_3ufplm.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Foodgrains used for Ethanol Production",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1746_bqUWcO.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cyber Crime Reporting Portal",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1603_6Nenau.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Compounding Offences under FEMA",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1353_C1R9Dv.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Unregulated Single Use Medical Devices",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1086_agD2JE.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "34,543,0,2,7",
+        "allocated_cr": 20.96,
+        "expenditure_cr": 3.82,
+        "works_recommended": 112,
+        "works_sanctioned": 97,
+        "works_completed": 24,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/154142-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Concrete road from Hakim Sk House to Babul Mondal House at Bilbari",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 3.5,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/154140-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of Boundary Wall at Jagdabad Shashi Bhushan High School (H.S)",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/154150-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of Crematoriums of Shamshanghat at Tullya Bagpara under Monteswar Panchayat samity",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 3.99,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/150712-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Concrete Road roads From Basanta Bauri’s House to Kanai Bouri’s house",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 5.99,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18277\/2024-2025\/161446-1.5 Construction of community centers and community halls",
+                "description": "Upgradation of Community Hall at Rakshitpur Village Hattala Malandighi Gp Within Kanksa Block",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/45"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18277\/2024-2025\/161441-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Restroration of Road From Pal Building to Church Via Big Bazar in Ward No 3 Under Burdwan Municipality",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 41.75,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/43"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/149787-10.6 Street lights",
+                "description": "Approach Road beautification project by decorative lighting arrangement from GT Road Raj College More to Burdwan Raj College",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 42.72,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/149801-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of  Concrete roads  from Sk jarur house to Mokim house at Jagulipara, Paraj GP",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 4.49,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/149797-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of Crematoriums at Monoharsujapur Hindu Para,Potna Pursa GP",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 5.49,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/149815-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of boundary walls at Shillya Park East & West Side Lowa Ramgopalpur GP",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/154147-2.2 Construction of cycle tracks, cycle stand and segregated non-motorized vehicle (NMV) lanes",
+                "description": "Construction of cycle Stands on Mondalgram High School",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 5.5,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/154152-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of Crematoriums of Janeja shade at Kusumgram kabarsthan",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/39"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/150715-1.5 Construction of community centers and community halls",
+                "description": "Construction of auditorium type shed\/Community Center at Uttaran Bhembay Colony",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 14.96,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/154145-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Concrete road from Montu Sk house to Tutu sk house at Golampara",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 4.49,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/149794-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of Crematoriums at Kolabandh Village, Uchchagram GP",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 5.49,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/161445-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of Roof Shed at Badshah Old Age Home Ward No 10 within DMC area Durgapur",
+                "agency": "PASCHIM BARDHAMAN(DISTRICT MAGISTRATE PASCHIM BARDHAMAN_IDA)",
+                "amount_lakh": 14.28,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/44"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/154138-10.6 Street lights",
+                "description": "Installation Of Electric Street Light from Charak Tala More to Hatgobindapur Bazar",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 19.94,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/154141-10.6 Street lights",
+                "description": "Installation of Electric Street Light from Gouri Shankar Mill to Dewandighi Bazar",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 9.98,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2025-2026\/154146-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Concrete road from Santidanga Shidharpur Brick Kiln to Arun Matabbar s Shop",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 3.91,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18277\/2024-2025\/149803-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Concrete road  from Yunus Seikh house to sekh farid house Budbud GP",
+                "agency": "PURBA BARDHAMAN(DISTRICT MAGISTRATE PURBA BARDHAMAN_IDA)",
+                "amount_lakh": 4.49,
+                "date": "",
+                "letter_no": "LN\/MP18277\/2024-2025\/8"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bardhaman%E2%80%93Durgapur_Lok_Sabha_constituency",
+        "swing_count": 4,
+        "dominant_party": "Trinamool Congress",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Till 2009 : Constituency did not exist",
+                "party": "Till 2009 : Constituency did not exist"
+            },
+            {
+                "year": "2009",
+                "member": "Sheikh Saidul Haque",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2014",
+                "member": "Mamtaz Sanghamita",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2019",
+                "member": "S. S. Ahluwalia",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Kirti Azad",
+                "party": "Trinamool Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Kirti Azad",
+                "winner_party": "AITC",
+                "winner_votes": 720667,
+                "winner_pct": 47.99,
+                "runner_up": "Dilip Ghosh",
+                "runner_party": "BJP",
+                "runner_votes": 582686,
+                "runner_pct": 38.8,
+                "margin_votes": 137981,
+                "margin_pct": 9.19,
+                "nota_votes": 21595,
+                "nota_pct": 1.44,
+                "turnout_pct": 80.72
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "S. S. Ahluwalia",
+                "winner_party": "BJP",
+                "winner_votes": 598376,
+                "winner_pct": 41.75,
+                "runner_up": "Dr. Mamtaz Sanghamita",
+                "runner_party": "AITC",
+                "runner_votes": 595937,
+                "runner_pct": 41.58,
+                "margin_votes": 2439,
+                "margin_pct": 0.17,
+                "nota_votes": 18540,
+                "nota_pct": 1.29,
+                "turnout_pct": 82.66
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Mamtaz Sanghamita",
+                "winner_party": "AITC",
+                "winner_votes": 554521,
+                "winner_pct": 41.65,
+                "runner_up": "Saidul Haque",
+                "runner_party": "CPI(M)",
+                "runner_votes": 447190,
+                "runner_pct": 33.59,
+                "margin_votes": 107331,
+                "margin_pct": 8.06,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 84.07
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Saidul Haque",
+                "winner_party": "CPI(M)",
+                "winner_votes": 573399,
+                "winner_pct": 50.52,
+                "runner_up": "Nargis Begam",
+                "runner_party": "INC",
+                "runner_votes": 465162,
+                "runner_pct": 40.98,
+                "margin_votes": 108237,
+                "margin_pct": 9.53,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 83.87
+            }
+        }
+    }
+}

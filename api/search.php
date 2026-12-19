@@ -10,11 +10,27 @@ if (mb_strlen($q) < 2) {
     exit;
 }
 
-$mps = get_mps('all', $q)['data'];
-$mlas = get_mlas('all', $q)['data'];
+$mps = [];
+$mlas = [];
+$is_pin_search = (bool)preg_match('/^\d{6}$/', $q);
+if ($is_pin_search) {
+    $pinEntry = kp_lookup_pin_entry($q);
+    if ($pinEntry && !empty($pinEntry['pc'])) {
+        $mpHit = kp_find_representative(get_mps($pinEntry['s'])['data'], '', $pinEntry['pc'], $pinEntry['s']);
+        if (!$mpHit) $mpHit = kp_find_representative(get_mps('all')['data'], '', $pinEntry['pc'], '');
+        if ($mpHit) {
+            $mps = [$mpHit];
+            $mlas = kp_find_mlas_for_mp($mpHit);
+        }
+    }
+}
+if (empty($mps) && empty($mlas)) {
+    $mps = array_slice(get_mps('all', $q, 5)['data'], 0, 5);
+    $mlas = array_slice(get_mlas('all', $q, 5)['data'], 0, 5);
+}
 
 $results = [];
-foreach (array_slice($mps, 0, 5) as $m) {
+foreach ($mps as $m) {
     $metrics = kp_rep_metrics($m, true);
     $results[] = [
         'type' => 'MP',
@@ -30,7 +46,7 @@ foreach (array_slice($mps, 0, 5) as $m) {
     ];
 }
 
-foreach (array_slice($mlas, 0, 5) as $m) {
+foreach ($mlas as $m) {
     $metrics = kp_rep_metrics($m, false);
     $results[] = [
         'type' => 'MLA',

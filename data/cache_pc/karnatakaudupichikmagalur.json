@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 91
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 57
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 80
+            }
+        ],
+        "total_questions": 228,
+        "starred_count": 0,
+        "unstarred_count": 228,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Air Connectivity under RCS-UDAN",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Fuel Supply for Fishermen",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Application Of Radiation Technologies For Agriculture And Food Security",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3919_jfNIAh.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Merger Of Konkan Railway Corporation Limited",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4104_4mPpAV.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Steel Research and Technology Mission of India",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3722_KMwB5b.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Fish Promotion",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3756_1z9Q5g.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Import of Areca Nut",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3901_w5SC4P.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Scientific and Technology-based Systems for Wildlife Conservation",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3508_LRNAsy.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Central Adoption Resource Authority",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3279_zhtmCq.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Expansion of National Gas Grid and CGD Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3002_WgvZci.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Multimodal Logistics Parks under Bharatmala Pariyojana",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3005_Jocowh.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "DPR for Service Road on NH-66",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3176_vPUy88.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Onboarding of Legislatures onto the NeVA",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2769_2b0M6y.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "MPLADS Funds",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2887_YqZH4s.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Atal Bihari Vajpayee National Institute for Sports Training of Divyangjans",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2563_JSrk1j.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "18,178,0,2,7",
+        "allocated_cr": 15.11,
+        "expenditure_cr": 6.05,
+        "works_recommended": 383,
+        "works_sanctioned": 188,
+        "works_completed": 55,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2024-2025\/160724-8.6 Purchase of other aids \/ devices required for P \/M \/V \/H impaired for differently abled persons",
+                "description": "Parnika Kharvi s\/o Raghu Kharvi, Gangebailu, Koderi Post, Kundapur Taluk, Udupi District underwent cochlear implant implantation.",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2024-2025\/165686-8.6 Purchase of other aids \/ devices required for P \/M \/V \/H impaired for differently abled persons",
+                "description": "udupi District, Kundapura taluk, koni Grama Panchayath, Koni Village, three wheeler vehicle for Pushpalatha shetty",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 0.96,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2024-2025\/149669-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Udupi District, Kundapur Taluk Molahalli Gram Panchayat Molahalli Village, Kailkere Durgaparameshwari  Temple, Road Development  work",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2024-2025\/149650-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Udupi District, Kundapur Taluk, Hangaluru Gram Panchayat, Sri Shanishwara Temple Road development  work.",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/149671-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Udupi District, Brahmavar Taluk, Kadur Panchayat Kadur Village, Tantradi Koppada Bettu Road Development  work.",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/149960-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Udupi District, udupi taluk, kadekar grama panchayath from sathish house to ashok bhandari house road development work",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 3.98,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/169837-6.2 Construction of rooms and halls in school and colleges",
+                "description": "udupi District, Hebri Taluk, Kuchuru Grama Panchayath, Kuchuru herga Vittala shetty Highschool building development work.",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/149932-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Udupi District, Kapu Vidhan Sabha Constituency, Kapu Municipality, Bedu Badi Ward No: 8 opposite Harish Naik's house to Sharath's house, road development work. (ST)",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/149678-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Udupi district, Hebri taluk Belve Gram Panchayat area Gummahola, Gadi Rama Nayka home road development work. (ST)",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/166264-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Chikmagalur District, Khandya Hobli, Huigere Gram Panchayat Road development connecting Saragodu Horatti Haradi to Huigere SC. road  (SC)",
+                "agency": "CHIKKAMAGALURU(DEPUTY COMMISSIONER CHIKMAGALUR)",
+                "amount_lakh": 3.99,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/166164-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Chikkamagaluru District, Chikkamagaluru Taluk, Beekanahalli grama panchayath, Construction of concrete road from Hampapur village main road to Panchmukhi Anjaneya Swamy temple.",
+                "agency": "CHIKKAMAGALURU(DEPUTY COMMISSIONER CHIKMAGALUR)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/177886-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Udupi District, Kapu Taluk, Padubidre grama Panchayath Area, from Karkala road upto Keramapadra road development work.",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/152150-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "Udupi district karkala taluk, belman Panchayath, sooda village, sooda Village Development officer, office development work.",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/163671-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "Udupi district, Kundapura taluk, Beejadi Grama panchayath building development work.",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/150111-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "udupi district, karakala taluk, nitte garama panchayath, nitte village, supala former producer road development work",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP18263\/2025-2026\/166185-11.1 Construction of culverts and bridges",
+                "description": "Chikkamagaluru District, Chikkamagaravalli Grama Panchayath Construction of retaining wall near Chikkamagaravalli Kalleshwar temple.",
+                "agency": "CHIKKAMAGALURU(DEPUTY COMMISSIONER CHIKMAGALUR)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/166163-1.5 Construction of community centers and community halls",
+                "description": "Chikmagalur District, Kadur Taluk, Nagenahalli Grama panchayath, construction work of Huwadigar community hall of Agrahara village.",
+                "agency": "CHIKKAMAGALURU(DEPUTY COMMISSIONER CHIKMAGALUR)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/175454-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Udupi District, Udupi Taluk, Alevoor Grama Panchayath, Padu Alevoor Shri Durgaparameshwari temple going road development work.",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/150109-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "udupi district, karkala taluk, nallur grama panchayath, nalluru neladabettu road development work.",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18263\/2025-2026\/166034-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Tenka Education Trust School Building Development, Ermalu, Tenka Grama Panchayat, Kapu Taluk, Udupi District.",
+                "agency": "UDUPI(DEPUTY COMMISSIONER UDUPI_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18263\/2024-2025\/28"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Udupi_Chikmagalur_Lok_Sabha_constituency",
+        "swing_count": 0,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "D. V. Sadananda Gowda",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Shobha Karandlaje",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Shobha Karandlaje",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Kota Srinivas Poojary",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Kota Srinivas Poojary",
+                "winner_party": "BJP",
+                "winner_votes": 732234,
+                "winner_pct": 59.56,
+                "runner_up": "K. Jayaprakash Hegde",
+                "runner_party": "INC",
+                "runner_votes": 473059,
+                "runner_pct": 38.48,
+                "margin_votes": 259175,
+                "margin_pct": 21.08,
+                "nota_votes": 11269,
+                "nota_pct": 0.92,
+                "turnout_pct": 77.63
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Shobha Karandlaje",
+                "winner_party": "BJP",
+                "winner_votes": 718916,
+                "winner_pct": 62.46,
+                "runner_up": "Pramod Madhwaraj",
+                "runner_party": "JD(S)",
+                "runner_votes": 369317,
+                "runner_pct": 32.09,
+                "margin_votes": 349599,
+                "margin_pct": 30.37,
+                "nota_votes": 7510,
+                "nota_pct": 0.65,
+                "turnout_pct": 76.07
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Shobha Karandlaje",
+                "winner_party": "BJP",
+                "winner_votes": 581168,
+                "winner_pct": 56.2,
+                "runner_up": "K. Jayaprakash Hegde",
+                "runner_party": "INC",
+                "runner_votes": 399525,
+                "runner_pct": 38.63,
+                "margin_votes": 181643,
+                "margin_pct": 17.57,
+                "nota_votes": 7828,
+                "nota_pct": 0.76,
+                "turnout_pct": 74.56
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "D. V. Sadananda Gowda",
+                "winner_party": "BJP",
+                "winner_votes": 401441,
+                "winner_pct": 48.09,
+                "runner_up": "K. Jayaprakash Hegde",
+                "runner_party": "INC",
+                "runner_votes": 374423,
+                "runner_pct": 44.86,
+                "margin_votes": 27018,
+                "margin_pct": 3.23,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.18
+            }
+        }
+    }
+}

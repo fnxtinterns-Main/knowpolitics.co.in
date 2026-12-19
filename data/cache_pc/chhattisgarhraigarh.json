@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 94
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 60
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 65
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 80
+            }
+        ],
+        "total_questions": 89,
+        "starred_count": 2,
+        "unstarred_count": 87,
+        "recent_questions": [
+            {
+                "date": "10.08.2026",
+                "title": "Integrated Claim Settlement System under IEPFA",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3523_0xluQW.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Gujarat International Finance Tec-City",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3475_7LCAcc.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of AMRUT 2 0",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3022_tT0QXq.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Frameworks to Track and Monitor Mineral Block",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2814_vUBjng.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Star Rating Policy for Coal and Lignite Mines",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2789_uqRRgb.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Panchayat Empowerment & Accountability Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2564_mGei5q.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Atal Bihari Vajpayee National Institute for Sports Training of Divyangjans",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2563_JSrk1j.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Digital Transformation of Museums and Cultural Institutions",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2351_nr3jZW.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Key Performance Indicators for Sustainable Tourism Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2348_LIqDf2.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Reduction in Dependence on Imports of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2088_6H6hN3.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Implementation of AYUSH Quality Mark",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2078_U0V4DS.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Enterprise Development and Livelihood Promotion",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1868_jE5O9P.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Record Coal Production in Madhya Pradesh",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1816_YGs2rm.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Progress under BIND Scheme",
+                "type": "Unstarred",
+                "ministry": "Information and Broadcasting",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1629_o0mpQn.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Revamped Rashtriya Gram Swaraj Abhiyan",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1430_RpApEf.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "8,85,0,2,7",
+        "allocated_cr": 15.97,
+        "expenditure_cr": 9.8,
+        "works_recommended": 189,
+        "works_sanctioned": 170,
+        "works_completed": 80,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/151029-11.1 Construction of culverts and bridges",
+                "description": "construction of Culvert, bridge",
+                "agency": "JASHPUR(DISTRICT COLLECTOR JASHPUR_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/150985-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road Construcion",
+                "agency": "JASHPUR(DISTRICT COLLECTOR JASHPUR_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/150987-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road Construction",
+                "agency": "JASHPUR(DISTRICT COLLECTOR JASHPUR_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/150984-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Road Upgradation Construction work by cutting Ghat(hill slope)",
+                "agency": "JASHPUR(DISTRICT COLLECTOR JASHPUR_IDA)",
+                "amount_lakh": 13.99,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/152915-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Road upgradation construction work",
+                "agency": "JASHPUR(DISTRICT COLLECTOR JASHPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/152911-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Road upgradation construction work, From the main road to Middleschool-Chulha Dobra Basti.",
+                "agency": "JASHPUR(DISTRICT COLLECTOR JASHPUR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/152918-11.1 Construction of culverts and bridges",
+                "description": "Construction Of Culvert, bridge",
+                "agency": "JASHPUR(DISTRICT COLLECTOR JASHPUR_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/152916-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Road construction\/upgradation work",
+                "agency": "JASHPUR(DISTRICT COLLECTOR JASHPUR_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/152913-5.1 Construction of flood control embankments\/protection walls along riverbanks, hilltops, roadsides",
+                "description": "Guardwall Construction work",
+                "agency": "JASHPUR(DISTRICT COLLECTOR JASHPUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/152924-1.5 Construction of community centers and community halls",
+                "description": "Construction Of Community Building",
+                "agency": "Sarangarh-Bilaigarh(Collector SB_IDA)",
+                "amount_lakh": 8.99,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/152926-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road construction work",
+                "agency": "Sarangarh-Bilaigarh(Collector SB_IDA)",
+                "amount_lakh": 14.98,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/152959-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC road construction Work",
+                "agency": "Sarangarh-Bilaigarh(Collector SB_IDA)",
+                "amount_lakh": 5.5,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/150805-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community building",
+                "agency": "Sarangarh-Bilaigarh(Collector SB_IDA)",
+                "amount_lakh": 4.86,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/150943-9.5 Installing tube-wells and borewells",
+                "description": "2 units Borewell drilling and installation of pump along with the installation of 1000 liter Sintex water tanks",
+                "agency": "Sarangarh-Bilaigarh(Collector SB_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/150815-11.1 Construction of culverts and bridges",
+                "description": "Construction of Culvert",
+                "agency": "Sarangarh-Bilaigarh(Collector SB_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/150814-1.5 Construction of community centers and community halls",
+                "description": "Construction Of Cultural stage",
+                "agency": "Sarangarh-Bilaigarh(Collector SB_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/150811-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "concretization work of Floor",
+                "agency": "Sarangarh-Bilaigarh(Collector SB_IDA)",
+                "amount_lakh": 8,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/150809-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction Of CC road",
+                "agency": "Sarangarh-Bilaigarh(Collector SB_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/152936-11.1 Construction of culverts and bridges",
+                "description": "Construction Of Culvert(bridge)",
+                "agency": "Sarangarh-Bilaigarh(Collector SB_IDA)",
+                "amount_lakh": 7.99,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18335\/2024-2025\/150745-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "Construction of shed",
+                "agency": "RAIGARH(DISTRICT COLLECTOR RAIGARH_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18335\/2024-2025\/1"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Raigarh_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Vijaya Bhushan Singh Deo",
+                "party": "Ram Rajya Parishad"
+            },
+            {
+                "year": "1967",
+                "member": "Rajni Devi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Ummed Singh Rathia",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Narhari Prasad Sai",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Pushpa Devi Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Pushpa Devi Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Nand Kumar Sai",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Pushpa Devi Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Nand Kumar Sai",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Ajit Jogi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Vishnudeo Sai",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Vishnudeo Sai",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Vishnudeo Sai",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Vishnudeo Sai",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Gomtee Sai",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Radheshyam Rathiya",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Radheshyam Rathiya",
+                "winner_party": "BJP",
+                "winner_votes": 808275,
+                "winner_pct": 55.63,
+                "runner_up": "Menka Devi Singh",
+                "runner_party": "INC",
+                "runner_votes": 567884,
+                "runner_pct": 39.08,
+                "margin_votes": 240391,
+                "margin_pct": 16.55,
+                "nota_votes": 15022,
+                "nota_pct": 1.03,
+                "turnout_pct": 78.96
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Gomtee Sai",
+                "winner_party": "BJP",
+                "winner_votes": 658335,
+                "winner_pct": 48.76,
+                "runner_up": "Laljeet Singh Rathia",
+                "runner_party": "INC",
+                "runner_votes": 592308,
+                "runner_pct": 43.87,
+                "margin_votes": 66027,
+                "margin_pct": 4.89,
+                "nota_votes": 15729,
+                "nota_pct": 1.17,
+                "turnout_pct": 77.91
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Vishnu Dev Sai",
+                "winner_party": "BJP",
+                "winner_votes": 662478,
+                "winner_pct": 53.16,
+                "runner_up": "Arti Singh",
+                "runner_party": "INC",
+                "runner_votes": 445728,
+                "runner_pct": 35.77,
+                "margin_votes": 216750,
+                "margin_pct": 17.39,
+                "nota_votes": 28480,
+                "nota_pct": 2.29,
+                "turnout_pct": 76.6
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Vishnu Dev Sai",
+                "winner_party": "BJP",
+                "winner_votes": 443948,
+                "winner_pct": 47.44,
+                "runner_up": "Hridayaram Rathiya",
+                "runner_party": "INC",
+                "runner_votes": 388100,
+                "runner_pct": 41.47,
+                "margin_votes": 55848,
+                "margin_pct": 5.97,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 65.31
+            }
+        }
+    }
+}

@@ -1,0 +1,584 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Budget Session 2026",
+                "pct": 65
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 76
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 53
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 42
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 40
+            },
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 73
+            }
+        ],
+        "total_questions": 46,
+        "starred_count": 1,
+        "unstarred_count": 45,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Recruitment and Promotion Regulations in NHAI",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Skill Gap In Semiconductor Manufacturing Sectors",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4084_taFLgr.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Pensions for IGNOAPS",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3797_xbOUat.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Doping Violations in India",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3531_e3gyCG.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Impact of Stagnant Real Wages",
+                "type": "Unstarred",
+                "ministry": "Labour and Employment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3503_KOQXoJ.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Global Tuberculosis Report 2024",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3302_SQhzFv.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Status of Implementation of Ken-Betwa River Link Project",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2994_2Fq38C.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Shortage of Safety Staff in Railways",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2945_wJhNIH.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "NMMS Attendance App",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2666_brEnus.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Impact of Ongoing Global Conflicts on India's Foreign Exchange Reserves",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2424_vHOfJJ.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Key Health Indicators",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2247_ONUhWq.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Judicial Proceedings against Public Officials",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2191_FwhMf9.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Implementation of PMEGP",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1969_YamPfa.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Funds Allocated to Railway Zones",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1741_zlcZxu.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Industrially Backward Districts in Karnataka",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1441_Wqtj6S.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "18,190,0,2,7",
+        "allocated_cr": 14.78,
+        "expenditure_cr": 5.43,
+        "works_recommended": 170,
+        "works_sanctioned": 78,
+        "works_completed": 35,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/182042-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of CC roads and CC drainage at kuruba street Kannayakanahalli Tirumakudal - Narsipur",
+                "agency": "MYSURU(DEPUTY COMMISSIONER MYSORE_IDA)",
+                "amount_lakh": 50,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/182049-1.5 Construction of community centers and community halls",
+                "description": "construction of PACC building at Maliyuru village Tirumakudal - Narsipur",
+                "agency": "MYSURU(DEPUTY COMMISSIONER MYSORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/52"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/182051-1.5 Construction of community centers and community halls",
+                "description": "construction of MPCS at Doddabagilu village Tirumakudal - Narsipur taluk",
+                "agency": "MYSURU(DEPUTY COMMISSIONER MYSORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/182055-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "construction of Boundary wall for MPCS kattekopalu village Tirumakudal - Narsipur",
+                "agency": "MYSURU(DEPUTY COMMISSIONER MYSORE_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181839-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of CC road from mukahalli Colony mini water tank to Puttasiddhamma house at mukha halli village gundlupet",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181856-1.5 Construction of community centers and community halls",
+                "description": "Repair of Nayanakshatriya Community Hall and construction of staircase  in Kabbahalli village in Gundlupet taluk .",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181841-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Road development works from Srikanthapura to Kasunuhalli in kotekere gp  Gundlupet taluk",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181863-1.5 Construction of community centers and community halls",
+                "description": "construction of kanaka bhavana in honnahalli village chamarajanagar taluk",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 3,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181864-1.5 Construction of community centers and community halls",
+                "description": "The construction of the Muslim Community Hall in Nagavalli village of Chamarajanagar taluk Ongoing work",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181931-1.5 Construction of community centers and community halls",
+                "description": "Construction of Dr BR Ambedkar Bhavana in mangala sub village hosur   chamaranagar Taluk ongoing work",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/19"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181822-1.5 Construction of community centers and community halls",
+                "description": "Construction of Dr BR Ambedkar Bhavana heggavadi village chamaranagar Taluk ongoing work",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/182046-1.5 Construction of community centers and community halls",
+                "description": "construction of Medhara community hall at Madhuvanahalli village kollegal taluk",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/50"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181801-1.3 Construction of buildings for community cultural activities",
+                "description": "Constuction of shri siddapaji temple and chavadi on going work at sathegala village kollegala taluk",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181963-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of CC road from 3rd cross rajeshwari home to parimala home and CC drinage from manjunath ngar devanga beedi 1st cross vani house to haseeb house .",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/42"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181962-11.3 Construction of footpaths and pedestrian ways",
+                "description": "construction of footpaths and laying interlocks on both sides from Dr Rajkumar road to muddu veerappa hospital ward 16 kollegala Town",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/41"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181961-11.3 Construction of footpaths and pedestrian ways",
+                "description": "laying  of interlocks from santhe beedi main road to shridhar provisional stores and construction of CC roads and CC darinage in Medhara beedi kollegala ward  no 13",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181959-11.3 Construction of footpaths and pedestrian ways",
+                "description": "construction of footpath interlocks on both sides from Dr BR Ambedkar circle to huchhalamma temple road ward no 6 kollegala town .",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181934-1.3 Construction of buildings for community cultural activities",
+                "description": "Construction of boundary wall for parvathi temple in ward no 13 chamarajanagar town",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181818-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction of boundary wall for shadi mahal at cowdalli village Kollegal Taluk",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18080\/2025-2026\/181803-1.5 Construction of community centers and community halls",
+                "description": "construction administrative office of okkaligara association at kollegala town",
+                "agency": "Chamarajanagar(DEPUTY COMMISSIONER CHAMARAJNAGAR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP18080\/2024-2025\/3"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Chamarajanagar_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Till 1962: Seat does not exist. See Mysore",
+                "party": "Till 1962: Seat does not exist. See Mysore"
+            },
+            {
+                "year": "1962",
+                "member": "S. M. Siddaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "S. M. Siddaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "S. M. Siddaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "B. Rachaiah",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Srinivasa Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Srinivasa Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Srinivasa Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "Srinivasa Prasad",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "A. Siddaraju",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1998",
+                "member": "A. Siddaraju",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1999",
+                "member": "Srinivasa Prasad",
+                "party": "Janata Dal (United)"
+            },
+            {
+                "year": "2004",
+                "member": "Kagalvadi M. Shivanna",
+                "party": "Janata Dal (Secular)"
+            },
+            {
+                "year": "2009",
+                "member": "R. Dhruvanarayana",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "R. Dhruvanarayana",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Srinivasa Prasad",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Sunil Bose",
+                "party": "Indian National Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Sunil Bose",
+                "winner_party": "INC",
+                "winner_votes": 751671,
+                "winner_pct": 54.87,
+                "runner_up": "S. Balaraj",
+                "runner_party": "BJP",
+                "runner_votes": 562965,
+                "runner_pct": 41.1,
+                "margin_votes": 188706,
+                "margin_pct": 13.77,
+                "nota_votes": 8143,
+                "nota_pct": 0.59,
+                "turnout_pct": 77.04
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "V. Srinivas Prasad",
+                "winner_party": "BJP",
+                "winner_votes": 568537,
+                "winner_pct": 44.74,
+                "runner_up": "R. Dhruvanarayana",
+                "runner_party": "INC",
+                "runner_votes": 566720,
+                "runner_pct": 44.6,
+                "margin_votes": 1817,
+                "margin_pct": 0.14,
+                "nota_votes": 12716,
+                "nota_pct": 1,
+                "turnout_pct": 75.35
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "R. Dhruvanarayana",
+                "winner_party": "INC",
+                "winner_votes": 567782,
+                "winner_pct": 50.11,
+                "runner_up": "A. R. Krishna Murthy",
+                "runner_party": "BJP",
+                "runner_votes": 426600,
+                "runner_pct": 37.65,
+                "margin_votes": 141182,
+                "margin_pct": 12.46,
+                "nota_votes": 12697,
+                "nota_pct": 1.12,
+                "turnout_pct": 72.85
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "R. Dhruvanarayana",
+                "winner_party": "INC",
+                "winner_votes": 369970,
+                "winner_pct": 37.99,
+                "runner_up": "A. R. Krishna Murthy",
+                "runner_party": "BJP",
+                "runner_votes": 365968,
+                "runner_pct": 37.58,
+                "margin_votes": 4002,
+                "margin_pct": 0.41,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 67.91
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "V. Srinivas Prasad",
+                "winner_party": "INC(I)",
+                "winner_votes": 228748,
+                "winner_pct": 58.53,
+                "runner_up": "B. Rachaiah",
+                "runner_party": "INC(U)",
+                "runner_votes": 118287,
+                "runner_pct": 30.27,
+                "margin_votes": 100561,
+                "margin_pct": 28.26,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.74
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "S.M. Siddaiah",
+                "winner_party": "INC",
+                "winner_votes": 168894,
+                "winner_pct": 61.94,
+                "runner_up": "N C Biligirirangaiah",
+                "runner_party": "INC(O)",
+                "runner_votes": 96272,
+                "runner_pct": 35.31,
+                "margin_votes": 72622,
+                "margin_pct": 26.63,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.81
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "S.M. Siddaiah",
+                "winner_party": "INC",
+                "winner_votes": 108831,
+                "winner_pct": 35,
+                "runner_up": "N. C. B. Rangaiah",
+                "runner_party": "SWA",
+                "runner_votes": 79584,
+                "runner_pct": 25.7,
+                "margin_votes": 72622,
+                "margin_pct": 26.63,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 58.81
+            }
+        }
+    }
+}

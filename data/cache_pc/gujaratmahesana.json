@@ -1,0 +1,513 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 94
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 153,
+        "starred_count": 11,
+        "unstarred_count": 142,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "PM-SGMBY in West Bengal",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3927_x7ebbX.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Role of PFMS in Strengthening Direct Benefit Transfer",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3465_soKxfm.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Indian Culture Portal Version 2 0",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3481_XwTTpM.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Multimodal Logistics Parks under Bharatmala Pariyojana",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3005_Jocowh.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Green Hydrogen Hubs",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2987_27NWXF.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Development and Promotion of Tourist Destinations in Mehsana",
+                "type": "Starred",
+                "ministry": "Tourism",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS220_K9xIuN.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Green Credit Programme",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2328_aGqfFi.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Alang-Sosiya Ship Recycling Yard",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2212_xmEu9W.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Implementation and Impact of Atal Bhujal Yojana",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1855_hPMjoC.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Implementation of PM-SGMBY",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1612_Zzc0xr.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "YUVIKA (Young Scientist Programme)",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1748_ysJcNq.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Gram Panchayat Development Plans",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1491_5Dv0Nr.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "27,110,0,2,7",
+        "allocated_cr": 15.39,
+        "expenditure_cr": 6.62,
+        "works_recommended": 690,
+        "works_sanctioned": 594,
+        "works_completed": 205,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/163984-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CC ROAD NEAR CATTLE BIN TO VETERINARY DISPENSARY IN FRONT OF NEAR DAIRY ROAD",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 2.2,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/55"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2025-2026\/162908-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "RCC Block Work from patel hargovanbhai kalidas resident to main road in Chandranagar (Dabhala) Village",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2025-2026\/162907-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "RCC Block work in patel mangalbhai shankarbhai house opposite to main road in chandranagar (Dabhala) Village",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2025-2026\/162742-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "In Village CC Road Construction work at Para Chowk",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/163968-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C.C Road construction from rathod khodaji chaguji house to rathod rameshji rajuji resident in Rathodipura village",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 1.1,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/49"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/163964-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C C ROAD CONSTRUCTION FROM PALESHAVAR NAGAR IN PATEL GANDALAL HOUSE TO MISTRI RAJUBHAI RESIDENT",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/48"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/163794-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C C ROAD IN FRONT OF CHANDMOLESHAVAR MAHADEV (PUBLIC PLACE) PRAJAPATIVAS",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/47"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/163786-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C.C road from ramaji temple to nayee vas",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/46"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/164014-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "FROM THE MAIN ROAD TO THE SIDE OF JOSHI JAYESHBHAI HOUSE TOWARD PRAJAPATI VAS THE WORK OF  INCOMPLETE C C ROAD",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/67"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/164013-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF C C ROAD FROM THAKOR BHARATJI BHUPTAJI HOUSE TO MAIN ROAD IN VAGHAJI PURA",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/66"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/164007-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF C C ROAD FROM VIRABHAI VALABHAI CREMATION GROUND TO VISNANAGAR VIJAPUR ROAD IN SANTEWARD AREA",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/164004-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C C ROAD WORK IN S C CREMATORIUM IN S C AREA",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/164017-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C C ROAD WORK INSIDE VETERINARY HOSPITAL",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 2.2,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/69"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/164019-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C C WORK ON THE WAY BEHIND THE ANIMAL HOSPITAL IN KAILASHNAGAR (GAM TAL)",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/70"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/164021-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF C C ROAD FROM RABARI TEJABHAI NATHUBHAI HOUSE TO SANJAYBHAI MANDANBHAI HOUSE",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 0.9,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/71"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/164016-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C C ROAD WORK IN BRAMANINAGAR (PUBLIC PLACE)",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/68"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2025-2026\/162736-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "In Devipura Dabhal Village RCC Block Work in Water Tank to Main Road to Dairy Road",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2025-2026\/162837-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "In Complete CC Road in Jaguvada and Leuva Madh (SC)",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/164028-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C C ROAD UNDER BANYAN TREE IN FRONT OF JETHIBA VADI",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/74"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18054\/2024-2025\/164145-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTUTION OF C C ROAD IN S C AREA FROM  PARMAR HASHMUKHBHAI HOUSE TO BRAHMANI TEMPLE",
+                "agency": "MAHESANA(DISTRICT COLLECTOR MAHESANA_IDA)",
+                "amount_lakh": 2.1,
+                "date": "",
+                "letter_no": "LN\/MP18054\/2024-2025\/77"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Mahesana_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "1984",
+                "member": "A.K. Patel",
+                "party": "BJP"
+            },
+            {
+                "year": "2004",
+                "member": "Jivabhai Ambalal Patel",
+                "party": "INC"
+            },
+            {
+                "year": "2009",
+                "member": "Jayshreeben Patel",
+                "party": "BJP"
+            },
+            {
+                "year": "2014",
+                "member": "Jayshreeben Kanubhai Patel",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Shardaben Patel",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Haribhai Patel",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Haribhai Patel",
+                "winner_party": "BJP",
+                "winner_votes": 686406,
+                "winner_pct": 63.6,
+                "runner_up": "Ramji Thakor",
+                "runner_party": "INC",
+                "runner_votes": 358360,
+                "runner_pct": 33.2,
+                "margin_votes": 328046,
+                "margin_pct": 30.4,
+                "nota_votes": 11626,
+                "nota_pct": 1.08,
+                "turnout_pct": 60.9
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Shardaben Patel",
+                "winner_party": "BJP",
+                "winner_votes": 659525,
+                "winner_pct": 60.96,
+                "runner_up": "A.J. Patel",
+                "runner_party": "INC",
+                "runner_votes": 378006,
+                "runner_pct": 36.94,
+                "margin_votes": 281519,
+                "margin_pct": 26.02,
+                "nota_votes": 12067,
+                "nota_pct": 1.12,
+                "turnout_pct": 65.78
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Jayshreeben Kanubhai Patel",
+                "winner_party": "BJP",
+                "winner_votes": 580250,
+                "winner_pct": 56.63,
+                "runner_up": "Jivabhai Ambalal Patel",
+                "runner_party": "INC",
+                "runner_votes": 371359,
+                "runner_pct": 32.59,
+                "margin_votes": 208891,
+                "margin_pct": 20.39,
+                "nota_votes": 20333,
+                "nota_pct": 1.98,
+                "turnout_pct": 67.03
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Jayshreeben Patel",
+                "winner_party": "BJP",
+                "winner_votes": 334598,
+                "winner_pct": 48.31,
+                "runner_up": "Jivabhai Ambalal Patel",
+                "runner_party": "INC",
+                "runner_votes": 313033,
+                "runner_pct": 45.15,
+                "margin_votes": 21865,
+                "margin_pct": 1.57,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.74
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Jivabhai Ambalal Patel",
+                "winner_party": "INC",
+                "winner_votes": 339643,
+                "winner_pct": 48.84,
+                "runner_up": "Nitinbhai Patel",
+                "runner_party": "BJP",
+                "runner_votes": 325132,
+                "runner_pct": 46.75,
+                "margin_votes": 14511,
+                "margin_pct": 2.09,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.26
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "A.K. Patel",
+                "winner_party": "BJP",
+                "winner_votes": 287555,
+                "winner_pct": 51.8,
+                "runner_up": "Sagarbhai Rayanka",
+                "runner_party": "INC",
+                "runner_votes": 243659,
+                "runner_pct": 43.9,
+                "margin_votes": 43896,
+                "margin_pct": 7.9,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 72.8
+            }
+        }
+    }
+}

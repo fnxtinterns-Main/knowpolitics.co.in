@@ -1,0 +1,536 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 95
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 45
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 90
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 85
+            }
+        ],
+        "total_questions": 74,
+        "starred_count": 5,
+        "unstarred_count": 69,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Development of Airports in West Bengal",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Welfare And Empowerment Of Minority Communities",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3997_DboFnQ.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Implementation of PM Internship Scheme in Mathurapur",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3601_M0gmHG.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Damage to Embankments in Sunderbans Due to Cargo Ship Movement",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3282_MGm3CQ.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Road and Infrastructure Projects in Mathurapur",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3194_c2Ajqe.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Railway Development Projects in Mathurapur Lok Sabha Constituency, West Bengal",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2844_qaSjnp.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Small Fishermen in Sundarbans",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2585_pDl15n.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Expansion of EV Charging Infrastructure in West Bengal",
+                "type": "Unstarred",
+                "ministry": "Heavy Industries",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1424_kxeXZu.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Development of Sports Infrastructure in Mathurapur",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1240_6aXzGz.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Strengthening of Medical Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1043_66vR0j.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Support to MSMEs",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU743_MKfqaj.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Adoption of Sustainable Aviation Fuel",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU708_rbQG9e.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Decentralized Solar and Wind Energy Potential",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU605_Xjlege.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Insurance and Credit Schemes for Small Scale and Marginal Fishermen",
+                "type": "Unstarred",
+                "ministry": "Fisheries, Animal Husbandry and Dairying",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU344_JuRbsM.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "CSR Spending in West Bengal",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU97_gzR6vX.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "34,527,0,2,7",
+        "allocated_cr": 14.91,
+        "expenditure_cr": 4.34,
+        "works_recommended": 178,
+        "works_sanctioned": 157,
+        "works_completed": 105,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141435-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Ramtanunagar near Aila Bandh Toto Stand.Dag No-1317,JL No-3",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.21,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141442-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Manik Thakurchak near Hamid Molla house.Dag No-3608,JL No-25",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.19,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141456-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Akshaynagar near Kansho Das house.Dag No-120,JL No-38",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.12,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141453-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Mrinalnagar near Gopal Ghosh house.Dag No-3909,JL No-28",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.22,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141451-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Taktipur near 12 no Darus Salam Madrasa.Dag No-1086,JL No-15",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.22,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141439-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Srinagar-Madhabnagar near Tapas Bar house.Dag No-4055,JL No-9",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.21,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141455-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Kakdwip near Bidhan Das house.Dag No-1797,JL No-39",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.19,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141445-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Harendranagar near Nirmal Barui house.Dag No-287,JL No-33",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.22,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141446-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Ramgopalpur near Bimal Patra house.Dag No-887,JL No-29",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.22,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141449-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Kalinagar near Kalyan Bhunia house.Dag No-881\/883,JL No-10",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.18,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141444-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Bamanagar near Akshay Das house.Dag No-517,JL No-35",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.22,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141434-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Shibkalinagar Majherpara near Pradip Halder house.Dag No-153,JL No-6",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.21,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141443-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Bhubnagar near Monoranjan Kar house.Dag No-2298,JL No-37",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.22,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141438-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Sitarampur near Rabindranath Jana house.Dag No-826,JL No-7",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.21,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/136917-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OF CONCRETE ROAD FROM CHAKRATIRTHA MAHA SAMSAN BATHING GHAR TO REST SHED",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 4.18,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141452-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Nebutala near Panchanan Maity house.Dag No-2219,JL No-13",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.21,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141447-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Ganeshpur near Sk. Samsur house.Dag No-7299,JL No-11",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.22,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/140049-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OC CC ROAD  FROM RAMTANU NAGAR TRANCFARMA TO UPENDRA PRAMANIK HOUSE",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.48,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/140041-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "CONSTRUCTION OC CC ROAD  FROM HANSA SARDAR HOUSE TO TARACHANDPUR SABITA KALAPAHAR HOUSE",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.99,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/5"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18253\/2024-2025\/141440-9.5 Installing tube-wells and borewells",
+                "description": "Sinking of tubewell at Kashinagar near Tapas Santra house.Dag No-220,JL No-9",
+                "agency": "South 24 Parganas(DISTRICT MAGISTRATE SOUTH TWENTY FOUR PARGANAS_IDA)",
+                "amount_lakh": 2.18,
+                "date": "",
+                "letter_no": "LN\/MP18253\/2024-2025\/8"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Mathurapur_Lok_Sabha_constituency",
+        "swing_count": 5,
+        "dominant_party": "Communist Party of India (Marxist)",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Purnendu Sekhar Naskar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Kansari Halder",
+                "party": "Communist Party of India"
+            },
+            {
+                "year": "1971",
+                "member": "Madhurjya Haldar",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1977",
+                "member": "Mukunda Ram Mandal",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1980",
+                "member": "Mukunda Ram Mandal",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1982",
+                "member": "Nirmal Sinha",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1984",
+                "member": "Manoranjan Halder",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Radhika Ranjan Pramanik",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1991",
+                "member": "Radhika Ranjan Pramanik",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1996",
+                "member": "Radhika Ranjan Pramanik",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1998",
+                "member": "Radhika Ranjan Pramanik",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "1999",
+                "member": "Radhika Ranjan Pramanik",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2004",
+                "member": "Basudeb Barman",
+                "party": "Communist Party of India (Marxist)"
+            },
+            {
+                "year": "2009",
+                "member": "Choudhury Mohan Jatua",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Choudhury Mohan Jatua",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2019",
+                "member": "Choudhury Mohan Jatua",
+                "party": "Trinamool Congress"
+            },
+            {
+                "year": "2024",
+                "member": "Bapi Halder",
+                "party": "Trinamool Congress"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Bapi Halder",
+                "winner_party": "OTH",
+                "winner_votes": 755731,
+                "winner_pct": 50.52,
+                "runner_up": "Ashok Purkait",
+                "runner_party": "BJP",
+                "runner_votes": 554674,
+                "runner_pct": 37.08,
+                "margin_votes": 201057,
+                "margin_pct": 13.44,
+                "nota_votes": 8631,
+                "nota_pct": 0.58,
+                "turnout_pct": 82.02
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Choudhury Mohan Jatua",
+                "winner_party": "AITC",
+                "winner_votes": 726828,
+                "winner_pct": 51.84,
+                "runner_up": "Shyama Prasad Halder",
+                "runner_party": "BJP",
+                "runner_votes": 522854,
+                "runner_pct": 37.29,
+                "margin_votes": 203974,
+                "margin_pct": 14.55,
+                "nota_votes": 6910,
+                "nota_pct": 0.49,
+                "turnout_pct": 84.86
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Choudhury Mohan Jatua",
+                "winner_party": "AITC",
+                "winner_votes": 627761,
+                "winner_pct": 49.58,
+                "runner_up": "Rinku Naskar",
+                "runner_party": "CPI(M)",
+                "runner_votes": 489325,
+                "runner_pct": 38.67,
+                "margin_votes": 138436,
+                "margin_pct": 10.94,
+                "nota_votes": 9342,
+                "nota_pct": 0.74,
+                "turnout_pct": 85.37
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Choudhury Mohan Jatua",
+                "winner_party": "AITC",
+                "winner_votes": 565505,
+                "winner_pct": 54.95,
+                "runner_up": "Animesh Naskar",
+                "runner_party": "CPI(M)",
+                "runner_votes": 435542,
+                "runner_pct": 41.55,
+                "margin_votes": 129963,
+                "margin_pct": 12.39,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 85.45
+            }
+        }
+    }
+}

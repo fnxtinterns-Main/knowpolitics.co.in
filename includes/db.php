@@ -26,6 +26,7 @@ function get_db_connection() {
         $options = [
             PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
             PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+            PDO::ATTR_EMULATE_PREPARES => false,
             PDO::ATTR_TIMEOUT => 2,
         ];
         $pdo = new PDO($dsn, DB_USER, DB_PASS, $options);
@@ -52,125 +53,130 @@ function kp_load_json_cached($relative_path) {
 }
 
 /**
- * Fetch MLAs with optional filters (from MySQL if active, otherwise cached JSON)
+ * Lightweight Devanagari -> Roman transliteration + phonetic normalizer
+ * so queries like "chirag", "purnea", "hemant", "ranchi" match Hindi records.
  */
-function get_mlas($state_filter = 'all', $search_query = '') {
+function kp_transliterate_hi_to_en($text) {
+    static $map = [
+        'अ'=>'a','आ'=>'aa','इ'=>'i','ई'=>'ee','उ'=>'u','ऊ'=>'oo','ऋ'=>'ri','ए'=>'e','ऐ'=>'ai','ओ'=>'o','औ'=>'au',
+        'क'=>'k','ख'=>'kh','ग'=>'g','घ'=>'gh','ङ'=>'n','च'=>'ch','छ'=>'chh','ज'=>'j','झ'=>'jh','ञ'=>'n',
+        'ट'=>'t','ठ'=>'th','ड'=>'d','ढ'=>'dh','ण'=>'n','त'=>'t','थ'=>'th','द'=>'d','ध'=>'dh','न'=>'n',
+        'प'=>'p','फ'=>'ph','ब'=>'b','भ'=>'bh','म'=>'m','य'=>'y','र'=>'r','ल'=>'l','व'=>'v','श'=>'sh','ष'=>'sh','स'=>'s','ह'=>'h',
+        'क्ष'=>'ksh','त्र'=>'tr','ज्ञ'=>'gy','ड़'=>'r','ढ़'=>'rh',
+        'ा'=>'a','ि'=>'i','ी'=>'i','ु'=>'u','ू'=>'u','े'=>'e','ै'=>'ai','ो'=>'o','ौ'=>'au','ृ'=>'ri',
+        'ं'=>'n','ँ'=>'n','ः'=>'h','्'=>'','़'=>''
+    ];
+    $out = strtr((string)$text, $map);
+    $out = strtolower($out);
+    $out = str_replace(['aa','ee','oo','ph','v'], ['a','i','u','f','w'], $out);
+    return preg_replace('/[^a-z0-9\s]/', '', $out);
+}
+
+function kp_fuzzy_match_record($m, $q) {
+    $q_low = mb_strtolower($q);
+    $fields = [
+        $m['name'] ?? '',
+        $m['name_en'] ?? '',
+        $m['constituency'] ?? '',
+        $m['constituency_en'] ?? '',
+        $m['party'] ?? '',
+        $m['state'] ?? '',
+        $m['district'] ?? '',
+    ];
+    foreach ($fields as $f) {
+        if ($f !== '' && mb_strpos(mb_strtolower($f), $q_low) !== false) {
+            return true;
+        }
+    }
+    // Phonetic / Hinglish transliteration fallback
+    $q_phon = str_replace(['aa','ee','oo','ph','v'], ['a','i','u','f','w'], preg_replace('/[^a-z0-9\s]/', '', strtolower($q)));
+    if (strlen($q_phon) >= 3) {
+        foreach ($fields as $f) {
+            if ($f !== '' && strpos(kp_transliterate_hi_to_en($f), $q_phon) !== false) {
+                return true;
+            }
+        }
+    }
+    return false;
+}
+
+/**
+ * Shared MySQL + Cached JSON loader for MPs and MLAs.
+ */
+function kp_fetch_reps($table, $json_path, $json_col, $state_filter = 'all', $search_query = '', $limit = 0) {
     $pdo = get_db_connection();
 
     if ($pdo !== null) {
         try {
-            $sql = "SELECT * FROM `mlas` WHERE 1=1";
+            $sql = "SELECT * FROM `{$table}` WHERE 1=1";
             $params = [];
 
             if ($state_filter !== 'all') {
-                $sql .= " AND (LOWER(`state`) = :st OR LOWER(REPLACE(`state`, ' ', '-')) = :st)";
-                $params[':st'] = strtolower(trim($state_filter));
-            }
-
-            if ($search_query !== '') {
-                $sql .= " AND (`name` LIKE :q OR `constituency` LIKE :q OR `constituency_en` LIKE :q OR `party` LIKE :q OR `state` LIKE :q)";
-                $params[':q'] = '%' . $search_query . '%';
+                $resolved_state = kp_resolve_state_name($state_filter);
+                $sql .= " AND (LOWER(`state`) = :st_name OR LOWER(REPLACE(`state`, ' ', '-')) = :st_slug)";
+                $params[':st_name'] = strtolower($resolved_state);
+                $params[':st_slug'] = kp_normalize_state_slug($state_filter);
             }
 
             $sql .= " ORDER BY `state` ASC, `constituency_no` ASC";
             $stmt = $pdo->prepare($sql);
             $stmt->execute($params);
+            $rows = $stmt->fetchAll();
+            if ($search_query !== '') {
+                $rows = array_values(array_filter($rows, fn($r) => kp_fuzzy_match_record($r, $search_query)));
+            }
+            if ($limit > 0) {
+                $rows = array_slice($rows, 0, (int)$limit);
+            }
+            foreach ($rows as &$r) {
+                if (!empty($r[$json_col]) && is_string($r[$json_col])) {
+                    $r[$json_col] = json_decode($r[$json_col], true);
+                }
+            }
+            unset($r);
             return [
                 'source' => 'MySQL Database',
-                'data' => $stmt->fetchAll()
+                'data' => $rows
             ];
         } catch (PDOException $e) {
             // Fallback to JSON
         }
     }
 
-    $all = kp_load_json_cached('data/mlas_all.json');
+    $all = kp_load_json_cached($json_path);
+    $sf = strtolower(trim($state_filter));
+    $sf_slug = kp_normalize_state_slug($state_filter);
+    $out = [];
 
-    $filtered = array_filter($all, function($m) use ($state_filter, $search_query) {
+    foreach ($all as $m) {
         if ($state_filter !== 'all') {
-            $sf = strtolower(trim($state_filter));
             $ms = strtolower($m['state'] ?? '');
-            $ms_slug = strtolower(str_replace(' ', '-', $m['state'] ?? ''));
-            if ($ms !== $sf && $ms_slug !== $sf) return false;
+            $ms_slug = kp_normalize_state_slug($m['state'] ?? '');
+            if ($ms !== $sf && $ms_slug !== $sf_slug) continue;
         }
-
-        if ($search_query !== '') {
-            $q = mb_strtolower($search_query);
-            $name_m = mb_strpos(mb_strtolower($m['name'] ?? ''), $q) !== false;
-            $const_m = mb_strpos(mb_strtolower($m['constituency'] ?? ''), $q) !== false;
-            $const_en_m = mb_strpos(mb_strtolower($m['constituency_en'] ?? ''), $q) !== false;
-            $party_m = mb_strpos(mb_strtolower($m['party'] ?? ''), $q) !== false;
-            $state_m = mb_strpos(mb_strtolower($m['state'] ?? ''), $q) !== false;
-            return $name_m || $const_m || $const_en_m || $party_m || $state_m;
+        if ($search_query !== '' && !kp_fuzzy_match_record($m, $search_query)) {
+            continue;
         }
-
-        return true;
-    });
+        $out[] = $m;
+        if ($limit > 0 && count($out) >= $limit) break;
+    }
 
     return [
         'source' => 'Verified JSON Cache',
-        'data' => array_values($filtered)
+        'data' => $out
     ];
 }
 
 /**
- * Fetch MPs with optional filters (from MySQL if active, otherwise cached JSON)
+ * Fetch MLAs with optional filters and optional early-stop limit (from MySQL if active, otherwise cached JSON)
  */
-function get_mps($state_filter = 'all', $search_query = '') {
-    $pdo = get_db_connection();
+function get_mlas($state_filter = 'all', $search_query = '', $limit = 0) {
+    return kp_fetch_reps('mlas', 'data/mlas_all.json', 'election_result', $state_filter, $search_query, $limit);
+}
 
-    if ($pdo !== null) {
-        try {
-            $sql = "SELECT * FROM `mps` WHERE 1=1";
-            $params = [];
-
-            if ($state_filter !== 'all') {
-                $sql .= " AND (LOWER(`state`) = :st OR LOWER(REPLACE(`state`, ' ', '-')) = :st)";
-                $params[':st'] = strtolower($state_filter);
-            }
-
-            if ($search_query !== '') {
-                $sql .= " AND (`name` LIKE :q OR `constituency` LIKE :q OR `constituency_en` LIKE :q OR `party` LIKE :q OR `state` LIKE :q)";
-                $params[':q'] = '%' . $search_query . '%';
-            }
-
-            $sql .= " ORDER BY `state` ASC, `constituency_no` ASC";
-            $stmt = $pdo->prepare($sql);
-            $stmt->execute($params);
-            return [
-                'source' => 'MySQL Database',
-                'data' => $stmt->fetchAll()
-            ];
-        } catch (PDOException $e) {
-            // Fallback to JSON
-        }
-    }
-
-    $all = kp_load_json_cached('data/mps_all_india.json');
-
-    $filtered = array_filter($all, function($m) use ($state_filter, $search_query) {
-        if ($state_filter !== 'all') {
-            $sf = strtolower($state_filter);
-            $ms = strtolower($m['state'] ?? '');
-            $ms_slug = strtolower(str_replace(' ', '-', $m['state'] ?? ''));
-            if ($ms !== $sf && $ms_slug !== $sf) return false;
-        }
-
-        if ($search_query !== '') {
-            $q = mb_strtolower($search_query);
-            $name_m = mb_strpos(mb_strtolower($m['name'] ?? ''), $q) !== false;
-            $const_m = mb_strpos(mb_strtolower($m['constituency'] ?? ''), $q) !== false;
-            $const_en_m = mb_strpos(mb_strtolower($m['constituency_en'] ?? ''), $q) !== false;
-            $party_m = mb_strpos(mb_strtolower($m['party'] ?? ''), $q) !== false;
-            $state_m = mb_strpos(mb_strtolower($m['state'] ?? ''), $q) !== false;
-            return $name_m || $const_m || $const_en_m || $party_m || $state_m;
-        }
-
-        return true;
-    });
-
-    return [
-        'source' => 'Verified JSON Cache',
-        'data' => array_values($filtered)
-    ];
+/**
+ * Fetch MPs with optional filters and optional early-stop limit (from MySQL if active, otherwise cached JSON)
+ */
+function get_mps($state_filter = 'all', $search_query = '', $limit = 0) {
+    return kp_fetch_reps('mps', 'data/mps_all_india.json', 'election_2024', $state_filter, $search_query, $limit);
 }

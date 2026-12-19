@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 76,
+        "starred_count": 6,
+        "unstarred_count": 70,
+        "recent_questions": [
+            {
+                "date": "07.08.2026",
+                "title": "Legal Aid and Access to Justice",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3435_ZysyD1.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Grants to Startups in Technical Textiles",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2605_MkfMGz.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Indigenous Container Manufacturing",
+                "type": "Unstarred",
+                "ministry": "Ports, Shipping and Waterways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2297_HWANUM.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Reduction in Dependence on Imports of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2088_6H6hN3.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Revamped Rashtriya Gram Swaraj Abhiyan",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1430_RpApEf.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cyber Crime Mitigation Centre",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1431_aEhUf7.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Export Performance under Active FTA",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1457_ZfAEN4.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Experiential Learning Programmes - MY Bharat",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1233_0SeVsv.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Establishment of Regional AYUSH Medical Hubs",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1105_8hr9xl.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Progress made under Coal Gasification Financial Incentive Scheme",
+                "type": "Unstarred",
+                "ministry": "Coal",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU689_uvMnh0.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Energy Statistics India",
+                "type": "Unstarred",
+                "ministry": "Statistics and Programme Implementation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU688_OMiOsL.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "National e-Vidhan Application (NeVA)",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU687_iff5P6.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "PM-SETU and ITI Upgradation",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU230_aTvuBZ.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Prime Minister Internship Scheme through MY Bharat",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU229_xgnkiS.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "27,123,0,2,7",
+        "allocated_cr": 16.28,
+        "expenditure_cr": 7.53,
+        "works_recommended": 797,
+        "works_sanctioned": 765,
+        "works_completed": 305,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2024-2025\/145074-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C.C Road at Bhalan Para Vistar, Keshaji Mangaji House towards Dasrathbhai Somabhai House",
+                "agency": "Ahmedabad(DISTRICT COLLECTOR AHMADABAD_IDA)",
+                "amount_lakh": 4.5,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/71"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2024-2025\/175230-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction Of Paver Block Work at  BHaratpura Area Arvindbhai house towards chimanbhai house towards Faliya Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2024-2025\/175232-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction Of Paver Block Work at Bharatpura Area Bhanubhai Ranchhodbhai Faliya",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 0.5,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2024-2025\/175250-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C.C Road Work At palla Rajubhai Bhikhabhai Bamba House towards Vanubhai Bamba House Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2024-2025\/175251-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C.C Road Work At  Nagabhai Lakha Bhai House towards Rajubhai House Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2024-2025\/175217-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C.C Road Work At Main Road towards Masanimataji Mandir Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2025-2026\/175179-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction Of C.C Road Work at Lali Barejadi Road towards Aadivasi Crematorium Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2025-2026\/175180-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction Of C.C Road Work at Creamatorium towards Ajitbhai Chandubhai Tubewell",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2025-2026\/175203-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C.C Road Work At Umiypura Rajmarg towards Bhagabhai Patel and Kanubhai Panchal House Area Remaining Work",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 1.98,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2025-2026\/182100-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Paver Block roads,Main road Towards Sanketbhai jaiminbhai House Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 0.48,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2025-2026\/182097-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Paver Block roads,Main road towards Harshadbhai Rambhai House Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 0.5,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2025-2026\/182101-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Paver Block, Main road towards Dineshbhai Natubhai House Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2025-2026\/182104-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C.C roads,Main Road Towards Bhavanbhai Sanabhai House Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 1.5,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2024-2025\/175254-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C.C Road Work At Jagdishbhai Shop Towards Chauhan Faliya Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2024-2025\/175771-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C.C Road Work, Satishbhai house towards Ramdevpir to Main Gate Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/78"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2025-2026\/182091-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of Paver Block Work Near Joganimataji Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 1.9,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2025-2026\/182085-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C.C roads, Bhalamohan House towards Main Road",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2025-2026\/182082-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C.C Road Work at Nagrama, Popatpura Area, Girishbhai Chotabhai House Area Towards Faliya Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 1,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/81"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2025-2026\/175175-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction Of C.C Road Work at Virambhai House Area towards Gopal bhai Atmaram House Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 2.5,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP005\/2025-2026\/175182-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Construction of C.C Road Work At, Ambamata Faliya Area  and Patel Khadki Area",
+                "agency": "KHEDA(DISTRICT COLLECTOR KHEDA_IDA)",
+                "amount_lakh": 2.2,
+                "date": "",
+                "letter_no": "LN\/\t MP005\/2024-2025\/75"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Kheda_Lok_Sabha_constituency",
+        "swing_count": 1,
+        "dominant_party": "BJP",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Dinsha Patel",
+                "party": "INC"
+            },
+            {
+                "year": "2014",
+                "member": "Devusinh Chauhan",
+                "party": "BJP"
+            },
+            {
+                "year": "2019",
+                "member": "Devusinh Chauhan",
+                "party": "BJP"
+            },
+            {
+                "year": "2024",
+                "member": "Devusinh Chauhan",
+                "party": "BJP"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Devusinh Chauhan",
+                "winner_party": "BJP",
+                "winner_votes": 744435,
+                "winner_pct": 63.14,
+                "runner_up": "Kalusinh Dabhi",
+                "runner_party": "INC",
+                "runner_votes": 386677,
+                "runner_pct": 32.8,
+                "margin_votes": 357758,
+                "margin_pct": 30.34,
+                "nota_votes": 18824,
+                "nota_pct": 1.6,
+                "turnout_pct": 58.71
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Devusinh Chauhan",
+                "winner_party": "BJP",
+                "winner_votes": 714572,
+                "winner_pct": 65.04,
+                "runner_up": "Bimal Shah",
+                "runner_party": "INC",
+                "runner_votes": 347427,
+                "runner_pct": 31.62,
+                "margin_votes": 367145,
+                "margin_pct": 33.42,
+                "nota_votes": 18277,
+                "nota_pct": 1.66,
+                "turnout_pct": 61.04
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Devusinh Chauhan",
+                "winner_party": "BJP",
+                "winner_votes": 568235,
+                "winner_pct": 59.44,
+                "runner_up": "Dinsha Patel",
+                "runner_party": "INC",
+                "runner_votes": 335334,
+                "runner_pct": 35.08,
+                "margin_votes": 232901,
+                "margin_pct": 24.36,
+                "nota_votes": 2333,
+                "nota_pct": 0.13,
+                "turnout_pct": 59.86
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Dinsha Patel",
+                "winner_party": "INC",
+                "winner_votes": 283780,
+                "winner_pct": 47.12,
+                "runner_up": "Devusinh Chauhan",
+                "runner_party": "BJP",
+                "runner_votes": 283059,
+                "runner_pct": 46.98,
+                "margin_votes": 721,
+                "margin_pct": 0.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.6
+            }
+        }
+    }
+}

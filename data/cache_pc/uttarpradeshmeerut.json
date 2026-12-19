@@ -1,0 +1,584 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 80
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 183,
+        "starred_count": 8,
+        "unstarred_count": 175,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Expansion of Cold Chain Agro-processing facilities under PMKSY",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Application Of Radiation Technologies For Agriculture And Food Security",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3919_jfNIAh.pdf?source=lsapps"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Private Sector Participation In The Space Sector",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4037_foGVS2.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Pradhan Mantri Jan Dhan Yojana",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3650_CfWky2.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Standardisation of AYUSH Medicines",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3339_CrURaG.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Namo Bharat Regional Rapid Transit System",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3000_xDlvcO.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Bhoomi Rashi Portal for Land Acquisition",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3006_jMQaRJ.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Discoveries of New Oil and Natural Gas Reserves",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3220_bu3Aqm.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Onboarding of Legislatures onto the NeVA",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2769_2b0M6y.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Survey of Beneficiaries Satisfaction under PM-SGMBY",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2889_tHaFLA.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Formation of SHGs under DAY-NRLM",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2694_gHJzPr.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "New Companies",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2386_Bp1wjh.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Deployment of Artificial Intelligence in Public Healthcare",
+                "type": "Starred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS186_TDs0LP.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Uninterrupted and Adequate availability of Petroleum Fuels",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1863_MSyn5e.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,430,0,2,7",
+        "allocated_cr": 14.85,
+        "expenditure_cr": 8.3,
+        "works_recommended": 246,
+        "works_sanctioned": 131,
+        "works_completed": 96,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2024-2025\/143082-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "samaypur me ram sharan se pani ki tanki tak tiles",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 9.81,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2024-2025\/143080-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "islamabad chilora me tezvir se khel k maidan tak cc",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 7.83,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2024-2025\/143078-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "islamabd chilora me shiv kumar se tezpal ki or cc",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 8.61,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2024-2025\/143077-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "bhdoli me mastram se ompal v satpal tk tiles",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 7.22,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2024-2025\/143081-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "paswara me naresh chaudhary  se jagvir tak tiles",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 7.21,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2024-2025\/143084-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "maifeyar colony me  mandir se gaurav sharma tak cc",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 9.67,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2024-2025\/143083-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "devlok colony me  k c block me rajesh se gujjan tak cc",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 7.33,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2024-2025\/143079-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "ward 59 me rilience jwellers se kanwarpal balle waloki or tiles",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 5.91,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2025-2026\/162706-10.6 Street lights",
+                "description": "tiranga chok gram ashoda swtantra sanani sthamb",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 1.73,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2025-2026\/162705-10.6 Street lights",
+                "description": "chopla kothi gate police choki par ward 30 gopipura",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 1.73,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2025-2026\/162704-10.6 Street lights",
+                "description": "Ward 37 swarg aasram road shamsaan ghat",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 1.73,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2025-2026\/162708-10.6 Street lights",
+                "description": "ward 13 modinagar road flyover se utharkar",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 1.73,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2025-2026\/162707-10.6 Street lights",
+                "description": "Ward 3 Nager panchyet office ke samnay twon area babugarh",
+                "agency": "HAPUR(DISTRICT MAGISTRATE HAPUR_IDA)",
+                "amount_lakh": 1.73,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2025-2026\/162073-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "????? 11 ??????? ???? ???? ?? ???? ?? ?????? ?? ???? ?? ?? ??????????? ?????? ??? ? ???? ??????? ??????",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 9.14,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2025-2026\/162074-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "????? 11 ??????? ????? ?? ???? ?? ???? ?? ???? ?? ?? ??????????? ?????? ??? ? ???? ??????? ??????",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 5.36,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2025-2026\/162070-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "??????? ??? ???? ?? ???? ?? ??? ?? ??????????? ?????? ??? ? ???? ??????? ??????",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 5.03,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2025-2026\/162071-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "??????? ?? ????? ?? ???? ?? ?????? ???? ?????? ? ??? ??? ?? ????? ?? ???? ?? ?? ??????????? ?????? ??? ? ???? ??????? ??????",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 5.49,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2025-2026\/162084-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "??? ????? ????? ?????? ?? ?????? ???? ??? ?? ??? ????? ????? ?? ??? ?? ??????????? ??? ?? ???? ?????? ???? ??????? ?????",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 8.03,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2025-2026\/162080-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "??? ???? ????? ??? ? ????? ??? ?? ???? ?? ?? ??????????? ??? ?? ???? ?????? ???? ??????? ?????",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 6.07,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/6"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18229\/2025-2026\/162079-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "??? ???? ????? ??? ? ????? ??? ?? ???? ?? ?? ??????????? ??? ?? ???? ?????? ???? ??????? ???",
+                "agency": "MEERUT(DISTRICT MAGISTRATE MEERUT_IDA)",
+                "amount_lakh": 5.69,
+                "date": "",
+                "letter_no": "LN\/MP18229\/2024-2025\/6"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Meerut_Lok_Sabha_constituency",
+        "swing_count": 9,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Shah Nawaz Khan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Maharaj Singh Bharti",
+                "party": "Samyukta Socialist Party"
+            },
+            {
+                "year": "1971",
+                "member": "Shah Nawaz Khan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Kailash Prakash",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Mohsina Kidwai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Mohsina Kidwai",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Harish Pal",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Election countermanded due to violence",
+                "party": "Election countermanded due to violence"
+            },
+            {
+                "year": "1994",
+                "member": "Thakur AmarPal Singh Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Thakur AmarPal Singh Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Thakur AmarPal Singh Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Thakur AmarPal Singh Chauhan",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Mohammed Shahid Akhlaq",
+                "party": "Bahujan Samaj Party"
+            },
+            {
+                "year": "2009",
+                "member": "Rajendra Agarwal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Rajendra Agarwal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Rajendra Agarwal",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Arun Govil",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Arun Govil",
+                "winner_party": "BJP",
+                "winner_votes": 546469,
+                "winner_pct": 46.21,
+                "runner_up": "Sunita Verma",
+                "runner_party": "SP",
+                "runner_votes": 535884,
+                "runner_pct": 45.32,
+                "margin_votes": 10585,
+                "margin_pct": 0.89,
+                "nota_votes": 4776,
+                "nota_pct": 0.4,
+                "turnout_pct": 58.94
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Rajendra Agarwal",
+                "winner_party": "BJP",
+                "winner_votes": 586184,
+                "winner_pct": 48.19,
+                "runner_up": "Haji Yaqoob Qureshi",
+                "runner_party": "BSP",
+                "runner_votes": 581455,
+                "runner_pct": 47.8,
+                "margin_votes": 4729,
+                "margin_pct": 0.39,
+                "nota_votes": 6316,
+                "nota_pct": 0.52,
+                "turnout_pct": 64.29
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Rajendra Agarwal",
+                "winner_party": "BJP",
+                "winner_votes": 532981,
+                "winner_pct": 47.86,
+                "runner_up": "Mohammed Shahid Akhlaq",
+                "runner_party": "BSP",
+                "runner_votes": 300655,
+                "runner_pct": 27,
+                "margin_votes": 232326,
+                "margin_pct": 20.86,
+                "nota_votes": 5213,
+                "nota_pct": 0.47,
+                "turnout_pct": 63.12
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Rajendra Agrawal",
+                "winner_party": "BJP",
+                "winner_votes": 232137,
+                "winner_pct": 31.9,
+                "runner_up": "Malook Nagar",
+                "runner_party": "BSP",
+                "runner_votes": 184991,
+                "runner_pct": 25.42,
+                "margin_votes": 47146,
+                "margin_pct": 6.48,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.23
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Mohammed Shahid Akhlaq",
+                "winner_party": "BSP",
+                "winner_votes": 252518,
+                "winner_pct": 36.2,
+                "runner_up": "Malook Nagar",
+                "runner_party": "RLD",
+                "runner_votes": 183182,
+                "runner_pct": 26.26,
+                "margin_votes": 69336,
+                "margin_pct": 9.94,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.44
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Harish Pal",
+                "winner_party": "JD",
+                "winner_votes": 312856,
+                "winner_pct": 58.47,
+                "runner_up": "Mohsina Kidwai",
+                "runner_party": "INC",
+                "runner_votes": 190815,
+                "runner_pct": 35.66,
+                "margin_votes": 122041,
+                "margin_pct": 22.81,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.89
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "Mohsina Kidwai",
+                "winner_party": "INC(I)",
+                "winner_votes": 179004,
+                "winner_pct": 42.15,
+                "runner_up": "Harish Pal",
+                "runner_party": "JP(S)",
+                "runner_votes": 121787,
+                "runner_pct": 28.68,
+                "margin_votes": 57217,
+                "margin_pct": 13.47,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 4
+            }
+        }
+    }
+}

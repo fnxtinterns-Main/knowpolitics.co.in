@@ -1,0 +1,515 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 224,
+        "starred_count": 9,
+        "unstarred_count": 215,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Installation Of Kavach On High-Density Railway Routes",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4095_RYZiC1.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Indiscriminate use of Pesticides",
+                "type": "Starred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS324_UyKffp.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "National Helpline for Senior Citizens",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3695_TkUjeS.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "HEIs Integrated with ABC and APAAR Ecosystem in Bulandshahr",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3608_ygFy6K.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Sale of Adulterated and Artificial Products",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3227_WXDOw3.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Development of Aviation Infrastructure under UDAN Scheme",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3137_my7gfW.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Implementation of e-Jagriti Platform",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2781_hQOpR7.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Will the PRIME MINISTER",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2797_SSuXTg.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "SVAMITVA Scheme",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2553_19L3xE.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Modernisation of CAPF",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2637_GC0Bv2.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo Bharat Niti and Grassroots Sports Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2336_tQOJ0B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Expansion of Skill Development Ecosystem",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2498_HhwpVy.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Beti Bachao Beti Padhao Scheme",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2086_0EfUqE.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Beneficiaries under PM-SVANidhi Scheme",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1869_oJbtVI.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Implementation of PM-SGMBY",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1612_Zzc0xr.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,487,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 13.15,
+        "works_recommended": 301,
+        "works_sanctioned": 301,
+        "works_completed": 142,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/177876-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from ashok kr house towards chandrapal house (95mtrs) by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 7.42,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/60"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/177875-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from mahipal house to rajan singh house (75mtrs) by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 5.2,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/60"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/177874-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "contruction of c.c. road in shikarpur vill bohich from harishankar house toward alijan khan house by PCCD(61mtr)",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 2.45,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/60"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/178549-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from dharam singh towards khamali house via ranno house by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 19.75,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/178550-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from ramkishore lodhi house to rajendra singh lodhi house by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 17.71,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/61"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/178561-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "in mali ki madaiya const. of c.c. road from bhagvir mani house to kishan choudhary house by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 10.14,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/178559-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from rampal singh house toward devender house by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 13.08,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/62"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/178565-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from kishan lal house toward black road(107mtr) by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 20.05,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/178564-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from vipin house to raju house(100mtr) by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 14.41,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/63"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/178573-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from virendra shop to shani mandir (140mtr) by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 13.03,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/64"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/178574-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from devdutta shop towards shani dev mandir(142mtr) by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 12.8,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/64"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/178588-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "const. of c.c. road from bandour road towards yogendra thakur house(200mtr) by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 13.93,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/65"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/178587-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "const. of c.c. road from panchayat bhawan to yogendra singh house(152mtr) by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 15.42,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/65"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/178586-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from pathwari dev sthal to niranjan singh house(200mtr) by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 20.27,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/65"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/178585-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from amar singh house to main road(106mtr) by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 6.14,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/65"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/179507-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from fakira lodhi house towards panchayat house by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 13.39,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/66"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/179506-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from dhakka dhakrauli sampark marg to fakira lodhi house by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 13.03,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/66"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/179505-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from reshampal simgh house towards ambedkar park by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 12.24,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/66"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/179511-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from vikram house to mahipal singh kavi ji house by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 13.79,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/67"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP814\/2025-2026\/179510-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of c.c. road from sonu thakur house to vikram singh house by PCCD",
+                "agency": "BULANDSHAHR(DISTRICT MAGISTRATE BULANDSHAHR_IDA)",
+                "amount_lakh": 14.67,
+                "date": "",
+                "letter_no": "LN\/MP814\/2024-2025\/67"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bulandshahr_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Surendra Pal Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Surendra Pal Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Surendra Pal Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Mahmood Hasan Khan",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Mahmood Hasan Khan",
+                "party": "Janata Party (Secular)"
+            },
+            {
+                "year": "1984",
+                "member": "Surendra Pal Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Sarwar Hussain",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Chhatrapal Singh Lodha",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Chhatrapal Singh Lodha",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Chhatrapal Singh Lodha",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Chhatrapal Singh Lodha",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Kalyan Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Kamlesh Balmiki",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2014",
+                "member": "Bhola Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Bhola Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Bhola Singh",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Bhola Singh",
+                "winner_party": "BJP",
+                "winner_votes": 597310,
+                "winner_pct": 56.65,
+                "runner_up": "Shivram Valmiki",
+                "runner_party": "INC",
+                "runner_votes": 322176,
+                "runner_pct": 30.56,
+                "margin_votes": 275134,
+                "margin_pct": 26.09,
+                "nota_votes": 6925,
+                "nota_pct": 0.66,
+                "turnout_pct": 56.16
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Bhola Singh",
+                "winner_party": "BJP",
+                "winner_votes": 681321,
+                "winner_pct": 60.64,
+                "runner_up": "Yogesh Verma",
+                "runner_party": "BSP",
+                "runner_votes": 391264,
+                "runner_pct": 34.82,
+                "margin_votes": 290057,
+                "margin_pct": 25.81,
+                "nota_votes": 5719,
+                "nota_pct": 0.51,
+                "turnout_pct": 62.92
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Bhola Singh",
+                "winner_party": "BJP",
+                "winner_votes": 604449,
+                "winner_pct": 59.83,
+                "runner_up": "Pradeep Kumar Jatav",
+                "runner_party": "BSP",
+                "runner_votes": 182476,
+                "runner_pct": 18.06,
+                "margin_votes": 421973,
+                "margin_pct": 41.77,
+                "nota_votes": 6915,
+                "nota_pct": 0.68,
+                "turnout_pct": 58.18
+            }
+        }
+    }
+}

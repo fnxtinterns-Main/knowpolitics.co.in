@@ -1,0 +1,624 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 65
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 88
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 127,
+        "starred_count": 9,
+        "unstarred_count": 118,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Devolution of Functions to Urban Local Self Governments",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Information Technology Rules And Content Governance",
+                "type": "Unstarred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4039_pG8Qsc.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Beneficiaries of NSAP",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3820_MUwSqk.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Plantation under CAMPA in Uttarakhand",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3552_jusOSW.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Cases of Nipah Virus in West Bengal",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3245_Rq7uNI.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Seasonal Migration of Van Gujjar Tribal Community",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3012_QW30Sp.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Functioning of National Integration Council (NIC)",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2720_wKv3vt.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "GST Rebates for Assistive Devices for Persons with Disabilities",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2394_o75TWg.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "National Mental Health Survey",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2170_iKC5WM.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Eviction of Tribal Communities",
+                "type": "Unstarred",
+                "ministry": "Tribal Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1915_3iNu8U.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Non-viable Condition of Fair Price Shops",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1753_lQ0PBP.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Empowerment of Women Farmers",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1546_jC2l94.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Effectiveness of PM Internship Scheme",
+                "type": "Unstarred",
+                "ministry": "Corporate Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1273_La2VW6.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Pendency and Vacancies in the Armed Forces Tribunal (AFT)",
+                "type": "Unstarred",
+                "ministry": "Defence",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1032_8nU459.pdf?source=lsapps"
+            },
+            {
+                "date": "02.04.2026",
+                "title": "Hyderabad Metro Rail Project",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU6416_trhbCa.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "129,400,0,2,7",
+        "allocated_cr": 15.34,
+        "expenditure_cr": 1.55,
+        "works_recommended": 30,
+        "works_sanctioned": 11,
+        "works_completed": 1,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP762\/2025-2026\/200884-9.9 Providing supply pipelines for drinking water",
+                "description": "Laying of 900mm dia and 600mm dia Np-3 pipe line and CC road restoration from H.No. 17-4-387, Ashoorkhana Hazrat-e-Ameer Muqtar to H.No. 17-4-313 A and bylanes in Matha Kidiki Nala, Yakutpura Assembly Constituency",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 56.57,
+                "date": "",
+                "letter_no": "LN\/MP762\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP762\/2025-2026\/200883-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Additional class room block in Ground Floor and 1st to Indira Priyadarshini Degree College, Nampally, Hyderabad",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 56,
+                "date": "01-Oct-2025",
+                "letter_no": "LN\/MP762\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Work partially Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP762\/2026-2027\/309577-6.13 Purchase of vans and buses for educational institutions",
+                "description": "Providing of Bharat Benz 1017 5300WB BS VI, G85 49 plus 1 plus D 3X2 Bus with Free Flow Rexin by BX with ABS and Speed Limiter ECU, with Insurance for 1 year to Government Nizamia Tibbi College, Charminar, Hyderabad",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 43.57,
+                "date": "07-Nov-2026",
+                "letter_no": "LN\/MP762\/2026-2027\/17"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP762\/2026-2027\/327742-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Providing of Motorized tri cycle (Activa) to Sri Syed Mehraj Son of Sri Syed Shareef,  H.No. 11-2-598, Habeeb Nagar, Nampally, Hyderabad",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 1.19,
+                "date": "25-Nov-2026",
+                "letter_no": "LN\/MP762\/2026-2027\/21"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP762\/2025-2026\/204399-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Providing of  Motorized Activa Tri Cycle to Handicap Person Mr. Mohd Moin Uddin Son of Mohd Burhan Uddin, N M Guda, Kishan Bagh, Hyderabad",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 1.1,
+                "date": "11-Jul-2025",
+                "letter_no": "LN\/MP762\/2025-2026\/8"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP762\/2026-2027\/280168-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Motorized Tri-Cycle Vehicle (TVS Jupiter) to Mr.Feroz Khan, son of Osman Khan, H No. 14-4-164, Begum Bazar Chand Tara Masjid, Hyderabad.",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 1.19,
+                "date": "23-Jun-2026",
+                "letter_no": "LN\/MP762\/2026-2027\/15"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP762\/2026-2027\/280169-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "Motorized tri cycle for Mr. Chintakindi Prakas Son of Late Ch. Ramulu H.No.18-3-496 by 31 by 1, Lasmi Nagar Aliabad, Hyderabad",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 1.03,
+                "date": "23-Jun-2026",
+                "letter_no": "LN\/MP762\/2026-2027\/15"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP762\/2025-2026\/269021-8.6 Purchase of other aids \/ devices required for P \/M \/V \/H impaired for differently abled persons",
+                "description": "Providing of Hearing Aid o Device (Rando 3 Sound Processor Device) for Right Ear to Master Syed Noman, son of Syed Akram aged about 14 years, H.No.18-12-419 by C by3247, Bandlaguda, Hyderabad",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 5.77,
+                "date": "07-Mar-2026",
+                "letter_no": "LN\/MP762\/2025-2026\/13"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Vendor Identification",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP762\/2025-2026\/200885-1.5 Construction of community centers and community halls",
+                "description": "Construction of Multipurpose Community Hall in 1sr Floor at Press Colony, Champapet in Yakutpura, Assembly Constituency",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 51.2,
+                "date": "11-Jul-2025",
+                "letter_no": "LN\/MP762\/2025-2026\/7"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP762\/2025-2026\/223765-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community hall at Gulshan Iqbal Colony under Chandrayangutta Assembly Constituency Uppuguda Division",
+                "agency": "HYDERABAD(DISTRICT COLLECTOR HYDERABAD_IDA)",
+                "amount_lakh": 20,
+                "date": "10-Oct-2025",
+                "letter_no": "LN\/MP762\/2025-2026\/10"
+            },
+            {
+                "status": "Sanctioned",
+                "stage": "Sanction",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP762\/2026-2027\/322160-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of Compound Wall at Shivareddypet Qabrasthan (Grave YArd) in Ward No.04 of Vikarabad Municipality",
+                "agency": "VIKARABAD(DISTRICT COLLECTOR VIKARABAD_2)",
+                "amount_lakh": 12,
+                "date": "12-Nov-2026",
+                "letter_no": "LN\/MP762\/2026-2027\/20"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Hyderabad_Lok_Sabha_constituency",
+        "swing_count": 4,
+        "dominant_party": "All India Majlis-e-Ittehadul Muslimeen",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Gopaliah Subbukrishna Melkote",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Gopaliah Subbukrishna Melkote",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Gopaliah Subbukrishna Melkote",
+                "party": "Telangana Praja Samithi"
+            },
+            {
+                "year": "1977",
+                "member": "K. S. Narayana",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "K. S. Narayana",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1984",
+                "member": "Sultan Salahuddin Owaisi",
+                "party": "Independent"
+            },
+            {
+                "year": "1989",
+                "member": "Sultan Salahuddin Owaisi",
+                "party": "All India Majlis-e-Ittehadul Muslimeen"
+            },
+            {
+                "year": "1991",
+                "member": "Sultan Salahuddin Owaisi",
+                "party": "All India Majlis-e-Ittehadul Muslimeen"
+            },
+            {
+                "year": "1996",
+                "member": "Sultan Salahuddin Owaisi",
+                "party": "All India Majlis-e-Ittehadul Muslimeen"
+            },
+            {
+                "year": "1998",
+                "member": "Sultan Salahuddin Owaisi",
+                "party": "All India Majlis-e-Ittehadul Muslimeen"
+            },
+            {
+                "year": "1999",
+                "member": "Sultan Salahuddin Owaisi",
+                "party": "All India Majlis-e-Ittehadul Muslimeen"
+            },
+            {
+                "year": "2004",
+                "member": "Asaduddin Owaisi",
+                "party": "All India Majlis-e-Ittehadul Muslimeen"
+            },
+            {
+                "year": "2009",
+                "member": "Asaduddin Owaisi",
+                "party": "All India Majlis-e-Ittehadul Muslimeen"
+            },
+            {
+                "year": "2014",
+                "member": "Asaduddin Owaisi",
+                "party": "All India Majlis-e-Ittehadul Muslimeen"
+            },
+            {
+                "year": "2019",
+                "member": "Asaduddin Owaisi",
+                "party": "All India Majlis-e-Ittehadul Muslimeen"
+            },
+            {
+                "year": "2024",
+                "member": "Asaduddin Owaisi",
+                "party": "All India Majlis-e-Ittehadul Muslimeen"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Asaduddin Owaisi",
+                "winner_party": "AIMIM",
+                "winner_votes": 661981,
+                "winner_pct": 61.28,
+                "runner_up": "Kompella Madhavi Latha",
+                "runner_party": "BJP",
+                "runner_votes": 323894,
+                "runner_pct": 29.98,
+                "margin_votes": 338087,
+                "margin_pct": 31.3,
+                "nota_votes": 2906,
+                "nota_pct": 0.27,
+                "turnout_pct": 48.48
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Asaduddin Owaisi",
+                "winner_party": "AIMIM",
+                "winner_votes": 517471,
+                "winner_pct": 58.95,
+                "runner_up": "Dr. Bhagavanth Rao",
+                "runner_party": "BJP",
+                "runner_votes": 235285,
+                "runner_pct": 26.8,
+                "margin_votes": 282186,
+                "margin_pct": 32.15,
+                "nota_votes": 5653,
+                "nota_pct": 0.64,
+                "turnout_pct": 44.84
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Asaduddin Owaisi",
+                "winner_party": "AIMIM",
+                "winner_votes": 513868,
+                "winner_pct": 52.9,
+                "runner_up": "Dr. Bhagavanth Rao",
+                "runner_party": "BJP",
+                "runner_votes": 311414,
+                "runner_pct": 32.06,
+                "margin_votes": 202454,
+                "margin_pct": 20.84,
+                "nota_votes": 5013,
+                "nota_pct": 0.52,
+                "turnout_pct": 53.3
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Asaduddin Owaisi",
+                "winner_party": "AIMIM",
+                "winner_votes": 308061,
+                "winner_pct": 42.14,
+                "runner_up": "Zahid Ali Khan",
+                "runner_party": "TDP",
+                "runner_votes": 194196,
+                "runner_pct": 26.56,
+                "margin_votes": 113865,
+                "margin_pct": 15.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 52.47
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Asaduddin Owaisi",
+                "winner_party": "AIMIM",
+                "winner_votes": 378854,
+                "winner_pct": 38.39,
+                "runner_up": "G. Subhash Chandra",
+                "runner_party": "BJP",
+                "runner_votes": 278709,
+                "runner_pct": 28.25,
+                "margin_votes": 100145,
+                "margin_pct": 10.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.73
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Sultan Salahuddin Owaisi",
+                "winner_party": "AIMIM",
+                "winner_votes": 448165,
+                "winner_pct": 41.36,
+                "runner_up": "Baddam Bal Reddy",
+                "runner_party": "BJP",
+                "runner_votes": 387344,
+                "runner_pct": 35.74,
+                "margin_votes": 60821,
+                "margin_pct": 5.61,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.15
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Sultan Salahuddin Owaisi",
+                "winner_party": "AIMIM",
+                "winner_votes": 485785,
+                "winner_pct": 44.65,
+                "runner_up": "Baddam Bal Reddy",
+                "runner_party": "BJP",
+                "runner_votes": 414173,
+                "runner_pct": 38.07,
+                "margin_votes": 71612,
+                "margin_pct": 6.58,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 73.16
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Sultan Salahuddin Owaisi",
+                "winner_party": "AIMIM",
+                "winner_votes": 321045,
+                "winner_pct": 34.57,
+                "runner_up": "M. Venkaiah Naidu",
+                "runner_party": "BJP",
+                "runner_votes": 247772,
+                "runner_pct": 26.68,
+                "margin_votes": 73273,
+                "margin_pct": 7.89,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.37
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "Sultan Salahuddin Owaisi",
+                "winner_party": "AIMIM",
+                "winner_votes": 454823,
+                "winner_pct": 46.18,
+                "runner_up": "Baddam Bal Reddy",
+                "runner_party": "BJP",
+                "runner_votes": 415299,
+                "runner_pct": 42.17,
+                "margin_votes": 39524,
+                "margin_pct": 4.01,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 77.12
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "Sultan Salahuddin Owaisi",
+                "winner_party": "AIMIM",
+                "winner_votes": 403625,
+                "winner_pct": 45.91,
+                "runner_up": "Teegala Krishna Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 270547,
+                "runner_pct": 30.77,
+                "margin_votes": 133078,
+                "margin_pct": 15.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 71.3
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "Sultan Salahuddin Owaisi",
+                "winner_party": "IND",
+                "winner_votes": 222187,
+                "winner_pct": 38.13,
+                "runner_up": "K. Prabhakara Reddy",
+                "runner_party": "TDP",
+                "runner_votes": 218706,
+                "runner_pct": 37.53,
+                "margin_votes": 3481,
+                "margin_pct": 0.6,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 76.76
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "K. S. Narayana",
+                "winner_party": "INC(I)",
+                "winner_votes": 166868,
+                "winner_pct": 39.24,
+                "runner_up": "Ale Narendra",
+                "runner_party": "JP",
+                "runner_votes": 135304,
+                "runner_pct": 31.82,
+                "margin_votes": 31564,
+                "margin_pct": 7.42,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 63.44
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "K. S. Narayana",
+                "winner_party": "INC",
+                "winner_votes": 156295,
+                "winner_pct": 46,
+                "runner_up": "Sultan Salahuddin Owaisi",
+                "runner_party": "IND",
+                "runner_votes": 91227,
+                "runner_pct": 26.85,
+                "margin_votes": 65068,
+                "margin_pct": 19.15,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.89
+            },
+            "1971": {
+                "year": 1971,
+                "winner": "G. S. Melkote",
+                "winner_party": "TPS",
+                "winner_votes": 134941,
+                "winner_pct": 57.27,
+                "runner_up": "Badr-ud-din Tyabji",
+                "runner_party": "IND",
+                "runner_votes": 85529,
+                "runner_pct": 36.3,
+                "margin_votes": 49412,
+                "margin_pct": 20.97,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.43
+            },
+            "1967": {
+                "year": 1967,
+                "winner": "G. S. Melkote",
+                "winner_party": "INC",
+                "winner_votes": 115709,
+                "winner_pct": 45.23,
+                "runner_up": "V. R. Rao",
+                "runner_party": "IND",
+                "runner_votes": 70124,
+                "runner_pct": 27.41,
+                "margin_votes": 45585,
+                "margin_pct": 17.82,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.69
+            },
+            "1962": {
+                "year": 1962,
+                "winner": "Gopal S. Melkote",
+                "winner_party": "INC",
+                "winner_votes": 96447,
+                "winner_pct": 56.19,
+                "runner_up": "Maulana Abdul Wahed Owaisi",
+                "runner_party": "IND",
+                "runner_votes": 53378,
+                "runner_pct": 31.1,
+                "margin_votes": 43069,
+                "margin_pct": 25.09,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.62
+            }
+        }
+    }
+}

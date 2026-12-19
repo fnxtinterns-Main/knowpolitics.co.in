@@ -1,0 +1,660 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 77
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 87
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 87
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 65
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 75
+            }
+        ],
+        "total_questions": 214,
+        "starred_count": 9,
+        "unstarred_count": 205,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Air Connectivity under RCS-UDAN",
+                "type": "Unstarred",
+                "ministry": "Civil Aviation",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "13.08.2026",
+                "title": "Development of EV Charging Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "National Quantum Mission",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3940_24zlhI.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Self Help Groups Registered on GeM",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3729_Z2aiFT.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Environmental Clearance for Bengaluru Tunnel Road Project",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3635_eeiZYx.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Implementation of Nirbhaya Fund Projects in Karnataka",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3230_aUbdHN.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "National Aquifer Mapping and Management Programme",
+                "type": "Unstarred",
+                "ministry": "Jal Shakti",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3008_Wk3UzV.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Periodic Safety Audits of Operational Metro Rail Systems",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3106_TPAOeV.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Special Recognised Institutions for the Education of Divyangjans",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2582_VmdND1.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Green Credit Programme",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2328_aGqfFi.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Khelo Bharat Niti and Grassroots Sports Development",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2336_tQOJ0B.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Loans Sanctioned under Pradhan Mantri Mudra Yojana",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2415_6LDSf5.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Expenditure on Evacuation Operations",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2081_RTvirB.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Establishment of Regional Medical Hubs",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2248_BjSxOg.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Credit Guarantee Fund Trust for Micro and Small Enterprises",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1899_p6I2UJ.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "18,182,0,2,7",
+        "allocated_cr": 17.22,
+        "expenditure_cr": 5.24,
+        "works_recommended": 139,
+        "works_sanctioned": 65,
+        "works_completed": 27,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2024-2025\/141426-6.10 Purchase of smart boards, visual display units and projectors",
+                "description": "Installation of Smart TV at Government Higher Primary School located in Sunkenahalli, Hanumantanagar Ward, Basavanagudi Assembly Constituency, Bengaluru South",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP341\/2024-2025\/139"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2024-2025\/141427-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Purchase of Furniture for Government Higher Primary School located in Sunkenahalli, Hanumantanagar Ward, Basavanagudi Assembly Constituency, Bengaluru South",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP341\/2024-2025\/140"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/186199-13.2 Construction of buildings for sports facilities",
+                "description": "Constructing a reception counter and cupboard at the indoor badminton court within the police quarters premises in Adugodi, under the BTM Assembly Constituency of Bengaluru South Lok Sabha Constituency.",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP341\/2024-2025\/168"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/186201-13.2 Construction of buildings for sports facilities",
+                "description": "For construction of toilet facility at the indoor badminton court located within the police quarters premises in Adugodi, BTM Assembly Constituency, Bengaluru South Lok Sabha Constituency.",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP341\/2024-2025\/169"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/152322-2.7 Providing CCTV camera system for security of public areas",
+                "description": "Installation of CCTV Camera System in Chowdappa Layout located in Bapujinagar Ward, Vijayanagar Assembly Constituency, Bengaluru",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP341\/2024-2025\/149"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/156194-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Purchase of furniture and fixtures for educational purposes for Government Primary School located in Jaraganahalli Ward, Bommanahalli Assembly Constituency, Bengaluru.",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP341\/2024-2025\/154"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/156197-2.3 Fitting of sitting RCC Benches in public places",
+                "description": "Fitting of Sitting RCC Benches along with Roof Cover for public use at Sarakki Lake premises located in Jaraganahalli Ward, Bommanahalli Assembly Constituency - 560078",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP341\/2024-2025\/155"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/146451-9.3 Installing community drinking water plants",
+                "description": "Installing Clean Water Drinking Plant in front of Sri Akhandeswaraswamy Temple, Bairasandra 1st Main Road, Jayanagar 1st East Block, Jayanagar Assembly Constituency, Bengaluru South",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 12,
+                "date": "",
+                "letter_no": "LN\/MP341\/2024-2025\/141"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/146452-9.3 Installing community drinking water plants",
+                "description": "Installation of Clean Drinking Water Plant in the empty space available in premises of Indira Canteen located in 1st Cross Road, Byrasandra 8th Main Road, Jayanagar 1st East Block, Jayanagar Assembly Constituency, Bengal",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 12,
+                "date": "",
+                "letter_no": "LN\/MP341\/2024-2025\/142"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/212737-2.7 Providing CCTV camera system for security of public areas",
+                "description": "Installation of CCTV Camera Systems for security purposes across major junctions in Bapujinagar ward, Vijayanagar Assembly Constituency, Bengaluru South",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP341\/2025-2026\/179"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/202224-13.7 Installation of fixed garden gym equipment",
+                "description": "Installation of Gym Equipment in Lake Park located in 3rd Cross Road, Muthachari Industrial Estate, adjacent to Deepanjali Lake located in Deepanjali Nagar, Vijayanagar Assembly Constituency, Bengaluru - 560039",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 29.99,
+                "date": "",
+                "letter_no": "LN\/MP341\/2025-2026\/177"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/136723-2.7 Providing CCTV camera system for security of public areas",
+                "description": "Providing CCTV Camera Systems for security purposes at Gururaja Layout, located in Padmanabhanagar Assembly Constituency, Bengaluru South",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP341\/2024-2025\/136"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/215744-9.5 Installing tube-wells and borewells",
+                "description": "For drilling of borewell near Gurusarvabhauma Layout, Mysore Road, Bengaluru",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 3.58,
+                "date": "",
+                "letter_no": "LN\/MP341\/2025-2026\/191"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/202662-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "For construction for a roofcovering for the Indoor Stadium at Vijaya School, Southend Circle, Jayanagar 3rd Block, Bengaluru - 560011",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 19.99,
+                "date": "",
+                "letter_no": "LN\/MP341\/2025-2026\/178"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/136725-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of classroom at the Government Higher Primary School in Lakya Village, Chikkamagaluru District, Karnataka.",
+                "agency": "CHIKKAMAGALURU(DEPUTY COMMISSIONER CHIKMAGALUR)",
+                "amount_lakh": 4.97,
+                "date": "",
+                "letter_no": "LN\/MP341\/2024-2025\/138"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/250321-6.7 Purchase of furniture and fixtures for educational purposes",
+                "description": "Purchase and Installation of chairs and tables for auditorium at Karnataka Public School, Agara, Bengaluru - 560102",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP341\/2025-2026\/227"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/250317-8.5 Purchase of hospital equipment",
+                "description": "Purchase of ECG machine and carrying out other development works for BBMP Maternity Hospital located in Wilson Garden, Bengaluru - 560027",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP341\/2025-2026\/223"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/152196-10.2 Lighting of public spaces",
+                "description": "For installation of solar street lights and development works in Triangle Park located in Hampinagar between diagonal road, 4th Cross Rd, Chowdappa Layout Rd, Hampinagar, RPC Layout, Vijayanagar, Bengaluru - 560104",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP341\/2024-2025\/148"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Repair and Renovation",
+                "activity": "WS\/MP341\/2025-2026\/215737-6.3 Construction of toilet blocks",
+                "description": "Construction of Toilet facility and other overhaul works at Sri Lakshmi Narasimha High School, Attiguppe, Bengaluru - 560040",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP341\/2025-2026\/187"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP341\/2025-2026\/250314-8.5 Purchase of hospital equipment",
+                "description": "Purchase of photo therapy unit and other development works for BBMP Maternity Hospital, NR Colony, Bengaluru",
+                "agency": "BENGALURU URBAN(DEPUTY COMMISSIONER BANGALORE URBAN_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP341\/2025-2026\/220"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Bangalore_South_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1977",
+                "member": "K. S. Hegde",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "T. R. Shamanna",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1984",
+                "member": "V. S. Krishna Iyer",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1989",
+                "member": "R. Gundu Rao",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1991",
+                "member": "K. Venkatagiri Gowda",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Ananth Kumar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Ananth Kumar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Ananth Kumar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Ananth Kumar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Ananth Kumar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Ananth Kumar",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "L. S. Tejasvi Surya",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "L. S. Tejasvi Surya",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Tejasvi Surya",
+                "winner_party": "BJP",
+                "winner_votes": 750830,
+                "winner_pct": 60.1,
+                "runner_up": "Soumya Reddy",
+                "runner_party": "INC",
+                "runner_votes": 473747,
+                "runner_pct": 37.92,
+                "margin_votes": 277083,
+                "margin_pct": 22.18,
+                "nota_votes": 7857,
+                "nota_pct": 0.63,
+                "turnout_pct": 53.38
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "L. S. Tejasvi Surya",
+                "winner_party": "BJP",
+                "winner_votes": 739229,
+                "winner_pct": 62.2,
+                "runner_up": "B. K. Hariprasad",
+                "runner_party": "INC",
+                "runner_votes": 408037,
+                "runner_pct": 34.33,
+                "margin_votes": 331192,
+                "margin_pct": 27.87,
+                "nota_votes": 9938,
+                "nota_pct": 0.84,
+                "turnout_pct": 53.7
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Ananth Kumar",
+                "winner_party": "BJP",
+                "winner_votes": 633816,
+                "winner_pct": 56.91,
+                "runner_up": "Nandan Nilekani",
+                "runner_party": "INC",
+                "runner_votes": 405241,
+                "runner_pct": 36.39,
+                "margin_votes": 228575,
+                "margin_pct": 20.52,
+                "nota_votes": 7414,
+                "nota_pct": 0.67,
+                "turnout_pct": 55.75
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Ananth Kumar",
+                "winner_party": "BJP",
+                "winner_votes": 437953,
+                "winner_pct": 48.2,
+                "runner_up": "Krishna Byre Gowda",
+                "runner_party": "INC",
+                "runner_votes": 400341,
+                "runner_pct": 44.06,
+                "margin_votes": 37612,
+                "margin_pct": 4.14,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 44.76
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Ananth Kumar",
+                "winner_party": "BJP",
+                "winner_votes": 386682,
+                "winner_pct": 48.3,
+                "runner_up": "M. M. Krishnappa",
+                "runner_party": "INC",
+                "runner_votes": 324411,
+                "runner_pct": 40.52,
+                "margin_votes": 62271,
+                "margin_pct": 7.78,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 49.41
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Ananth Kumar",
+                "winner_party": "BJP",
+                "winner_votes": 410161,
+                "winner_pct": 50.99,
+                "runner_up": "B. K. Hari Prasad",
+                "runner_party": "INC",
+                "runner_votes": 344107,
+                "runner_pct": 42.78,
+                "margin_votes": 66054,
+                "margin_pct": 8.21,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.13
+            },
+            "1998": {
+                "year": 1998,
+                "winner": "Ananth Kumar",
+                "winner_party": "BJP",
+                "winner_votes": 429648,
+                "winner_pct": 53.83,
+                "runner_up": "D. P. Sharma",
+                "runner_party": "INC",
+                "runner_votes": 249601,
+                "runner_pct": 31.27,
+                "margin_votes": 180047,
+                "margin_pct": 22.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.95
+            },
+            "1996": {
+                "year": 1996,
+                "winner": "Ananth Kumar",
+                "winner_party": "BJP",
+                "winner_votes": 251235,
+                "winner_pct": 35.08,
+                "runner_up": "Varalakshmi Gundurao",
+                "runner_party": "INC",
+                "runner_votes": 229267,
+                "runner_pct": 32.01,
+                "margin_votes": 21968,
+                "margin_pct": 3.07,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 55.92
+            },
+            "1991": {
+                "year": 1991,
+                "winner": "K. Venkatgiri Gowda",
+                "winner_party": "BJP",
+                "winner_votes": 275083,
+                "winner_pct": 46.01,
+                "runner_up": "R. Gundu Rao",
+                "runner_party": "INC",
+                "runner_votes": 247835,
+                "runner_pct": 41.45,
+                "margin_votes": 27248,
+                "margin_pct": 4.56,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 45.7
+            },
+            "1989": {
+                "year": 1989,
+                "winner": "R. Gundu Rao",
+                "winner_party": "INC",
+                "winner_votes": 413574,
+                "winner_pct": 57.34,
+                "runner_up": "M. Raghupathy",
+                "runner_party": "JD",
+                "runner_votes": 173720,
+                "runner_pct": 24.09,
+                "margin_votes": 239854,
+                "margin_pct": 33.25,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.7
+            },
+            "1984": {
+                "year": 1984,
+                "winner": "V. S. Krishna Iyer",
+                "winner_party": "JP",
+                "winner_votes": 264765,
+                "winner_pct": 47.58,
+                "runner_up": "K. Venkatagiri Gowda",
+                "runner_party": "INC",
+                "runner_votes": 252033,
+                "runner_pct": 45.29,
+                "margin_votes": 12732,
+                "margin_pct": 2.29,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 57.12
+            },
+            "1980": {
+                "year": 1980,
+                "winner": "T. R. Shamanna",
+                "winner_party": "JP",
+                "winner_votes": 198390,
+                "winner_pct": 45.76,
+                "runner_up": "D. P. Sharma",
+                "runner_party": "INC(I)",
+                "runner_votes": 195663,
+                "runner_pct": 45.13,
+                "margin_votes": 2727,
+                "margin_pct": 0.63,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 51.22
+            },
+            "1977": {
+                "year": 1977,
+                "winner": "K. S. Hegde",
+                "winner_party": "JP",
+                "winner_votes": 221974,
+                "winner_pct": 53.04,
+                "runner_up": "K. Hanumanthaiah",
+                "runner_party": "INC",
+                "runner_votes": 180809,
+                "runner_pct": 43.21,
+                "margin_votes": 41165,
+                "margin_pct": 9.83,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 64.22
+            }
+        }
+    }
+}

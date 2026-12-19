@@ -1,0 +1,536 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 73
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 159,
+        "starred_count": 16,
+        "unstarred_count": 143,
+        "recent_questions": [
+            {
+                "date": "12.08.2026",
+                "title": "Value Addition In Chhattisgarh'S Steel Sector",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4132_2Wy6ka.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Modernisation and Capacity Expansion of Bhilai Steel Plant",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3836_HN4Adj.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Implementation of Samagra Shiksha",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3470_68KtmV.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Reforms in Arbitration Law",
+                "type": "Unstarred",
+                "ministry": "Law and Justice",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3271_T0bimr.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Implementation of PMEGP",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2995_orSe8h.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Consumer Protection Measures in the Growing e-Commerce Sector",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2832_oDgaqV.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Preservation of Chhattisgarh's Traditional Kosa Silk Weaving",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2717_QtoK7I.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Implementation of Fit India Movement in Chhattisgarh",
+                "type": "Unstarred",
+                "ministry": "Youth Affairs and Sports",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2476_nEolew.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Fertilizer Security",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2250_PhBJzN.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Strengthening India's Energy Security and Infrastructure",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1954_PPRShk.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Capacity-building Programmes",
+                "type": "Unstarred",
+                "ministry": "Parliamentary Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1664_qDUH58.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Transformation of PMGKAY into a National Nutrition Security Programme",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1691_qJduBx.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Implementation of National Steel Policy 2017",
+                "type": "Unstarred",
+                "ministry": "Steel",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1474_T6HMD3.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Expansion of Digital Learning, Research and Creative Technology Initiatives",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1191_2VdL33.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Development of Eco-tourism Trails in Chhattisgarh",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1266_K1CboH.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "8,90,0,2,7",
+        "allocated_cr": 15.37,
+        "expenditure_cr": 9.19,
+        "works_recommended": 214,
+        "works_sanctioned": 185,
+        "works_completed": 102,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/149138-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C.C. ROAD",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/149139-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc road",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/3"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/149445-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc road",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 4.98,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/151166-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C.C. ROAD NIRMAN KARYA, BADEDABHA",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/38"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/151163-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "KARIGARON KE LIYE SAMANYA WORK SHED NIRMAN",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/37"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/149156-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc road",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/140095-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "c c road nirman  gram panchayat dabpali",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/149159-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc road",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/149142-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc road bichhiya po.",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 7.99,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/4"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/149153-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc road kutela",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/151091-10.6 Street lights",
+                "description": "HIGH MASK LIGHT",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/36"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/151085-10.6 Street lights",
+                "description": "HIGH MASK LIGHT, BARGAON",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/33"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/151090-10.6 Street lights",
+                "description": "HIGH MASK LIGHT",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/35"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/151027-10.6 Street lights",
+                "description": "HIGH MASK LIGHT",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/151088-10.6 Street lights",
+                "description": "HIGH MASK LIGHT",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/34"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/154523-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "C.C. ROAD NIRMAN KARYA, BHALESAR",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/54"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/151171-10.6 Street lights",
+                "description": "HIGH MASK LIGHT, DHUMABHATHA",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/40"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/154521-10.6 Street lights",
+                "description": "HIGHT MASK LIGHT",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/53"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/151081-10.6 Street lights",
+                "description": "HIGH MASK LIGHT, GOHEDADAR",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 4.99,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18051\/2024-2025\/149171-10.6 Street lights",
+                "description": "high mask light",
+                "agency": "MAHASAMUND(DISTRICT COLLECTOR MAHASAMUND_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18051\/2024-2025\/12"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Mahasamund_Lok_Sabha_constituency",
+        "swing_count": 8,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Vidya Charan Shukla",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1964",
+                "member": "Vidya Charan Shukla",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "Vidya Charan Shukla",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Krishna Agrawal",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Brij Lal Verma",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Vidya Charan Shukla",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Vidya Charan Shukla",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Vidya Charan Shukla",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Pawan Diwan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Pawan Diwan",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1998",
+                "member": "Chandra Shekhar Sahu",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Shyama Charan Shukla",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Ajit Jogi",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2009",
+                "member": "Chandulal Sahu",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2014",
+                "member": "Chandulal Sahu",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Chunni Lal Sahu",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Roop Kumari Choudhary",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Rupkumari Choudhary",
+                "winner_party": "BJP",
+                "winner_votes": 703659,
+                "winner_pct": 53.06,
+                "runner_up": "Tamradhwaj Sahu",
+                "runner_party": "INC",
+                "runner_votes": 558203,
+                "runner_pct": 42.09,
+                "margin_votes": 145456,
+                "margin_pct": 10.97,
+                "nota_votes": 3840,
+                "nota_pct": 0.29,
+                "turnout_pct": 75.21
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Chunni Lal Sahu",
+                "winner_party": "BJP",
+                "winner_votes": 616580,
+                "winner_pct": 50.44,
+                "runner_up": "Dhanendra Sahu",
+                "runner_party": "INC",
+                "runner_votes": 526069,
+                "runner_pct": 43.06,
+                "margin_votes": 90511,
+                "margin_pct": 7.4,
+                "nota_votes": 21241,
+                "nota_pct": 1.74,
+                "turnout_pct": 74.65
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Chandulal Sahu",
+                "winner_party": "BJP",
+                "winner_votes": 503514,
+                "winner_pct": 44.51,
+                "runner_up": "Ajit Jogi",
+                "runner_party": "INC",
+                "runner_votes": 502297,
+                "runner_pct": 44.4,
+                "margin_votes": 1217,
+                "margin_pct": 0.11,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 74.61
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Chandulal Sahu",
+                "winner_party": "BJP",
+                "winner_votes": 371201,
+                "winner_pct": 47.81,
+                "runner_up": "Motilal Sahu",
+                "runner_party": "INC",
+                "runner_votes": 319726,
+                "runner_pct": 41.18,
+                "margin_votes": 51475,
+                "margin_pct": 6.63,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 56.69
+            }
+        }
+    }
+}

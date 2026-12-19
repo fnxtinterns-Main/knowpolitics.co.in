@@ -1,0 +1,507 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 74
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 67
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 86
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 86
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 67
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 77
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 7,
+        "starred_count": 0,
+        "unstarred_count": 7,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Natural Gas Supply to Glass Industries",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Firozabad'S Minority Artisan Community Under Pmjvk And Pm Vikas Schemes",
+                "type": "Unstarred",
+                "ministry": "Minority Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4131_zVDc5u.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Development Plan under VB-G RAM-G",
+                "type": "Unstarred",
+                "ministry": "Rural Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3902_zW0Vhd.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Skilling of Glass Industry Workers",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3539_kJGUkC.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Welfare of Backward Class and Minority Artisans in Firozabad's Glass Industry",
+                "type": "Unstarred",
+                "ministry": "Social Justice and Empowerment",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2675_lKbi7C.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Financial Stress on Firozabad's Glass and Bangle MSMEs",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2411_bYtqhB.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Status of ODOP Scheme",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1427_haVYjM.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,422,0,2,7",
+        "allocated_cr": 14.93,
+        "expenditure_cr": 9.59,
+        "works_recommended": 63,
+        "works_sanctioned": 62,
+        "works_completed": 37,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136140-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "from anwara majra nagla chhainkur hanuman tample to railway underpass interlocking road and drainage system  developement lenght 400 meters by 7 meter",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 95.12,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136148-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "developement work of interlocking road from parikrama marg to shrikumarpal house around 70 meters by 4 meters",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 7.84,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136145-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "developement of inerlocking road from dabur road to village side 500 meters by 3.5 meters",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 42.96,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136143-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "develovement of cc road in nagla chheeta  from house of ajab singh to maan singh 215 meters",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 17.24,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136147-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "developement of interlocking road from bholebaba tample to rajender prasdhad house 110 meters  by 4 meters",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 13.08,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136146-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "developement work of interlocking road and drainage  in nagla gange from balvir yadav house 80 meter road and 100 meter drainage",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 11.89,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136144-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "developement of 100 meter interloking road from sampark marg to ttsp plot of udaiveer and developement of drainage system from sampark marg bridge to primary school around 250 meters .",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 16.98,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136860-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "developement of interlocking road from jagdish (khet) to ramveer yadav ki thar length 330 meter",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 25.98,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136866-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "developement of interlocking road from  ramniwas house to dayaveer house  length 240 meter by 3 meter",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 18.98,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136864-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc road developement to be done in ward number 56 urdu nagar from alim baba house to zulfkar house length 100 meter by 3 meter *(ward number 56 not showing in list )",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 9.99,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136861-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "interlocking road developement from ramniwas house to chanderpal house lenght 250 meter by 4.5 meter",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 23.98,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136142-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "constuction of cc road  in nagla vishnu from balakram house to maharaj singh house around 250 meters and drainage system of 300 meters",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 27.49,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136856-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "developement work of interlocking road and drainage system nagla inchi from ajaypal house to rakesh house 275 meter by 4 meter and drainage 550 meter",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 39.47,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136857-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "developement of interlocking and drainage system from kishanpal house to jagdish yadav plot length 400 meter by 4 meter",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 31.49,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136858-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "development of interlocking road from veeresh house  to rambabu house length 90 meter by 3.5 meter",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 6.99,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136865-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc road developement work in ward number 58 habibganj from ziaul haji house to kadir haji house length 90 meter by 3 meter * ( ward number 58 not showing in list )",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 8.99,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136863-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc road developement work to be done in ward no 60 macca colony from babu bhai house to afsar bhai house length 120 meter by 3 meter\n*(ward number 60 not showing in list )",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 11.99,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136141-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "construction of road from mata temple to house of mr motilal around 300 meters by 4 meter and drainage system of 600 meters",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 47.63,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/1"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136859-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "developement of interlocking road and drainage system from rajesh kumar valmaki house to thakurji temple length 220 meter by 4 meter",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 24.97,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/2"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18217\/2024-2025\/136862-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "cc road work to be done in ward 64 mohalla husani from masjid husani to jishan bhai pani wale house tak length 50 meter by 4 meter\n\n *(in ward list  it is not showing  ward number above ward 37 )",
+                "agency": "FIROZABAD(DISTRICT MAGISTRATE FIROZABAD_IDA)",
+                "amount_lakh": 5.49,
+                "date": "",
+                "letter_no": "LN\/MP18217\/2024-2025\/2"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Firozabad_Lok_Sabha_constituency",
+        "swing_count": 11,
+        "dominant_party": "Samajwadi Party",
+        "timeline": [
+            {
+                "year": "1967",
+                "member": "Shiv Charan Lal",
+                "party": "Samyukta Socialist Party"
+            },
+            {
+                "year": "1971",
+                "member": "Chhatrapati Ambesh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Ram Ji Lal Suman",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Rajesh Kumar Singh",
+                "party": "Independent"
+            },
+            {
+                "year": "1984",
+                "member": "Ganga Ram",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Ram Ji Lal Suman",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Prabhu Dayal Katheria",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Prabhu Dayal Katheria",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Prabhu Dayal Katheria",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Ram Ji Lal Suman",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2004",
+                "member": "Ram Ji Lal Suman",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "Akhilesh Yadav",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2009",
+                "member": "Raj Babbar",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Akshay Yadav",
+                "party": "Samajwadi Party"
+            },
+            {
+                "year": "2019",
+                "member": "Chandrasen Jadon",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Akshay Yadav",
+                "party": "Samajwadi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Akshay Yadav",
+                "winner_party": "SP",
+                "winner_votes": 543037,
+                "winner_pct": 49.01,
+                "runner_up": "Thakur Vishwadeep Singh",
+                "runner_party": "BJP",
+                "runner_votes": 453725,
+                "runner_pct": 40.95,
+                "margin_votes": 89312,
+                "margin_pct": 8.06,
+                "nota_votes": 5279,
+                "nota_pct": 0.48,
+                "turnout_pct": 58.53
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Dr. Chandra Sen Jadon",
+                "winner_party": "BJP",
+                "winner_votes": 495819,
+                "winner_pct": 46.09,
+                "runner_up": "Akshay Yadav",
+                "runner_party": "SP",
+                "runner_votes": 467038,
+                "runner_pct": 43.41,
+                "margin_votes": 28781,
+                "margin_pct": 2.68,
+                "nota_votes": 6676,
+                "nota_pct": 0.62,
+                "turnout_pct": 60.13
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Akshay Yadav",
+                "winner_party": "SP",
+                "winner_votes": 534583,
+                "winner_pct": 48.4,
+                "runner_up": "Prof. S. P. Singh Baghel",
+                "runner_party": "BJP",
+                "runner_votes": 420524,
+                "runner_pct": 38.07,
+                "margin_votes": 114059,
+                "margin_pct": 10.33,
+                "nota_votes": 4654,
+                "nota_pct": 0.42,
+                "turnout_pct": 67.49
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Akhilesh Yadav",
+                "winner_party": "SP",
+                "winner_votes": 287011,
+                "winner_pct": 41.91,
+                "runner_up": "Prof. S. P. Singh Baghel",
+                "runner_party": "BSP",
+                "runner_votes": 219710,
+                "runner_pct": 32.08,
+                "margin_votes": 67301,
+                "margin_pct": 9.83,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 48.16
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Ram Ji Lal Suman",
+                "winner_party": "SP",
+                "winner_votes": 212383,
+                "winner_pct": 40,
+                "runner_up": "Kishori Lal Mahaur",
+                "runner_party": "BJP",
+                "runner_votes": 157595,
+                "runner_pct": 29.7,
+                "margin_votes": 54788,
+                "margin_pct": 10.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": null
+            },
+            "1999": {
+                "year": 1999,
+                "winner": "Ram Ji Lal Suman",
+                "winner_party": "SP",
+                "winner_votes": 289459,
+                "winner_pct": 49.6,
+                "runner_up": "Indal Singh",
+                "runner_party": "BJP",
+                "runner_votes": 206091,
+                "runner_pct": 35.3,
+                "margin_votes": 88930,
+                "margin_pct": 60,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 95
+            }
+        }
+    }
+}

@@ -1,0 +1,531 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 140,
+        "starred_count": 15,
+        "unstarred_count": 125,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "District Value Addition Index",
+                "type": "Unstarred",
+                "ministry": "Food Processing Industries",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "National Critical Mineral Mission",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3944_fg2TiS.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Technology Driven Crop Monitoring System",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3688_xyvxLO.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Protection of Cultural Heritage and Traditional Artists under KSVY",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3530_OBzZvI.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Implementation of One Stop Centres",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3349_WWfIkA.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Promotion of Sustainable Aviation Fuel",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3003_3BMJJk.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Deployment of Small Modular Reactors",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2793_1edIAs.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Strengthening Cooperative Societies",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2708_buCT5C.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Integration of Skill Development and Vocational Courses in HEIs",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2470_9k4p6P.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Medical Tourism",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2222_lGTD0t.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "MSMEs Cluster Development Programme",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2051_94odwt.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Nuclear Energy Mission",
+                "type": "Unstarred",
+                "ministry": "Prime Minister",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1775_WwpJ4R.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Cooperative Sugar Mill",
+                "type": "Unstarred",
+                "ministry": "Cooperation",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1539_iHVFIa.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Pradhan Mantri Kaushal Vikas Yojana 4.0",
+                "type": "Unstarred",
+                "ministry": "Skill Development and Entrepreneurship",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1309_GWlYdn.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Establishment of National Level Research and Training Yoga Institutes",
+                "type": "Unstarred",
+                "ministry": "AYUSH",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU968_gU6Epy.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "20,238,0,2,7",
+        "allocated_cr": 16.55,
+        "expenditure_cr": 3.67,
+        "works_recommended": 564,
+        "works_sanctioned": 350,
+        "works_completed": 51,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/176918-1.4 Construction of common work sheds \/ common covered sitting area",
+                "description": "construction of sitting area at vyayam shala parisar contact person sh sonu maharaj mobile no 9685760911",
+                "agency": "Narsimhapur(DISTRICT COLLECTOR NARSINGHPUR_IDA)",
+                "amount_lakh": 2,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174547-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name pawan veragi son of suresh veragi contact no 8349804480",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174546-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name sh sunil ahirwarson of radhelal ahirwar, contact no 9893222009",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174543-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name sh priysnshu gharu son of sh naresh kumar gharu, contact no 9179161118",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174542-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name sh vimlesh kumar son of sukhai , contact no 9770608587",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174540-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name sh. rohit sarathe son of sh dhanraj sarathe, contact no 7024381795",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174530-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name sh. sachin choudhary son of sh vijay ram choudhary, contact no 9109637001",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174461-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name shri kunjilala son of hajarilal, contact no",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174309-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name pinki malviya wife of shri ram narayan, mobile no 6263547528",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174308-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name ram narayan son of nank ram, contact no 9893375961",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174307-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name pramod singh rajput son of sardar singh rajput mobile no 6260062080",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174306-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name gayatri yadav son of rajaram yadav , mobile no 7723869998",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174303-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name lata bakalwar daughter of shyamlal bakalwar, 6060008772",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174301-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name kailash kumar patel son of gaya prasad, mobile no 7024860540, 9171167603",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/174304-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name deni pal madhu son of chandragopal madhu , mobile no 9584566595",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/163338-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name sh. ramakant meena son of sh. deviram meena, having disability, contact no 9893514154",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/161506-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name shree ramesh meena son of ramsingh meena , having disability,  lakhan meena son contact no9098948367",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/161504-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name smt sheela gour wife of ashok gour, having disability, contact person sheela gour 7509001988",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/161488-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "benficiary name shree pratap singh son of mulchand having disability contact no 8462973854",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18104\/2025-2026\/154271-8.7 Purchasing prosthetics, wheel chairs, tricycles (manual \/ motorized), e-scooties, hearing aids",
+                "description": "beneficiary name manoj kumar soni son of komal singh soni having disability, contact no 9406953298",
+                "agency": "NARMADAPURAM(DISTRICT COLLECTOR NARMADAPURAM_IDA)",
+                "amount_lakh": 0.95,
+                "date": "",
+                "letter_no": "LN\/MP18104\/2024-2025\/8"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Hoshangabad_Lok_Sabha_constituency",
+        "swing_count": 7,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "Hari Vishnu Kamath",
+                "party": "Praja Socialist Party"
+            },
+            {
+                "year": "1967",
+                "member": "Nitiraj Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1971",
+                "member": "Nitiraj Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Hari Vishnu Kamath",
+                "party": "Janata Party"
+            },
+            {
+                "year": "1980",
+                "member": "Rameshwar Neekhra",
+                "party": "Indian National Congress (I)"
+            },
+            {
+                "year": "1984",
+                "member": "Rameshwar Neekhra",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Sartaj Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1991",
+                "member": "Sartaj Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1996",
+                "member": "Sartaj Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Sartaj Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1999",
+                "member": "Sundar Lal Patwa",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2004",
+                "member": "Sartaj Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Uday Pratap Singh",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Uday Pratap Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Uday Pratap Singh",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Darshan Singh Choudhary",
+                "party": "Bharatiya Janata Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Darshan Singh Choudhary",
+                "winner_party": "BJP",
+                "winner_votes": 812147,
+                "winner_pct": 64.99,
+                "runner_up": "Sanjay Sharma Sanju Bhaiya",
+                "runner_party": "INC",
+                "runner_votes": 313803,
+                "runner_pct": 30.44,
+                "margin_votes": 431696,
+                "margin_pct": 34.55,
+                "nota_votes": 14936,
+                "nota_pct": 1.2,
+                "turnout_pct": 67.21
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Uday Pratap Singh",
+                "winner_party": "BJP",
+                "winner_votes": 877927,
+                "winner_pct": 69.35,
+                "runner_up": "Shailendra Diwan",
+                "runner_party": "INC",
+                "runner_votes": 324245,
+                "runner_pct": 25.61,
+                "margin_votes": 553682,
+                "margin_pct": 43.74,
+                "nota_votes": 18413,
+                "nota_pct": 1.45,
+                "turnout_pct": 74.22
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Uday Pratap Singh",
+                "winner_party": "BJP",
+                "winner_votes": 669128,
+                "winner_pct": 64.89,
+                "runner_up": "Devendra Patel (Guddu)",
+                "runner_party": "INC",
+                "runner_votes": 279168,
+                "runner_pct": 27.07,
+                "margin_votes": 389960,
+                "margin_pct": 37.82,
+                "nota_votes": 18741,
+                "nota_pct": 1.82,
+                "turnout_pct": 65.76
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Uday Pratap Singh",
+                "winner_party": "INC",
+                "winner_votes": 339496,
+                "winner_pct": 47.73,
+                "runner_up": "Rampal Singh",
+                "runner_party": "BJP",
+                "runner_votes": 320251,
+                "runner_pct": 45.03,
+                "margin_votes": 19245,
+                "margin_pct": 2.7,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 54.82
+            }
+        }
+    }
+}

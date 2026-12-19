@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 97
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 87
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 95
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 93
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 96
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 95
+            }
+        ],
+        "total_questions": 132,
+        "starred_count": 15,
+        "unstarred_count": 117,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "E20 Fuel Policy",
+                "type": "Unstarred",
+                "ministry": "Petroleum and Natural Gas",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "New Railway Lines In Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4124_8GlJNe.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "MSP for Banana",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3903_1mNVGM.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Impact of Deficient Rainfall on Kharif Crops",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2759_M8oWDA.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Wholesale Price Inflation",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2504_ea6s6h.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Out-of-Pocket Expenditure on Cancer and Cardiac Treatment",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2152_RGdKu2.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Establishment of Passport Office",
+                "type": "Unstarred",
+                "ministry": "External Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2269_kpMHrS.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Redevelopment of Colonies in Delhi",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1958_jGEy2L.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Monitoring Illegal Sand Mining in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Mines",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1718_v6kXiX.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "PDS in Assam",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1826_VpCHJ2.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Funds for Prevention of Floods",
+                "type": "Unstarred",
+                "ministry": "Home Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1602_HCAohJ.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Closure of Government Schools",
+                "type": "Unstarred",
+                "ministry": "Education",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1374_a5h0CI.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Shortage of Fertilizers in Uttar Pradesh",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1118_dhngdr.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "Redevelopment of Colonies in Delhi",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU726_23KTWZ.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Details of Vacancies in Railways",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU654_0pHrRf.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "33,475,0,2,7",
+        "allocated_cr": 14.7,
+        "expenditure_cr": 9.29,
+        "works_recommended": 209,
+        "works_sanctioned": 192,
+        "works_completed": 151,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/158853-10.6 Street lights",
+                "description": "one  Semi high mast street lights (6 lights 200watt)every village",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 1.74,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/11"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/158858-10.6 Street lights",
+                "description": "one semi high mast lights (6 lights 200 watt)in every village",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 1.74,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/12"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/158875-10.6 Street lights",
+                "description": "one semi high mast lights (6 lights 200 watt)in every village",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 1.74,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/14"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/158867-10.6 Street lights",
+                "description": "one semi High mast lights (6 lights 200 watt )in every village",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 1.74,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/13"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/158827-10.6 Street lights",
+                "description": "one semi high mast light (06 Lights 200 watt) in every village",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 1.75,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/9"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/158823-10.6 Street lights",
+                "description": "one semi high mast light every ward",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 1.75,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/8"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/158817-10.6 Street lights",
+                "description": "one semi high mast light in every village",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 1.74,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/7"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/158836-10.6 Street lights",
+                "description": "one semi high mast light(6 light 200 watt)in every village",
+                "agency": "SITAPUR(DISTRICT MAGISTRATE SITAPUR_IDA)",
+                "amount_lakh": 1.75,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/10"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/160838-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Mitauli ke gram Mitauli me Rajepur marg par Sadik Ali kalandar ke makan se Nattharam ke makan tak CC road with drainage work - 37 Mtr.",
+                "agency": "KHERI(DISTRICT MAGISTRAE KHERI_IDA)",
+                "amount_lakh": 4.07,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/160867-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Kumbhi (Gola) ke Gram Panchayat Sehruwa me puliya se Washim Pradhan ke makan tak CC road with drainage work- 60 Mtr.",
+                "agency": "KHERI(DISTRICT MAGISTRAE KHERI_IDA)",
+                "amount_lakh": 6.38,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/17"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/160839-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Behjam ke Bhareta me Vishambhar Dayal ke makan se Kishori Lal Bhargav ke makan tak CC road with drainage work -121 Mtr.",
+                "agency": "KHERI(DISTRICT MAGISTRAE KHERI_IDA)",
+                "amount_lakh": 10.33,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/16"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/160868-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Mitauli ke Gram Panchayat Mitauli me Odara marg Rafeeq ke makan se Bharat wa Sarif ke makan ko Jodte huae  Monu ke makan tak CC road with drainage work- 245 Mtr.",
+                "agency": "KHERI(DISTRICT MAGISTRAE KHERI_IDA)",
+                "amount_lakh": 25.9,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/18"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/160872-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Behjam ke Gram Panchayat Lohati Majara Saraiyan me Mumtaj ke makan se Rahuf ke makan hote huye  Madara ke makan tak CC road with drainage work- 120 Mtr.",
+                "agency": "KHERI(DISTRICT MAGISTRAE KHERI_IDA)",
+                "amount_lakh": 14.3,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/22"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/160870-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Behjam ke Gram Maligaon me Razi ke makan se Prathmik Vidyalaya tak CC road with drainage work- 180 Mtr.",
+                "agency": "KHERI(DISTRICT MAGISTRAE KHERI_IDA)",
+                "amount_lakh": 18.83,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/20"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/160871-11.9 Construction of roads, link roads, pathways or any other road with or without drainage system",
+                "description": "Block Behjam ke Gram Panchayat Rari me Anis ke makan se Zaheer ke makan tak CC road with drainage work- 193 Mtr.",
+                "agency": "KHERI(DISTRICT MAGISTRAE KHERI_IDA)",
+                "amount_lakh": 18.23,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/161055-10.2 Lighting of public spaces",
+                "description": "One semi high mast light(6 lights 200watt)in every village",
+                "agency": "KHERI(DISTRICT MAGISTRAE KHERI_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/26"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/161063-10.2 Lighting of public spaces",
+                "description": "One Semi Hight Mast light (6 Lights 200 Watt)in Every village",
+                "agency": "KHERI(DISTRICT MAGISTRAE KHERI_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/28"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/161057-10.2 Lighting of public spaces",
+                "description": "One semi High Mast light(6lights 200 watt) in Unchgaon Bazar me",
+                "agency": "KHERI(DISTRICT MAGISTRAE KHERI_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/27"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/161077-10.2 Lighting of public spaces",
+                "description": "One Semi high mast light (6 lights 200 watt )Virsinhpur me jama masjid ke pass",
+                "agency": "KHERI(DISTRICT MAGISTRAE KHERI_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP18212\/2024-2025\/161133-10.2 Lighting of public spaces",
+                "description": "One Semi High Mast light( 6 lights 200 watt )in Every Village",
+                "agency": "KHERI(DISTRICT MAGISTRAE KHERI_IDA)",
+                "amount_lakh": 1.66,
+                "date": "",
+                "letter_no": "LN\/MP18212\/2024-2025\/42"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Dhaurahra_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "Bharatiya Janata Party",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "Jitin Prasada",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "Rekha Verma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Rekha Verma",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2024",
+                "member": "Anand Bhadauriya",
+                "party": "Samajwadi Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Anand Bhadauriya",
+                "winner_party": "SP",
+                "winner_votes": 443743,
+                "winner_pct": 39.91,
+                "runner_up": "Rekha Verma",
+                "runner_party": "BJP",
+                "runner_votes": 439294,
+                "runner_pct": 39.51,
+                "margin_votes": 4449,
+                "margin_pct": 0.4,
+                "nota_votes": 7144,
+                "nota_pct": 0.64,
+                "turnout_pct": 64.54
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Rekha Verma",
+                "winner_party": "BJP",
+                "winner_votes": 512905,
+                "winner_pct": 48.21,
+                "runner_up": "Arshad Ilyas Siddiqui",
+                "runner_party": "BSP",
+                "runner_votes": 352294,
+                "runner_pct": 33.12,
+                "margin_votes": 160611,
+                "margin_pct": 15.09,
+                "nota_votes": 10798,
+                "nota_pct": 1.02,
+                "turnout_pct": 64.69
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "Rekha Verma",
+                "winner_party": "BJP",
+                "winner_votes": 360357,
+                "winner_pct": 33.99,
+                "runner_up": "Daud Ahmad",
+                "runner_party": "BSP",
+                "runner_votes": 234682,
+                "runner_pct": 22.13,
+                "margin_votes": 125675,
+                "margin_pct": 11.85,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 68.05
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Jitin Prasada",
+                "winner_party": "INC",
+                "winner_votes": 391391,
+                "winner_pct": 51.5,
+                "runner_up": "Rajesh Verma",
+                "runner_party": "BSP",
+                "runner_votes": 206882,
+                "runner_pct": 27.2,
+                "margin_votes": 184509,
+                "margin_pct": 24.3,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 59.8
+            }
+        }
+    }
+}

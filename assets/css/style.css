@@ -39,7 +39,16 @@ html {
     scroll-behavior: smooth;
 }
 
-/* Official A4 PDF Dossier Print Stylesheet */
+/* Supplemental utility classes not present in precompiled tailwind.min.css */
+.mt-2\.5 { margin-top: 0.625rem; }
+.space-y-0\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.125rem; }
+.bg-emerald-200 { background-color: #a7f3d0; }
+.align-top { vertical-align: top; }
+.stroke-linejoin-round { stroke-linejoin: round; }
+.hover\:bg-blue-50:hover { background-color: #eff6ff; }
+.hover\:border-blue-300:hover { border-color: #93c5fd; }
+.hover\:bg-cyan-50:hover { background-color: #ecfeff; }
+.hover\:border-cyan-300:hover { border-color: #67e8f9; }
 @media print {
     header, footer, section.shadow-inner, .print\:hidden {
         display: none !important;

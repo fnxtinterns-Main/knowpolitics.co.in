@@ -1,0 +1,471 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 82
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 32
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 80
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 71
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 67
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 85
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 90
+            }
+        ],
+        "total_questions": 107,
+        "starred_count": 10,
+        "unstarred_count": 97,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Status of Expansion of NH-32",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Non-Compliance Of E-Commerce Platforms With Dark Patterns",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3979_oC7K33.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Anganwadi-cum-Creches in Bihar",
+                "type": "Unstarred",
+                "ministry": "Women and Child Development",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3299_gxzkoi.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Exclusion of Certain Indicators in NFHS - 6",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2098_PWwIE8.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Impact of West Asia Conflict on Kovilpatti Peanut Candy MSMEs",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1972_lE3NnR.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "NCCR Studies on Microplastic Pollution",
+                "type": "Unstarred",
+                "ministry": "Earth Sciences",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1620_NnzXgz.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Shrimp Consignments Export",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1592_DyvJSp.pdf?source=lsapps"
+            },
+            {
+                "date": "24.07.2026",
+                "title": "Use of Diabetes Drug Ozempic",
+                "type": "Unstarred",
+                "ministry": "Health and Family Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1122_rSHqFl.pdf?source=lsapps"
+            },
+            {
+                "date": "23.07.2026",
+                "title": "CSR Projects undertaken by PSUs in Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Power",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU855_QphYWD.pdf?source=lsapps"
+            },
+            {
+                "date": "22.07.2026",
+                "title": "Implementation of India Semiconductor Mission",
+                "type": "Starred",
+                "ministry": "Electronics and Information Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AS41_YLPhrF.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "FDI Inflow",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU328_ieUsLp.pdf?source=lsapps"
+            },
+            {
+                "date": "21.07.2026",
+                "title": "Status of GI Tag for Thoothukudi Pearl",
+                "type": "Unstarred",
+                "ministry": "Commerce and Industry",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU436_xWAprL.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Declining Share of Tax Devolution to Tamil Nadu",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU59_RBV1tq.pdf?source=lsapps"
+            },
+            {
+                "date": "20.07.2026",
+                "title": "Retrospective Environmental Clearance for Projects",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU168_r0ulfV.pdf?source=lsapps"
+            },
+            {
+                "date": "12.02.2026",
+                "title": "ULBs Equipped with Mechanised Cleaning Equipments",
+                "type": "Unstarred",
+                "ministry": "Housing and Urban Affairs",
+                "url": "https:\/\/sansad.in\/getFile\/loksabhaquestions\/annex\/187\/AU2149_sten5L.pdf?source=pqals"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "30,393,0,2,7",
+        "allocated_cr": 14.98,
+        "expenditure_cr": 6.78,
+        "works_recommended": 58,
+        "works_sanctioned": 56,
+        "works_completed": 22,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2024-2025\/150087-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Anganwadi centre at Punnakayal Panchayat in Alwarthirunagari Union",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 17.49,
+                "date": "",
+                "letter_no": "LN\/MP458\/2024-2025\/76"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2025-2026\/157129-9.2 Construction of water tanks",
+                "description": "Construction of 60,000 Litre Capacity GLR  at Cambellabad Panchayat in Alwarthirunagari Panchayat Union",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 9.5,
+                "date": "",
+                "letter_no": "LN\/MP458\/2024-2025\/82"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2025-2026\/150052-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Arunthathiyar Street in Mettilpatti Village and Panchayat in Pudur panchayat Union",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 20,
+                "date": "",
+                "letter_no": "LN\/MP458\/2024-2025\/74"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2025-2026\/153610-6.1 Construction of buildings for creches and anganwadies",
+                "description": "Construction of Anganwadi at  R.C.Church Area Therespuram North zone Thoothukudi Corporation - Ward 8",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 15.91,
+                "date": "",
+                "letter_no": "LN\/MP458\/2024-2025\/78"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2025-2026\/153616-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "Construction of Ration Shop Building at Chatram Street Opp. Arignar Anna Mandapam East zone Thoothukudi Corporation - Ward 38",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 14,
+                "date": "",
+                "letter_no": "LN\/MP458\/2024-2025\/80"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2025-2026\/153614-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "Construction of Ration Shop Building at Levingipuram South zone Thoothukudi Corporation - Ward 45",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 14,
+                "date": "",
+                "letter_no": "LN\/MP458\/2024-2025\/79"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2025-2026\/180092-1.5 Construction of community centers and community halls",
+                "description": "Construction of Multi Purpose Hall at Paneerkulam Village and Panchayat in Kayathar Panchayat Union",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 39.99,
+                "date": "",
+                "letter_no": "LN\/MP458\/2024-2025\/83"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2025-2026\/180146-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus Shelter at near Vattakovil ECR Road Ward No. 5 in Thoothukudi Corporation",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 4,
+                "date": "",
+                "letter_no": "LN\/MP458\/2024-2025\/84"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2025-2026\/149731-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Kodukkamparai Panchayat in Kovilpatti Panchayat Union",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 39.97,
+                "date": "",
+                "letter_no": "LN\/MP458\/2024-2025\/68"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2025-2026\/149728-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of 2 Class Rooms at  St. Joseph Primary School Pothakalanvilai Village Sasthavinallur Panchayat Sathankulam Panchayat Union",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 35.97,
+                "date": "",
+                "letter_no": "LN\/MP458\/2024-2025\/67"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2025-2026\/150051-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Arunthathiyar street in Sivagnanapuram Village and Panchayat in Vilathikulam Panchayat Union",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 19.99,
+                "date": "",
+                "letter_no": "LN\/MP458\/2024-2025\/73"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2025-2026\/219237-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Alwarkarkulam Village in Alwarkarkulam Panchayat in Karungulam Panchayat Union Tuticorin District",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 39.3,
+                "date": "",
+                "letter_no": "LN\/MP458\/2025-2026\/100"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2025-2026\/150048-1.5 Construction of community centers and community halls",
+                "description": "Construction of Community Hall at Pommaiahpuram Village in Sakkammalpuram Panchayat Vilathikulam Panchayat Union",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 40,
+                "date": "",
+                "letter_no": "LN\/MP458\/2024-2025\/72"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2025-2026\/225340-2.1 Construction of bus-sheds or bus-stops",
+                "description": "Construction of Bus shelter at Manthithoppu Village in Manthithoppu Panchayat in Kovilpatti Panchayat Union",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 6.95,
+                "date": "",
+                "letter_no": "LN\/MP458\/2025-2026\/109"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2026-2027\/225335-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "Construction of Ration Shop Building in Valluvar Nagar 23th Ward at Kovilpatti Municipality Tuticorin District",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 15,
+                "date": "",
+                "letter_no": "LN\/MP458\/2025-2026\/108"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2026-2027\/150074-9.2 Construction of water tanks",
+                "description": "Construction of 100000 litre capacity of OHT at Adithanar colony in Kayamozhi Panchayat in Tiruchendur Union",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 30,
+                "date": "",
+                "letter_no": "LN\/MP458\/2024-2025\/75"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2026-2027\/219236-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of 2 Class rooms at Government High School at Sundankottai in Pallakurichi Panchayat in Sathankulam Panchayat Union Tuticorin District",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 35.99,
+                "date": "",
+                "letter_no": "LN\/MP458\/2025-2026\/99"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2026-2027\/211390-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "Construction of Ration Shop Building at Thiravia Rathina Nagar Ward No. 15, in Thoothukudi Coroporation in Thoothukudi District",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP458\/2025-2026\/91"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2026-2027\/225327-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of 2 Class rooms for Holy Ghost Middle School in Manapad Manapad Panchayat Udangudi Panchayat Union Tuticorin District",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 31.55,
+                "date": "",
+                "letter_no": "LN\/MP458\/2025-2026\/95"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP458\/2026-2027\/211394-1.6 Construction of Government office buildings (Post office, Police station, Police chauki etc.)",
+                "description": "Construction of Ration Shop Building at Selseeni Colony Ward No. 49 Thoothukudi Coroporation in Thoothukudi District",
+                "agency": "Thoothukkudi(DISTRICT COLLECTOR THOOTHUKUDI_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP458\/2025-2026\/92"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Thoothukkudi_Lok_Sabha_constituency",
+        "swing_count": 2,
+        "dominant_party": "DMK",
+        "timeline": [
+            {
+                "year": "2009",
+                "member": "S. R. Jeyadurai",
+                "party": "DMK"
+            },
+            {
+                "year": "2014",
+                "member": "J. Jayasingh Thiyagaraj Natterjee",
+                "party": "AIADMK"
+            },
+            {
+                "year": "2019",
+                "member": "Kanimozhi Rajathi Karunanidhi",
+                "party": "DMK"
+            },
+            {
+                "year": "2024",
+                "member": "Kanimozhi Rajathi Karunanidhi",
+                "party": "DMK"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Kanimozhi Karunanidhi",
+                "winner_party": "DMK",
+                "winner_votes": 540729,
+                "winner_pct": 55.26,
+                "runner_up": "R. Sivasamy Velumani",
+                "runner_party": "ADMK",
+                "runner_votes": 147991,
+                "runner_pct": 15.12,
+                "margin_votes": 392738,
+                "margin_pct": 40.14,
+                "nota_votes": 9806,
+                "nota_pct": 1,
+                "turnout_pct": 66.88
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Kanimozhi Rajathi Karunanidhi",
+                "winner_party": "DMK",
+                "winner_votes": 563143,
+                "winner_pct": 56.77,
+                "runner_up": "Tamilisai Soundararajan",
+                "runner_party": "BJP",
+                "runner_votes": 215934,
+                "runner_pct": 21.77,
+                "margin_votes": 347209,
+                "margin_pct": 35,
+                "nota_votes": 9234,
+                "nota_pct": 0.93,
+                "turnout_pct": 69.43
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "J. Jayasingh Thiyagaraj Natterjee",
+                "winner_party": "AIADMK",
+                "winner_votes": 366052,
+                "winner_pct": 39.92,
+                "runner_up": "P. Jegan",
+                "runner_party": "DMK",
+                "runner_votes": 242050,
+                "runner_pct": 26.4,
+                "margin_votes": 124002,
+                "margin_pct": 13.52,
+                "nota_votes": 11447,
+                "nota_pct": 1.25,
+                "turnout_pct": 69.96
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "S. R. Jeyadurai",
+                "winner_party": "DMK",
+                "winner_votes": 311017,
+                "winner_pct": 47.4,
+                "runner_up": "Cynthia Pandian",
+                "runner_party": "AIADMK",
+                "runner_votes": 234368,
+                "runner_pct": 35.72,
+                "margin_votes": 76649,
+                "margin_pct": 11.68,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 69.13
+            }
+        }
+    }
+}

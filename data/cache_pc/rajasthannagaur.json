@@ -1,0 +1,552 @@
+{
+    "questions": {
+        "sessions": [
+            {
+                "session": "Monsoon Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2026",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2025",
+                "pct": 93
+            },
+            {
+                "session": "Monsoon Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "First Session of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2024 of 18th LS",
+                "pct": 100
+            },
+            {
+                "session": "Budget Session 2025",
+                "pct": 100
+            },
+            {
+                "session": "Winter Session 2024",
+                "pct": 100
+            }
+        ],
+        "total_questions": 167,
+        "starred_count": 13,
+        "unstarred_count": 154,
+        "recent_questions": [
+            {
+                "date": "13.08.2026",
+                "title": "Support to MSME Sector",
+                "type": "Unstarred",
+                "ministry": "Micro, Small and Medium Enterprises",
+                "url": "\/mptrack\/notfound"
+            },
+            {
+                "date": "12.08.2026",
+                "title": "Artificial Intelligence, Research And Innovation",
+                "type": "Unstarred",
+                "ministry": "Science and Technology",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU4073_B0tqAW.pdf?source=lsapps"
+            },
+            {
+                "date": "11.08.2026",
+                "title": "Gram Panchayats",
+                "type": "Unstarred",
+                "ministry": "Panchayati Raj",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3686_OOeXME.pdf?source=lsapps"
+            },
+            {
+                "date": "10.08.2026",
+                "title": "Fiscal Management and Rising Public Debt",
+                "type": "Unstarred",
+                "ministry": "Finance",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3499_Gy2INH.pdf?source=lsapps"
+            },
+            {
+                "date": "07.08.2026",
+                "title": "Life-saving Medicines",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3274_KS19hx.pdf?source=lsapps"
+            },
+            {
+                "date": "06.08.2026",
+                "title": "Accidents and Fatalities on Expressways",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU3169_LVfcD6.pdf?source=lsapps"
+            },
+            {
+                "date": "05.08.2026",
+                "title": "Hydro power Policy, 2008",
+                "type": "Unstarred",
+                "ministry": "New and Renewable Energy",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2778_HAEkMj.pdf?source=lsapps"
+            },
+            {
+                "date": "04.08.2026",
+                "title": "Development of Textile Industry in Rajasthan",
+                "type": "Unstarred",
+                "ministry": "Textiles",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2561_5W7STw.pdf?source=lsapps"
+            },
+            {
+                "date": "03.08.2026",
+                "title": "Declaration of Mangarh Dham as National Monument in Rajasthan",
+                "type": "Unstarred",
+                "ministry": "Culture",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2347_3i0pmy.pdf?source=lsapps"
+            },
+            {
+                "date": "31.07.2026",
+                "title": "Unavailability of Fertilizers",
+                "type": "Unstarred",
+                "ministry": "Chemicals and Fertilizers",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU2112_zfZCRf.pdf?source=lsapps"
+            },
+            {
+                "date": "30.07.2026",
+                "title": "Delay in Completion of Projects on NHs in Rajasthan",
+                "type": "Unstarred",
+                "ministry": "Road Transport and Highways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1935_Bs2l7w.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Foodgrains Damaged\/Destroyed in Godowns of FCI",
+                "type": "Unstarred",
+                "ministry": "Consumer Affairs, Food and Public Distribution",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1804_Bm7WoW.pdf?source=lsapps"
+            },
+            {
+                "date": "29.07.2026",
+                "title": "Doubling of Merta Road�Nagaur�Bikaner Railway Section",
+                "type": "Unstarred",
+                "ministry": "Railways",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1810_VkIAKW.pdf?source=lsapps"
+            },
+            {
+                "date": "28.07.2026",
+                "title": "Agricultural Input Subsidy for Horticulture Crops",
+                "type": "Unstarred",
+                "ministry": "Agriculture and Farmers Welfare",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1550_wdgQwW.pdf?source=lsapps"
+            },
+            {
+                "date": "27.07.2026",
+                "title": "Sariska Tiger Reserve and Nahargarh Sanctuary",
+                "type": "Unstarred",
+                "ministry": "Environment, Forest and Climate Change",
+                "url": "https:\/\/sansad.in\/getFile\/lsapps\/loksabhaquestions\/annex\/188\/AU1211_9QFNzM.pdf?source=lsapps"
+            }
+        ]
+    },
+    "mplads": {
+        "combo": "28,338,0,2,7",
+        "allocated_cr": 16.53,
+        "expenditure_cr": 7.34,
+        "works_recommended": 250,
+        "works_sanctioned": 237,
+        "works_completed": 188,
+        "works": [
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142452-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of One Class Room and Reparing and Painting work in  Govt. Primary School Char Meghwalo Ki Dhani ,Village Birloka",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 5.97,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/23"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/144924-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Shifting the high tension line passing over the population including Mahadev temple in the locality of Dewasi Samaj in Village-Run",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 1.24,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/29"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/145000-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Electrification work in hamlets of Premaram, Maduram, Jiwanram, Hariram, Dinesh etc. in village Dadhwada.",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 0.81,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/145018-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Electrification work in Madan Ram, Dhaglaram, Hariram, Babulal, Pappuram Meghwalo hamlets in village Dadhwada",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 2.35,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/31"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142432-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of One Class Room in Govt.Primary School Gujro ki dhani (Dhangdo ki ) in Village Rol Chandawta",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 7,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/21"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/145024-6.2 Construction of rooms and halls in school and colleges",
+                "description": "Construction of Digital Library in Govt.SS School,Gowa Kalan",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 13.94,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/32"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/144971-10.1 Improvement of electricity distribution infrastructure",
+                "description": "Electrification work in hamlets of Arjunram, Manohar, Pancharam and Malaram situated on Chibani road in village Kadlu",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 2.69,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/30"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142223-10.6 Street lights",
+                "description": "High Mask Light in Sadar Bazar Sankhwas (Outside Banshiwala Temple)",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 0.6,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142536-10.6 Street lights",
+                "description": "High mask light near residance of Motaram Suthar,Village- Narwa kalla",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 0.6,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/25"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142222-10.6 Street lights",
+                "description": "High Mask Light Outside Shri Bholaram Baba Temple Sankhwas",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 0.6,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142221-10.6 Street lights",
+                "description": "High Mask Light near Public Cemetery in Village Sankhwas",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 0.6,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142235-1.2 Construction of boundary walls of existing public and community buildings",
+                "description": "Construction Work of extension of boundary wall of public cemetery in village Sankhwas",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 5,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/15"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142523-10.6 Street lights",
+                "description": "High Mask Light near Shop of Bhagirath Singh in village narwa khurd",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 0.57,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142531-10.6 Street lights",
+                "description": "High Mask Light Near Gusai Ji Temple, Meghwalo ka Bas, Village- Narwa Kalla (S.C.Work)",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 0.58,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142525-10.6 Street lights",
+                "description": "High Mask Light Near Residance of Dunagrarm  Suthar (Aabadi Area)",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 0.57,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142532-10.6 Street lights",
+                "description": "High Mak Light Near Hanuman Ji Temple and Residance of Sawai Singh ,Narwa Khurd",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 0.57,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142526-10.6 Street lights",
+                "description": "High Mask Light Near Residance of Prakash Ram Suthar ,Village- Narwa Kalla",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 0.58,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142527-10.6 Street lights",
+                "description": "High Mask Light near residance of bularam suthar (aabadi area) in village narwa kalla",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 0.57,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142528-10.6 Street lights",
+                "description": "High mask light near shop of Najir (Aabadi Area) Village- Narwa kalla",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 0.58,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/24"
+            },
+            {
+                "status": "Completed",
+                "stage": "Completed",
+                "category": "Normal\/Others",
+                "activity": "WS\/MP386\/2024-2025\/142533-1.9 Crematoriums \/ Energy efficient crematoriums or structures on burial \/ cremation ground",
+                "description": "Construction of boundary wall of public cremation ground in village Narva Khurd",
+                "agency": "NAGAUR(DISTRICT COLLECTOR NAGAUR_IDA)",
+                "amount_lakh": 10,
+                "date": "",
+                "letter_no": "LN\/MP386\/2024-2025\/24"
+            }
+        ]
+    },
+    "history": {
+        "wiki_url": "https:\/\/en.wikipedia.org\/wiki\/Nagaur_Lok_Sabha_constituency",
+        "swing_count": 12,
+        "dominant_party": "Indian National Congress",
+        "timeline": [
+            {
+                "year": "1962",
+                "member": "S. K. Dey",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1967",
+                "member": "N. K. Somani",
+                "party": "Swatantra Party"
+            },
+            {
+                "year": "1971",
+                "member": "Nathuram Mirdha",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1977",
+                "member": "Nathuram Mirdha",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1980",
+                "member": "Nathuram Mirdha",
+                "party": "Indian National Congress (U)"
+            },
+            {
+                "year": "1984",
+                "member": "Ram Niwas Mirdha",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1989",
+                "member": "Nathuram Mirdha",
+                "party": "Janata Dal"
+            },
+            {
+                "year": "1991",
+                "member": "Nathuram Mirdha",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1996",
+                "member": "Nathuram Mirdha",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1997",
+                "member": "Bhanu Prakash Mirdha",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "1998",
+                "member": "Ram Raghunath Choudhary",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "1999",
+                "member": "Ram Raghunath Choudhary",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2004",
+                "member": "Bhanwar Singh Dangawas",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2009",
+                "member": "Jyoti Mirdha",
+                "party": "Indian National Congress"
+            },
+            {
+                "year": "2014",
+                "member": "C. R. Chaudhary",
+                "party": "Bharatiya Janata Party"
+            },
+            {
+                "year": "2019",
+                "member": "Hanuman Beniwal",
+                "party": "Rashtriya Loktantrik Party"
+            },
+            {
+                "year": "2024",
+                "member": "Hanuman Beniwal",
+                "party": "Rashtriya Loktantrik Party"
+            }
+        ],
+        "elections": {
+            "2024": {
+                "year": 2024,
+                "winner": "Hanuman Beniwal",
+                "winner_party": "OTH",
+                "winner_votes": 596955,
+                "winner_pct": 48.2,
+                "runner_up": "Jyoti Mirdha",
+                "runner_party": "BJP",
+                "runner_votes": 554730,
+                "runner_pct": 44.79,
+                "margin_votes": 42225,
+                "margin_pct": 3.41,
+                "nota_votes": 8771,
+                "nota_pct": 0.71,
+                "turnout_pct": 57.23
+            },
+            "2019": {
+                "year": 2019,
+                "winner": "Hanuman Beniwal",
+                "winner_party": "RLP",
+                "winner_votes": 660051,
+                "winner_pct": 54.79,
+                "runner_up": "Jyoti Mirdha",
+                "runner_party": "INC",
+                "runner_votes": 478791,
+                "runner_pct": 39.74,
+                "margin_votes": 181260,
+                "margin_pct": 15.06,
+                "nota_votes": 13049,
+                "nota_pct": 1.08,
+                "turnout_pct": 62.24
+            },
+            "2014": {
+                "year": 2014,
+                "winner": "C. R. Chaudhary",
+                "winner_party": "BJP",
+                "winner_votes": 414791,
+                "winner_pct": 41.31,
+                "runner_up": "Jyoti Mirdha",
+                "runner_party": "INC",
+                "runner_votes": 339573,
+                "runner_pct": 33.82,
+                "margin_votes": 75218,
+                "margin_pct": 7.49,
+                "nota_votes": 12185,
+                "nota_pct": 1.21,
+                "turnout_pct": 59.81
+            },
+            "2009": {
+                "year": 2009,
+                "winner": "Jyoti Mirdha",
+                "winner_party": "INC",
+                "winner_votes": 333261,
+                "winner_pct": 54.59,
+                "runner_up": "Bindu Chaudhary",
+                "runner_party": "BJP",
+                "runner_votes": 178124,
+                "runner_pct": 29.18,
+                "margin_votes": 155137,
+                "margin_pct": 25.44,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 41.03
+            },
+            "2004": {
+                "year": 2004,
+                "winner": "Bhanwar Singh Dangawas",
+                "winner_party": "BJP",
+                "winner_votes": 456789,
+                "winner_pct": 45.08,
+                "runner_up": "Ram Raghunath Choudhary",
+                "runner_party": "INC",
+                "runner_votes": 214006,
+                "runner_pct": 33.89,
+                "margin_votes": 70627,
+                "margin_pct": 11.19,
+                "nota_votes": null,
+                "nota_pct": null,
+                "turnout_pct": 44.02
+            }
+        }
+    }
+}
