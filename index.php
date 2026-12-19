@@ -133,40 +133,32 @@ include __DIR__ . '/includes/header.php';
                         <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">
                             <?php echo __t('select_state_ahead'); ?>
                         </p>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-xl">
-                            
-                            <!-- Bihar Button -->
-                            <a href="#report-card-section" onclick="document.getElementById('rc-state-select').value='bihar'; document.getElementById('rc-state-select').dispatchEvent(new Event('change'));" class="group relative flex items-center justify-between p-4 bg-stateBiharLight border-2 border-rose-200 hover:border-stateBihar rounded-xl shadow-sm hover:shadow-md transition-all">
-                                <div class="flex items-center gap-3">
-                                    <div class="w-10 h-10 rounded-lg bg-stateBihar text-white flex items-center justify-center font-bold text-sm shadow">
-                                        BR
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-xl">
+                            <?php
+                            $topStates = [
+                                ['slug' => 'delhi', 'code' => 'DL', 'name' => ($current_lang === 'hi') ? 'नई दिल्ली' : 'New Delhi', 'sub' => ($current_lang === 'hi') ? 'दिल्ली (NCT) • 7 MP' : 'Delhi (NCT) • 7 MP', 'box' => 'bg-blue-50/80 border-blue-200 hover:border-brandNavy', 'badge' => 'bg-brandNavy', 'txt' => 'text-brandNavy', 'subtxt' => 'text-blue-800'],
+                                ['slug' => 'uttar-pradesh', 'code' => 'UP', 'name' => ($current_lang === 'hi') ? 'उत्तर प्रदेश' : 'Uttar Pradesh', 'sub' => '80 MP', 'box' => 'bg-orange-50/80 border-orange-200 hover:border-brandOrange', 'badge' => 'bg-brandOrange', 'txt' => 'text-slateNavy', 'subtxt' => 'text-brandOrangeDark'],
+                                ['slug' => 'maharashtra', 'code' => 'MH', 'name' => ($current_lang === 'hi') ? 'महाराष्ट्र' : 'Maharashtra', 'sub' => '48 MP', 'box' => 'bg-amber-50/80 border-amber-200 hover:border-amber-600', 'badge' => 'bg-amber-600', 'txt' => 'text-slateNavy', 'subtxt' => 'text-amber-800'],
+                                ['slug' => 'west-bengal', 'code' => 'WB', 'name' => ($current_lang === 'hi') ? 'पश्चिम बंगाल' : 'West Bengal', 'sub' => '42 MP', 'box' => 'bg-cyan-50/80 border-cyan-200 hover:border-cyan-700', 'badge' => 'bg-cyan-700', 'txt' => 'text-slateNavy', 'subtxt' => 'text-cyan-800'],
+                                ['slug' => 'bihar', 'code' => 'BR', 'name' => __t('state_bihar'), 'sub' => '40 MP • 243 ' . __t('nav_mla'), 'box' => 'bg-stateBiharLight border-rose-200 hover:border-stateBihar', 'badge' => 'bg-stateBihar', 'txt' => 'text-stateBihar', 'subtxt' => 'text-rose-700'],
+                                ['slug' => 'jharkhand', 'code' => 'JH', 'name' => __t('state_jharkhand'), 'sub' => '14 MP • 81 ' . __t('nav_mla'), 'box' => 'bg-stateJharkhandLight border-emerald-200 hover:border-stateJharkhand', 'badge' => 'bg-stateJharkhand', 'txt' => 'text-stateJharkhand', 'subtxt' => 'text-emerald-700'],
+                            ];
+                            foreach ($topStates as $ts): ?>
+                                <a href="#report-card-section" onclick="document.getElementById('rc-state-select').value='<?php echo $ts['slug']; ?>'; document.getElementById('rc-state-select').dispatchEvent(new Event('change'));" class="group relative flex items-center justify-between p-3.5 <?php echo $ts['box']; ?> border-2 rounded-xl shadow-sm hover:shadow-md transition-all">
+                                    <div class="flex items-center gap-3 min-w-0">
+                                        <div class="w-10 h-10 rounded-lg <?php echo $ts['badge']; ?> text-white flex items-center justify-center font-bold text-sm shadow flex-shrink-0">
+                                            <?php echo $ts['code']; ?>
+                                        </div>
+                                        <div class="min-w-0">
+                                            <div class="text-base font-extrabold <?php echo $ts['txt']; ?> leading-tight truncate"><?php echo htmlspecialchars($ts['name']); ?></div>
+                                            <div class="text-xs <?php echo $ts['subtxt']; ?> font-medium truncate"><?php echo htmlspecialchars($ts['sub']); ?></div>
+                                        </div>
                                     </div>
-                                    <div>
-                                        <div class="text-lg font-extrabold text-stateBihar leading-tight"><?php echo __t('state_bihar'); ?></div>
-                                        <div class="text-xs text-rose-700 font-medium">(<?php echo __t('state_bihar_en'); ?>) • 243 <?php echo __t('nav_mla'); ?></div>
-                                    </div>
-                                </div>
-                                <svg class="w-5 h-5 text-stateBihar group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-                                </svg>
-                            </a>
-
-                            <!-- Jharkhand Button -->
-                            <a href="#report-card-section" onclick="document.getElementById('rc-state-select').value='jharkhand'; document.getElementById('rc-state-select').dispatchEvent(new Event('change'));" class="group relative flex items-center justify-between p-4 bg-stateJharkhandLight border-2 border-emerald-200 hover:border-stateJharkhand rounded-xl shadow-sm hover:shadow-md transition-all">
-                                <div class="flex items-center gap-3">
-                                    <div class="w-10 h-10 rounded-lg bg-stateJharkhand text-white flex items-center justify-center font-bold text-sm shadow">
-                                        JH
-                                    </div>
-                                    <div>
-                                        <div class="text-lg font-extrabold text-stateJharkhand leading-tight"><?php echo __t('state_jharkhand'); ?></div>
-                                        <div class="text-xs text-emerald-700 font-medium">(<?php echo __t('state_jharkhand_en'); ?>) • 81 <?php echo __t('nav_mla'); ?></div>
-                                    </div>
-                                </div>
-                                <svg class="w-5 h-5 text-stateJharkhand group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-                                </svg>
-                            </a>
-
+                                    <svg class="w-5 h-5 <?php echo $ts['txt']; ?> group-hover:translate-x-1 transition-transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                                    </svg>
+                                </a>
+                            <?php endforeach; ?>
                         </div>
 
                         <!-- All India Map Feature Banner -->

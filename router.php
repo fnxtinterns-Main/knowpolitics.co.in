@@ -6,7 +6,7 @@ $uri = preg_replace('#/+#', '/', (string)$uri);
 $file = __DIR__ . $uri;
 
 // 0. Block direct access to sensitive files, SQL dumps, raw MP/MLA JSONs, citizen stores, includes, router, tests, and any PHP inside uploads/
-if (preg_match('#^/(\.env|\.ht|\.git|tests/|includes/|scripts/|router\.php|database/.*\.sql|data/backups/|data/mps_all_india\.json|data/mlas_all\.json|data/citizen_audits\.json|data/jan_mudda\.json|data/sync_log\.json|data/.*\.php|uploads/.*\.php)#i', $uri) || preg_match('#/(\.ht|\.env)#i', $uri)) {
+if (preg_match('#^/(\.env|\.ht|\.git|tests/|includes/|scripts/|router\.php|database/.*\.sql|data/backups/|data/mps_all_india\.json|data/mlas_all\.json|data/rs_all_india\.json|data/citizen_audits\.json|data/jan_mudda\.json|data/sync_log\.json|data/.*\.php|uploads/.*\.php)#i', $uri) || preg_match('#/(\.ht|\.env)#i', $uri)) {
     http_response_code(403);
     echo '403 Forbidden';
     exit;
@@ -53,6 +53,12 @@ if (preg_match('#^/mla/([a-zA-Z0-9_-]+)/?$#', $uri, $m)) {
 if (preg_match('#^/mp/([a-zA-Z0-9_-]+)/?$#', $uri, $m)) {
     $_GET['state'] = $m[1];
     require __DIR__ . '/mp.php';
+    exit;
+}
+
+if (preg_match('#^/rajya-sabha/([a-zA-Z0-9_-]+)/?$#', $uri, $m)) {
+    $_GET['state'] = $m[1];
+    require __DIR__ . '/rajya-sabha.php';
     exit;
 }
 

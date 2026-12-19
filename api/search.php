@@ -12,6 +12,7 @@ if (mb_strlen($q) < 2) {
 
 $mps = [];
 $mlas = [];
+$rs_mps = [];
 $is_pin_search = (bool)preg_match('/^\d{6}$/', $q);
 if ($is_pin_search) {
     $pinEntry = kp_lookup_pin_entry($q);
@@ -27,6 +28,7 @@ if ($is_pin_search) {
 if (empty($mps) && empty($mlas)) {
     $mps = array_slice(get_mps('all', $q, 5)['data'], 0, 5);
     $mlas = array_slice(get_mlas('all', $q, 5)['data'], 0, 5);
+    $rs_mps = array_slice(get_rs_mps('all', $q, 4)['data'], 0, 4);
 }
 
 $results = [];
@@ -59,6 +61,21 @@ foreach ($mlas as $m) {
         'score' => $metrics['score'],
         'grade' => $metrics['grade'],
         'url' => 'report-card?type=mla&name=' . urlencode($m['name']) . '&const=' . urlencode($m['constituency'])
+    ];
+}
+
+foreach ($rs_mps as $m) {
+    $results[] = [
+        'type' => 'RS MP',
+        'name' => $m['name'],
+        'constituency' => $m['constituency_en'],
+        'state' => $m['state'],
+        'party' => $m['party'] ?? '',
+        'image' => '',
+        'initials' => kp_avatar_initials($m['name']),
+        'score' => null,
+        'grade' => 'RS',
+        'url' => 'report-card?type=rs&name=' . urlencode($m['name']) . '&const=' . urlencode($m['constituency_en'])
     ];
 }
 

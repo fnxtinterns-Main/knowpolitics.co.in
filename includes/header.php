@@ -81,6 +81,9 @@ $canonical_url = kp_full_url(ltrim(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP
                     <a href="mp" class="<?php echo $nav_cls('mp'); ?>">
                         <?php echo __t('nav_mp'); ?>
                     </a>
+                    <a href="rajya-sabha" class="<?php echo $nav_cls('rajya-sabha'); ?>">
+                        <?php echo ($current_lang === 'hi') ? 'राज्यसभा' : 'Rajya Sabha'; ?>
+                    </a>
                     <a href="compare" class="<?php echo $nav_cls('compare'); ?>">
                         ⚔️ <?php echo __t('nav_compare'); ?>
                     </a>
@@ -128,6 +131,7 @@ $canonical_url = kp_full_url(ltrim(parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP
             <a href="constituency" class="block px-3 py-2 text-base <?php echo $active_page === 'constituency' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">🏛️ <?php echo ($current_lang === 'hi') ? 'लोकसभा सीटें' : '2024 Seats'; ?></a>
             <a href="mla" class="block px-3 py-2 text-base <?php echo $active_page === 'mla' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>"><?php echo __t('nav_mla'); ?></a>
             <a href="mp" class="block px-3 py-2 text-base <?php echo $active_page === 'mp' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>"><?php echo __t('nav_mp'); ?></a>
+            <a href="rajya-sabha" class="block px-3 py-2 text-base <?php echo $active_page === 'rajya-sabha' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">🏛️ <?php echo ($current_lang === 'hi') ? 'राज्यसभा सांसद' : 'Rajya Sabha MPs'; ?></a>
             <a href="compare" class="block px-3 py-2 text-base <?php echo $active_page === 'compare' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">⚔️ <?php echo __t('nav_compare'); ?></a>
             <a href="analytics" class="block px-3 py-2 text-base <?php echo $active_page === 'analytics' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">🏆 <?php echo ($current_lang === 'hi') ? 'इनसाइट्स व लीडरबोर्ड' : 'Insights & Leaderboards'; ?></a>
             <a href="surveys" class="block px-3 py-2 text-base <?php echo $active_page === 'surveys' ? 'font-bold text-brandTeal' : 'font-medium text-slate-700'; ?>">📊 <?php echo ($current_lang === 'hi') ? 'मतदाता सर्वेक्षण' : 'Survey Explorer'; ?></a>

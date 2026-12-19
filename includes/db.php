@@ -103,8 +103,8 @@ function kp_fuzzy_match_record($m, $q) {
 /**
  * Shared MySQL + Cached JSON loader for MPs and MLAs.
  */
-function kp_fetch_reps($table, $json_path, $json_col, $state_filter = 'all', $search_query = '', $limit = 0) {
-    $pdo = get_db_connection();
+function kp_fetch_reps($table, $json_path, $json_col, $state_filter = 'all', $search_query = '', $limit = 0, $json_source = 'Verified JSON Cache') {
+    $pdo = ($table !== null) ? get_db_connection() : null;
 
     if ($pdo !== null) {
         try {
@@ -162,7 +162,7 @@ function kp_fetch_reps($table, $json_path, $json_col, $state_filter = 'all', $se
     }
 
     return [
-        'source' => 'Verified JSON Cache',
+        'source' => $json_source,
         'data' => $out
     ];
 }
@@ -179,4 +179,11 @@ function get_mlas($state_filter = 'all', $search_query = '', $limit = 0) {
  */
 function get_mps($state_filter = 'all', $search_query = '', $limit = 0) {
     return kp_fetch_reps('mps', 'data/mps_all_india.json', 'election_2024', $state_filter, $search_query, $limit);
+}
+
+/**
+ * Fetch Rajya Sabha MPs with optional state/nominated filter and search query
+ */
+function get_rs_mps($state_filter = 'all', $search_query = '', $limit = 0) {
+    return kp_fetch_reps(null, 'data/rs_all_india.json', 'election_2024', $state_filter, $search_query, $limit, 'Rajya Sabha Secretariat Cache');
 }

@@ -55,9 +55,9 @@ $mpSql = file_get_contents('database/knowpolitics_mps.sql');
 assert_true(stripos($mlaSql, 'USE `knowpolitics`') === false && stripos($mpSql, 'USE `knowpolitics`') === false, "SQL dumps do not hardcode USE knowpolitics");
 
 // 6. Router blocks sensitive paths including double-slash bypass, nested .ht*, includes/, SQL dumps, raw MP/MLA JSONs, & uploads PHP execution
-foreach (['/.env', '/.env.example', '/.htaccess', '/uploads/.htaccess', '/includes/db.php', '/router.php', '/database/knowpolitics_mps.sql', '/database/knowpolitics_mlas.sql', '/data/mps_all_india.json', '/data/mlas_all.json', '/data/citizen_audits.json', '//data/citizen_audits.json', '/data/jan_mudda.json', '/uploads/issues/evil.php', '/tests/smoke.php'] as $badPath) {
+foreach (['/.env', '/.env.example', '/.htaccess', '/uploads/.htaccess', '/includes/db.php', '/router.php', '/database/knowpolitics_mps.sql', '/database/knowpolitics_mlas.sql', '/data/mps_all_india.json', '/data/mlas_all.json', '/data/rs_all_india.json', '/data/citizen_audits.json', '//data/citizen_audits.json', '/data/jan_mudda.json', '/uploads/issues/evil.php', '/tests/smoke.php'] as $badPath) {
     $uri = preg_replace('#/+#', '/', $badPath);
-    $blocked = preg_match('#^/(\.env|\.ht|\.git|tests/|includes/|scripts/|router\.php|database/.*\.sql|data/backups/|data/mps_all_india\.json|data/mlas_all\.json|data/citizen_audits\.json|data/jan_mudda\.json|data/sync_log\.json|data/.*\.php|uploads/.*\.php)#i', $uri) === 1 || preg_match('#/(\.ht|\.env)#i', $uri) === 1;
+    $blocked = preg_match('#^/(\.env|\.ht|\.git|tests/|includes/|scripts/|router\.php|database/.*\.sql|data/backups/|data/mps_all_india\.json|data/mlas_all\.json|data/rs_all_india\.json|data/citizen_audits\.json|data/jan_mudda\.json|data/sync_log\.json|data/.*\.php|uploads/.*\.php)#i', $uri) === 1 || preg_match('#/(\.ht|\.env)#i', $uri) === 1;
     assert_true($blocked, "Router blocks sensitive path: {$badPath}");
 }
 
@@ -257,6 +257,28 @@ $_GET = ['q' => '834001'];
 ob_start(); include 'search.php'; $pinSearchHtml = ob_get_clean();
 assert_true(strpos($pinSearchHtml, 'Ranchi') !== false && strpos($pinSearchHtml, 'Sanjay Seth') !== false, "search.php resolves PIN 834001 to Ranchi MP");
 $_GET = [];
+
+// Rajya Sabha MPs directory, dossier & search checks
+$rsAll = get_rs_mps('all')['data'];
+assert_true(count($rsAll) >= 230 && count($rsAll) <= 245, "Rajya Sabha dataset has " . count($rsAll) . " sitting MPs");
+ob_start(); include 'rajya-sabha.php'; $rsHtml = ob_get_clean();
+assert_true(strpos($rsHtml, 'Members of Parliament (Rajya Sabha)') !== false && strpos($rsHtml, 'Excel / CSV') !== false && strpos($rsHtml, 'MySQL .SQL Dump') === false, "rajya-sabha.php renders cleanly with CSV export only");
+
+$_GET = ['type' => 'rs', 'name' => 'Mallikarjun Kharge', 'const' => 'Karnataka (RS #1)'];
+ob_start(); include 'report-card.php'; $rsRcHtml = ob_get_clean();
+assert_true(
+    strpos($rsRcHtml, 'Rajya Sabha') !== false &&
+    strpos($rsRcHtml, 'sansad.in/rs/members') !== false &&
+    strpos($rsRcHtml, 'Rajya Sabha Term:') !== false &&
+    strpos($rsRcHtml, 'Rajya Sabha Profile (PRS)') !== false &&
+    strpos($rsRcHtml, '2024 ECI Seat Profile') === false,
+    "report-card.php renders Rajya Sabha MP dossier cleanly without Lok Sabha seat links"
+);
+$_GET = [];
+assert_true(count(get_rs_mps('nominated')['data']) === 12, "Rajya Sabha nominated filter returns 12 MPs");
+$rsSearch = shell_exec('php -r ' . escapeshellarg("parse_str('q=Kharge', \$_GET); include 'api/search.php';"));
+$rsSearchJson = json_decode((string)$rsSearch, true);
+assert_true(!empty(array_filter($rsSearchJson['results'] ?? [], fn($r) => ($r['type'] ?? '') === 'RS MP')), "api/search.php returns RS MP results for 'Kharge'");
 
 if (DB_ENABLED && get_db_connection() !== null) {
     assert_true(count(get_mps('delhi')['data']) === 7, "Live MySQL get_mps('delhi') returns 7 MPs");

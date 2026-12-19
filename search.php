@@ -8,6 +8,7 @@ $tab = isset($_GET['tab']) ? strtolower(trim($_GET['tab'])) : 'all';
 
 $all_mlas = get_mlas('all')['data'];
 $all_mps = get_mps('all')['data'];
+$all_rs_mps = get_rs_mps('all')['data'];
 $jan_mudda = kp_load_json_cached('data/jan_mudda.json');
 
 $matched_reps = [];
@@ -48,6 +49,14 @@ if ($query !== '') {
         foreach ($all_mlas as $m) {
             if (kp_fuzzy_match_record($m, $query)) {
                 $m['rep_type'] = 'MLA (Vidhan Sabha)';
+                $matched_reps[] = $m;
+            }
+        }
+
+        // Search Rajya Sabha MPs
+        foreach ($all_rs_mps as $m) {
+            if (kp_fuzzy_match_record($m, $query)) {
+                $m['rep_type'] = 'MP (Rajya Sabha)';
                 $matched_reps[] = $m;
             }
         }

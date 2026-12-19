@@ -5,6 +5,7 @@ require_once __DIR__ . '/includes/db.php';
 
 $all_mlas = get_mlas('all')['data'];
 $all_mps = get_mps('all')['data'];
+$all_rs_mps = get_rs_mps('all')['data'];
 $all_mudda = kp_load_json_cached('data/jan_mudda.json');
 
 $query_name = isset($_GET['name']) ? trim($_GET['name']) : '';
@@ -15,7 +16,13 @@ $type = isset($_GET['type']) ? strtolower(trim($_GET['type'])) : '';
 $rep = null;
 $rep_type = 'Representative';
 
-if ($type === 'mp' || $type === '') {
+if ($type === 'rs') {
+    $rep = kp_find_representative($all_rs_mps, $query_name, $query_const, $query_state) ?? ($all_rs_mps[0] ?? null);
+    if ($rep) {
+        $rep_type = ($current_lang === 'hi') ? 'राज्यसभा सांसद (Rajya Sabha)' : 'Member of Parliament (Rajya Sabha)';
+    }
+}
+if (!$rep && ($type === 'mp' || $type === '')) {
     $rep = kp_find_representative($all_mps, $query_name, $query_const, $query_state);
     if ($rep) {
         $rep_type = ($current_lang === 'hi') ? 'लोकसभा सांसद (18वीं लोकसभा)' : 'Member of Parliament (18th Lok Sabha)';
@@ -32,16 +39,17 @@ if (!$rep) {
     $rep_type = ($current_lang === 'hi') ? 'लोकसभा सांसद (18वीं लोकसभा)' : 'Member of Parliament (18th Lok Sabha)';
 }
 
-$isMP = (strpos($rep_type, 'Parliament') !== false || strpos($rep_type, 'लोकसभा') !== false);
-$metrics = kp_rep_metrics($rep, $isMP);
-$hierarchy = kp_get_constituency_hierarchy($rep, $isMP);
+$isRS = (($rep['house'] ?? '') === 'Rajya Sabha' || $type === 'rs');
+$isMP = !$isRS && (strpos($rep_type, 'Parliament') !== false || strpos($rep_type, 'लोकसभा') !== false);
+$metrics = kp_rep_metrics($rep, $isMP || $isRS);
+$hierarchy = $isRS ? ['assembly_seats' => [], 'parent_mp' => null] : kp_get_constituency_hierarchy($rep, $isMP);
 $unionRole = $isMP ? kp_get_union_role($rep) : null;
 $statePortals = kp_get_state_portals($rep['state'] ?? 'India');
 
 $const_name = $rep['constituency'] ?? '';
 $const_en = $rep['constituency_en'] ?? $const_name;
 $rep_state = $rep['state'] ?? 'India';
-$prs_link = !empty($rep['prs_url']) ? $rep['prs_url'] : 'https://prsindia.org/mptrack/18th-lok-sabha';
+$prs_link = !empty($rep['prs_url']) ? $rep['prs_url'] : ($isRS ? 'https://prsindia.org/mptrack/rajya-sabha' : 'https://prsindia.org/mptrack/18th-lok-sabha');
 
 $all_aff_details = kp_load_json_cached('data/affidavit_details.json');
 $aff_detail = (!empty($rep['myneta_url']) && isset($all_aff_details[$rep['myneta_url']])) ? $all_aff_details[$rep['myneta_url']] : null;
@@ -50,7 +58,8 @@ $mp_questions_data = $isMP ? kp_lookup_const_map('data/mp_questions.json', 'ques
 $mp_mplads_data = $isMP ? kp_lookup_const_map('data/mplads_works.json', 'mplads', $rep_state, $const_en) : null;
 
 $photo_url = !empty($rep['image']) ? $rep['image'] : '';
-$share_url = kp_full_url('report-card?type=' . ($isMP ? 'mp' : 'mla') . '&name=' . urlencode($rep['name']) . '&const=' . urlencode($const_en));
+$url_type = $isRS ? 'rs' : ($isMP ? 'mp' : 'mla');
+$share_url = kp_full_url('report-card?type=' . $url_type . '&name=' . urlencode($rep['name']) . '&const=' . urlencode($const_en));
 $compare_url = 'compare?rep1=' . urlencode(($isMP ? 'mp:' : 'mla:') . $rep['name'] . '|' . $const_en);
 
 $desc_bits = [];
@@ -73,8 +82,8 @@ include __DIR__ . '/includes/header.php';
             <div class="flex items-center gap-2 text-xs text-textMuted font-bold uppercase tracking-wider">
                 <a href="./" class="hover:text-brandTeal"><?php echo __t('nav_home'); ?></a>
                 <span>/</span>
-                <a href="<?php echo $isMP ? 'mp' : 'mla'; ?>" class="hover:text-brandTeal">
-                    <?php echo $isMP ? __t('nav_mp') : __t('nav_mla'); ?>
+                <a href="<?php echo $isRS ? 'rajya-sabha' : ($isMP ? 'mp' : 'mla'); ?>" class="hover:text-brandTeal">
+                    <?php echo $isRS ? (($current_lang === 'hi') ? 'राज्यसभा' : 'Rajya Sabha') : ($isMP ? __t('nav_mp') : __t('nav_mla')); ?>
                 </a>
                 <span>/</span>
                 <span class="text-slateNavy"><?php echo htmlspecialchars($rep['name']); ?></span>
@@ -204,18 +213,20 @@ include __DIR__ . '/includes/header.php';
                         >
                             <span>WhatsApp Share</span>
                         </a>
-                        <a
-                            href="constituency?const=<?php echo urlencode($const_en); ?>"
-                            class="inline-flex items-center gap-1.5 bg-blue-50 hover:bg-blue-100 text-brandNavy text-xs font-bold px-3.5 py-2.5 rounded-xl transition-all border border-blue-200"
-                        >
-                            <span>🏛️ 2024 ECI Seat Profile</span>
-                        </a>
-                        <a
-                            href="<?php echo htmlspecialchars($compare_url); ?>"
-                            class="inline-flex items-center gap-1.5 bg-brandNavy hover:bg-brandNavyDark text-white text-xs font-bold px-3.5 py-2.5 rounded-xl shadow-sm transition-all"
-                        >
-                            <span>⚔️ <?php echo ($current_lang === 'hi') ? 'तुलना करें' : 'Compare'; ?></span>
-                        </a>
+                        <?php if (!$isRS): ?>
+                            <a
+                                href="constituency?const=<?php echo urlencode($const_en); ?>"
+                                class="inline-flex items-center gap-1.5 bg-blue-50 hover:bg-blue-100 text-brandNavy text-xs font-bold px-3.5 py-2.5 rounded-xl transition-all border border-blue-200"
+                            >
+                                <span>🏛️ 2024 ECI Seat Profile</span>
+                            </a>
+                            <a
+                                href="<?php echo htmlspecialchars($compare_url); ?>"
+                                class="inline-flex items-center gap-1.5 bg-brandNavy hover:bg-brandNavyDark text-white text-xs font-bold px-3.5 py-2.5 rounded-xl shadow-sm transition-all"
+                            >
+                                <span>⚔️ <?php echo ($current_lang === 'hi') ? 'तुलना करें' : 'Compare'; ?></span>
+                            </a>
+                        <?php endif; ?>
                         <a
                             href="<?php echo htmlspecialchars($prs_link); ?>"
                             target="_blank"
@@ -224,13 +235,15 @@ include __DIR__ . '/includes/header.php';
                         >
                             <span>Official PRS Record ↗</span>
                         </a>
-                        <button
-                            type="button"
-                            onclick="navigator.clipboard?.writeText('<iframe src=&quot;<?php echo htmlspecialchars(kp_full_url('embed?type=' . ($isMP ? 'mp' : 'mla') . '&name=' . urlencode($rep['name']) . '&const=' . urlencode($const_en))); ?>&quot; width=&quot;100%&quot; height=&quot;220&quot; style=&quot;border:0;&quot;></iframe>'); this.textContent='✓ Embed Code Copied!';"
-                            class="inline-flex items-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold px-3.5 py-2.5 rounded-xl transition-all border border-slate-300"
-                        >
-                            <span>&lt;/&gt; Embed Widget</span>
-                        </button>
+                        <?php if (!$isRS): ?>
+                            <button
+                                type="button"
+                                onclick="navigator.clipboard?.writeText('<iframe src=&quot;<?php echo htmlspecialchars(kp_full_url('embed?type=' . ($isMP ? 'mp' : 'mla') . '&name=' . urlencode($rep['name']) . '&const=' . urlencode($const_en))); ?>&quot; width=&quot;100%&quot; height=&quot;220&quot; style=&quot;border:0;&quot;></iframe>'); this.textContent='✓ Embed Code Copied!';"
+                                class="inline-flex items-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold px-3.5 py-2.5 rounded-xl transition-all border border-slate-300"
+                            >
+                                <span>&lt;/&gt; Embed Widget</span>
+                            </button>
+                        <?php endif; ?>
                     </div>
                 </div>
 
@@ -282,12 +295,32 @@ include __DIR__ . '/includes/header.php';
                 </div>
             <?php endif; ?>
 
+            <?php if ($isRS): ?>
+                <div class="mt-5 p-4 rounded-2xl bg-gradient-to-r from-brandNavyDark to-brandNavy text-white flex flex-col md:flex-row md:items-center justify-between gap-3">
+                    <div>
+                        <div class="text-[10px] font-black uppercase tracking-wider text-amber-300">Rajya Sabha (Council of States) Tenure</div>
+                        <div class="text-sm sm:text-base font-black mt-0.5">
+                            Term: <?php echo htmlspecialchars($rep['term_start'] ?? '—'); ?> → <?php echo htmlspecialchars($rep['term_end'] ?? '—'); ?>
+                            <?php if (!empty($rep['field'])): ?> • Nominated Field: <?php echo htmlspecialchars($rep['field']); ?><?php endif; ?>
+                        </div>
+                        <div class="text-[11px] text-slate-300 mt-0.5">Rajya Sabha MPs are elected by State MLAs (or Nominated) for a 6-year term and represent <?php echo htmlspecialchars($rep_state); ?> in the Upper House.</div>
+                    </div>
+                    <a href="https://sansad.in/rs/members" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold flex-shrink-0 text-center transition-all">
+                        Rajya Sabha Sansad.in ↗
+                    </a>
+                </div>
+            <?php endif; ?>
+
             <!-- 3-Point Verified Record Summary -->
             <?php $heroEres = $metrics['election_result'] ?? null; $heroEyear = (int)($heroEres['election_year'] ?? ($isMP ? 2024 : ($rep_state === 'Bihar' ? 2025 : 2024))); ?>
             <div class="mt-5 p-4 rounded-2xl bg-slate-50 border border-slate-200 grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
                 <div class="flex items-start gap-2">
                     <span class="text-brandOrange font-black">1.</span>
-                    <div><strong class="text-slateNavy"><?php echo $heroEyear; ?> Mandate:</strong> <?php echo !empty($heroEres) ? (!empty($heroEres['unopposed']) ? "Declared Elected Unopposed in the {$heroEyear} Election (ECI)." : ('Won with ' . number_format((int)($heroEres['winner_votes'] ?? 0)) . ' votes (' . ($heroEres['winner_pct'] ?? '—') . '%), margin ' . number_format((int)($heroEres['margin_votes'] ?? 0)) . ' votes.')) : 'Official ECI constituency winner record verified.'; ?></div>
+                    <?php if ($isRS): ?>
+                        <div><strong class="text-slateNavy">Rajya Sabha Term:</strong> <?php echo htmlspecialchars($rep['term_start'] ?? '—'); ?> → <?php echo htmlspecialchars($rep['term_end'] ?? '—'); ?> (<?php echo htmlspecialchars($rep_state); ?><?php echo !empty($rep['field']) ? ', ' . htmlspecialchars($rep['field']) : ''; ?>).</div>
+                    <?php else: ?>
+                        <div><strong class="text-slateNavy"><?php echo $heroEyear; ?> Mandate:</strong> <?php echo !empty($heroEres) ? (!empty($heroEres['unopposed']) ? "Declared Elected Unopposed in the {$heroEyear} Election (ECI)." : ('Won with ' . number_format((int)($heroEres['winner_votes'] ?? 0)) . ' votes (' . ($heroEres['winner_pct'] ?? '—') . '%), margin ' . number_format((int)($heroEres['margin_votes'] ?? 0)) . ' votes.')) : 'Official ECI constituency winner record verified.'; ?></div>
+                    <?php endif; ?>
                 </div>
                 <div class="flex items-start gap-2">
                     <span class="text-brandOrange font-black">2.</span>
@@ -578,7 +611,7 @@ include __DIR__ . '/includes/header.php';
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                     <a href="<?php echo $isMP ? 'https://sansad.in/ls/questions/questions-and-answers' : htmlspecialchars($prs_link); ?>" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-2xl bg-blue-50 hover:bg-blue-100 border border-blue-200 font-bold text-brandNavy">
-                        🏛️ <?php echo $isMP ? 'Sansad.in Questions Archive ↗' : 'Assembly Questions (PRS) ↗'; ?>
+                        🏛️ <?php echo $isMP ? 'Sansad.in Questions Archive ↗' : ($isRS ? 'Rajya Sabha Profile (PRS) ↗' : 'Assembly Questions (PRS) ↗'); ?>
                     </a>
                     <a href="https://mplads.mospi.gov.in" target="_blank" rel="noopener noreferrer" class="p-3.5 rounded-2xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 font-bold text-emerald-900">
                         💰 MoSPI e-Sakshi Fund Ledger ↗

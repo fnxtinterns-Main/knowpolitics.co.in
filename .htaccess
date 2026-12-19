@@ -5,7 +5,7 @@
 
     # Security: Block access to .env, .ht*, .git, includes/, router, tests/, SQL dumps, raw MP/MLA JSONs, citizen data stores, and any PHP in data/ or uploads/
     RewriteRule (^|/)(\.env|\.ht|\.git) - [F,L,NC]
-    RewriteRule ^(tests/|includes/|scripts/|router\.php|database/.*\.sql|data/backups/|data/mps_all_india\.json|data/mlas_all\.json|data/citizen_audits\.json|data/jan_mudda\.json|data/sync_log\.json|data/.*\.php|uploads/.*\.php) - [F,L,NC]
+    RewriteRule ^(tests/|includes/|scripts/|router\.php|database/.*\.sql|data/backups/|data/mps_all_india\.json|data/mlas_all\.json|data/rs_all_india\.json|data/citizen_audits\.json|data/jan_mudda\.json|data/sync_log\.json|data/.*\.php|uploads/.*\.php) - [F,L,NC]
 
     # 1. API & Sitemap routes
     RewriteRule ^sitemap\.xml$ sitemap.php [L]
@@ -16,6 +16,7 @@
     RewriteRule ^state/([a-zA-Z0-9_-]+)/?$ states.php?state=$1 [QSA,L]
     RewriteRule ^mla/([a-zA-Z0-9_-]+)/?$ mla.php?state=$1 [QSA,L]
     RewriteRule ^mp/([a-zA-Z0-9_-]+)/?$ mp.php?state=$1 [QSA,L]
+    RewriteRule ^rajya-sabha/([a-zA-Z0-9_-]+)/?$ rajya-sabha.php?state=$1 [QSA,L]
 
     # 3. Redirect explicit .php requests to extensionless short URLs (301 Permanent)
     RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/([^.]+)\.php [NC]
