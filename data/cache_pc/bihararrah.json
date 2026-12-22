@@ -656,5 +656,18 @@
                 "turnout_pct": 65
             }
         }
+    },
+    "affidavit": {
+        "profession": "Bihar MLA",
+        "itr_latest": "Rs 3,57,566 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.4,
+        "immovable_cr": 0.51,
+        "ipc_sections": [
+            188,
+            353,
+            34
+        ],
+        "serious_crime": false
     }
 }

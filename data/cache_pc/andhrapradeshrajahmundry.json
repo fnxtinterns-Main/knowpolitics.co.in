@@ -623,5 +623,22 @@
                 "turnout_pct": 74.04
             }
         }
+    },
+    "affidavit": {
+        "profession": "Public Service",
+        "itr_latest": "Rs 2,80,200 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 12.8,
+        "immovable_cr": 49.7,
+        "ipc_sections": [
+            341,
+            143,
+            269,
+            271,
+            188,
+            290,
+            149
+        ],
+        "serious_crime": false
     }
 }

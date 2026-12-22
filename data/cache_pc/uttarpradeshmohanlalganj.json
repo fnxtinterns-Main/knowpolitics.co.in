@@ -623,5 +623,23 @@
                 "turnout_pct": 46.2
             }
         }
+    },
+    "affidavit": {
+        "profession": "Pensioner & Agricultre",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 0.34,
+        "immovable_cr": 2.49,
+        "ipc_sections": [
+            188,
+            143,
+            145,
+            341,
+            332,
+            336,
+            504,
+            506
+        ],
+        "serious_crime": true
     }
 }

@@ -719,5 +719,20 @@
                 "turnout_pct": 50.55
             }
         }
+    },
+    "affidavit": {
+        "profession": "Public Worker (Member of Parliament)",
+        "itr_latest": "Rs 4,44,000 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.53,
+        "immovable_cr": 0.71,
+        "ipc_sections": [
+            143,
+            145,
+            147,
+            283,
+            149
+        ],
+        "serious_crime": false
     }
 }

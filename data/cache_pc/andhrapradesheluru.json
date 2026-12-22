@@ -623,5 +623,20 @@
                 "turnout_pct": 76.99
             }
         }
+    },
+    "affidavit": {
+        "profession": "Business & Politician",
+        "itr_latest": "Rs 34,93,190 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 48.61,
+        "immovable_cr": 23.47,
+        "ipc_sections": [
+            147,
+            148,
+            324,
+            307,
+            149
+        ],
+        "serious_crime": true
     }
 }

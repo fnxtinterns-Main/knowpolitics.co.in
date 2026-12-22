@@ -528,5 +528,20 @@
                 "turnout_pct": 58.64
             }
         }
+    },
+    "affidavit": {
+        "profession": "MLA Salary and Property Rent",
+        "itr_latest": "Rs 4,96,230 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.64,
+        "immovable_cr": 1.25,
+        "ipc_sections": [
+            188,
+            "171H",
+            269,
+            270,
+            "351B"
+        ],
+        "serious_crime": true
     }
 }

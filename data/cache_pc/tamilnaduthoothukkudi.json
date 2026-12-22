@@ -467,5 +467,21 @@
                 "turnout_pct": 69.13
             }
         }
+    },
+    "affidavit": {
+        "profession": "Public Life",
+        "itr_latest": "Rs 1,58,34,637 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 39.6,
+        "immovable_cr": 20.81,
+        "ipc_sections": [
+            "120B",
+            420,
+            409,
+            468,
+            471,
+            193
+        ],
+        "serious_crime": true
     }
 }

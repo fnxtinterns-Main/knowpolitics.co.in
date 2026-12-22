@@ -618,5 +618,14 @@
                 "turnout_pct": 66.33
             }
         }
+    },
+    "affidavit": {
+        "profession": "Educationalist",
+        "itr_latest": "Rs 76,13,198 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 6.59,
+        "immovable_cr": 50.07,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

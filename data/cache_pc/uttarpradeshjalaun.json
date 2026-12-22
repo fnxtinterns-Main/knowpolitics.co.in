@@ -511,5 +511,14 @@
                 "turnout_pct": 58.78
             }
         }
+    },
+    "affidavit": {
+        "profession": "Advocate & Agriculture Income",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 0.46,
+        "immovable_cr": 6.9,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

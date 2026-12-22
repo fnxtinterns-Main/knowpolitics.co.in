@@ -537,5 +537,19 @@
                 "turnout_pct": 50.95
             }
         }
+    },
+    "affidavit": {
+        "profession": "Retired Defence Officer",
+        "itr_latest": "Rs 8,37,170 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 3.54,
+        "immovable_cr": 1.73,
+        "ipc_sections": [
+            143,
+            145,
+            341,
+            149
+        ],
+        "serious_crime": false
     }
 }

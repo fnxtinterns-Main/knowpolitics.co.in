@@ -511,5 +511,19 @@
                 "turnout_pct": 58.18
             }
         }
+    },
+    "affidavit": {
+        "profession": "MP Salary, Rent Income, Bank Interest",
+        "itr_latest": "Rs 13,68,375 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.2,
+        "immovable_cr": 2.4,
+        "ipc_sections": [
+            147,
+            148,
+            323,
+            506
+        ],
+        "serious_crime": true
     }
 }

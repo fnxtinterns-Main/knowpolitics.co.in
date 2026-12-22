@@ -703,5 +703,23 @@
                 "turnout_pct": 63.64
             }
         }
+    },
+    "affidavit": {
+        "profession": "Retd. Teacher",
+        "itr_latest": "Rs 3,23,155 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0,
+        "immovable_cr": 0.48,
+        "ipc_sections": [
+            147,
+            332,
+            353,
+            323,
+            504,
+            143,
+            341,
+            188
+        ],
+        "serious_crime": false
     }
 }

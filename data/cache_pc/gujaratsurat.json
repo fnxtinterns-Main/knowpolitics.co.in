@@ -698,5 +698,14 @@
                 "turnout_pct": null
             }
         }
+    },
+    "affidavit": {
+        "profession": "Textile (Clothing Industry)",
+        "itr_latest": "Rs 14,22,530 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 7.71,
+        "immovable_cr": 10.1,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

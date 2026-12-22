@@ -511,5 +511,14 @@
                 "turnout_pct": 55.05
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture & Contractor & Public Interest",
+        "itr_latest": "Rs 8,74,560 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.33,
+        "immovable_cr": 4.9,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

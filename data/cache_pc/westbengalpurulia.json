@@ -724,5 +724,27 @@
                 "turnout_pct": 39.27
             }
         }
+    },
+    "affidavit": {
+        "profession": "Cultivation",
+        "itr_latest": "Rs 7,12,800 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.06,
+        "immovable_cr": 0,
+        "ipc_sections": [
+            143,
+            188,
+            269,
+            341,
+            323,
+            506,
+            34,
+            147,
+            149,
+            332,
+            353,
+            186
+        ],
+        "serious_crime": true
     }
 }

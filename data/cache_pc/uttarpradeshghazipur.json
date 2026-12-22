@@ -405,5 +405,25 @@
                 "turnout_pct": 54.77
             }
         }
+    },
+    "affidavit": {
+        "profession": "Pension, Rent Income and Agriculture Income",
+        "itr_latest": "Rs 24,80,840 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 2.16,
+        "immovable_cr": 18.61,
+        "ipc_sections": [
+            "171F",
+            188,
+            147,
+            148,
+            149,
+            307,
+            302,
+            404,
+            "120B",
+            353
+        ],
+        "serious_crime": true
     }
 }

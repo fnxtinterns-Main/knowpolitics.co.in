@@ -543,5 +543,14 @@
                 "turnout_pct": 47.5
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture, Salary of M.P. and Business",
+        "itr_latest": "Rs 9,77,180 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.03,
+        "immovable_cr": 5.82,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

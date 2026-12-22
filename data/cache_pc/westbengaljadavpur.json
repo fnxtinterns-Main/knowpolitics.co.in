@@ -661,5 +661,20 @@
                 "turnout_pct": 57.13
             }
         }
+    },
+    "affidavit": {
+        "profession": "Professional Actress, Performer",
+        "itr_latest": "Rs 4,71,490 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.29,
+        "immovable_cr": 0.63,
+        "ipc_sections": [
+            153,
+            "153A",
+            506,
+            307,
+            "120B"
+        ],
+        "serious_crime": false
     }
 }

@@ -522,5 +522,18 @@
                 "turnout_pct": 43.38
             }
         }
+    },
+    "affidavit": {
+        "profession": "Politics, Social Worker, State Education Minister Indian Govt",
+        "itr_latest": "Rs 34,30,620 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 3.2,
+        "immovable_cr": 9.63,
+        "ipc_sections": [
+            269,
+            270,
+            34
+        ],
+        "serious_crime": false
     }
 }

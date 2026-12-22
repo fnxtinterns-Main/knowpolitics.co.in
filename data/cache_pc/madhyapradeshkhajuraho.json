@@ -522,5 +522,18 @@
                 "turnout_pct": 43.21
             }
         }
+    },
+    "affidavit": {
+        "profession": "Member of Parliament,Agriculture and Buisness",
+        "itr_latest": "Rs 10,56,520 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 1.84,
+        "immovable_cr": 3.08,
+        "ipc_sections": [
+            499,
+            500,
+            34
+        ],
+        "serious_crime": false
     }
 }

@@ -467,5 +467,14 @@
                 "turnout_pct": 42.65
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Worker\/Agriculture",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 0.9,
+        "immovable_cr": 1.31,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

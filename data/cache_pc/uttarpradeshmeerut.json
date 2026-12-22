@@ -580,5 +580,14 @@
                 "turnout_pct": 4
             }
         }
+    },
+    "affidavit": {
+        "profession": "Constultancy, Rent, Bank Interest & Profit",
+        "itr_latest": "Rs 61,02,850 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 5.96,
+        "immovable_cr": 8.48,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

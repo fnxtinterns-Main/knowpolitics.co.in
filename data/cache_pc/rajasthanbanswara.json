@@ -543,5 +543,19 @@
                 "turnout_pct": 48.51
             }
         }
+    },
+    "affidavit": {
+        "profession": "MLA Salary",
+        "itr_latest": "Rs 4,30,660 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.3,
+        "immovable_cr": 0.88,
+        "ipc_sections": [
+            143,
+            149,
+            188,
+            353
+        ],
+        "serious_crime": false
     }
 }

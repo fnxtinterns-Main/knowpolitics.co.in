@@ -677,5 +677,27 @@
                 "turnout_pct": null
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture & MLA Salary",
+        "itr_latest": "Rs 9,23,250 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 2.84,
+        "immovable_cr": 3.95,
+        "ipc_sections": [
+            269,
+            270,
+            271,
+            188,
+            "171F",
+            420,
+            406,
+            341,
+            342,
+            353,
+            290,
+            283
+        ],
+        "serious_crime": true
     }
 }

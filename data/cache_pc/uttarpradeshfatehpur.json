@@ -580,5 +580,14 @@
                 "turnout_pct": 586
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture, Advocacy, Social Worker",
+        "itr_latest": "Rs 14,78,290 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 2.34,
+        "immovable_cr": 2.59,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

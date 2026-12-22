@@ -729,5 +729,14 @@
                 "turnout_pct": 53.01
             }
         }
+    },
+    "affidavit": {
+        "profession": "Advocate and Social Worker",
+        "itr_latest": "Rs 22,60,320 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 2.16,
+        "immovable_cr": 24.74,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

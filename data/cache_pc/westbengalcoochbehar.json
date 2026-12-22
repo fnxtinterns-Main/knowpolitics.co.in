@@ -440,5 +440,20 @@
                 "turnout_pct": 83.6
             }
         }
+    },
+    "affidavit": {
+        "profession": "Retired Assistance Teacher of Adabari Manchhur Ali High School(H.S), Politics And Social Serivce",
+        "itr_latest": "Rs 10,29,500 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.23,
+        "immovable_cr": 1.47,
+        "ipc_sections": [
+            147,
+            148,
+            149,
+            325,
+            506
+        ],
+        "serious_crime": true
     }
 }

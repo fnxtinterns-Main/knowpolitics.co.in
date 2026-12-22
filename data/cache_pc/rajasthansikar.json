@@ -719,5 +719,14 @@
                 "turnout_pct": 57.11
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture Work and Pension of former MLA",
+        "itr_latest": "Rs 7,92,460 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.09,
+        "immovable_cr": 0.31,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

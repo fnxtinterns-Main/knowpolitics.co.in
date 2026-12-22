@@ -140,5 +140,27 @@
                 "turnout_pct": 70.64
             }
         }
+    },
+    "affidavit": {
+        "profession": "Dependent on Parents",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 0.18,
+        "immovable_cr": 0,
+        "ipc_sections": [
+            353,
+            143,
+            279,
+            212,
+            "120B",
+            201,
+            386,
+            342,
+            506,
+            34,
+            216,
+            148
+        ],
+        "serious_crime": false
     }
 }

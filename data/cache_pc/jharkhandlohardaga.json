@@ -527,5 +527,24 @@
                 "turnout_pct": 53.42
             }
         }
+    },
+    "affidavit": {
+        "profession": "Ex MLA",
+        "itr_latest": "Rs 10,33,800 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 1.39,
+        "immovable_cr": 1.08,
+        "ipc_sections": [
+            147,
+            149,
+            341,
+            342,
+            332,
+            353,
+            186,
+            189,
+            504
+        ],
+        "serious_crime": true
     }
 }

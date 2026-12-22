@@ -335,5 +335,14 @@
                 "turnout_pct": 57.85
             }
         }
+    },
+    "affidavit": {
+        "profession": "Salary, Rent, Agriculture",
+        "itr_latest": "Rs 14,26,910 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 2.12,
+        "immovable_cr": 10.85,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

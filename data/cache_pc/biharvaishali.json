@@ -544,5 +544,18 @@
                 "turnout_pct": 76.1
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture and Partner  in Partnership Firm",
+        "itr_latest": "Rs 1,28,39,610 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 32.18,
+        "immovable_cr": 14.54,
+        "ipc_sections": [
+            188,
+            143,
+            34
+        ],
+        "serious_crime": false
     }
 }

@@ -34,6 +34,12 @@ if (!$rep && ($type === 'mla' || $type === '')) {
         $rep_type = ($current_lang === 'hi') ? 'विधानसभा सदस्य (MLA)' : 'Member of Legislative Assembly (Vidhan Sabha)';
     }
 }
+if (!$rep && $type === '') {
+    $rep = kp_find_representative($all_rs_mps, $query_name, $query_const, $query_state);
+    if ($rep) {
+        $rep_type = ($current_lang === 'hi') ? 'राज्यसभा सांसद (Rajya Sabha)' : 'Member of Parliament (Rajya Sabha)';
+    }
+}
 if (!$rep) {
     $rep = $all_mps[0];
     $rep_type = ($current_lang === 'hi') ? 'लोकसभा सांसद (18वीं लोकसभा)' : 'Member of Parliament (18th Lok Sabha)';
@@ -51,8 +57,14 @@ $const_en = $rep['constituency_en'] ?? $const_name;
 $rep_state = $rep['state'] ?? 'India';
 $prs_link = !empty($rep['prs_url']) ? $rep['prs_url'] : ($isRS ? 'https://prsindia.org/mptrack/rajya-sabha' : 'https://prsindia.org/mptrack/18th-lok-sabha');
 
-$all_aff_details = kp_load_json_cached('data/affidavit_details.json');
-$aff_detail = (!empty($rep['myneta_url']) && isset($all_aff_details[$rep['myneta_url']])) ? $all_aff_details[$rep['myneta_url']] : null;
+$aff_detail = null;
+if (!empty($rep['myneta_url'])) {
+    $aff_detail = $isMP ? kp_lookup_const_map('data/affidavit_details.json', 'affidavit', $rep_state, $const_en) : null;
+    if ($aff_detail === null) {
+        $all_aff_details = kp_load_json_cached('data/affidavit_details.json');
+        $aff_detail = $all_aff_details[$rep['myneta_url']] ?? null;
+    }
+}
 
 $mp_questions_data = $isMP ? kp_lookup_const_map('data/mp_questions.json', 'questions', $rep_state, $const_en) : null;
 $mp_mplads_data = $isMP ? kp_lookup_const_map('data/mplads_works.json', 'mplads', $rep_state, $const_en) : null;
@@ -60,7 +72,7 @@ $mp_mplads_data = $isMP ? kp_lookup_const_map('data/mplads_works.json', 'mplads'
 $photo_url = !empty($rep['image']) ? $rep['image'] : '';
 $url_type = $isRS ? 'rs' : ($isMP ? 'mp' : 'mla');
 $share_url = kp_full_url('report-card?type=' . $url_type . '&name=' . urlencode($rep['name']) . '&const=' . urlencode($const_en));
-$compare_url = 'compare?rep1=' . urlencode(($isMP ? 'mp:' : 'mla:') . $rep['name'] . '|' . $const_en);
+$compare_url = 'compare?rep1=' . urlencode($url_type . ':' . $rep['name'] . '|' . $const_en);
 
 $desc_bits = [];
 if ($metrics['score'] !== null) $desc_bits[] = "Verified Score {$metrics['score']}/100";
@@ -220,13 +232,13 @@ include __DIR__ . '/includes/header.php';
                             >
                                 <span>🏛️ 2024 ECI Seat Profile</span>
                             </a>
-                            <a
-                                href="<?php echo htmlspecialchars($compare_url); ?>"
-                                class="inline-flex items-center gap-1.5 bg-brandNavy hover:bg-brandNavyDark text-white text-xs font-bold px-3.5 py-2.5 rounded-xl shadow-sm transition-all"
-                            >
-                                <span>⚔️ <?php echo ($current_lang === 'hi') ? 'तुलना करें' : 'Compare'; ?></span>
-                            </a>
                         <?php endif; ?>
+                        <a
+                            href="<?php echo htmlspecialchars($compare_url); ?>"
+                            class="inline-flex items-center gap-1.5 bg-brandNavy hover:bg-brandNavyDark text-white text-xs font-bold px-3.5 py-2.5 rounded-xl shadow-sm transition-all"
+                        >
+                            <span>⚔️ <?php echo ($current_lang === 'hi') ? 'तुलना करें' : 'Compare'; ?></span>
+                        </a>
                         <a
                             href="<?php echo htmlspecialchars($prs_link); ?>"
                             target="_blank"
@@ -235,15 +247,13 @@ include __DIR__ . '/includes/header.php';
                         >
                             <span>Official PRS Record ↗</span>
                         </a>
-                        <?php if (!$isRS): ?>
-                            <button
-                                type="button"
-                                onclick="navigator.clipboard?.writeText('<iframe src=&quot;<?php echo htmlspecialchars(kp_full_url('embed?type=' . ($isMP ? 'mp' : 'mla') . '&name=' . urlencode($rep['name']) . '&const=' . urlencode($const_en))); ?>&quot; width=&quot;100%&quot; height=&quot;220&quot; style=&quot;border:0;&quot;></iframe>'); this.textContent='✓ Embed Code Copied!';"
-                                class="inline-flex items-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold px-3.5 py-2.5 rounded-xl transition-all border border-slate-300"
-                            >
-                                <span>&lt;/&gt; Embed Widget</span>
-                            </button>
-                        <?php endif; ?>
+                        <button
+                            type="button"
+                            onclick="navigator.clipboard?.writeText('<iframe src=&quot;<?php echo htmlspecialchars(kp_full_url('embed?type=' . $url_type . '&name=' . urlencode($rep['name']) . '&const=' . urlencode($const_en))); ?>&quot; width=&quot;100%&quot; height=&quot;220&quot; style=&quot;border:0;&quot;></iframe>'); this.textContent='✓ Embed Code Copied!';"
+                            class="inline-flex items-center gap-1.5 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold px-3.5 py-2.5 rounded-xl transition-all border border-slate-300"
+                        >
+                            <span>&lt;/&gt; Embed Widget</span>
+                        </button>
                     </div>
                 </div>
 
@@ -420,7 +430,7 @@ include __DIR__ . '/includes/header.php';
                     <?php endif; ?>
                 </div>
                 <div class="text-[11px] text-slate-500 mt-1">
-                    <?php echo $metrics['questions'] !== null ? 'Verified via PRS India' : ($isMP ? 'View live on Sansad.in' : 'View on Assembly Portal'); ?>
+                    <?php echo $metrics['questions'] !== null ? 'Verified via PRS India' : (($isMP || $isRS) ? 'View live on Sansad.in' : 'View on Assembly Portal'); ?>
                 </div>
             </div>
             <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm text-center">
@@ -734,489 +744,15 @@ include __DIR__ . '/includes/header.php';
             </div>
         <?php endif; ?>
 
-        <!-- 7. OFFICIAL MPLADS e-SAKSHI WORKS LEDGER (LIVE MoSPI EXPENDITURE & SANCTIONED WORKS) -->
-        <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm mb-8">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5 pb-4 border-b border-slate-100">
-                <div>
-                    <h2 class="text-xl font-black text-slateNavy">
-                        🏗️ <?php echo ($current_lang === 'hi') ? 'आधिकारिक विकास कार्य एवं MPLADS ई-साक्षी खर्च' : 'Official MPLADS e-Sakshi Expenditure & Sanctioned Works'; ?>
-                    </h2>
-                    <p class="text-xs text-slate-500 mt-0.5">
-                        Live 18th Lok Sabha MoSPI e-Sakshi sanction &amp; utilization figures for <?php echo htmlspecialchars($const_en); ?>
-                    </p>
-                </div>
-                <a href="https://mplads.mospi.gov.in" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-brandOrange hover:underline">
-                    Verify on MoSPI e-Sakshi ↗
-                </a>
-            </div>
+<?php include __DIR__ . '/includes/partials/report_card_mplads.php'; ?>
 
-            <?php if ($mp_mplads_data && ($mp_mplads_data['allocated_cr'] !== null || $mp_mplads_data['expenditure_cr'] !== null)):
-                $alloc = (float)($mp_mplads_data['allocated_cr'] ?? 0);
-                $expCr = (float)($mp_mplads_data['expenditure_cr'] ?? 0);
-                $utilPct = ($alloc > 0) ? min(100, round(($expCr / $alloc) * 100, 1)) : 0;
-            ?>
-                <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-5">
-                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-                        <div class="text-[10px] font-black uppercase text-slate-500">Allocated Limit</div>
-                        <div class="text-2xl font-black text-slateNavy mt-1">₹ <?php echo number_format($alloc, 2); ?> Cr</div>
-                        <div class="text-[11px] text-slate-500 mt-0.5">18th Lok Sabha Entitlement</div>
-                    </div>
-                    <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
-                        <div class="text-[10px] font-black uppercase text-emerald-700">Expenditure Incurred</div>
-                        <div class="text-2xl font-black text-emerald-900 mt-1">₹ <?php echo number_format($expCr, 2); ?> Cr</div>
-                        <div class="w-full h-2 rounded-full bg-emerald-200 mt-2 overflow-hidden">
-                            <div class="h-full bg-emerald-600" style="width: <?php echo $utilPct; ?>%"></div>
-                        </div>
-                        <div class="text-[11px] font-bold text-emerald-800 mt-1"><?php echo $utilPct; ?>% utilized</div>
-                    </div>
-                    <div class="p-4 rounded-2xl bg-blue-50 border border-blue-200">
-                        <div class="text-[10px] font-black uppercase text-blue-800">Works Sanctioned</div>
-                        <div class="text-2xl font-black text-slateNavy mt-1"><?php echo (int)($mp_mplads_data['works_sanctioned'] ?? 0); ?></div>
-                        <div class="text-[11px] text-blue-800 mt-0.5"><?php echo (int)($mp_mplads_data['works_recommended'] ?? 0); ?> Recommended</div>
-                    </div>
-                    <div class="p-4 rounded-2xl bg-orange-50 border border-orange-200">
-                        <div class="text-[10px] font-black uppercase text-brandOrange">Works Completed</div>
-                        <div class="text-2xl font-black text-slateNavy mt-1"><?php echo (int)($mp_mplads_data['works_completed'] ?? 0); ?></div>
-                        <div class="text-[11px] text-brandOrange mt-0.5">MoSPI e-Sakshi Logged</div>
-                    </div>
-                </div>
+<?php include __DIR__ . '/includes/partials/report_card_mudda.php'; ?>
 
-                <?php if (!empty($mp_mplads_data['works'])): ?>
-                    <div class="overflow-x-auto mb-6">
-                        <h3 class="text-sm font-black text-slateNavy mb-2">📋 Actual Sanctioned &amp; Completed Works (MoSPI e-Sakshi)</h3>
-                        <table class="w-full text-xs sm:text-sm min-w-[680px]">
-                            <thead>
-                                <tr class="border-b border-slate-200 text-left text-[11px] uppercase text-slate-500">
-                                    <th class="py-2 pr-3">Status</th>
-                                    <th class="py-2 pr-3">Work Description &amp; Activity</th>
-                                    <th class="py-2 pr-3">Agency / Block</th>
-                                    <th class="py-2 pr-3">Date</th>
-                                    <th class="py-2 text-right">Amount</th>
-                                </tr>
-                            </thead>
-                            <tbody class="divide-y divide-slate-100">
-                                <?php foreach (array_slice($mp_mplads_data['works'], 0, 15) as $wk): ?>
-                                    <tr class="hover:bg-slate-50 align-top">
-                                        <td class="py-2.5 pr-3">
-                                            <span class="px-2 py-0.5 rounded-full text-[10px] font-black <?php echo $wk['status'] === 'Completed' ? 'bg-emerald-100 text-emerald-800' : 'bg-blue-100 text-blue-800'; ?>">
-                                                <?php echo htmlspecialchars($wk['status']); ?>
-                                            </span>
-                                        </td>
-                                        <td class="py-2.5 pr-3">
-                                            <div class="font-bold text-slateNavy"><?php echo htmlspecialchars($wk['description']); ?></div>
-                                            <?php if (!empty($wk['category'])): ?>
-                                                <div class="text-[11px] text-slate-500 mt-0.5"><?php echo htmlspecialchars($wk['category']); ?></div>
-                                            <?php endif; ?>
-                                        </td>
-                                        <td class="py-2.5 pr-3 text-xs text-slate-600">
-                                            <?php echo htmlspecialchars($wk['agency'] ?: 'District Collector / IDA'); ?>
-                                            <?php if (!empty($wk['letter_no'])): ?><div class="text-[10px] text-slate-400"><?php echo htmlspecialchars($wk['letter_no']); ?></div><?php endif; ?>
-                                        </td>
-                                        <td class="py-2.5 pr-3 text-xs text-slate-600 whitespace-nowrap"><?php echo htmlspecialchars($wk['date'] ?: '—'); ?></td>
-                                        <td class="py-2.5 text-right font-black text-brandNavy whitespace-nowrap">
-                                            <?php echo $wk['amount_lakh'] !== null ? ('₹ ' . number_format((float)$wk['amount_lakh'], 2) . ' L') : '—'; ?>
-                                        </td>
-                                    </tr>
-                                <?php endforeach; ?>
-                            </tbody>
-                        </table>
-                    </div>
-                <?php else: ?>
-                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-xs text-slate-600 mb-5">
-                        MoSPI e-Sakshi shows <strong>0 sanctioned/completed project records</strong> uploaded yet for <?php echo htmlspecialchars($const_en); ?> during this tenure.
-                    </div>
-                <?php endif; ?>
-            <?php endif; ?>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-                <a href="https://mplads.mospi.gov.in" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-slate-50 hover:bg-emerald-50 border border-slate-200 hover:border-emerald-300 transition-all">
-                    <div class="font-black text-slateNavy text-sm mb-1">💰 MoSPI MPLADS e-Sakshi ↗</div>
-                    <p class="text-slate-600">Inspect MP-recommended works, district collector sanctions, fund releases &amp; completion certificates for <?php echo htmlspecialchars($const_en); ?>.</p>
-                </a>
-                <a href="https://omms.nic.in" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-300 transition-all">
-                    <div class="font-black text-slateNavy text-sm mb-1">🛣️ PMGSY Rural Roads (OMMS) ↗</div>
-                    <p class="text-slate-600">Verify sanctioned rural roads, bridges, and block-level contractor progress across <?php echo htmlspecialchars($rep_state); ?>.</p>
-                </a>
-                <a href="https://ejalshakti.gov.in/jjmreport/JJMByState.aspx" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-slate-50 hover:bg-cyan-50 border border-slate-200 hover:border-cyan-300 transition-all">
-                    <div class="font-black text-slateNavy text-sm mb-1">💧 Jal Jeevan Mission Dashboard ↗</div>
-                    <p class="text-slate-600">Check official household tap-water connection reports by district &amp; gram panchayat in <?php echo htmlspecialchars($rep_state); ?>.</p>
-                </a>
-            </div>
-        </div>
-
-        <!-- 7.5 CONSTITUENCY JAN-MUDDA WALL (MODERATED CITIZEN ISSUES + PHOTO PROOF) -->
-        <?php
-        $const_muddas = array_values(array_filter($all_mudda, function($jm) use ($const_en, $const_name) {
-            if (($jm['status'] ?? '') !== 'approved') return false;
-            $jc = mb_strtolower($jm['constituency'] ?? '');
-            return $jc === mb_strtolower($const_en) || $jc === mb_strtolower($const_name);
-        }));
-        usort($const_muddas, fn($a, $b) => ($b['upvotes'] ?? 0) <=> ($a['upvotes'] ?? 0));
-        ?>
-        <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm mb-8 print:hidden">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-4 border-b border-slate-100">
-                <div>
-                    <h2 class="text-xl font-black text-slateNavy">
-                        📢 <?php echo ($current_lang === 'hi') ? 'जन-मुद्दा (स्थानीय समस्याएँ एवं फोटो प्रमाण)' : 'Constituency Jan-Mudda Wall (Local Demands & Photo Proof)'; ?>
-                    </h2>
-                    <p class="text-xs text-slate-500 mt-0.5">
-                        Moderated citizen-reported civic issues for <?php echo htmlspecialchars($const_en); ?> • EXIF metadata stripped automatically for privacy
-                    </p>
-                </div>
-                <button type="button" onclick="document.getElementById('mudda-form-box').classList.toggle('hidden')" class="bg-brandOrange hover:bg-brandOrangeDark text-white text-xs font-black px-4 py-2.5 rounded-xl shadow-sm transition-all">
-                    + Report Local Issue
-                </button>
-            </div>
-
-            <!-- Submit New Issue Form -->
-            <div id="mudda-form-box" class="hidden mb-6 p-5 rounded-2xl bg-slate-50 border border-slate-200">
-                <div id="mudda-alert" class="hidden mb-4 p-3 rounded-xl text-xs font-bold"></div>
-                <form id="mudda-submit-form" enctype="multipart/form-data" class="space-y-3">
-                    <input type="hidden" name="constituency" value="<?php echo htmlspecialchars($const_en); ?>">
-                    <input type="hidden" name="state" value="<?php echo htmlspecialchars($rep_state); ?>">
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        <input type="text" name="title" required maxlength="160" placeholder="Short issue title (e.g. NH-31 Drain Overflow near Ward 4)" class="bg-white border border-slate-300 rounded-xl px-3.5 py-2 text-xs font-semibold focus:outline-none focus:border-brandOrange">
-                        <select name="category" class="bg-white border border-slate-300 rounded-xl px-3.5 py-2 text-xs font-semibold focus:outline-none focus:border-brandOrange">
-                            <option value="Roads & Bridges">Roads & Bridges</option>
-                            <option value="Drinking Water & Drainage">Drinking Water & Drainage</option>
-                            <option value="Healthcare & Hospitals">Healthcare & Hospitals</option>
-                            <option value="Schools & Education">Schools & Education</option>
-                            <option value="Electricity & Public Safety">Electricity & Public Safety</option>
-                        </select>
-                    </div>
-                    <textarea name="details" rows="2" required maxlength="800" placeholder="Describe exact location, ward/block name, and status..." class="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2 text-xs font-semibold focus:outline-none focus:border-brandOrange"></textarea>
-                    <div class="flex flex-wrap items-center justify-between gap-3">
-                        <label class="text-xs text-slate-600 font-semibold">
-                            Optional Photo Proof (JPG/PNG/WEBP, max 2MB):
-                            <input type="file" name="photo" accept="image/jpeg,image/png,image/webp" class="block mt-1 text-xs">
-                        </label>
-                        <button type="submit" class="bg-brandNavy hover:bg-brandNavyDark text-white font-black text-xs px-5 py-2.5 rounded-xl shadow transition-all">
-                            Submit for Verification
-                        </button>
-                    </div>
-                </form>
-            </div>
-
-            <?php if (empty($const_muddas)): ?>
-                <div class="p-6 text-center bg-slate-50 rounded-2xl border border-dashed border-slate-300 text-xs text-slate-500">
-                    No approved local issues posted yet for <?php echo htmlspecialchars($const_en); ?>. Click <strong>"+ Report Local Issue"</strong> above to raise your constituency's top civic demand!
-                </div>
-            <?php else: ?>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <?php foreach (array_slice($const_muddas, 0, 6) as $jm): ?>
-                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-start justify-between gap-3">
-                            <div class="min-w-0">
-                                <span class="px-2 py-0.5 rounded bg-orange-100 text-brandOrange text-[10px] font-black uppercase"><?php echo htmlspecialchars($jm['category'] ?? ''); ?></span>
-                                <h3 class="font-extrabold text-slateNavy text-sm mt-1"><?php echo htmlspecialchars($jm['title'] ?? ''); ?></h3>
-                                <p class="text-xs text-slate-600 mt-0.5"><?php echo htmlspecialchars($jm['details'] ?? ''); ?></p>
-                                <?php if (!empty($jm['photo'])): ?>
-                                    <a href="<?php echo htmlspecialchars($jm['photo']); ?>" target="_blank" rel="noopener noreferrer" class="inline-block mt-1.5 text-[11px] font-bold text-brandTeal hover:underline">📸 View Photo Proof ↗</a>
-                                <?php endif; ?>
-                            </div>
-                            <button type="button" onclick="upvoteMudda(this, '<?php echo htmlspecialchars($jm['id']); ?>')" class="px-3 py-1.5 rounded-xl bg-white border border-slate-300 hover:border-brandOrange text-xs font-black text-slateNavy flex-shrink-0">
-                                ▲ <span class="mudda-up-cnt"><?php echo (int)($jm['upvotes'] ?? 1); ?></span>
-                            </button>
-                        </div>
-                    <?php endforeach; ?>
-                </div>
-            <?php endif; ?>
-        </div>
-
-        <!-- 8. CITIZEN ACTION CENTER: OFFICIAL GOVT GRIEVANCE & RTI DIRECT LINKS -->
-        <div class="bg-gradient-to-br from-brandNavyDark via-brandNavy to-slate-900 text-white rounded-3xl p-6 sm:p-8 shadow-lg print:hidden">
-            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 pb-4 border-b border-white/10">
-                <div>
-                    <span class="text-[11px] font-black uppercase tracking-wider text-brandOrange">Citizen Empowerment & Legal Rights</span>
-                    <h2 class="text-2xl font-black mt-1">
-                        🏛️ <?php echo ($current_lang === 'hi') ? 'सीधी सरकारी शिकायत या RTI दर्ज करें (Official Portals)' : 'File Official Public Grievance or RTI for ' . htmlspecialchars($const_en); ?>
-                    </h2>
-                    <p class="text-xs text-slate-300 mt-1">
-                        Direct government portals to demand work progress, inspect MPLADS expenditure vouchers, or lodge civic complaints.
-                    </p>
-                </div>
-                <a href="contact?rep=<?php echo urlencode($rep['name']); ?>" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-all flex-shrink-0 text-center">
-                    ✏️ Submit Data Correction / Evidence
-                </a>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
-                <a href="<?php echo htmlspecialchars($statePortals['grievance_url']); ?>" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/10 transition-all">
-                    <div class="flex items-center justify-between gap-2 mb-1">
-                        <span class="font-black text-amber-300 text-sm"><?php echo htmlspecialchars($statePortals['grievance_name']); ?> ↗</span>
-                        <?php if (!empty($statePortals['helpline'])): ?>
-                            <span class="px-2 py-0.5 rounded bg-amber-400/20 text-amber-200 font-black text-[10px]">☎ <?php echo htmlspecialchars($statePortals['helpline']); ?></span>
-                        <?php endif; ?>
-                    </div>
-                    <p class="text-slate-300"><?php echo htmlspecialchars($statePortals['grievance_desc']); ?></p>
-                </a>
-                <a href="<?php echo htmlspecialchars($statePortals['rti_url']); ?>" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/10 transition-all">
-                    <div class="font-black text-amber-300 text-sm mb-1"><?php echo htmlspecialchars($statePortals['rti_name']); ?> ↗</div>
-                    <p class="text-slate-300"><?php echo htmlspecialchars($statePortals['rti_desc']); ?></p>
-                </a>
-                <a href="https://rtionline.gov.in" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/10 transition-all">
-                    <div class="font-black text-emerald-300 text-sm mb-1">Central RTI Portal ↗</div>
-                    <p class="text-slate-300">File ₹10 online RTI to Railways, NHAI, MoSPI, or Central Ministries (rtionline.gov.in).</p>
-                </a>
-                <a href="https://mplads.mospi.gov.in" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/10 transition-all">
-                    <div class="font-black text-cyan-300 text-sm mb-1">MPLADS e-Sakshi Track ↗</div>
-                    <p class="text-slate-300">Inspect MP-recommended works, district sanctions &amp; vendor payments (mplads.mospi.gov.in).</p>
-                </a>
-            </div>
-
-            <!-- Interactive 1-Click RTI Application Generator (EN / HI) -->
-            <div class="mt-6 pt-6 border-t border-white/15">
-                <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
-                    <div>
-                        <span class="text-[10px] font-black uppercase tracking-wider text-emerald-300">Right to Information Act, 2005 (Section 6(1))</span>
-                        <h3 class="text-lg font-black text-white mt-0.5">📝 1-Click RTI Application Generator (English / हिंदी)</h3>
-                    </div>
-                    <div class="flex gap-2">
-                        <button type="button" id="rti-copy-btn" class="px-3.5 py-2 rounded-xl bg-brandOrange hover:bg-brandOrangeDark text-white text-xs font-black transition-all">Copy RTI Draft</button>
-                        <button type="button" id="rti-print-btn" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold transition-all">🖨️ Print RTI</button>
-                    </div>
-                </div>
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-3 text-xs text-slate-900">
-                    <input type="text" id="rti-citizen-name" placeholder="Your Full Name" class="bg-white rounded-xl px-3.5 py-2.5 font-semibold focus:outline-none">
-                    <input type="text" id="rti-citizen-addr" placeholder="Village / Ward / PIN Code" class="bg-white rounded-xl px-3.5 py-2.5 font-semibold focus:outline-none">
-                    <select id="rti-topic" class="bg-white rounded-xl px-3.5 py-2.5 font-semibold focus:outline-none">
-                        <option value="mplads">MPLADS / MLA Fund Works &amp; Bills</option>
-                        <option value="road">Local Road / Drain / Water Work Status</option>
-                        <option value="grievance">Action Taken on Public Grievance</option>
-                    </select>
-                    <select id="rti-lang" class="bg-white rounded-xl px-3.5 py-2.5 font-semibold focus:outline-none">
-                        <option value="en">English Application</option>
-                        <option value="hi">हिंदी आवेदन (Hindi)</option>
-                    </select>
-                </div>
-                <textarea id="rti-draft-box" rows="7" readonly class="w-full rounded-2xl bg-slate-900 border border-white/15 text-white text-xs font-mono p-4 focus:outline-none"></textarea>
-            </div>
-
-            <!-- Voter Services & Gram Panchayat Quick Strip -->
-            <div class="mt-5 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-300">
-                <span class="font-bold text-white">🗳️ Voter &amp; Panchayat Portals:</span>
-                <div class="flex flex-wrap gap-3">
-                    <a href="https://electoralsearch.eci.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">Check Name in Voter List ↗</a>
-                    <a href="https://voters.eci.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">New Voter ID / Form-6 ↗</a>
-                    <a href="https://egramswaraj.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">e-GramSwaraj Panchayat Works ↗</a>
-                    <a href="https://ecisveep.nic.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">ECI Voter Helpline 1950 ↗</a>
-                </div>
-            </div>
-        </div>
+<?php include __DIR__ . '/includes/partials/report_card_action_center.php'; ?>
 
     </div>
 </main>
 
-<canvas id="scorecard-poster-canvas" width="1080" height="1080" class="hidden"></canvas>
-
-<script>
-// 1. Jan-Mudda Upvote & Submission
-function kpCsrf() {
-    return document.querySelector('meta[name="csrf-token"]')?.content || '';
-}
-
-function upvoteMudda(btn, id) {
-    if (btn.dataset.voted === '1') return;
-    const fd = new FormData();
-    fd.append('action', 'upvote');
-    fd.append('id', id);
-    fetch('api/jan-mudda', { method: 'POST', headers: { 'X-CSRF-TOKEN': kpCsrf() }, body: fd })
-        .then(r => r.json())
-        .then(res => {
-            if (res.ok && res.upvotes) {
-                btn.dataset.voted = '1';
-                btn.querySelector('.mudda-up-cnt').textContent = res.upvotes;
-                btn.classList.add('border-brandOrange', 'bg-orange-50');
-            }
-        })
-        .catch(() => {});
-}
-
-const muddaForm = document.getElementById('mudda-submit-form');
-if (muddaForm) {
-    muddaForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const alertEl = document.getElementById('mudda-alert');
-        fetch('api/jan-mudda', {
-            method: 'POST',
-            headers: { 'X-CSRF-TOKEN': kpCsrf() },
-            body: new FormData(muddaForm)
-        })
-        .then(async (r) => {
-            const text = await r.text();
-            try { return JSON.parse(text); } catch { return { ok: false, error: 'Server error (' + r.status + '). Please try again.' }; }
-        })
-        .then(res => {
-            alertEl.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-800', 'bg-rose-50', 'text-rose-800');
-            if (res.ok) {
-                alertEl.classList.add('bg-emerald-50', 'text-emerald-800', 'border', 'border-emerald-200');
-                alertEl.textContent = res.message;
-                muddaForm.reset();
-            } else {
-                alertEl.classList.add('bg-rose-50', 'text-rose-800', 'border', 'border-rose-200');
-                alertEl.textContent = res.error || 'Submission failed.';
-            }
-        })
-        .catch(() => {
-            alertEl.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-800');
-            alertEl.classList.add('bg-rose-50', 'text-rose-800', 'border', 'border-rose-200');
-            alertEl.textContent = 'Network error. Please check your connection and try again.';
-        });
-    });
-}
-
-// 2. HD Poster Generator (uses strictly verified fields)
-document.addEventListener('DOMContentLoaded', () => {
-    const posterBtn = document.getElementById('download-poster-btn');
-    if (posterBtn) {
-        posterBtn.addEventListener('click', () => {
-            const canvas = document.getElementById('scorecard-poster-canvas');
-            const ctx = canvas.getContext('2d');
-
-            ctx.fillStyle = '#F5F4F0';
-            ctx.fillRect(0, 0, 1080, 1080);
-
-            ctx.fillStyle = '#152B5D';
-            ctx.fillRect(0, 0, 1080, 210);
-            ctx.fillStyle = '#E3771C';
-            ctx.fillRect(0, 200, 1080, 14);
-
-            ctx.fillStyle = '#FFFFFF';
-            ctx.font = 'bold 48px Inter, sans-serif';
-            ctx.fillText('KNOW POLITICS', 60, 95);
-            ctx.fillStyle = '#FDE68A';
-            ctx.font = '600 24px Inter, sans-serif';
-            ctx.fillText('VERIFIED CITIZEN REPORT CARD • knowpolitics.co.in', 60, 148);
-
-            ctx.fillStyle = '#FFFFFF';
-            ctx.fillRect(50, 250, 980, 720);
-            ctx.strokeStyle = '#E2DFD6';
-            ctx.lineWidth = 3;
-            ctx.strokeRect(50, 250, 980, 720);
-
-            ctx.fillStyle = '#E3771C';
-            ctx.font = 'bold 24px Inter, sans-serif';
-            ctx.fillText(<?php echo json_encode(strtoupper($rep_state) . ' • ' . ($isMP ? '18TH LOK SABHA MP' : 'VIDHAN SABHA MLA')); ?>, 90, 315);
-
-            ctx.fillStyle = '#152B5D';
-            ctx.font = 'bold 46px Inter, sans-serif';
-            ctx.fillText(<?php echo json_encode(mb_substr($rep['name'], 0, 32)); ?>, 90, 382);
-
-            ctx.fillStyle = '#475569';
-            ctx.font = '600 25px Inter, sans-serif';
-            ctx.fillText(<?php echo json_encode($const_en . '  |  Party: ' . ($rep['party'] ?? 'IND')); ?>, 90, 435);
-
-            ctx.fillStyle = '#152B5D';
-            ctx.fillRect(760, 285, 230, 180);
-            ctx.fillStyle = '#FDBA74';
-            ctx.font = 'bold 20px Inter, sans-serif';
-            ctx.fillText('VERIFIED SCORE', 792, 328);
-            ctx.fillStyle = '#FFFFFF';
-            ctx.font = 'bold 64px Inter, sans-serif';
-            ctx.fillText(<?php echo json_encode($metrics['score'] !== null ? ($metrics['score'] . '/100') : 'N/A'); ?>, 782, 405);
-            ctx.fillStyle = '#34D399';
-            ctx.font = 'bold 24px Inter, sans-serif';
-            ctx.fillText(<?php echo json_encode('GRADE ' . $metrics['grade']); ?>, 812, 446);
-
-            const stats = [
-                { label: <?php echo json_encode($heroEyear . ' ECI VOTE SHARE'); ?>, val: <?php echo json_encode(!empty($heroEres['winner_pct']) ? ($heroEres['winner_pct'] . '%') : 'Verified'); ?>, sub: <?php echo json_encode(!empty($heroEres['margin_votes']) ? ('Margin: ' . number_format((int)$heroEres['margin_votes']) . ' votes') : 'Official ECI Record'); ?> },
-                { label: 'QUESTIONS / HOUSE', val: <?php echo json_encode($metrics['questions'] !== null ? (string)$metrics['questions'] : 'Official'); ?>, sub: <?php echo json_encode($metrics['questions'] !== null ? 'Verified via PRS India' : 'See Sansad / Assembly Portal'); ?> },
-                { label: 'ECI DECLARED ASSETS', val: <?php echo json_encode($metrics['assets_cr'] !== null ? ('₹' . $metrics['assets_cr'] . ' Cr') : 'Pending'); ?>, sub: <?php echo json_encode($metrics['liabilities_cr'] !== null ? ('Liabilities: ₹' . $metrics['liabilities_cr'] . ' Cr') : 'Form-26 Affidavit'); ?> },
-                { label: 'AFFIDAVIT RECORD', val: <?php echo json_encode($metrics['criminal_cases'] === null ? 'Pending' : ($metrics['criminal_cases'] === 0 ? 'Clean (0)' : $metrics['criminal_cases'] . ' Case(s)')); ?>, sub: <?php echo json_encode($metrics['education'] ?? 'Education Pending'); ?> }
-            ];
-            stats.forEach((st, i) => {
-                const col = i % 2;
-                const row = Math.floor(i / 2);
-                const x = 90 + col * 460;
-                const y = 510 + row * 195;
-                ctx.fillStyle = '#F8FAFC';
-                ctx.fillRect(x, y, 430, 165);
-                ctx.strokeStyle = '#CBD5E1';
-                ctx.strokeRect(x, y, 430, 165);
-
-                ctx.fillStyle = '#64748B';
-                ctx.font = 'bold 20px Inter, sans-serif';
-                ctx.fillText(st.label, x + 28, y + 45);
-                ctx.fillStyle = '#152B5D';
-                ctx.font = 'bold 48px Inter, sans-serif';
-                ctx.fillText(st.val, x + 28, y + 108);
-                ctx.fillStyle = '#E3771C';
-                ctx.font = '600 20px Inter, sans-serif';
-                ctx.fillText(st.sub, x + 28, y + 144);
-            });
-
-            ctx.fillStyle = '#152B5D';
-            ctx.font = 'bold 23px Inter, sans-serif';
-            ctx.fillText('Sources: ECI, MyNeta (ADR), Sansad.in, State Vidhan Sabhas • knowpolitics.co.in', 95, 1025);
-
-            const link = document.createElement('a');
-            link.download = 'KnowPolitics-Dossier-' + <?php echo json_encode(preg_replace('/[^a-zA-Z0-9_-]/', '_', $const_en)); ?> + '.png';
-            link.href = canvas.toDataURL('image/png');
-            link.click();
-        });
-    }
-
-    // 3. Interactive 1-Click RTI Application Generator (EN / HI)
-    const rtiName = document.getElementById('rti-citizen-name');
-    const rtiAddr = document.getElementById('rti-citizen-addr');
-    const rtiTopic = document.getElementById('rti-topic');
-    const rtiLang = document.getElementById('rti-lang');
-    const rtiBox = document.getElementById('rti-draft-box');
-    const rtiCopy = document.getElementById('rti-copy-btn');
-    const rtiPrint = document.getElementById('rti-print-btn');
-
-    if (rtiBox && rtiTopic && rtiLang) {
-        const repLabel = <?php echo json_encode($rep['name'] . ' (' . $const_en . ', ' . $rep_state . ')'); ?>;
-        const fundInfo = <?php echo json_encode($metrics['fund_spent_cr'] !== null ? ('₹' . $metrics['fund_spent_cr'] . ' Cr spent out of ₹' . ($metrics['fund_allocated_cr'] ?? '—') . ' Cr') : 'constituency development funds'); ?>;
-        const buildRti = () => {
-            const cName = (rtiName?.value || '').trim() || '[Your Full Name]';
-            const cAddr = (rtiAddr?.value || '').trim() || '[Village / Ward / PIN Code]';
-            const topic = rtiTopic.value;
-            const isHi = rtiLang.value === 'hi';
-            const today = new Date().toLocaleDateString('en-IN');
-
-            if (isHi) {
-                const body = topic === 'mplads'
-                    ? `1. ${repLabel} के अंतर्गत स्वीकृत सभी विकास कार्यों (MPLADS/MLALADS — ${fundInfo}) की कार्य-वार सूची, स्वीकृत राशि, खर्च की गई राशि एवं कार्य की वर्तमान स्थिति (पूर्ण/अपूर्ण) की प्रमाणित प्रति उपलब्ध कराएँ।\n2. प्रत्येक कार्य की कार्यदायी एजेंसी एवं भुगतान वाउचर का विवरण दें।`
-                    : (topic === 'road'
-                        ? `1. मेरे क्षेत्र (${cAddr}) के अंतर्गत पिछले 2 वर्षों में स्वीकृत सड़क, नाली एवं पेयजल योजनाओं का पूरा विवरण, ठेकेदार का नाम एवं मापी पुस्तिका (Measurement Book) की प्रमाणित प्रति दें।\n2. कार्य पूर्ण होने की निर्धारित तिथि एवं गुणवत्ता निरीक्षण रिपोर्ट उपलब्ध कराएँ।`
-                        : `1. ${cAddr} से संबंधित लंबित जन-शिकायतों पर अब तक की गई कार्रवाई (Action Taken Report) का विवरण उपलब्ध कराएँ।\n2. संबंधित उत्तरदायी अधिकारी का पदनाम व समाधान की समय-सीमा बताएं।`);
-                rtiBox.value = `सेवा में,\nजन सूचना अधिकारी (PIO),\nजिला कलेक्टर / जिला योजना कार्यालय, ${<?php echo json_encode($const_en . ', ' . $rep_state); ?>}\n\nविषय: सूचना का अधिकार अधिनियम, 2005 की धारा 6(1) के अंतर्गत जानकारी हेतु आवेदन।\n\nमहोदय,\nकृपया निम्नलिखित बिंदुवार जानकारी उपलब्ध कराने का कष्ट करें:\n${body}\n\nआवेदन शुल्क ₹10 संलग्न / ऑनलाइन (rtionline.gov.in) जमा है।\n\nदिनांक: ${today}\nआवेदक: ${cName}\nपता: ${cAddr}`;
-            } else {
-                const body = topic === 'mplads'
-                    ? `1. Please provide a certified list of all works recommended, sanctioned, and completed under ${repLabel} (${fundInfo}), including sanctioned amount, expenditure, and implementing agency.\n2. Please provide current physical status and completion certificates for pending works.`
-                    : (topic === 'road'
-                        ? `1. Please provide details of all road, drainage, and drinking water works sanctioned in ${cAddr} (${<?php echo json_encode($const_en); ?>}) during the last 24 months, along with Measurement Book extracts and contractor details.\n2. Please share quality inspection reports and expected completion dates.`
-                        : `1. Please provide the Action Taken Report (ATR) on civic complaints lodged from ${cAddr} (${<?php echo json_encode($const_en); ?>}).\n2. Please specify the designated officer responsible and timeline for resolution.`);
-                rtiBox.value = `To,\nThe Public Information Officer (PIO),\nO/o District Magistrate / District Planning Office, ${<?php echo json_encode($const_en . ', ' . $rep_state); ?>}\n\nSubject: Application under Section 6(1) of the Right to Information Act, 2005.\n\nSir/Madam,\nKindly provide the following point-wise information:\n${body}\n\nThe prescribed RTI application fee of ₹10 is attached / paid online.\n\nDate: ${today}\nApplicant: ${cName}\nAddress: ${cAddr}`;
-            }
-        };
-
-        [rtiName, rtiAddr, rtiTopic, rtiLang].forEach(el => el && el.addEventListener('input', buildRti));
-        [rtiTopic, rtiLang].forEach(el => el && el.addEventListener('change', buildRti));
-        buildRti();
-
-        if (rtiCopy) {
-            rtiCopy.addEventListener('click', () => {
-                navigator.clipboard?.writeText(rtiBox.value);
-                const old = rtiCopy.textContent;
-                rtiCopy.textContent = '✓ Copied!';
-                setTimeout(() => { rtiCopy.textContent = old; }, 1800);
-            });
-        }
-        if (rtiPrint) {
-            rtiPrint.addEventListener('click', () => {
-                const win = window.open('', '_blank', 'width=800,height=700');
-                if (!win) return;
-                const pre = win.document.createElement('pre');
-                pre.style.cssText = 'font-family:Arial,sans-serif;white-space:pre-wrap;line-height:1.6;padding:36px;font-size:14px;';
-                pre.textContent = rtiBox.value;
-                win.document.body.appendChild(pre);
-                win.focus();
-                win.print();
-            });
-        }
-    }
-});
-</script>
+<?php include __DIR__ . '/includes/partials/report_card_scripts.php'; ?>
 
 <?php include __DIR__ . '/includes/footer.php'; ?>

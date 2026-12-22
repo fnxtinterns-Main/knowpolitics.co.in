@@ -516,5 +516,17 @@
                 "turnout_pct": 70.97
             }
         }
+    },
+    "affidavit": {
+        "profession": "Real Estate, Rent, Bank Interest",
+        "itr_latest": "Rs 5,46,70,590 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 24.7,
+        "immovable_cr": 190.09,
+        "ipc_sections": [
+            406,
+            420
+        ],
+        "serious_crime": true
     }
 }

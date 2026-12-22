@@ -719,5 +719,27 @@
                 "turnout_pct": 74.07
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Work , MLA",
+        "itr_latest": "Rs 8,97,326 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.58,
+        "immovable_cr": 0.41,
+        "ipc_sections": [
+            143,
+            147,
+            149,
+            283,
+            353,
+            188,
+            148,
+            332,
+            333,
+            326,
+            323,
+            382
+        ],
+        "serious_crime": true
     }
 }

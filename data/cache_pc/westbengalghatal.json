@@ -535,5 +535,14 @@
                 "turnout_pct": 63.8
             }
         }
+    },
+    "affidavit": {
+        "profession": "Professional Actor, Member of Parliament",
+        "itr_latest": "Rs 4,99,15,770 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 17.22,
+        "immovable_cr": 19.91,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

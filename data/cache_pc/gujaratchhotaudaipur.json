@@ -488,5 +488,17 @@
                 "turnout_pct": 52.24
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Activist, Agriculture And Business",
+        "itr_latest": "Rs 4,79,510 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.69,
+        "immovable_cr": 0.97,
+        "ipc_sections": [
+            507,
+            114
+        ],
+        "serious_crime": false
     }
 }

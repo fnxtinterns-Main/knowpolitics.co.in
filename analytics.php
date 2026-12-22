@@ -4,14 +4,19 @@ require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/includes/db.php';
 
 $scope = isset($_GET['scope']) ? strtolower(trim($_GET['scope'])) : 'mps';
-if (!in_array($scope, ['mps', 'bihar-mlas', 'jharkhand-mlas'], true)) {
+if (!in_array($scope, ['mps', 'rajya-sabha', 'bihar-mlas', 'jharkhand-mlas'], true)) {
     $scope = 'mps';
 }
 
+$isRS = ($scope === 'rajya-sabha');
 if ($scope === 'mps') {
     $raw_list = get_mps('all')['data'];
     $isMP = true;
     $scope_title = ($current_lang === 'hi') ? '18वीं लोकसभा सांसद लीडरबोर्ड एवं इनसाइट्स' : '18th Lok Sabha MPs Leaderboard & Democracy Insights';
+} elseif ($isRS) {
+    $raw_list = get_rs_mps('all')['data'];
+    $isMP = true;
+    $scope_title = ($current_lang === 'hi') ? 'राज्यसभा सांसद (244) लीडरबोर्ड एवं इनसाइट्स' : 'Rajya Sabha MPs Leaderboard & Insights';
 } elseif ($scope === 'bihar-mlas') {
     $raw_list = get_mlas('bihar')['data'];
     $isMP = false;
@@ -40,7 +45,7 @@ foreach ($raw_list as $item) {
     if ($p_raw !== '') {
         $p_code = $item['party_code'] ?? (preg_match('/\(([A-Z0-9-]+)\)/', $p_raw, $pm) ? $pm[1] : mb_substr($p_raw, 0, 12));
         if (!isset($party_stats[$p_code])) {
-            $party_stats[$p_code] = ['count' => 0, 'score_sum' => 0, 'score_cnt' => 0, 'assets_sum' => 0, 'assets_cnt' => 0];
+            $party_stats[$p_code] = ['count' => 0, 'score_sum' => 0, 'score_cnt' => 0, 'assets_sum' => 0, 'assets_cnt' => 0, 'q_sum' => 0, 'q_cnt' => 0];
         }
         $party_stats[$p_code]['count']++;
         if ($m['score'] !== null) {
@@ -50,6 +55,10 @@ foreach ($raw_list as $item) {
         if ($m['assets_cr'] !== null) {
             $party_stats[$p_code]['assets_sum'] += $m['assets_cr'];
             $party_stats[$p_code]['assets_cnt']++;
+        }
+        if ($m['questions'] !== null) {
+            $party_stats[$p_code]['q_sum'] += $m['questions'];
+            $party_stats[$p_code]['q_cnt']++;
         }
     }
 }
@@ -62,7 +71,24 @@ if (count($edu_counts) > 6) {
     $edu_counts = $top_edu;
 }
 
-usort($scored, fn($a, $b) => ($b['metrics']['score'] ?? 0) <=> ($a['metrics']['score'] ?? 0));
+// When education data is unavailable (e.g., Rajya Sabha secretariat records), chart party seat split instead
+$donut_is_party_split = empty($edu_counts);
+if ($donut_is_party_split) {
+    $p_seat_counts = array_map(fn($v) => $v['count'], $party_stats);
+    arsort($p_seat_counts);
+    if (count($p_seat_counts) > 6) {
+        $top_p = array_slice($p_seat_counts, 0, 6, true);
+        $other_p = array_sum(array_slice($p_seat_counts, 6));
+        if ($other_p > 0) $top_p['Others'] = $other_p;
+        $edu_counts = $top_p;
+    } else {
+        $edu_counts = $p_seat_counts;
+    }
+}
+
+$scored_valid = array_values(array_filter($scored, fn($e) => $e['metrics']['score'] !== null));
+usort($scored_valid, fn($a, $b) => ($b['metrics']['score'] ?? 0) <=> ($a['metrics']['score'] ?? 0));
+usort($scored, fn($a, $b) => ($b['metrics']['score'] ?? -1) <=> ($a['metrics']['score'] ?? -1));
 
 // 1-Click CSV Export for current scope
 if (isset($_GET['download']) && $_GET['download'] === 'csv') {
@@ -79,8 +105,8 @@ if (isset($_GET['download']) && $_GET['download'] === 'csv') {
     );
 }
 
-$top_10 = array_slice($scored, 0, 10);
-$bottom_10 = array_slice(array_reverse($scored), 0, 10);
+$top_10 = array_slice($scored_valid, 0, 10);
+$bottom_10 = array_slice(array_reverse($scored_valid), 0, 10);
 uasort($party_stats, fn($a, $b) => $b['count'] <=> $a['count']);
 $top_parties = array_slice($party_stats, 0, 8, true);
 
@@ -139,8 +165,9 @@ include __DIR__ . '/includes/header.php';
             </div>
 
             <div class="flex flex-wrap items-center gap-2">
-                <div class="flex rounded-xl p-1 bg-white border border-slate-200 shadow-sm text-xs font-bold">
+                <div class="flex flex-wrap rounded-xl p-1 bg-white border border-slate-200 shadow-sm text-xs font-bold">
                     <a href="analytics?scope=mps" class="px-3 py-2 rounded-lg transition-all <?php echo $scope === 'mps' ? 'bg-brandNavy text-white shadow' : 'text-slate-600 hover:text-brandNavy'; ?>">Lok Sabha MPs</a>
+                    <a href="analytics?scope=rajya-sabha" class="px-3 py-2 rounded-lg transition-all <?php echo $scope === 'rajya-sabha' ? 'bg-brandOrange text-white shadow' : 'text-slate-600 hover:text-brandOrange'; ?>">Rajya Sabha MPs</a>
                     <a href="analytics?scope=bihar-mlas" class="px-3 py-2 rounded-lg transition-all <?php echo $scope === 'bihar-mlas' ? 'bg-stateBihar text-white shadow' : 'text-slate-600 hover:text-stateBihar'; ?>">Bihar MLAs</a>
                     <a href="analytics?scope=jharkhand-mlas" class="px-3 py-2 rounded-lg transition-all <?php echo $scope === 'jharkhand-mlas' ? 'bg-stateJharkhand text-white shadow' : 'text-slate-600 hover:text-stateJharkhand'; ?>">Jharkhand MLAs</a>
                 </div>
@@ -164,12 +191,12 @@ include __DIR__ . '/includes/header.php';
                 <div class="h-60"><canvas id="womenTrendChart"></canvas></div>
             </div>
 
-            <!-- 2. Winners' Education Profile -->
+            <!-- 2. Winners' Education Profile / Rajya Sabha Party Split -->
             <div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm">
                 <div class="flex items-center justify-between mb-3">
                     <div>
-                        <h2 class="text-lg font-black text-slateNavy">🎓 Winners' Education Profile</h2>
-                        <p class="text-xs text-slate-500">Declared academic qualifications across <?php echo count($raw_list); ?> tracked representatives</p>
+                        <h2 class="text-lg font-black text-slateNavy"><?php echo $donut_is_party_split ? '🏛️ Rajya Sabha Party Seat Distribution' : '🎓 Winners\' Education Profile'; ?></h2>
+                        <p class="text-xs text-slate-500"><?php echo $donut_is_party_split ? ('Verified sitting seat share across ' . count($raw_list) . ' Rajya Sabha MPs') : ('Declared academic qualifications across ' . count($raw_list) . ' tracked representatives'); ?></p>
                     </div>
                 </div>
                 <div class="h-60 flex items-center justify-center"><canvas id="eduProfileChart"></canvas></div>
@@ -223,7 +250,10 @@ include __DIR__ . '/includes/header.php';
                     <?php foreach ($top_10 as $idx => $entry):
                         $r = $entry['rep'];
                         $m = $entry['metrics'];
-                        $href = 'report-card?type=' . ($isMP ? 'mp' : 'mla') . '&name=' . urlencode($r['name']) . '&const=' . urlencode($r['constituency_en'] ?? $r['constituency']);
+                        $href = 'report-card?type=' . ($isRS ? 'rs' : ($isMP ? 'mp' : 'mla')) . '&name=' . urlencode($r['name']) . '&const=' . urlencode($r['constituency_en'] ?? $r['constituency']);
+                        $subInfo = $isRS
+                            ? ('Attend: ' . ($m['attendance'] ?? '—') . '% • Q: ' . ($m['questions'] ?? '—') . ' • Debates: ' . ($m['debates'] ?? '—'))
+                            : (($m['assets_cr'] !== null ? ('Assets: ₹' . $m['assets_cr'] . ' Cr') : 'Verified') . ' • Cases: ' . ($m['criminal_cases'] ?? 'N/A'));
                     ?>
                         <a href="<?php echo htmlspecialchars($href); ?>" class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-slate-50 hover:bg-emerald-50/60 border border-slate-200/80 hover:border-emerald-300 transition-all">
                             <div class="flex items-center gap-3 min-w-0">
@@ -232,7 +262,7 @@ include __DIR__ . '/includes/header.php';
                                 </div>
                                 <div class="min-w-0">
                                     <div class="font-extrabold text-slateNavy text-sm truncate"><?php echo htmlspecialchars($r['name']); ?></div>
-                                    <div class="text-xs text-slate-500 truncate">📍 <?php echo htmlspecialchars($r['constituency_en'] ?? $r['constituency']); ?>, <?php echo htmlspecialchars($r['state']); ?> • <?php echo $m['assets_cr'] !== null ? ('Assets: ₹' . $m['assets_cr'] . ' Cr') : 'Verified'; ?> • Cases: <?php echo $m['criminal_cases'] ?? 'N/A'; ?></div>
+                                    <div class="text-xs text-slate-500 truncate">📍 <?php echo htmlspecialchars($r['constituency_en'] ?? $r['constituency']); ?>, <?php echo htmlspecialchars($r['state']); ?> • <?php echo htmlspecialchars($subInfo); ?></div>
                                 </div>
                             </div>
                             <span class="px-3 py-1 rounded-xl bg-emerald-600 text-white text-xs font-black flex-shrink-0">
@@ -252,7 +282,10 @@ include __DIR__ . '/includes/header.php';
                     <?php foreach ($bottom_10 as $idx => $entry):
                         $r = $entry['rep'];
                         $m = $entry['metrics'];
-                        $href = 'report-card?type=' . ($isMP ? 'mp' : 'mla') . '&name=' . urlencode($r['name']) . '&const=' . urlencode($r['constituency_en'] ?? $r['constituency']);
+                        $href = 'report-card?type=' . ($isRS ? 'rs' : ($isMP ? 'mp' : 'mla')) . '&name=' . urlencode($r['name']) . '&const=' . urlencode($r['constituency_en'] ?? $r['constituency']);
+                        $subInfo = $isRS
+                            ? ('Attend: ' . ($m['attendance'] ?? '—') . '% • Q: ' . ($m['questions'] ?? '—') . ' • Debates: ' . ($m['debates'] ?? '—'))
+                            : (($m['assets_cr'] !== null ? ('Assets: ₹' . $m['assets_cr'] . ' Cr') : 'Verified') . ' • Cases: ' . ($m['criminal_cases'] ?? 'N/A'));
                     ?>
                         <a href="<?php echo htmlspecialchars($href); ?>" class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-slate-50 hover:bg-rose-50/60 border border-slate-200/80 hover:border-rose-300 transition-all">
                             <div class="flex items-center gap-3 min-w-0">
@@ -261,7 +294,7 @@ include __DIR__ . '/includes/header.php';
                                 </div>
                                 <div class="min-w-0">
                                     <div class="font-extrabold text-slateNavy text-sm truncate"><?php echo htmlspecialchars($r['name']); ?></div>
-                                    <div class="text-xs text-slate-500 truncate">📍 <?php echo htmlspecialchars($r['constituency_en'] ?? $r['constituency']); ?>, <?php echo htmlspecialchars($r['state']); ?> • <?php echo $m['assets_cr'] !== null ? ('Assets: ₹' . $m['assets_cr'] . ' Cr') : 'Verified'; ?> • Cases: <?php echo $m['criminal_cases'] ?? 'N/A'; ?></div>
+                                    <div class="text-xs text-slate-500 truncate">📍 <?php echo htmlspecialchars($r['constituency_en'] ?? $r['constituency']); ?>, <?php echo htmlspecialchars($r['state']); ?> • <?php echo htmlspecialchars($subInfo); ?></div>
                                 </div>
                             </div>
                             <span class="px-3 py-1 rounded-xl bg-rose-600 text-white text-xs font-black flex-shrink-0">
@@ -277,8 +310,8 @@ include __DIR__ . '/includes/header.php';
         <?php if (!empty($top_parties)): ?>
             <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm">
                 <div class="mb-6">
-                    <h2 class="text-xl font-black text-slateNavy">📊 Party-wise Average Verified Score &amp; Assets (<?php echo $isMP ? '18th Lok Sabha' : htmlspecialchars($scope_title); ?>)</h2>
-                    <p class="text-xs text-slate-500">Average Verified Record Score (0–100) vs Average Declared Assets (₹ Cr, MyNeta Form-26) across tracked representatives</p>
+                    <h2 class="text-xl font-black text-slateNavy">📊 Party-wise Average Verified Score &amp; <?php echo $isRS ? 'Questions' : 'Assets'; ?> (<?php echo $isRS ? 'Rajya Sabha' : ($isMP ? '18th Lok Sabha' : htmlspecialchars($scope_title)); ?>)</h2>
+                    <p class="text-xs text-slate-500"><?php echo $isRS ? 'Average Verified Record Score (0–100) vs Average Parliamentary Questions Asked (PRS) across synced Rajya Sabha MPs' : 'Average Verified Record Score (0–100) vs Average Declared Assets (₹ Cr, MyNeta Form-26) across tracked representatives'; ?></p>
                 </div>
                 <div class="h-72">
                     <canvas id="partyChart"></canvas>
@@ -362,9 +395,11 @@ document.addEventListener('DOMContentLoaded', () => {
                         borderRadius: 8
                     },
                     {
-                        label: 'Avg Declared Assets (₹ Cr)',
+                        label: <?php echo json_encode($isRS ? 'Avg Questions Asked (PRS)' : 'Avg Declared Assets (₹ Cr)'); ?>,
                         yAxisID: 'y1',
-                        data: <?php echo json_encode(array_map(fn($v) => $v['assets_cnt'] ? round($v['assets_sum'] / $v['assets_cnt'], 1) : 0, array_values($top_parties))); ?>,
+                        data: <?php echo json_encode($isRS
+                            ? array_map(fn($v) => $v['q_cnt'] ? round($v['q_sum'] / $v['q_cnt'], 1) : 0, array_values($top_parties))
+                            : array_map(fn($v) => $v['assets_cnt'] ? round($v['assets_sum'] / $v['assets_cnt'], 1) : 0, array_values($top_parties))); ?>,
                         backgroundColor: '#E3771C',
                         borderRadius: 8
                     }
@@ -376,7 +411,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 plugins: { legend: { position: 'bottom' } },
                 scales: {
                     y: { beginAtZero: true, max: 100, position: 'left', title: { display: true, text: 'Verified Score (/100)' } },
-                    y1: { beginAtZero: true, position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: 'Avg Assets (₹ Cr)' } }
+                    y1: { beginAtZero: true, position: 'right', grid: { drawOnChartArea: false }, title: { display: true, text: <?php echo json_encode($isRS ? 'Avg Questions' : 'Avg Assets (₹ Cr)'); ?> } }
                 }
             }
         });

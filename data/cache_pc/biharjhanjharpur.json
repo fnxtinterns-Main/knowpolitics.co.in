@@ -446,5 +446,14 @@
                 "turnout_pct": 57.02
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Service and Politics (MPs salary)",
+        "itr_latest": "Rs 9,48,122 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.46,
+        "immovable_cr": 10.13,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

@@ -724,5 +724,14 @@
                 "turnout_pct": 52.4
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture and Salary as a MP",
+        "itr_latest": "Rs 10,09,130 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.57,
+        "immovable_cr": 7.79,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

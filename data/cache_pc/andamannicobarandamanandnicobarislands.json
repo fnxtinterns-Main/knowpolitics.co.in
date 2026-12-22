@@ -698,5 +698,14 @@
                 "turnout_pct": 78.45
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Service",
+        "itr_latest": "Rs 5,37,210 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 2.74,
+        "immovable_cr": 0,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

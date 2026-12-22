@@ -376,5 +376,14 @@
                 "turnout_pct": 59.58
             }
         }
+    },
+    "affidavit": {
+        "profession": "Government Salary\/ Rent",
+        "itr_latest": "Rs 24,70,750 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 24.58,
+        "immovable_cr": 27.05,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

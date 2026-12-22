@@ -488,5 +488,14 @@
                 "turnout_pct": 68.91
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Worker and Member of Parliament",
+        "itr_latest": "Rs 9,66,040 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.44,
+        "immovable_cr": 1.45,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

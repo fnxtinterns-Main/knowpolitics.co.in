@@ -719,5 +719,27 @@
                 "turnout_pct": 71.53
             }
         }
+    },
+    "affidavit": {
+        "profession": "Ex. Thirumavalavn [Political Party Leader]",
+        "itr_latest": "Rs 13,83,288 (2024-2025)",
+        "pan_given": true,
+        "movable_cr": 2.08,
+        "immovable_cr": 0.37,
+        "ipc_sections": [
+            "120B",
+            "295A",
+            298,
+            500,
+            509,
+            286,
+            143,
+            341,
+            504,
+            147,
+            447,
+            148
+        ],
+        "serious_crime": true
     }
 }

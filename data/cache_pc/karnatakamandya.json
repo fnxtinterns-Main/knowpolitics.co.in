@@ -600,5 +600,27 @@
                 "turnout_pct": 67.78
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Worker, Politician and Agriculturist",
+        "itr_latest": "Rs 33,56,152 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 102.24,
+        "immovable_cr": 114.99,
+        "ipc_sections": [
+            204,
+            405,
+            406,
+            465,
+            468,
+            471,
+            "120B",
+            420,
+            467,
+            511,
+            409,
+            418
+        ],
+        "serious_crime": true
     }
 }

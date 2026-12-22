@@ -719,5 +719,14 @@
                 "turnout_pct": 67.65
             }
         }
+    },
+    "affidavit": {
+        "profession": "Retired Central Government Employee",
+        "itr_latest": "Rs 3,23,86,340 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 18.7,
+        "immovable_cr": 19.75,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

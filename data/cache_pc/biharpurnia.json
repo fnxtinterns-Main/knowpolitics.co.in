@@ -509,5 +509,27 @@
                 "turnout_pct": null
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Service & Former Public Representative",
+        "itr_latest": "Rs 4,69,070 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 1.54,
+        "immovable_cr": 10.55,
+        "ipc_sections": [
+            147,
+            148,
+            149,
+            452,
+            323,
+            448,
+            504,
+            386,
+            365,
+            188,
+            "171F",
+            290
+        ],
+        "serious_crime": true
     }
 }

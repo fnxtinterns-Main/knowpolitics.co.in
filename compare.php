@@ -5,63 +5,61 @@ require_once __DIR__ . '/includes/db.php';
 
 $all_mps = get_mps('all')['data'];
 $all_mlas = get_mlas('all')['data'];
+$all_rs = get_rs_mps('all')['data'];
 
-$catalog = [];
-foreach ($all_mps as $m) {
+if (!function_exists('kp_format_compare_item')) {
+function kp_format_compare_item($m, $type) {
     $mc = $m['constituency_en'] ?? $m['constituency'];
-    $catalog[] = [
-        'key' => 'mp:' . $m['name'] . '|' . $mc,
-        'type' => 'mp',
-        'label' => $m['name'] . ' — ' . $mc . ' (MP, ' . $m['state'] . ')',
+    $houseTag = $type === 'rs' ? 'RS MP' : ($type === 'mla' ? 'MLA' : 'MP');
+    return [
+        'key' => $type . ':' . $m['name'] . '|' . $mc,
+        'type' => $type,
+        'label' => $m['name'] . ' — ' . ($type === 'mla' ? $m['constituency'] : $mc) . " ({$houseTag}, " . $m['state'] . ')',
         'data' => $m
     ];
 }
-foreach ($all_mlas as $m) {
-    $mc = $m['constituency_en'] ?? $m['constituency'];
-    $catalog[] = [
-        'key' => 'mla:' . $m['name'] . '|' . $mc,
-        'type' => 'mla',
-        'label' => $m['name'] . ' — ' . $m['constituency'] . ' (MLA, ' . $m['state'] . ')',
-        'data' => $m
-    ];
 }
 
-if (!function_exists('kp_find_in_catalog')) {
-function kp_find_in_catalog($catalog, $query_name, $query_type, $default_idx) {
-    if ($query_name !== '') {
-        $filtered = $query_type
-            ? array_values(array_filter($catalog, fn($c) => $c['type'] === $query_type))
-            : $catalog;
-        $data_list = array_map(fn($c) => $c['data'], $filtered);
-        $qConst = '';
-        if (strpos($query_name, '|') !== false) {
-            list($query_name, $qConst) = explode('|', $query_name, 2);
+if (!function_exists('kp_resolve_compare_item')) {
+function kp_resolve_compare_item($raw, $all_mps, $all_mlas, $all_rs, $default_idx) {
+    $raw = trim((string)$raw);
+    if ($raw !== '') {
+        $type = '';
+        if (strpos($raw, ':') !== false) {
+            list($type, $raw) = explode(':', $raw, 2);
+            $type = strtolower(trim($type));
         }
-        $matched = kp_find_representative($data_list, $query_name, $qConst);
-        if ($matched) {
-            foreach ($filtered as $c) {
-                if ($c['data'] === $matched) return $c;
+        $qConst = '';
+        if (strpos($raw, '|') !== false) {
+            list($raw, $qConst) = explode('|', $raw, 2);
+        }
+        $pools = match ($type) {
+            'mp' => [['type' => 'mp', 'list' => $all_mps]],
+            'mla' => [['type' => 'mla', 'list' => $all_mlas]],
+            'rs' => [['type' => 'rs', 'list' => $all_rs]],
+            default => [
+                ['type' => 'mp', 'list' => $all_mps],
+                ['type' => 'mla', 'list' => $all_mlas],
+                ['type' => 'rs', 'list' => $all_rs],
+            ],
+        };
+        foreach ($pools as $pool) {
+            $matched = kp_find_representative($pool['list'], $raw, $qConst);
+            if ($matched) {
+                return kp_format_compare_item($matched, $pool['type']);
             }
         }
     }
-    return ($default_idx !== null && isset($catalog[$default_idx])) ? $catalog[$default_idx] : null;
+    if ($default_idx !== null && isset($all_mps[$default_idx])) {
+        return kp_format_compare_item($all_mps[$default_idx], 'mp');
+    }
+    return null;
 }
 }
 
-$r1_raw = trim($_GET['rep1'] ?? '');
-$r2_raw = trim($_GET['rep2'] ?? '');
-$r3_raw = trim($_GET['rep3'] ?? '');
-$r1_type = strtolower(trim($_GET['rep1_type'] ?? ''));
-$r2_type = strtolower(trim($_GET['rep2_type'] ?? ''));
-$r3_type = strtolower(trim($_GET['rep3_type'] ?? ''));
-
-if (strpos($r1_raw, ':') !== false) { list($r1_type, $r1_raw) = explode(':', $r1_raw, 2); }
-if (strpos($r2_raw, ':') !== false) { list($r2_type, $r2_raw) = explode(':', $r2_raw, 2); }
-if (strpos($r3_raw, ':') !== false) { list($r3_type, $r3_raw) = explode(':', $r3_raw, 2); }
-
-$rep1_item = kp_find_in_catalog($catalog, $r1_raw, $r1_type, 10) ?? $catalog[0];
-$rep2_item = kp_find_in_catalog($catalog, $r2_raw, $r2_type, 27) ?? $catalog[1];
-$rep3_item = ($r3_raw !== '') ? kp_find_in_catalog($catalog, $r3_raw, $r3_type, null) : null;
+$rep1_item = kp_resolve_compare_item($_GET['rep1'] ?? '', $all_mps, $all_mlas, $all_rs, 10) ?? kp_format_compare_item($all_mps[0], 'mp');
+$rep2_item = kp_resolve_compare_item($_GET['rep2'] ?? '', $all_mps, $all_mlas, $all_rs, 27) ?? kp_format_compare_item($all_mps[1], 'mp');
+$rep3_item = kp_resolve_compare_item($_GET['rep3'] ?? '', $all_mps, $all_mlas, $all_rs, null);
 
 $selected = [
     ['item' => $rep1_item, 'color' => '#E3771C', 'border' => 'border-brandOrange', 'bg' => 'bg-brandOrange'],
@@ -72,7 +70,7 @@ if ($rep3_item) {
 }
 
 foreach ($selected as &$s) {
-    $s['metrics'] = kp_rep_metrics($s['item']['data'], $s['item']['type'] === 'mp');
+    $s['metrics'] = kp_rep_metrics($s['item']['data'], $s['item']['type'] !== 'mla');
 }
 unset($s);
 
@@ -116,44 +114,35 @@ include __DIR__ . '/includes/header.php';
             </div>
             <div class="flex flex-wrap gap-2 text-xs">
                 <a href="compare?rep1=mp:चिराग&rep2=mp:रवि शंकर&rep3=mp:मीसा" class="px-3 py-1.5 rounded-xl bg-white border border-slate-300 hover:border-brandOrange font-bold text-slateNavy shadow-sm">3-Way Bihar Matchup</a>
+                <a href="compare?rep1=rs:Mallikarjun Kharge|Karnataka (RS %231)&rep2=rs:JAGAT PRAKASH NADDA|Gujarat (RS %233)" class="px-3 py-1.5 rounded-xl bg-white border border-slate-300 hover:border-brandOrange font-bold text-slateNavy shadow-sm">RS Floor Leaders</a>
                 <a href="compare?rep1=<?php echo urlencode($rep1_item['key']); ?>&rep2=<?php echo urlencode($rep2_item['key']); ?><?php echo $rep3_item ? '&rep3=' . urlencode($rep3_item['key']) : ''; ?>&download=csv" class="px-3.5 py-1.5 rounded-xl bg-brandOrange text-white font-black shadow-sm">⬇ Export CSV</a>
             </div>
         </div>
 
-        <!-- 3-Slot Selector Form -->
-        <form method="GET" action="compare" class="bg-white border border-slate-200 rounded-3xl p-5 sm:p-6 shadow-sm grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
-            <div class="md:col-span-3">
+        <!-- 3-Slot Live Search Selector Form (MPs, MLAs & Rajya Sabha MPs) -->
+        <form method="GET" action="compare" id="compare-picker-form" class="bg-white border border-slate-200 rounded-3xl p-5 sm:p-6 shadow-sm grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
+            <div class="md:col-span-3 relative">
                 <label class="block text-xs font-black uppercase text-brandOrange mb-1.5">Candidate A</label>
-                <select name="rep1" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-xs font-bold text-slateNavy">
-                    <?php foreach ($catalog as $c): ?>
-                        <option value="<?php echo htmlspecialchars($c['key']); ?>" <?php echo ($c['key'] === $rep1_item['key']) ? 'selected' : ''; ?>>
-                            <?php echo htmlspecialchars($c['label']); ?>
-                        </option>
-                    <?php endforeach; ?>
-                </select>
+                <input type="hidden" name="rep1" id="cmp-val-1" value="<?php echo htmlspecialchars($rep1_item['key']); ?>">
+                <input type="text" id="cmp-search-1" autocomplete="off" value="<?php echo htmlspecialchars($rep1_item['label']); ?>" placeholder="Search MP, MLA, or RS MP..." class="cmp-search-input w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-xs font-bold text-slateNavy focus:outline-none focus:border-brandOrange" data-slot="1">
+                <div id="cmp-drop-1" class="hidden absolute left-0 right-0 mt-1 bg-white border border-slate-200 rounded-2xl shadow-2xl z-40 max-h-72 overflow-y-auto"></div>
             </div>
 
-            <div class="md:col-span-3">
+            <div class="md:col-span-3 relative">
                 <label class="block text-xs font-black uppercase text-brandNavy mb-1.5">Candidate B</label>
-                <select name="rep2" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-xs font-bold text-slateNavy">
-                    <?php foreach ($catalog as $c): ?>
-                        <option value="<?php echo htmlspecialchars($c['key']); ?>" <?php echo ($c['key'] === $rep2_item['key']) ? 'selected' : ''; ?>>
-                            <?php echo htmlspecialchars($c['label']); ?>
-                        </option>
-                    <?php endforeach; ?>
-                </select>
+                <input type="hidden" name="rep2" id="cmp-val-2" value="<?php echo htmlspecialchars($rep2_item['key']); ?>">
+                <input type="text" id="cmp-search-2" autocomplete="off" value="<?php echo htmlspecialchars($rep2_item['label']); ?>" placeholder="Search MP, MLA, or RS MP..." class="cmp-search-input w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-xs font-bold text-slateNavy focus:outline-none focus:border-brandNavy" data-slot="2">
+                <div id="cmp-drop-2" class="hidden absolute left-0 right-0 mt-1 bg-white border border-slate-200 rounded-2xl shadow-2xl z-40 max-h-72 overflow-y-auto"></div>
             </div>
 
-            <div class="md:col-span-4">
-                <label class="block text-xs font-black uppercase text-brandGreen mb-1.5">Candidate C (Optional 3rd)</label>
-                <select name="rep3" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-xs font-bold text-slateNavy">
-                    <option value="">-- None (2-Way Compare) --</option>
-                    <?php foreach ($catalog as $c): ?>
-                        <option value="<?php echo htmlspecialchars($c['key']); ?>" <?php echo ($rep3_item && $c['key'] === $rep3_item['key']) ? 'selected' : ''; ?>>
-                            <?php echo htmlspecialchars($c['label']); ?>
-                        </option>
-                    <?php endforeach; ?>
-                </select>
+            <div class="md:col-span-4 relative">
+                <div class="flex items-center justify-between mb-1.5">
+                    <label class="block text-xs font-black uppercase text-brandGreen">Candidate C (Optional 3rd)</label>
+                    <button type="button" id="cmp-clear-3" class="text-[11px] font-bold text-slate-400 hover:text-rose-600 <?php echo $rep3_item ? '' : 'hidden'; ?>">✕ Clear 3rd</button>
+                </div>
+                <input type="hidden" name="rep3" id="cmp-val-3" value="<?php echo $rep3_item ? htmlspecialchars($rep3_item['key']) : ''; ?>">
+                <input type="text" id="cmp-search-3" autocomplete="off" value="<?php echo $rep3_item ? htmlspecialchars($rep3_item['label']) : ''; ?>" placeholder="Optional: type name, seat, or PIN..." class="cmp-search-input w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 text-xs font-bold text-slateNavy focus:outline-none focus:border-brandGreen" data-slot="3">
+                <div id="cmp-drop-3" class="hidden absolute left-0 right-0 mt-1 bg-white border border-slate-200 rounded-2xl shadow-2xl z-40 max-h-72 overflow-y-auto"></div>
             </div>
 
             <div class="md:col-span-2">
@@ -219,9 +208,11 @@ include __DIR__ . '/includes/header.php';
                         $affDetAll = kp_load_json_cached('data/affidavit_details.json');
                         $params = [
                             ['Verified Record Score', fn($s) => $s['metrics']['score'] !== null ? ($s['metrics']['score'] . '/100') : 'Pending Sync'],
-                            ['Latest Mandate Vote Share (ECI)', fn($s) => !empty($s['metrics']['election_result']['winner_pct']) ? ($s['metrics']['election_result']['winner_pct'] . '%') : 'Pending Sync'],
-                            ['Latest Victory Margin', fn($s) => !empty($s['metrics']['election_result']['margin_votes']) ? (number_format((int)$s['metrics']['election_result']['margin_votes']) . ' votes') : 'Pending Sync'],
+                            ['Latest Mandate Vote Share (ECI)', fn($s) => !empty($s['metrics']['election_result']['winner_pct']) ? ($s['metrics']['election_result']['winner_pct'] . '%') : ($s['item']['type'] === 'rs' ? 'Elected by MLAs / Nominated' : 'Pending Sync')],
+                            ['Latest Victory Margin', fn($s) => !empty($s['metrics']['election_result']['margin_votes']) ? (number_format((int)$s['metrics']['election_result']['margin_votes']) . ' votes') : ($s['item']['type'] === 'rs' ? ((!empty($s['item']['data']['term_start']) ? $s['item']['data']['term_start'] : '—') . ' → ' . (!empty($s['item']['data']['term_end']) ? $s['item']['data']['term_end'] : '—')) : 'Pending Sync')],
+                            ['Attendance (PRS)', fn($s) => $s['metrics']['attendance'] !== null ? ($s['metrics']['attendance'] . '%') : 'See Sansad / PRS'],
                             ['Questions Asked (PRS)', fn($s) => $s['metrics']['questions'] !== null ? $s['metrics']['questions'] : 'See Sansad / PRS'],
+                            ['Debates Participated (PRS)', fn($s) => $s['metrics']['debates'] !== null ? $s['metrics']['debates'] : 'See Sansad / PRS'],
                             ['MPLADS Expenditure (MoSPI)', fn($s) => $s['metrics']['fund_spent_cr'] !== null ? ('₹' . $s['metrics']['fund_spent_cr'] . ' Cr' . (!empty($s['metrics']['fund_allocated_cr']) ? ' / ₹' . $s['metrics']['fund_allocated_cr'] . ' Cr' : '')) : 'N/A'],
                             ['Pending Criminal Cases (ECI)', fn($s) => $s['metrics']['criminal_cases'] === null ? 'Pending Sync' : ($s['metrics']['criminal_cases'] === 0 ? 'Clean (0)' : $s['metrics']['criminal_cases'] . ' Case(s)' . (!empty($s['metrics']['serious_crime']) ? ' [Serious]' : ''))],
                             ['Declared Assets (MyNeta)', fn($s) => $s['metrics']['assets_cr'] !== null ? ('₹' . $s['metrics']['assets_cr'] . ' Cr') : 'Pending Sync'],
@@ -253,18 +244,94 @@ include __DIR__ . '/includes/header.php';
 
 <script>
 document.addEventListener('DOMContentLoaded', () => {
+    const clear3 = document.getElementById('cmp-clear-3');
+    const val3 = document.getElementById('cmp-val-3');
+    const search3 = document.getElementById('cmp-search-3');
+    if (clear3 && val3 && search3) {
+        clear3.addEventListener('click', () => {
+            val3.value = '';
+            search3.value = '';
+            clear3.classList.add('hidden');
+        });
+    }
+
+    const esc = (str) => String(str ?? '')
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+
+    document.querySelectorAll('.cmp-search-input').forEach((input) => {
+        const slot = input.dataset.slot;
+        const hiddenInput = document.getElementById('cmp-val-' + slot);
+        const drop = document.getElementById('cmp-drop-' + slot);
+        let timer = null;
+
+        input.addEventListener('focus', () => input.select());
+        input.addEventListener('input', () => {
+            const q = input.value.trim();
+            hiddenInput.value = q;
+            if (slot === '3' && clear3) {
+                clear3.classList.toggle('hidden', q === '');
+            }
+            clearTimeout(timer);
+            if (q.length < 2) {
+                drop.classList.add('hidden');
+                drop.innerHTML = '';
+                return;
+            }
+            timer = setTimeout(() => {
+                fetch('api/search?q=' + encodeURIComponent(q))
+                    .then((r) => r.json())
+                    .then((data) => {
+                        const list = data.results || [];
+                        if (!list.length) {
+                            drop.innerHTML = '<div class="px-4 py-3 text-xs text-slate-500">No matching representative found.</div>';
+                            drop.classList.remove('hidden');
+                            return;
+                        }
+                        drop.innerHTML = list.map((item) => `
+                            <button type="button" class="cmp-pick-btn w-full text-left flex items-center justify-between gap-2 px-3.5 py-2.5 hover:bg-orange-50/70 border-b border-slate-100 last:border-0"
+                                data-key="${esc(item.compare_key)}"
+                                data-label="${esc(item.name + ' — ' + item.constituency + ' (' + item.type + ', ' + item.state + ')')}">
+                                <div class="min-w-0">
+                                    <div class="text-xs font-extrabold text-slateNavy truncate">${esc(item.name)}</div>
+                                    <div class="text-[11px] text-slate-500 truncate">${esc(item.constituency)}, ${esc(item.state)} • ${esc(item.type)}</div>
+                                </div>
+                                <span class="text-[10px] font-black px-2 py-0.5 rounded bg-slate-100 text-brandNavy flex-shrink-0">${item.score !== null ? esc(item.score + '/100') : esc(item.grade)}</span>
+                            </button>
+                        `).join('');
+                        drop.classList.remove('hidden');
+                        drop.querySelectorAll('.cmp-pick-btn').forEach((btn) => {
+                            btn.addEventListener('click', () => {
+                                hiddenInput.value = btn.dataset.key;
+                                input.value = btn.dataset.label;
+                                drop.classList.add('hidden');
+                                if (slot === '3' && clear3) clear3.classList.remove('hidden');
+                            });
+                        });
+                    })
+                    .catch(() => drop.classList.add('hidden'));
+            }, 220);
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!input.contains(e.target) && !drop.contains(e.target)) {
+                drop.classList.add('hidden');
+            }
+        });
+    });
+
     const ctx = document.getElementById('compareChart');
     if (ctx && window.Chart) {
         new Chart(ctx, {
             type: 'bar',
             data: {
-                labels: ['Verified Score', 'Vote Share %', 'Assets (Cr, capped 100)'],
+                labels: ['Verified Score', 'Vote Share %', 'Attendance %', 'Assets (Cr, capped 100)'],
                 datasets: <?php echo json_encode(array_map(function($s) {
                     $m = $s['metrics'];
                     $vp = (float)($m['election_result']['winner_pct'] ?? 0);
                     return [
                         'label' => $s['item']['data']['name'],
-                        'data' => [(int)($m['score'] ?? 0), $vp, min(100, (float)($m['assets_cr'] ?? 0))],
+                        'data' => [(int)($m['score'] ?? 0), $vp, (int)($m['attendance'] ?? 0), min(100, (float)($m['assets_cr'] ?? 0))],
                         'backgroundColor' => $s['color'],
                         'borderRadius' => 6
                     ];

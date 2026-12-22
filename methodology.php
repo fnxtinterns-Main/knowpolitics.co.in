@@ -38,6 +38,11 @@ include __DIR__ . '/includes/header.php';
                             <td class="py-3"><a href="https://sansad.in/ls/members" target="_blank" rel="noopener noreferrer" class="text-brandOrange font-bold hover:underline">sansad.in ↗</a></td>
                         </tr>
                         <tr>
+                            <td class="py-3 pr-4 font-bold text-slateNavy">244 Rajya Sabha MPs (Council of States)</td>
+                            <td class="py-3 pr-4">Rajya Sabha Secretariat (Digital Sansad), PRS Legislative Research &amp; Term-End / Retirement Schedule across States, UTs &amp; Nominated Members</td>
+                            <td class="py-3"><a href="https://sansad.in/rs/members" target="_blank" rel="noopener noreferrer" class="text-brandOrange font-bold hover:underline">sansad.in/rs ↗</a></td>
+                        </tr>
+                        <tr>
                             <td class="py-3 pr-4 font-bold text-slateNavy">243 Bihar Vidhan Sabha MLAs</td>
                             <td class="py-3 pr-4">Bihar Vidhan Sabha Secretariat (18th Assembly Directory — Official Photo, Party, Mobile & NIC Email)</td>
                             <td class="py-3"><a href="https://vidhansabha.bihar.gov.in/Knowyourmla.html" target="_blank" rel="noopener noreferrer" class="text-brandOrange font-bold hover:underline">vidhansabha.bihar.gov.in ↗</a></td>

@@ -467,5 +467,14 @@
                 "turnout_pct": 67.01
             }
         }
+    },
+    "affidavit": {
+        "profession": "Medical Doctor",
+        "itr_latest": "Rs 4,40,490 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.18,
+        "immovable_cr": 0.06,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

@@ -452,5 +452,22 @@
                 "turnout_pct": 71.16
             }
         }
+    },
+    "affidavit": {
+        "profession": "Cinema  Artist",
+        "itr_latest": "Rs 4,39,68,960 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 8.91,
+        "immovable_cr": 9.67,
+        "ipc_sections": [
+            141,
+            147,
+            283,
+            149,
+            354,
+            "119A",
+            420
+        ],
+        "serious_crime": true
     }
 }

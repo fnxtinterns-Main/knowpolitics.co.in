@@ -509,5 +509,22 @@
                 "turnout_pct": 56.34
             }
         }
+    },
+    "affidavit": {
+        "profession": "Private Business & Agriculture",
+        "itr_latest": "Rs 11,08,800 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.52,
+        "immovable_cr": 2.77,
+        "ipc_sections": [
+            420,
+            465,
+            466,
+            467,
+            468,
+            471,
+            "120B"
+        ],
+        "serious_crime": true
     }
 }

@@ -719,5 +719,17 @@
                 "turnout_pct": 60.07
             }
         }
+    },
+    "affidavit": {
+        "profession": "Business Retail Outlet of IOCL Petrol Bunk Trade Name Shri Sai Service Station",
+        "itr_latest": "Rs 30,61,760 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 6.13,
+        "immovable_cr": 17.74,
+        "ipc_sections": [
+            "171H",
+            149
+        ],
+        "serious_crime": false
     }
 }

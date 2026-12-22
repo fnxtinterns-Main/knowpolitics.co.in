@@ -472,5 +472,18 @@
                 "turnout_pct": 37.38
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture work, Business, Ex MLA",
+        "itr_latest": "Rs 15,45,960 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.35,
+        "immovable_cr": 1.97,
+        "ipc_sections": [
+            143,
+            283,
+            188
+        ],
+        "serious_crime": false
     }
 }

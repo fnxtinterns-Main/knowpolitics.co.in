@@ -532,5 +532,14 @@
                 "turnout_pct": 51.57
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture and Honorarium and allowances given by the government",
+        "itr_latest": "Rs 14,01,289 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.03,
+        "immovable_cr": 5.52,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

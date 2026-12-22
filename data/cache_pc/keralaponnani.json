@@ -656,5 +656,16 @@
                 "turnout_pct": 75.19
             }
         }
+    },
+    "affidavit": {
+        "profession": "Ex MP(Rajya Sabha & Lok Sabha) and Ex MLA (Kerala Legislative Assembly)",
+        "itr_latest": "Rs 10,50,000 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.31,
+        "immovable_cr": 1.89,
+        "ipc_sections": [
+            269
+        ],
+        "serious_crime": false
     }
 }

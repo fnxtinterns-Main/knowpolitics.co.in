@@ -532,5 +532,14 @@
                 "turnout_pct": 49.3
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture, Singer, TV Actor",
+        "itr_latest": "Rs 6,62,500 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 1.23,
+        "immovable_cr": 0.77,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

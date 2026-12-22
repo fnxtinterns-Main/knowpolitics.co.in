@@ -719,5 +719,26 @@
                 "turnout_pct": 65.47
             }
         }
+    },
+    "affidavit": {
+        "profession": "Business, Government of Maharashtra Salary, Allowances",
+        "itr_latest": "Rs 44,19,190 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 21.86,
+        "immovable_cr": 32.65,
+        "ipc_sections": [
+            406,
+            420,
+            "120B",
+            143,
+            144,
+            145,
+            147,
+            149,
+            353,
+            341,
+            427
+        ],
+        "serious_crime": true
     }
 }

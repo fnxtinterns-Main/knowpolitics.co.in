@@ -698,5 +698,14 @@
                 "turnout_pct": 54.22
             }
         }
+    },
+    "affidavit": {
+        "profession": "Medical Practitioner & Agriculturist",
+        "itr_latest": "Rs 4,02,640 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.38,
+        "immovable_cr": 5.49,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

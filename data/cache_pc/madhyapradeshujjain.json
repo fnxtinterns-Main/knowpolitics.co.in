@@ -488,5 +488,14 @@
                 "turnout_pct": 49.23
             }
         }
+    },
+    "affidavit": {
+        "profession": "Salary, Pension,Property Broker",
+        "itr_latest": "Rs 21,51,470 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 3.61,
+        "immovable_cr": 5.21,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

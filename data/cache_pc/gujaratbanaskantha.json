@@ -509,5 +509,17 @@
                 "turnout_pct": 48.99
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture, Housewife And Social Activist",
+        "itr_latest": "Rs 14,94,700 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.41,
+        "immovable_cr": 0.44,
+        "ipc_sections": [
+            306,
+            114
+        ],
+        "serious_crime": true
     }
 }

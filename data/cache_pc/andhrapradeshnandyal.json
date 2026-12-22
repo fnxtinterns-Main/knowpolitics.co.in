@@ -734,5 +734,19 @@
                 "turnout_pct": 60.22
             }
         }
+    },
+    "affidavit": {
+        "profession": "Doctor by profession, Radiologist, Doirector in Shivanta Medical Centre Pvt. Ltd.",
+        "itr_latest": "Rs 6,02,280 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 3.62,
+        "immovable_cr": 11.14,
+        "ipc_sections": [
+            147,
+            323,
+            506,
+            149
+        ],
+        "serious_crime": true
     }
 }

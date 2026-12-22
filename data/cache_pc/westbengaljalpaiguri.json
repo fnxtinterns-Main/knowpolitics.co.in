@@ -456,5 +456,14 @@
                 "turnout_pct": 82.36
             }
         }
+    },
+    "affidavit": {
+        "profession": "Doctor\/Parliamentarian\/Singer",
+        "itr_latest": "Rs 9,90,090 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.73,
+        "immovable_cr": 1.21,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

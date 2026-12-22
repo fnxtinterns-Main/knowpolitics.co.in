@@ -537,5 +537,14 @@
                 "turnout_pct": 50.38
             }
         }
+    },
+    "affidavit": {
+        "profession": "M.P, Income From Interest",
+        "itr_latest": "Rs 23,84,648 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 55.3,
+        "immovable_cr": 151.57,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

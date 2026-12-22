@@ -511,5 +511,20 @@
                 "turnout_pct": 66.25
             }
         }
+    },
+    "affidavit": {
+        "profession": "Business of Readymade Cloths, Saree Shop",
+        "itr_latest": "Rs 6,02,190 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.46,
+        "immovable_cr": 3.75,
+        "ipc_sections": [
+            406,
+            417,
+            323,
+            504,
+            506
+        ],
+        "serious_crime": true
     }
 }

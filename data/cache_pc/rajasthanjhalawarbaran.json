@@ -340,5 +340,14 @@
                 "turnout_pct": 60.25
             }
         }
+    },
+    "affidavit": {
+        "profession": "Salary & Allowance (Parliament Salary, Agriculture Income, Pensioner Work, Rent, Dividend)",
+        "itr_latest": "Rs 97,39,830 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 11.03,
+        "immovable_cr": 27.9,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

@@ -467,5 +467,22 @@
                 "turnout_pct": 74.47
             }
         }
+    },
+    "affidavit": {
+        "profession": "Farmer & Public Life",
+        "itr_latest": "Rs 4,94,523 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.04,
+        "immovable_cr": 3.95,
+        "ipc_sections": [
+            143,
+            269,
+            283,
+            341,
+            286,
+            188,
+            447
+        ],
+        "serious_crime": false
     }
 }

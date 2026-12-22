@@ -488,5 +488,14 @@
                 "turnout_pct": 54.92
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Activist",
+        "itr_latest": "Rs 12,35,280 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.92,
+        "immovable_cr": 1.63,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

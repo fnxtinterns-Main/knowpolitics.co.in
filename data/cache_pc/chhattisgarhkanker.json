@@ -522,5 +522,14 @@
                 "turnout_pct": 57.2
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 0.44,
+        "immovable_cr": 0.8,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

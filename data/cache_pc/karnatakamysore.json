@@ -719,5 +719,14 @@
                 "turnout_pct": 55.52
             }
         }
+    },
+    "affidavit": {
+        "profession": "Company Director",
+        "itr_latest": "Rs 28,42,970 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 9.47,
+        "immovable_cr": 0,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

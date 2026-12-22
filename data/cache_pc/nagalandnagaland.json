@@ -621,5 +621,14 @@
                 "turnout_pct": 53.77
             }
         }
+    },
+    "affidavit": {
+        "profession": "Politician, Social worker",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 0.05,
+        "immovable_cr": 0.16,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

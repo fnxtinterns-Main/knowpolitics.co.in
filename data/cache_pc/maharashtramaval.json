@@ -467,5 +467,22 @@
                 "turnout_pct": 44.71
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture, Brick Factory, Construction Business, Honorarium",
+        "itr_latest": "Rs 36,37,749 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 16.75,
+        "immovable_cr": 115.11,
+        "ipc_sections": [
+            191,
+            199,
+            200,
+            143,
+            149,
+            341,
+            188
+        ],
+        "serious_crime": true
     }
 }

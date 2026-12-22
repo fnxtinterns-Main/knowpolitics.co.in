@@ -76,7 +76,16 @@ function kp_rate_limit($bucket, $max_requests = 20, $window_seconds = 60) {
     }
 
     // Per-key temp file avoids global lock contention across unrelated IPs/endpoints
-    $rl_file = sys_get_temp_dir() . '/kp_rl_' . substr(md5(__DIR__), 0, 8) . '_' . substr($key, 0, 24) . '.json';
+    $rl_prefix = sys_get_temp_dir() . '/kp_rl_' . substr(md5(__DIR__), 0, 8) . '_';
+    if (random_int(1, 50) === 1) {
+        $stale_cutoff = $now - max(3600, $window_seconds * 2);
+        foreach ((glob($rl_prefix . '*.json') ?: []) as $stale_file) {
+            if (@filemtime($stale_file) < $stale_cutoff) {
+                @unlink($stale_file);
+            }
+        }
+    }
+    $rl_file = $rl_prefix . substr($key, 0, 24) . '.json';
     $fp = @fopen($rl_file, 'c+');
     if (!$fp) {
         return true; // Fail open only if temp dir is unwritable

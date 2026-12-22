@@ -623,5 +623,25 @@
                 "turnout_pct": 66.28
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculturist & Pension from the Government",
+        "itr_latest": "Rs 4,06,009 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.39,
+        "immovable_cr": 15.51,
+        "ipc_sections": [
+            "171E",
+            188,
+            341,
+            149,
+            34,
+            153,
+            353,
+            506,
+            143,
+            "171H"
+        ],
+        "serious_crime": true
     }
 }

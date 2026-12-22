@@ -471,5 +471,23 @@
                 "turnout_pct": 49.26
             }
         }
+    },
+    "affidavit": {
+        "profession": "Pension & Interest",
+        "itr_latest": "Rs 6,18,740 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 1.73,
+        "immovable_cr": 8.09,
+        "ipc_sections": [
+            147,
+            148,
+            149,
+            353,
+            188,
+            504,
+            506,
+            143
+        ],
+        "serious_crime": false
     }
 }

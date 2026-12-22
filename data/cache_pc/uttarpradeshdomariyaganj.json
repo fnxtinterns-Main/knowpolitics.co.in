@@ -527,5 +527,14 @@
                 "turnout_pct": 7
             }
         }
+    },
+    "affidavit": {
+        "profession": "MP Lok Sabha",
+        "itr_latest": "Rs 41,85,488 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 6.28,
+        "immovable_cr": 13.07,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

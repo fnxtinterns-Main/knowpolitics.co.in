@@ -724,5 +724,27 @@
                 "turnout_pct": 64.65
             }
         }
+    },
+    "affidavit": {
+        "profession": "Business & Social Worker",
+        "itr_latest": "Rs 11,02,090 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.09,
+        "immovable_cr": 1.53,
+        "ipc_sections": [
+            186,
+            188,
+            "171C",
+            420,
+            406,
+            409,
+            468,
+            471,
+            472,
+            "477A",
+            "120B",
+            423
+        ],
+        "serious_crime": true
     }
 }

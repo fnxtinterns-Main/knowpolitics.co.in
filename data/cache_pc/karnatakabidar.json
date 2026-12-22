@@ -516,5 +516,14 @@
                 "turnout_pct": 60.16
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Service, Agriculture & Advocacy",
+        "itr_latest": "Rs 25,92,000 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.57,
+        "immovable_cr": 12.86,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

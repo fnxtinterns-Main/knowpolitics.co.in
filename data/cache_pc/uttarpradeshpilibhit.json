@@ -580,5 +580,14 @@
                 "turnout_pct": 50.23
             }
         }
+    },
+    "affidavit": {
+        "profession": "1.Salary, 2.Rent, 3.Sell of Share, 4.Bank Interest,5.Proffesional Income,6.Bank and FD Interest",
+        "itr_latest": "Rs 31,12,761 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 9.84,
+        "immovable_cr": 20.06,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

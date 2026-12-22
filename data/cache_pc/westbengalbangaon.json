@@ -233,5 +233,27 @@
                 "turnout_pct": 86.47
             }
         }
+    },
+    "affidavit": {
+        "profession": "Dharma Guru (Sanghadhipati), Social Worker",
+        "itr_latest": "Rs 15,06,940 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 1.15,
+        "immovable_cr": 2.19,
+        "ipc_sections": [
+            "153A",
+            448,
+            325,
+            379,
+            427,
+            506,
+            509,
+            34,
+            341,
+            323,
+            186,
+            188
+        ],
+        "serious_crime": true
     }
 }

@@ -656,5 +656,14 @@
                 "turnout_pct": 71.26
             }
         }
+    },
+    "affidavit": {
+        "profession": "Self Employed",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 0.1,
+        "immovable_cr": 3.17,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

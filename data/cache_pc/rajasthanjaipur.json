@@ -719,5 +719,14 @@
                 "turnout_pct": 55.67
             }
         }
+    },
+    "affidavit": {
+        "profession": "Jewellery Business",
+        "itr_latest": "Rs 5,39,251 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.17,
+        "immovable_cr": 1.2,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

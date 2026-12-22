@@ -136,6 +136,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     if ($res === null) {
+        if ($photo_path !== '') {
+            @unlink(dirname(__DIR__) . '/' . $photo_path);
+        }
         http_response_code(500);
         echo json_encode(['ok' => false, 'error' => 'Could not save issue report.']);
         exit;

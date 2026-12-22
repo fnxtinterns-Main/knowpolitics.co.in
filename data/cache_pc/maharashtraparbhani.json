@@ -551,5 +551,27 @@
                 "turnout_pct": 48.6
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture, Dairy Business",
+        "itr_latest": "Rs 48,37,689 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 3.43,
+        "immovable_cr": 6.84,
+        "ipc_sections": [
+            269,
+            70,
+            188,
+            143,
+            149,
+            353,
+            341,
+            147,
+            148,
+            332,
+            336,
+            337
+        ],
+        "serious_crime": true
     }
 }

@@ -467,5 +467,27 @@
                 "turnout_pct": 45.07
             }
         }
+    },
+    "affidavit": {
+        "profession": "Existing MLA, Social Service and Business",
+        "itr_latest": "Rs 39,87,790 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 4.86,
+        "immovable_cr": 2.15,
+        "ipc_sections": [
+            188,
+            "171F",
+            109,
+            387,
+            504,
+            506,
+            "120B",
+            147,
+            148,
+            149,
+            341,
+            323
+        ],
+        "serious_crime": true
     }
 }

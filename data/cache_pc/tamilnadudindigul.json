@@ -740,5 +740,23 @@
                 "turnout_pct": 71.9
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Activist and Small Farming",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 0.12,
+        "immovable_cr": 0.14,
+        "ipc_sections": [
+            143,
+            283,
+            286,
+            270,
+            341,
+            269,
+            147,
+            188
+        ],
+        "serious_crime": false
     }
 }

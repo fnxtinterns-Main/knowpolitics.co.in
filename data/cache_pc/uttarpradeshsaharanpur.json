@@ -527,5 +527,27 @@
                 "turnout_pct": 67.68
             }
         }
+    },
+    "affidavit": {
+        "profession": "FARMING AND AGRICULTURE",
+        "itr_latest": "Rs 2,95,270 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.88,
+        "immovable_cr": 4.67,
+        "ipc_sections": [
+            "153A",
+            "395A",
+            504,
+            506,
+            188,
+            143,
+            283,
+            341,
+            420,
+            467,
+            468,
+            471
+        ],
+        "serious_crime": true
     }
 }

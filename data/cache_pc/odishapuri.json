@@ -467,5 +467,16 @@
                 "turnout_pct": 68.83
             }
         }
+    },
+    "affidavit": {
+        "profession": "Doctor",
+        "itr_latest": "Rs 29,09,690 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.98,
+        "immovable_cr": 1,
+        "ipc_sections": [
+            188
+        ],
+        "serious_crime": false
     }
 }

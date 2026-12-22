@@ -14,6 +14,7 @@ $urls = [
     ['loc' => $base . '/constituency', 'priority' => '0.95'],
     ['loc' => $base . '/mp', 'priority' => '0.95'],
     ['loc' => $base . '/mla', 'priority' => '0.95'],
+    ['loc' => $base . '/rajya-sabha', 'priority' => '0.95'],
     ['loc' => $base . '/compare', 'priority' => '0.90'],
     ['loc' => $base . '/analytics', 'priority' => '0.90'],
     ['loc' => $base . '/surveys', 'priority' => '0.90'],

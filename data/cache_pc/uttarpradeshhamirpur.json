@@ -511,5 +511,21 @@
                 "turnout_pct": 56.27
             }
         }
+    },
+    "affidavit": {
+        "profession": "Businessman, Social Activist & at Present Member of Lok Sabha & Union Cabinet Minister of Information & Broadcasting & Youth Affairs & Sports",
+        "itr_latest": "Rs 26,36,690 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 6.55,
+        "immovable_cr": 5.71,
+        "ipc_sections": [
+            "120B",
+            409,
+            420,
+            468,
+            471,
+            "477A"
+        ],
+        "serious_crime": true
     }
 }

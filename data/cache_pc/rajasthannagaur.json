@@ -548,5 +548,22 @@
                 "turnout_pct": 44.02
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture, MLA Salary & Allowance",
+        "itr_latest": "Rs 23,36,818 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.7,
+        "immovable_cr": 0.11,
+        "ipc_sections": [
+            147,
+            148,
+            149,
+            332,
+            353,
+            336,
+            307
+        ],
+        "serious_crime": true
     }
 }

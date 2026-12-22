@@ -318,5 +318,27 @@
                 "turnout_pct": 65.98
             }
         }
+    },
+    "affidavit": {
+        "profession": "Member of Parliament, Godda, Jharkhand",
+        "itr_latest": "Rs 19,47,630 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 30.78,
+        "immovable_cr": 43.92,
+        "ipc_sections": [
+            406,
+            409,
+            420,
+            467,
+            468,
+            471,
+            "120B",
+            34,
+            147,
+            148,
+            188,
+            109
+        ],
+        "serious_crime": true
     }
 }

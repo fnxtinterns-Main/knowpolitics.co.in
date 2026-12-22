@@ -719,5 +719,23 @@
                 "turnout_pct": 71.31
             }
         }
+    },
+    "affidavit": {
+        "profession": "Lawer",
+        "itr_latest": "Rs 19,62,420 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 10.47,
+        "immovable_cr": 7.62,
+        "ipc_sections": [
+            143,
+            147,
+            149,
+            283,
+            188,
+            269,
+            270,
+            271
+        ],
+        "serious_crime": false
     }
 }

@@ -488,5 +488,17 @@
                 "turnout_pct": 32.64
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture & Social Work",
+        "itr_latest": "Rs 15,77,110 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 11.51,
+        "immovable_cr": 5.92,
+        "ipc_sections": [
+            500,
+            499
+        ],
+        "serious_crime": false
     }
 }

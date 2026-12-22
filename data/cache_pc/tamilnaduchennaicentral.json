@@ -535,5 +535,19 @@
                 "turnout_pct": 54.12
             }
         }
+    },
+    "affidavit": {
+        "profession": "Salaried",
+        "itr_latest": "Rs 2,91,27,740 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 12.54,
+        "immovable_cr": 4.53,
+        "ipc_sections": [
+            409,
+            467,
+            471,
+            "477A"
+        ],
+        "serious_crime": true
     }
 }

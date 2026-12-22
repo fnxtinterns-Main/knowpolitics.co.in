@@ -724,5 +724,14 @@
                 "turnout_pct": 78.08
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture and Small Scale Business",
+        "itr_latest": "Rs 16,31,660 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 3.1,
+        "immovable_cr": 85.94,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

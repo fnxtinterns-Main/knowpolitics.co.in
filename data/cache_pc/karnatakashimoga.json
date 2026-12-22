@@ -729,5 +729,16 @@
                 "turnout_pct": 57
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculturist, Educationist and Business",
+        "itr_latest": "Rs 1,76,62,030 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 34.05,
+        "immovable_cr": 39.66,
+        "ipc_sections": [
+            "171F"
+        ],
+        "serious_crime": true
     }
 }

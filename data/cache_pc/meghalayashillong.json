@@ -619,5 +619,14 @@
                 "turnout_pct": 47.87
             }
         }
+    },
+    "affidavit": {
+        "profession": "Assistant professor",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 0.44,
+        "immovable_cr": 0.88,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

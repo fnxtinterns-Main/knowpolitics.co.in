@@ -719,5 +719,19 @@
                 "turnout_pct": 46.52
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture, Income From Rent",
+        "itr_latest": "Rs 5,27,250 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 2.69,
+        "immovable_cr": 6.17,
+        "ipc_sections": [
+            188,
+            341,
+            147,
+            149
+        ],
+        "serious_crime": false
     }
 }

@@ -472,5 +472,17 @@
                 "turnout_pct": 83.87
             }
         }
+    },
+    "affidavit": {
+        "profession": "Ex- Member of parliament, (Lok Sabha), and cricket match commentator.",
+        "itr_latest": "Rs 39,52,032 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 3.52,
+        "immovable_cr": 6.68,
+        "ipc_sections": [
+            500,
+            505
+        ],
+        "serious_crime": false
     }
 }

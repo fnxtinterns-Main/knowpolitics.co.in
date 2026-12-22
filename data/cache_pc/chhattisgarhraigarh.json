@@ -527,5 +527,14 @@
                 "turnout_pct": 65.31
             }
         }
+    },
+    "affidavit": {
+        "profession": "Yearly Rs. 540000",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 1.07,
+        "immovable_cr": 0,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

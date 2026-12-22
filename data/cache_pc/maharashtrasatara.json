@@ -613,5 +613,27 @@
                 "turnout_pct": 63.83
             }
         }
+    },
+    "affidavit": {
+        "profession": "Luxury",
+        "itr_latest": "Rs 1,11,50,760 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 20.56,
+        "immovable_cr": 202.57,
+        "ipc_sections": [
+            141,
+            143,
+            149,
+            506,
+            427,
+            307,
+            114,
+            147,
+            148,
+            332,
+            353,
+            "120B"
+        ],
+        "serious_crime": true
     }
 }

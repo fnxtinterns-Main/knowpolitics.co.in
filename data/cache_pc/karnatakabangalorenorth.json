@@ -517,5 +517,21 @@
                 "turnout_pct": 60.17
             }
         }
+    },
+    "affidavit": {
+        "profession": "Parliamentarian",
+        "itr_latest": "Rs 24,90,260 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 9.24,
+        "immovable_cr": 4.65,
+        "ipc_sections": [
+            153,
+            "153A",
+            505,
+            499,
+            500,
+            34
+        ],
+        "serious_crime": true
     }
 }

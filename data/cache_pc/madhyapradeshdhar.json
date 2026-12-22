@@ -388,5 +388,14 @@
                 "turnout_pct": 54.69
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture, Rent, Frenchise Income, Pension of former MP",
+        "itr_latest": "Rs 5,74,540 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.62,
+        "immovable_cr": 3.69,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

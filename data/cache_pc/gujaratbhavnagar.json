@@ -349,5 +349,14 @@
                 "turnout_pct": 35.98
             }
         }
+    },
+    "affidavit": {
+        "profession": "Teacher -Coaching",
+        "itr_latest": "Rs 4,99,220 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.16,
+        "immovable_cr": 2.45,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

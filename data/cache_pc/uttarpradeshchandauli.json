@@ -511,5 +511,27 @@
                 "turnout_pct": 61.56
             }
         }
+    },
+    "affidavit": {
+        "profession": "Ex MLA Pension, Salary - Jageshwar Enterprises Pvt.Ltd.-Rent B.P.C.L, Rent -  International Tractors",
+        "itr_latest": "Rs 17,32,730 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 2,
+        "immovable_cr": 16.8,
+        "ipc_sections": [
+            147,
+            148,
+            332,
+            353,
+            504,
+            336,
+            427,
+            435,
+            419,
+            420,
+            323,
+            506
+        ],
+        "serious_crime": true
     }
 }

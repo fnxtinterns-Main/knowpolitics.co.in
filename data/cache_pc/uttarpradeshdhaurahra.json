@@ -467,5 +467,27 @@
                 "turnout_pct": 59.8
             }
         }
+    },
+    "affidavit": {
+        "profession": "Former MLC Pension, Bank interest",
+        "itr_latest": "Rs 4,13,305 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 2.04,
+        "immovable_cr": 7.94,
+        "ipc_sections": [
+            143,
+            341,
+            353,
+            504,
+            506,
+            188,
+            269,
+            270,
+            149,
+            427,
+            336,
+            147
+        ],
+        "serious_crime": true
     }
 }

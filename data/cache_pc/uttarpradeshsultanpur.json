@@ -559,5 +559,27 @@
                 "turnout_pct": 52.1
             }
         }
+    },
+    "affidavit": {
+        "profession": "Income From Agricultural Produce & Politician Pension",
+        "itr_latest": "Rs 4,50,000 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.71,
+        "immovable_cr": 3.03,
+        "ipc_sections": [
+            147,
+            186,
+            188,
+            332,
+            336,
+            341,
+            353,
+            504,
+            506,
+            419,
+            420,
+            467
+        ],
+        "serious_crime": true
     }
 }

@@ -404,5 +404,14 @@
                 "turnout_pct": 56.75
             }
         }
+    },
+    "affidavit": {
+        "profession": "Member of Parliament Salary, Pension Interest income",
+        "itr_latest": "Rs 17,75,651 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 2.84,
+        "immovable_cr": 0.93,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

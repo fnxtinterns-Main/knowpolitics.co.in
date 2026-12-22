@@ -676,5 +676,14 @@
                 "turnout_pct": 56.27
             }
         }
+    },
+    "affidavit": {
+        "profession": "Political Leader, Ex-M.P.",
+        "itr_latest": "Rs 2,58,340 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 2.57,
+        "immovable_cr": 12.48,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

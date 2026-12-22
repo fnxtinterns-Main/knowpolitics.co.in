@@ -488,5 +488,17 @@
                 "turnout_pct": 53.18
             }
         }
+    },
+    "affidavit": {
+        "profession": "Proprietor In a firm named N.R.Chudasama",
+        "itr_latest": "Rs 18,94,950 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.15,
+        "immovable_cr": 2.2,
+        "ipc_sections": [
+            306,
+            114
+        ],
+        "serious_crime": true
     }
 }

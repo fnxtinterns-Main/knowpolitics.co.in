@@ -431,5 +431,14 @@
                 "turnout_pct": 48.87
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Worker",
+        "itr_latest": "Rs 12,33,250 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.47,
+        "immovable_cr": 2.31,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

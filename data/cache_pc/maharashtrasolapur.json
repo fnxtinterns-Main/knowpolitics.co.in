@@ -548,5 +548,25 @@
                 "turnout_pct": 55.4
             }
         }
+    },
+    "affidavit": {
+        "profession": "Legal Professional, Agriculture, Business, Employment and Social Work",
+        "itr_latest": "Rs 47,21,150 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.69,
+        "immovable_cr": 4.92,
+        "ipc_sections": [
+            143,
+            186,
+            188,
+            107,
+            "120B",
+            452,
+            307,
+            34,
+            468,
+            471
+        ],
+        "serious_crime": false
     }
 }

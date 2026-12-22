@@ -719,5 +719,27 @@
                 "turnout_pct": null
             }
         }
+    },
+    "affidavit": {
+        "profession": "Actor, Producer & Director",
+        "itr_latest": "Rs 4,12,95,770 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 28.73,
+        "immovable_cr": 62.93,
+        "ipc_sections": [
+            406,
+            415,
+            418,
+            420,
+            34,
+            "120B",
+            "153A",
+            "295A",
+            "124A",
+            499,
+            500,
+            44
+        ],
+        "serious_crime": true
     }
 }

@@ -526,5 +526,14 @@
                 "turnout_pct": 59.42
             }
         }
+    },
+    "affidavit": {
+        "profession": "M.P.\/ Pensioner",
+        "itr_latest": "Rs 21,60,800 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 3.16,
+        "immovable_cr": 5.23,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

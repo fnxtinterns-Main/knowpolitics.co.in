@@ -193,6 +193,7 @@ if (isset($opts['rebuild-shards'])) {
     $qMap = json_decode((string)@file_get_contents($root . '/data/mp_questions.json'), true) ?: [];
     $mMap = json_decode((string)@file_get_contents($root . '/data/mplads_works.json'), true) ?: [];
     $hMap = json_decode((string)@file_get_contents($root . '/data/const_history.json'), true) ?: [];
+    $aMap = json_decode((string)@file_get_contents($root . '/data/affidavit_details.json'), true) ?: [];
     $mps = json_decode((string)@file_get_contents($root . '/data/mps_all_india.json'), true) ?: [];
 
     $norm = function($map) {
@@ -219,6 +220,7 @@ if (isset($opts['rebuild-shards'])) {
             'questions' => $qn[$clean] ?? null,
             'mplads' => $mn[$clean] ?? null,
             'history' => $hn[$clean] ?? null,
+            'affidavit' => (!empty($mp['myneta_url']) ? ($aMap[$mp['myneta_url']] ?? null) : null),
         ];
         if (!$dryRun) {
             kp_sync_atomic_write($shardDir . '/' . $clean . '.json', $payload);

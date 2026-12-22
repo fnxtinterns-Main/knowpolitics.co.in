@@ -488,5 +488,26 @@
                 "turnout_pct": 51.14
             }
         }
+    },
+    "affidavit": {
+        "profession": "Politics & Agriculture",
+        "itr_latest": "Rs 14,20,605 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 4.22,
+        "immovable_cr": 5.25,
+        "ipc_sections": [
+            188,
+            "120B",
+            420,
+            468,
+            471,
+            166,
+            217,
+            218,
+            467,
+            "477A",
+            34
+        ],
+        "serious_crime": true
     }
 }

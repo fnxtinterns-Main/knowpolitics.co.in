@@ -719,5 +719,24 @@
                 "turnout_pct": 20.01
             }
         }
+    },
+    "affidavit": {
+        "profession": "Politician, Social Worker, Advocate & Legal Consultant",
+        "itr_latest": "Rs 4,79,740 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 2.09,
+        "immovable_cr": 1.69,
+        "ipc_sections": [
+            420,
+            "120B",
+            419,
+            467,
+            468,
+            469,
+            471,
+            34,
+            474
+        ],
+        "serious_crime": true
     }
 }

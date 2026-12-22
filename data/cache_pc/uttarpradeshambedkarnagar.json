@@ -537,5 +537,27 @@
                 "turnout_pct": 54.24
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture, & Salary and Allowances as a Member of Assembly",
+        "itr_latest": "Rs 12,04,018 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 3.75,
+        "immovable_cr": 7.28,
+        "ipc_sections": [
+            147,
+            148,
+            149,
+            188,
+            "295A",
+            "153A",
+            352,
+            504,
+            506,
+            153,
+            465,
+            469
+        ],
+        "serious_crime": true
     }
 }

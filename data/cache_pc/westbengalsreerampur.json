@@ -724,5 +724,14 @@
                 "turnout_pct": 65.88
             }
         }
+    },
+    "affidavit": {
+        "profession": "Legal Practitioner (Senior Adovate)",
+        "itr_latest": "Rs 4,32,63,266 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 26.92,
+        "immovable_cr": 3.63,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

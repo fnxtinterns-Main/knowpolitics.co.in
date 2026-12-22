@@ -425,5 +425,27 @@
                 "turnout_pct": 52.86
             }
         }
+    },
+    "affidavit": {
+        "profession": "Honorarium and Agriculture",
+        "itr_latest": "Rs 15,29,600 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 2.05,
+        "immovable_cr": 3.81,
+        "ipc_sections": [
+            147,
+            148,
+            149,
+            "153B",
+            295,
+            353,
+            323,
+            324,
+            325,
+            307,
+            332,
+            333
+        ],
+        "serious_crime": true
     }
 }

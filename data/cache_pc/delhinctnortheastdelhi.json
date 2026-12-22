@@ -439,5 +439,20 @@
                 "turnout_pct": 52.35
             }
         }
+    },
+    "affidavit": {
+        "profession": "Singer, Actor and Member of Parliament",
+        "itr_latest": "Rs 46,25,488 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 11.8,
+        "immovable_cr": 21.02,
+        "ipc_sections": [
+            323,
+            341,
+            506,
+            34,
+            499
+        ],
+        "serious_crime": true
     }
 }

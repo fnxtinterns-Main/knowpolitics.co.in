@@ -472,5 +472,14 @@
                 "turnout_pct": 58.69
             }
         }
+    },
+    "affidavit": {
+        "profession": "Salary from India Govt.",
+        "itr_latest": "Rs 12,03,320 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 2,
+        "immovable_cr": 2.87,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

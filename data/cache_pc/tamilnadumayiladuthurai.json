@@ -719,5 +719,24 @@
                 "turnout_pct": 75.32
             }
         }
+    },
+    "affidavit": {
+        "profession": "Advocate",
+        "itr_latest": "Rs 3,88,080 (2016-2017)",
+        "pan_given": true,
+        "movable_cr": 0.39,
+        "immovable_cr": 0,
+        "ipc_sections": [
+            143,
+            269,
+            341,
+            188,
+            151,
+            353,
+            285,
+            149,
+            141
+        ],
+        "serious_crime": false
     }
 }

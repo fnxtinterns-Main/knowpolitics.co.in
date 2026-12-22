@@ -537,5 +537,18 @@
                 "turnout_pct": 70.27
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Service & MLA Odisha",
+        "itr_latest": "Rs 2,75,000 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.34,
+        "immovable_cr": 0.4,
+        "ipc_sections": [
+            342,
+            186,
+            34
+        ],
+        "serious_crime": false
     }
 }

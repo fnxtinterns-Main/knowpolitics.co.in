@@ -484,5 +484,14 @@
                 "turnout_pct": 54.98
             }
         }
+    },
+    "affidavit": {
+        "profession": "Minister",
+        "itr_latest": "Rs 11,10,370 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 8.6,
+        "immovable_cr": 10.7,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

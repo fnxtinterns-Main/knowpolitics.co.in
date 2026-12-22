@@ -592,3 +592,110 @@ function kp_compute_seat_swing($hist_elections) {
         'nota_shift' => $notaShift,
     ];
 }
+
+/**
+ * Extract sorted party code => count options from a list of representatives.
+ */
+function kp_extract_party_options($list) {
+    $counts = [];
+    foreach ($list as $m) {
+        $p = trim((string)($m['party_code'] ?? ($m['party'] ?? '')));
+        if ($p === '') continue;
+        $counts[$p] = ($counts[$p] ?? 0) + 1;
+    }
+    arsort($counts);
+    return $counts;
+}
+
+/**
+ * Filter representatives by party code and sort using strictly verified fields.
+ */
+function kp_filter_and_sort_reps($list, $party_filter = 'all', $sort_by = 'default', $is_parliament = true) {
+    $pf = strtolower(trim((string)$party_filter));
+    if ($pf !== '' && $pf !== 'all') {
+        $list = array_values(array_filter($list, function($m) use ($pf) {
+            $pc = strtolower(trim((string)($m['party_code'] ?? '')));
+            $pr = strtolower(trim((string)($m['party'] ?? '')));
+            return $pc === $pf || $pr === $pf;
+        }));
+    }
+
+    if ($sort_by === '' || $sort_by === 'default') {
+        return $list;
+    }
+
+    $decorated = [];
+    foreach ($list as $idx => $m) {
+        $met = kp_rep_metrics($m, $is_parliament);
+        $decorated[] = ['rep' => $m, 'met' => $met, 'idx' => $idx];
+    }
+
+    usort($decorated, function($a, $b) use ($sort_by) {
+        $ma = $a['met'];
+        $mb = $b['met'];
+        switch ($sort_by) {
+            case 'score_desc':
+                $va = $ma['score'] ?? -1;
+                $vb = $mb['score'] ?? -1;
+                return ($vb <=> $va) ?: ($a['idx'] <=> $b['idx']);
+            case 'att_desc':
+                $va = $ma['attendance'] ?? -1;
+                $vb = $mb['attendance'] ?? -1;
+                return ($vb <=> $va) ?: ($a['idx'] <=> $b['idx']);
+            case 'q_desc':
+                $va = $ma['questions'] ?? -1;
+                $vb = $mb['questions'] ?? -1;
+                return ($vb <=> $va) ?: ($a['idx'] <=> $b['idx']);
+            case 'assets_desc':
+                $va = $ma['assets_cr'] ?? -1;
+                $vb = $mb['assets_cr'] ?? -1;
+                return ($vb <=> $va) ?: ($a['idx'] <=> $b['idx']);
+            case 'clean_first':
+                $ca = $ma['criminal_cases'] === null ? 9999 : (int)$ma['criminal_cases'];
+                $cb = $mb['criminal_cases'] === null ? 9999 : (int)$mb['criminal_cases'];
+                return ($ca <=> $cb) ?: (($mb['score'] ?? -1) <=> ($ma['score'] ?? -1));
+            case 'margin_desc':
+                $va = (int)($ma['election_result']['margin_votes'] ?? -1);
+                $vb = (int)($mb['election_result']['margin_votes'] ?? -1);
+                return ($vb <=> $va) ?: ($a['idx'] <=> $b['idx']);
+            default:
+                return $a['idx'] <=> $b['idx'];
+        }
+    });
+
+    return array_map(fn($d) => $d['rep'], $decorated);
+}
+
+/**
+ * Resolve a 6-digit Indian PIN code to its sitting Lok Sabha MP and matching Vidhan Sabha MLAs.
+ */
+function kp_resolve_pin_reps($pin) {
+    $entry = kp_lookup_pin_entry($pin);
+    if (!$entry || empty($entry['pc'])) {
+        return ['entry' => $entry, 'mp' => null, 'mlas' => []];
+    }
+    $mp = function_exists('get_mps')
+        ? (kp_find_representative(get_mps($entry['s'])['data'], '', $entry['pc'], $entry['s'])
+            ?? kp_find_representative(get_mps('all')['data'], '', $entry['pc'], ''))
+        : null;
+    $mlas = $mp ? kp_find_mlas_for_mp($mp) : [];
+    return ['entry' => $entry, 'mp' => $mp, 'mlas' => $mlas];
+}
+
+/**
+ * Render shared pagination buttons for directory pages.
+ */
+function kp_render_pagination($base_path, $query_params, $page, $total_pages) {
+    if ($total_pages <= 1) return;
+    $params = array_filter($query_params, fn($v) => $v !== null && $v !== '');
+    echo '<div class="mt-8 flex flex-wrap items-center justify-center gap-2">';
+    for ($p = 1; $p <= $total_pages; $p++) {
+        $params['page'] = $p;
+        $url = $base_path . '?' . http_build_query($params);
+        $cls = ($p === $page)
+            ? 'bg-brandNavy text-white border-brandNavy shadow-sm'
+            : 'bg-white text-slateNavy border-slate-300 hover:border-brandOrange';
+        echo '<a href="' . htmlspecialchars($url) . '" class="px-3.5 py-2 rounded-xl text-xs font-black border transition-all ' . $cls . '">' . $p . '</a>';
+    }
+    echo '</div>';
+}

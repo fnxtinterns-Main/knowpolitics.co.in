@@ -543,5 +543,14 @@
                 "turnout_pct": 63.99
             }
         }
+    },
+    "affidavit": {
+        "profession": "Company Director, Business, Agriculture",
+        "itr_latest": "Rs 56,87,306 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 11.33,
+        "immovable_cr": 7.94,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

@@ -719,5 +719,17 @@
                 "turnout_pct": 70.28
             }
         }
+    },
+    "affidavit": {
+        "profession": "Business and Social Services",
+        "itr_latest": "Rs 2,38,32,990 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 11.37,
+        "immovable_cr": 64.77,
+        "ipc_sections": [
+            143,
+            188
+        ],
+        "serious_crime": false
     }
 }

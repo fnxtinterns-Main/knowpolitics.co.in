@@ -719,5 +719,17 @@
                 "turnout_pct": 56.45
             }
         }
+    },
+    "affidavit": {
+        "profession": "Contractor and Agriculture, Social worker",
+        "itr_latest": "Rs 11,27,840 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.21,
+        "immovable_cr": 2.2,
+        "ipc_sections": [
+            504,
+            507
+        ],
+        "serious_crime": false
     }
 }

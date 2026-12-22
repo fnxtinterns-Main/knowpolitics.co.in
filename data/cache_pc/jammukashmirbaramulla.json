@@ -677,5 +677,21 @@
                 "turnout_pct": 51.35
             }
         }
+    },
+    "affidavit": {
+        "profession": "Ex MLA",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 0.01,
+        "immovable_cr": 1.55,
+        "ipc_sections": [
+            "120B",
+            121,
+            "121A",
+            124,
+            341,
+            506
+        ],
+        "serious_crime": true
     }
 }

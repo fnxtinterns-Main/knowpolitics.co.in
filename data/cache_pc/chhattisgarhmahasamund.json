@@ -532,5 +532,14 @@
                 "turnout_pct": 56.69
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture & MLA Pension",
+        "itr_latest": "Rs 1,46,870 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.38,
+        "immovable_cr": 5.01,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

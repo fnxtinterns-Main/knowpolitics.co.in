@@ -393,5 +393,27 @@
                 "turnout_pct": 64.9
             }
         }
+    },
+    "affidavit": {
+        "profession": "Minister of Education, Skill development & Enterpreneurship, Govt of India & Chairman & member, Board of Trustees, Odisha Research Centre(ORC) A public Charitable trust.",
+        "itr_latest": "Rs 12,74,835 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 4.62,
+        "immovable_cr": 2.3,
+        "ipc_sections": [
+            143,
+            341,
+            283,
+            504,
+            149,
+            186,
+            294,
+            34,
+            431,
+            506,
+            499,
+            500
+        ],
+        "serious_crime": true
     }
 }

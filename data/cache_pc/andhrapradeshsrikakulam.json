@@ -580,5 +580,25 @@
                 "turnout_pct": 61.81
             }
         }
+    },
+    "affidavit": {
+        "profession": "Public Representative",
+        "itr_latest": "Rs 13,07,320 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 6.79,
+        "immovable_cr": 16.52,
+        "ipc_sections": [
+            353,
+            109,
+            34,
+            341,
+            188,
+            143,
+            279,
+            283,
+            149,
+            269
+        ],
+        "serious_crime": false
     }
 }

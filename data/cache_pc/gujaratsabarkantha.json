@@ -488,5 +488,14 @@
                 "turnout_pct": 51.45
             }
         }
+    },
+    "affidavit": {
+        "profession": "Housewife, Agriculture & Retired Teacher",
+        "itr_latest": "Rs 8,01,720 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.52,
+        "immovable_cr": 1.66,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

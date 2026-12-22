@@ -359,5 +359,23 @@
                 "turnout_pct": 9
             }
         }
+    },
+    "affidavit": {
+        "profession": "Construction Business",
+        "itr_latest": "Rs 20,35,270 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 10.26,
+        "immovable_cr": 16,
+        "ipc_sections": [
+            353,
+            143,
+            147,
+            148,
+            149,
+            452,
+            427,
+            188
+        ],
+        "serious_crime": true
     }
 }

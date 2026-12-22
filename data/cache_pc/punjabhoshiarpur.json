@@ -527,5 +527,14 @@
                 "turnout_pct": 64.9
             }
         }
+    },
+    "affidavit": {
+        "profession": "Medical Profession",
+        "itr_latest": "Rs 61,37,480 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 7.19,
+        "immovable_cr": 13.58,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

@@ -490,5 +490,18 @@
                 "turnout_pct": 50.96
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture, Public Interest & Salary",
+        "itr_latest": "Rs 84,51,721 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 14.36,
+        "immovable_cr": 27.67,
+        "ipc_sections": [
+            188,
+            269,
+            270
+        ],
+        "serious_crime": false
     }
 }

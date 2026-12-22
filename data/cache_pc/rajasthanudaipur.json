@@ -527,5 +527,14 @@
                 "turnout_pct": 48.49
             }
         }
+    },
+    "affidavit": {
+        "profession": "Retired Additional Transport Commissioner",
+        "itr_latest": "Rs 16,98,320 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 1.08,
+        "immovable_cr": 1.63,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

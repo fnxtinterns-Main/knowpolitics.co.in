@@ -467,5 +467,24 @@
                 "turnout_pct": 64.52
             }
         }
+    },
+    "affidavit": {
+        "profession": "Business, Engineer",
+        "itr_latest": "Rs 4,65,48,830 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 4490.08,
+        "immovable_cr": 78.14,
+        "ipc_sections": [
+            332,
+            342,
+            506,
+            34,
+            "120B",
+            188,
+            420,
+            468,
+            471
+        ],
+        "serious_crime": true
     }
 }

@@ -472,5 +472,14 @@
                 "turnout_pct": 67.62
             }
         }
+    },
+    "affidavit": {
+        "profession": "Advocate",
+        "itr_latest": "Rs 3,54,450 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.14,
+        "immovable_cr": 3.05,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

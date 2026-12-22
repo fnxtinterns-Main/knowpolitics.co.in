@@ -719,5 +719,18 @@
                 "turnout_pct": 67.8
             }
         }
+    },
+    "affidavit": {
+        "profession": "Business",
+        "itr_latest": "Rs 2,38,40,600 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 8.91,
+        "immovable_cr": 16.28,
+        "ipc_sections": [
+            143,
+            188,
+            "171F"
+        ],
+        "serious_crime": true
     }
 }

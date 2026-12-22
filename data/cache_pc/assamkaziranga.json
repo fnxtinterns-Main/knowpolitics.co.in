@@ -404,5 +404,14 @@
                 "turnout_pct": 79.64
             }
         }
+    },
+    "affidavit": {
+        "profession": "Member of Parliament(Rajya Sabha)",
+        "itr_latest": "Rs 11,68,970 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.45,
+        "immovable_cr": 0.55,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

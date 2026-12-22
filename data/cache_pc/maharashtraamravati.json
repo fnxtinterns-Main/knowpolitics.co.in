@@ -467,5 +467,22 @@
                 "turnout_pct": 51.45
             }
         }
+    },
+    "affidavit": {
+        "profession": "Retired",
+        "itr_latest": "Rs 22,09,400 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.77,
+        "immovable_cr": 0.96,
+        "ipc_sections": [
+            467,
+            468,
+            471,
+            406,
+            420,
+            109,
+            "120B"
+        ],
+        "serious_crime": false
     }
 }

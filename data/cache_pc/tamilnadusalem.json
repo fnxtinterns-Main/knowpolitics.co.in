@@ -609,5 +609,20 @@
                 "turnout_pct": 69.62
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculturist, Real estate, Money Lender",
+        "itr_latest": "Rs 1,15,54,098 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 13.68,
+        "immovable_cr": 61.72,
+        "ipc_sections": [
+            147,
+            148,
+            "294B",
+            323,
+            506
+        ],
+        "serious_crime": true
     }
 }

@@ -559,5 +559,21 @@
                 "turnout_pct": 546
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Work, Agriculture & Dairy Business",
+        "itr_latest": "Rs 16,27,432 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 22.35,
+        "immovable_cr": 110.57,
+        "ipc_sections": [
+            143,
+            149,
+            188,
+            341,
+            269,
+            270
+        ],
+        "serious_crime": false
     }
 }

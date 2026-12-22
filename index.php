@@ -599,7 +599,7 @@ include __DIR__ . '/includes/header.php';
 
                     <div class="mt-6 pt-4 border-t border-slate-800 text-[11px] text-slate-400 flex items-center gap-2">
                         <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
-                        <span>सभी रिपोर्ट कार्ड आधिकारिक और संसदीय/विधानसभा दस्तावेजों पर आधारित हैं।</span>
+                        <span><?php echo ($current_lang === 'hi') ? 'सभी रिपोर्ट कार्ड आधिकारिक और संसदीय/विधानसभा दस्तावेजों पर आधारित हैं।' : 'All report cards are anchored strictly in official ECI, Parliament, Vidhan Sabha & MoSPI disclosures.'; ?></span>
                     </div>
 
                 </div>
@@ -633,7 +633,7 @@ include __DIR__ . '/includes/header.php';
                         </svg>
                     </div>
                     <h3 class="text-base font-bold text-slateNavy mb-1"><?php echo __t('step_1_title'); ?></h3>
-                    <p class="text-xs text-slate-500">चुनाव आयोग, MPLADS, विधानसभा और संसद की सार्वजनिक कार्यवाहियों से डेटा प्राप्ति।</p>
+                    <p class="text-xs text-slate-500"><?php echo ($current_lang === 'hi') ? 'चुनाव आयोग, MPLADS, विधानसभा और संसद की सार्वजनिक कार्यवाहियों से डेटा प्राप्ति।' : 'Direct ingestion from ECI gazettes, MoSPI e-Sakshi, Parliament & Vidhan Sabha disclosures.'; ?></p>
                 </div>
 
                 <!-- Step 2 -->
@@ -647,7 +647,7 @@ include __DIR__ . '/includes/header.php';
                         </svg>
                     </div>
                     <h3 class="text-base font-bold text-slateNavy mb-1"><?php echo __t('step_2_title'); ?></h3>
-                    <p class="text-xs text-slate-500">दस्तावेजों का क्रॉस-सत्यापन, दोहराव हटाना और निष्पक्ष सांख्यिकीय विश्लेषण।</p>
+                    <p class="text-xs text-slate-500"><?php echo ($current_lang === 'hi') ? 'दस्तावेजों का क्रॉस-सत्यापन, दोहराव हटाना और निष्पक्ष सांख्यिकीय विश्लेषण।' : 'Cross-verification across statutory filings, deduplication, and zero-fabrication scoring.'; ?></p>
                 </div>
 
                 <!-- Step 3 -->
@@ -661,7 +661,7 @@ include __DIR__ . '/includes/header.php';
                         </svg>
                     </div>
                     <h3 class="text-base font-bold text-slateNavy mb-1"><?php echo __t('step_3_title'); ?></h3>
-                    <p class="text-xs text-slate-500">जटिल सरकारी तालिकाओं को सरल ग्राफ़, रिपोर्ट कार्ड और नक्शों में रूपांतरण।</p>
+                    <p class="text-xs text-slate-500"><?php echo ($current_lang === 'hi') ? 'जटिल सरकारी तालिकाओं को सरल ग्राफ़, रिपोर्ट कार्ड और नक्शों में रूपांतरण।' : 'Complex statutory datasets distilled into clear scorecards, charts, and interactive maps.'; ?></p>
                 </div>
 
                 <!-- Step 4 -->
@@ -675,7 +675,7 @@ include __DIR__ . '/includes/header.php';
                         </svg>
                     </div>
                     <h3 class="text-base font-bold text-slateNavy mb-1"><?php echo __t('step_4_title'); ?></h3>
-                    <p class="text-xs text-slate-500">प्रत्येक नागरिक, शोधकर्ता और पत्रकार के लिए निःशुल्क और सार्वजनिक पहुँच।</p>
+                    <p class="text-xs text-slate-500"><?php echo ($current_lang === 'hi') ? 'प्रत्येक नागरिक, शोधकर्ता और पत्रकार के लिए निःशुल्क और सार्वजनिक पहुँच।' : 'Free, open civic access for every voter, student, researcher, and journalist across India.'; ?></p>
                 </div>
 
             </div>

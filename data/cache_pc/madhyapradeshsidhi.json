@@ -532,5 +532,16 @@
                 "turnout_pct": 49.75
             }
         }
+    },
+    "affidavit": {
+        "profession": "Dental Surgeon ( Pvt Practice)",
+        "itr_latest": "Rs 10,37,300 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 2.7,
+        "immovable_cr": 11.7,
+        "ipc_sections": [
+            188
+        ],
+        "serious_crime": false
     }
 }

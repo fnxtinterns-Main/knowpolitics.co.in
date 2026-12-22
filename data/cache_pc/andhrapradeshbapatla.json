@@ -608,5 +608,14 @@
                 "turnout_pct": 69.82
             }
         }
+    },
+    "affidavit": {
+        "profession": "Retired IPS Officer",
+        "itr_latest": "Rs 33,33,546 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 3.29,
+        "immovable_cr": 12.29,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

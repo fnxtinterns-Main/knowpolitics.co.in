@@ -527,5 +527,16 @@
                 "turnout_pct": 54.37
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture , Business or Pension",
+        "itr_latest": "Rs 14,89,989 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 2.34,
+        "immovable_cr": 6.74,
+        "ipc_sections": [
+            188
+        ],
+        "serious_crime": false
     }
 }

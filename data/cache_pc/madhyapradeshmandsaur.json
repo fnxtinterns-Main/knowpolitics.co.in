@@ -527,5 +527,16 @@
                 "turnout_pct": 55.83
             }
         }
+    },
+    "affidavit": {
+        "profession": "Parliament Government of India, Agriculture, House Rent",
+        "itr_latest": "Rs 15,79,085 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 7.4,
+        "immovable_cr": 11.89,
+        "ipc_sections": [
+            188
+        ],
+        "serious_crime": false
     }
 }

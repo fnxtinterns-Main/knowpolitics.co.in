@@ -388,5 +388,14 @@
                 "turnout_pct": 49.47
             }
         }
+    },
+    "affidavit": {
+        "profession": "Retired, MP",
+        "itr_latest": "Rs 14,42,070 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.83,
+        "immovable_cr": 1.02,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

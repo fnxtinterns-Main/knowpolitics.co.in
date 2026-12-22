@@ -569,5 +569,18 @@
                 "turnout_pct": 57.26
             }
         }
+    },
+    "affidavit": {
+        "profession": "Salary as a MLA , Agriculture &  Horticulture",
+        "itr_latest": "Rs 32,63,573 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 2.42,
+        "immovable_cr": 6.57,
+        "ipc_sections": [
+            499,
+            500,
+            34
+        ],
+        "serious_crime": false
     }
 }

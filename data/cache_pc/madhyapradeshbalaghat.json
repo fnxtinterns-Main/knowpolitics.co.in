@@ -719,5 +719,14 @@
                 "turnout_pct": 45.18
             }
         }
+    },
+    "affidavit": {
+        "profession": "Farmer",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 0.71,
+        "immovable_cr": 5.19,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

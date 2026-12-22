@@ -580,5 +580,27 @@
                 "turnout_pct": 57.75
             }
         }
+    },
+    "affidavit": {
+        "profession": "Service, Assistant Professor (on Lien), University of Gour Banga, Malda West Bengal",
+        "itr_latest": "Rs 9,94,620 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.84,
+        "immovable_cr": 0.41,
+        "ipc_sections": [
+            143,
+            447,
+            427,
+            323,
+            506,
+            186,
+            188,
+            189,
+            353,
+            "171F",
+            341,
+            509
+        ],
+        "serious_crime": true
     }
 }

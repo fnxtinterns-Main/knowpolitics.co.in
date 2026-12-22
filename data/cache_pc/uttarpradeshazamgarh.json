@@ -488,5 +488,27 @@
                 "turnout_pct": 44.64
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture,  Pension from Lok Sabha",
+        "itr_latest": "Rs 9,49,333 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 2.13,
+        "immovable_cr": 11.37,
+        "ipc_sections": [
+            186,
+            188,
+            286,
+            147,
+            148,
+            149,
+            323,
+            332,
+            333,
+            353,
+            336,
+            435
+        ],
+        "serious_crime": true
     }
 }

@@ -557,5 +557,14 @@
                 "turnout_pct": 72.29
             }
         }
+    },
+    "affidavit": {
+        "profession": "Private Employee",
+        "itr_latest": "Rs 32,34,286 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 17.67,
+        "immovable_cr": 11.54,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

@@ -527,5 +527,27 @@
                 "turnout_pct": 70.29
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Service, Member of Parliament",
+        "itr_latest": "Rs 13,47,441 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.45,
+        "immovable_cr": 0.04,
+        "ipc_sections": [
+            147,
+            294,
+            323,
+            506,
+            425,
+            149,
+            185,
+            427,
+            188,
+            143,
+            34,
+            "153A"
+        ],
+        "serious_crime": true
     }
 }

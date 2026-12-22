@@ -493,5 +493,21 @@
                 "turnout_pct": 64.99
             }
         }
+    },
+    "affidavit": {
+        "profession": "1) Partner in Vasanth & Co. Chennai, 2) Proprietor of ADD2KART Retail, 3) Director, Vasanth & Co. Media Network Pvt. Ltd. (Vasanth TV)",
+        "itr_latest": "Rs 42,21,380 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 51.25,
+        "immovable_cr": 13.02,
+        "ipc_sections": [
+            143,
+            290,
+            341,
+            269,
+            270,
+            283
+        ],
+        "serious_crime": false
     }
 }

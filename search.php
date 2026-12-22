@@ -19,19 +19,14 @@ if ($query !== '') {
 
     $is_pin_search = (bool)preg_match('/^\d{6}$/', $query);
     if ($is_pin_search) {
-        $pinEntry = kp_lookup_pin_entry($query);
-        if ($pinEntry && !empty($pinEntry['pc'])) {
-            $mpHit = kp_find_representative($all_mps, '', $pinEntry['pc'], $pinEntry['s'] ?? '');
-            if (!$mpHit) {
-                $mpHit = kp_find_representative($all_mps, '', $pinEntry['pc'], '');
-            }
-            if ($mpHit) {
-                $mpHit['rep_type'] = 'MP (Lok Sabha)';
-                $matched_reps[] = $mpHit;
-                foreach (kp_find_mlas_for_mp($mpHit) as $cm) {
-                    $cm['rep_type'] = 'MLA (Vidhan Sabha)';
-                    $matched_reps[] = $cm;
-                }
+        $pinResolved = kp_resolve_pin_reps($query);
+        if (!empty($pinResolved['mp'])) {
+            $mpHit = $pinResolved['mp'];
+            $mpHit['rep_type'] = 'MP (Lok Sabha)';
+            $matched_reps[] = $mpHit;
+            foreach ($pinResolved['mlas'] as $cm) {
+                $cm['rep_type'] = 'MLA (Vidhan Sabha)';
+                $matched_reps[] = $cm;
             }
         }
     }
@@ -87,10 +82,10 @@ include __DIR__ . '/includes/header.php';
         <!-- Search Header Bar -->
         <div class="max-w-3xl mx-auto mb-10 text-center">
             <h1 class="text-3xl sm:text-4xl font-black text-slateNavy tracking-tight mb-2">
-                Search Representatives & Development Works
+                <?php echo ($current_lang === 'hi') ? 'जनप्रतिनिधि एवं विकास कार्य खोजें' : 'Search Representatives & Development Works'; ?>
             </h1>
             <p class="text-sm text-slate-600 mb-6">
-                Search by MP/MLA name, constituency, or civic work (roads, schools, hospitals, water)
+                <?php echo ($current_lang === 'hi') ? 'सांसद, विधायक, राज्यसभा सांसद, क्षेत्र या पिन कोड (जैसे 800001) से खोजें' : 'Search by MP, MLA, Rajya Sabha MP, constituency, PIN code, or civic issue'; ?>
             </p>
 
             <form method="GET" action="search.php" class="relative max-w-2xl mx-auto">
@@ -103,11 +98,11 @@ include __DIR__ . '/includes/header.php';
                         type="text" 
                         name="q" 
                         value="<?php echo htmlspecialchars($query); ?>" 
-                        placeholder="Search representative photo or work (e.g. Chirag, Ranchi, road, hospital)..." 
+                        placeholder="<?php echo ($current_lang === 'hi') ? 'नाम, लोकसभा/विधानसभा क्षेत्र या 6 अंकों का PIN डालें...' : 'Search representative, constituency, or 6-digit PIN (e.g. Chirag, Kharge, 834001)...'; ?>" 
                         class="w-full bg-transparent text-slate-800 placeholder-slate-400 font-semibold focus:outline-none text-base"
                     >
                     <button type="submit" class="bg-brandOrange hover:bg-brandOrangeDark text-white font-bold px-6 py-2.5 rounded-xl shadow text-sm transition-all">
-                        Search
+                        <?php echo __t('search_btn'); ?>
                     </button>
                 </div>
             </form>
@@ -142,7 +137,10 @@ include __DIR__ . '/includes/header.php';
                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
                         <?php foreach ($matched_reps as $m):
                             $card_rep = $m;
-                            $card_type = (isset($m['rep_type']) && strpos($m['rep_type'], 'MLA') !== false) ? 'mla' : 'mp';
+                            $rt = $m['rep_type'] ?? '';
+                            $card_type = (strpos($rt, 'MLA') !== false)
+                                ? 'mla'
+                                : ((strpos($rt, 'Rajya Sabha') !== false) ? 'rs' : 'mp');
                             include __DIR__ . '/includes/rep_card.php';
                         endforeach; ?>
                     </div>

@@ -623,5 +623,22 @@
                 "turnout_pct": 76.99
             }
         }
+    },
+    "affidavit": {
+        "profession": "Business\/Member of Parliamanet",
+        "itr_latest": "Rs 8,46,000 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 61.02,
+        "immovable_cr": 72.7,
+        "ipc_sections": [
+            188,
+            427,
+            506,
+            153,
+            34,
+            411,
+            420
+        ],
+        "serious_crime": true
     }
 }

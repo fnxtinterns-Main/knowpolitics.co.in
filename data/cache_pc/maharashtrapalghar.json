@@ -488,5 +488,14 @@
                 "turnout_pct": 48.1
             }
         }
+    },
+    "affidavit": {
+        "profession": "Medical Practitioner (Orthopedic Surgeon)",
+        "itr_latest": "Rs 30,59,040 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 4.16,
+        "immovable_cr": 4,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

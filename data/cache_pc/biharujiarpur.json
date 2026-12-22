@@ -328,5 +328,22 @@
                 "turnout_pct": 45.89
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture, Animal Husbandry",
+        "itr_latest": "Rs 11,51,530 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 5.98,
+        "immovable_cr": 11.97,
+        "ipc_sections": [
+            "153A",
+            504,
+            505,
+            144,
+            384,
+            379,
+            353
+        ],
+        "serious_crime": true
     }
 }

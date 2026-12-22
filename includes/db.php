@@ -119,14 +119,17 @@ function kp_fetch_reps($table, $json_path, $json_col, $state_filter = 'all', $se
             }
 
             $sql .= " ORDER BY `state` ASC, `constituency_no` ASC";
+            if ($search_query === '' && $limit > 0) {
+                $sql .= " LIMIT " . (int)$limit;
+            }
             $stmt = $pdo->prepare($sql);
             $stmt->execute($params);
             $rows = $stmt->fetchAll();
             if ($search_query !== '') {
                 $rows = array_values(array_filter($rows, fn($r) => kp_fuzzy_match_record($r, $search_query)));
-            }
-            if ($limit > 0) {
-                $rows = array_slice($rows, 0, (int)$limit);
+                if ($limit > 0) {
+                    $rows = array_slice($rows, 0, (int)$limit);
+                }
             }
             foreach ($rows as &$r) {
                 if (!empty($r[$json_col]) && is_string($r[$json_col])) {
@@ -185,5 +188,5 @@ function get_mps($state_filter = 'all', $search_query = '', $limit = 0) {
  * Fetch Rajya Sabha MPs with optional state/nominated filter and search query
  */
 function get_rs_mps($state_filter = 'all', $search_query = '', $limit = 0) {
-    return kp_fetch_reps(null, 'data/rs_all_india.json', 'election_2024', $state_filter, $search_query, $limit, 'Rajya Sabha Secretariat Cache');
+    return kp_fetch_reps('rs_mps', 'data/rs_all_india.json', 'election_2024', $state_filter, $search_query, $limit, 'Rajya Sabha Secretariat Cache');
 }

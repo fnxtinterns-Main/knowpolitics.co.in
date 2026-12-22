@@ -527,5 +527,14 @@
                 "turnout_pct": 61.62
             }
         }
+    },
+    "affidavit": {
+        "profession": "Pensioner, Business, Agriculture, JCB & Tractor Rent",
+        "itr_latest": "Rs 4,32,570 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.99,
+        "immovable_cr": 3.14,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

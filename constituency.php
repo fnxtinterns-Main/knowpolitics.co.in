@@ -125,25 +125,37 @@ include __DIR__ . '/includes/header.php';
                 </div>
 
                 <div class="flex flex-wrap items-center gap-2 print:hidden">
+                    <?php
+                    $grouped_mps = [];
+                    foreach ($all_mps as $opt) {
+                        $grouped_mps[$opt['state']][] = $opt;
+                    }
+                    ksort($grouped_mps);
+                    ?>
                     <form method="GET" action="constituency" class="flex gap-2 w-full sm:w-auto">
-                        <select name="const" onchange="this.form.submit()" class="flex-1 sm:w-64 bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-xs font-bold text-slateNavy">
-                            <?php foreach ($all_mps as $opt):
-                                $oc = $opt['constituency_en'] ?? $opt['constituency'];
-                            ?>
-                                <option value="<?php echo htmlspecialchars($oc); ?>" <?php echo strcasecmp($oc, $const_en) === 0 ? 'selected' : ''; ?>>
-                                    <?php echo htmlspecialchars($oc . ' (' . $opt['state'] . ')'); ?>
-                                </option>
+                        <input type="hidden" name="lang" value="<?php echo htmlspecialchars($current_lang); ?>">
+                        <select name="const" onchange="this.form.submit()" class="flex-1 sm:w-72 bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-xs font-bold text-slateNavy">
+                            <?php foreach ($grouped_mps as $stGroup => $stSeats): ?>
+                                <optgroup label="<?php echo htmlspecialchars($stGroup); ?> (<?php echo count($stSeats); ?>)">
+                                    <?php foreach ($stSeats as $opt):
+                                        $oc = $opt['constituency_en'] ?? $opt['constituency'];
+                                    ?>
+                                        <option value="<?php echo htmlspecialchars($oc); ?>" <?php echo strcasecmp($oc, $const_en) === 0 ? 'selected' : ''; ?>>
+                                            <?php echo htmlspecialchars($oc . ' — ' . ($opt['party_code'] ?? '')); ?>
+                                        </option>
+                                    <?php endforeach; ?>
+                                </optgroup>
                             <?php endforeach; ?>
                         </select>
                     </form>
                     <button type="button" onclick="window.print()" class="inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-900 text-white text-xs font-black px-4 py-2.5 rounded-xl shadow-sm transition-all">
-                        🖨️ Print A4 Fact Sheet
+                        🖨️ <?php echo ($current_lang === 'hi') ? 'A4 फैक्ट शीट प्रिंट' : 'Print A4 Fact Sheet'; ?>
                     </button>
                     <a href="constituency?const=<?php echo urlencode($const_en); ?>&download=csv" class="inline-flex items-center gap-1.5 bg-brandOrange hover:bg-brandOrangeDark text-white text-xs font-black px-4 py-2.5 rounded-xl shadow-sm transition-all">
-                        ⬇ Download Verified CSV
+                        ⬇ <?php echo ($current_lang === 'hi') ? 'सत्यापित CSV डाउनलोड' : 'Download Verified CSV'; ?>
                     </a>
                     <a href="report-card?type=mp&name=<?php echo urlencode($mp['name']); ?>&const=<?php echo urlencode($const_en); ?>" class="inline-flex items-center gap-1.5 bg-brandNavy hover:bg-brandNavyDark text-white text-xs font-bold px-4 py-2.5 rounded-xl shadow-sm transition-all">
-                        MP Report Card →
+                        <?php echo ($current_lang === 'hi') ? 'सांसद रिपोर्ट कार्ड →' : 'MP Report Card →'; ?>
                     </a>
                 </div>
             </div>

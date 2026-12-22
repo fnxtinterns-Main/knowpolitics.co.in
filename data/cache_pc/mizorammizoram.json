@@ -635,5 +635,14 @@
                 "turnout_pct": 49.92
             }
         }
+    },
+    "affidavit": {
+        "profession": "Partner Three Brothers Enterprise Partnership firm",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 0.99,
+        "immovable_cr": 0.7,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

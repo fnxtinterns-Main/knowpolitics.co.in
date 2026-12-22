@@ -467,5 +467,14 @@
                 "turnout_pct": 50.37
             }
         }
+    },
+    "affidavit": {
+        "profession": "Govt. officers Retired",
+        "itr_latest": "Rs 9,80,660 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 4.8,
+        "immovable_cr": 4.95,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

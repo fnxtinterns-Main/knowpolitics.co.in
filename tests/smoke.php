@@ -258,11 +258,13 @@ ob_start(); include 'search.php'; $pinSearchHtml = ob_get_clean();
 assert_true(strpos($pinSearchHtml, 'Ranchi') !== false && strpos($pinSearchHtml, 'Sanjay Seth') !== false, "search.php resolves PIN 834001 to Ranchi MP");
 $_GET = [];
 
-// Rajya Sabha MPs directory, dossier & search checks
+// Rajya Sabha MPs directory, PRS sync, retirement tracker & search checks
 $rsAll = get_rs_mps('all')['data'];
 assert_true(count($rsAll) >= 230 && count($rsAll) <= 245, "Rajya Sabha dataset has " . count($rsAll) . " sitting MPs");
+$rsPrsSynced = count(array_filter($rsAll, fn($m) => isset($m['attendance']) && isset($m['questions'])));
+assert_true($rsPrsSynced >= 130, "Rajya Sabha dataset has real PRS attendance & questions for {$rsPrsSynced} sitting MPs");
 ob_start(); include 'rajya-sabha.php'; $rsHtml = ob_get_clean();
-assert_true(strpos($rsHtml, 'Members of Parliament (Rajya Sabha)') !== false && strpos($rsHtml, 'Excel / CSV') !== false && strpos($rsHtml, 'MySQL .SQL Dump') === false, "rajya-sabha.php renders cleanly with CSV export only");
+assert_true(strpos($rsHtml, 'Members of Parliament (Rajya Sabha)') !== false && strpos($rsHtml, 'Upcoming Rajya Sabha Retirements') !== false && strpos($rsHtml, 'Excel / CSV') !== false && strpos($rsHtml, 'MySQL .SQL Dump') === false, "rajya-sabha.php renders cleanly with Retirement Tracker & CSV export only");
 
 $_GET = ['type' => 'rs', 'name' => 'Mallikarjun Kharge', 'const' => 'Karnataka (RS #1)'];
 ob_start(); include 'report-card.php'; $rsRcHtml = ob_get_clean();
@@ -278,7 +280,112 @@ $_GET = [];
 assert_true(count(get_rs_mps('nominated')['data']) === 12, "Rajya Sabha nominated filter returns 12 MPs");
 $rsSearch = shell_exec('php -r ' . escapeshellarg("parse_str('q=Kharge', \$_GET); include 'api/search.php';"));
 $rsSearchJson = json_decode((string)$rsSearch, true);
-assert_true(!empty(array_filter($rsSearchJson['results'] ?? [], fn($r) => ($r['type'] ?? '') === 'RS MP')), "api/search.php returns RS MP results for 'Kharge'");
+$rsSearchHit = array_values(array_filter($rsSearchJson['results'] ?? [], fn($r) => ($r['type'] ?? '') === 'RS MP'));
+assert_true(!empty($rsSearchHit) && strpos($rsSearchHit[0]['compare_key'] ?? '', 'rs:') === 0, "api/search.php returns RS MP results with compare_key for 'Kharge'");
+
+// RS Compare, RS Embed, RS Insights Leaderboard & State Map RS Tab Checks
+$_GET = ['rep1' => 'rs:Mallikarjun Kharge|Karnataka (RS #1)', 'rep2' => 'rs:JAGAT PRAKASH NADDA|Gujarat (RS #3)'];
+ob_start(); include 'compare.php'; $rsCmpHtml = ob_get_clean();
+assert_true(strpos($rsCmpHtml, 'Mallikarjun Kharge') !== false && strpos($rsCmpHtml, 'JAGAT PRAKASH NADDA') !== false && strlen($rsCmpHtml) < 120000, "compare.php compares Rajya Sabha MPs cleanly with compact HTML (" . strlen($rsCmpHtml) . " bytes)");
+
+$_GET = ['type' => 'rs', 'name' => 'Mallikarjun Kharge', 'const' => 'Karnataka (RS #1)'];
+ob_start(); include 'embed.php'; $rsEmbHtml = ob_get_clean();
+assert_true(strpos($rsEmbHtml, 'Rajya Sabha MP') !== false && strpos($rsEmbHtml, 'Mallikarjun Kharge') !== false, "embed.php renders Rajya Sabha MP widget cleanly");
+
+$_GET = ['scope' => 'rajya-sabha'];
+ob_start(); include 'analytics.php'; $rsAnHtml = ob_get_clean();
+assert_true(strpos($rsAnHtml, 'Rajya Sabha Party Seat Distribution') !== false && strpos($rsAnHtml, 'N/A/100') === false, "analytics.php?scope=rajya-sabha renders party split & ranks synced RS MPs");
+
+$_GET = ['state' => 'karnataka', 'tab' => 'rs'];
+ob_start(); include 'states.php'; $kaRsHtml = ob_get_clean();
+assert_true(strpos($kaRsHtml, 'Rajya Sabha (') !== false && strpos($kaRsHtml, 'Mallikarjun Kharge') !== false, "states.php shows Rajya Sabha MPs tab & cards for Karnataka");
+
+// India Map SVG Heatmap Layers, State Pagination, Search RS Card Fix, Party/Sort Filter & Methodology RS Check
+assert_true(strpos($kaRsHtml, 'setIndiaMapLayer') !== false && strpos($kaRsHtml, 'data-turnout-fill') !== false, "states.php includes 36-State SVG Map Heatmap layers");
+$_GET = ['state' => 'bihar', 'tab' => 'all', 'page' => '1'];
+ob_start(); include 'states.php'; $brMapHtml = ob_get_clean();
+assert_true(strpos($brMapHtml, 'page=2') !== false && strlen($brMapHtml) < 550000, "states.php paginates large state grids (" . strlen($brMapHtml) . " bytes)");
+
+$_GET = ['q' => 'Mallikarjun Kharge'];
+ob_start(); include 'search.php'; $khSearchHtml = ob_get_clean();
+assert_true(strpos($khSearchHtml, 'report-card?type=rs') !== false, "search.php links Rajya Sabha MPs to report-card?type=rs");
+
+$bjpMps = kp_filter_and_sort_reps($allMpsCheck, 'BJP', 'score_desc', true);
+assert_true(!empty($bjpMps) && count($bjpMps) < 543 && ($bjpMps[0]['party_code'] ?? '') === 'BJP', "kp_filter_and_sort_reps() filters by party and sorts by Verified Score");
+
+$_GET = ['state' => 'bihar', 'party' => 'BJP', 'sort' => 'score_desc'];
+ob_start(); include 'mp.php'; $mpFiltHtml = ob_get_clean();
+assert_true(strpos($mpFiltHtml, 'Export Filtered CSV') !== false, "mp.php renders party filter, sort options & filtered CSV export");
+
+ob_start(); include 'methodology.php'; $methHtml = ob_get_clean();
+assert_true(strpos($methHtml, '244 Rajya Sabha MPs') !== false, "methodology.php documents Rajya Sabha MPs source");
+
+// Audit & review regression checks (RS poster label, RS lookup without type, Compare plain text, MP UT select, Sitemap RS, API validation)
+$_GET = ['type' => 'rs', 'name' => 'Mallikarjun Kharge', 'const' => 'Karnataka (RS #1)'];
+ob_start(); include 'report-card.php'; $rsPosterHtml = ob_get_clean();
+assert_true(strpos($rsPosterHtml, 'RAJYA SABHA MP') !== false && strpos($rsPosterHtml, 'RAJYA SABHA TENURE') !== false, "report-card.php HD poster labels Rajya Sabha MPs accurately");
+
+$_GET = ['const' => 'Karnataka (RS #1)'];
+ob_start(); include 'report-card.php'; $rsAutoHtml = ob_get_clean();
+assert_true(strpos($rsAutoHtml, 'Mallikarjun Kharge') !== false && strpos($rsAutoHtml, 'Rajya Sabha') !== false, "report-card.php resolves Rajya Sabha seat even when type param is omitted");
+
+$_GET = ['rep1' => 'Rahul Gandhi', 'rep2' => 'Mallikarjun Kharge'];
+ob_start(); include 'compare.php'; $cmpPlainHtml = ob_get_clean();
+assert_true(strpos($cmpPlainHtml, 'Rahul Gandhi') !== false && strpos($cmpPlainHtml, 'Mallikarjun Kharge') !== false, "compare.php resolves plain typed names across houses without prefix");
+
+$_GET = ['state' => 'jammu-and-kashmir'];
+ob_start(); include 'mp.php'; $jkMpHtml = ob_get_clean();
+assert_true((bool)preg_match('/<option[^>]*value="jammu-and-kashmir"[^>]*selected/i', $jkMpHtml), "mp.php marks Jammu & Kashmir selected in dropdown for /mp/jammu-and-kashmir");
+
+ob_start(); include 'sitemap.php'; $smHtml = ob_get_clean();
+assert_true(strpos($smHtml, '/rajya-sabha') !== false, "sitemap.php includes /rajya-sabha");
+
+$pinResHelper = kp_resolve_pin_reps('834001');
+assert_true(($pinResHelper['mp']['constituency_en'] ?? '') === 'Ranchi' && count($pinResHelper['mlas']) === 6, "kp_resolve_pin_reps() resolves Ranchi MP and 6 MLAs");
+
+$auditBadUrl = shell_exec('php -r ' . escapeshellarg("session_start(); \$_SERVER['REQUEST_METHOD']='POST'; \$tok = bin2hex(random_bytes(32)); \$_SESSION['kp_csrf_token']=\$tok; \$_SERVER['HTTP_X_CSRF_TOKEN']=\$tok; \$_POST=['details'=>'Test detail','source_url'=>'javascript:alert(1)']; include 'api/audit-vote.php';"));
+$auditJson = json_decode((string)$auditBadUrl, true);
+assert_true(isset($auditJson['ok']) && $auditJson['ok'] === false && stripos($auditJson['error'] ?? '', 'https://') !== false, "api/audit-vote.php rejects non-HTTP source URLs after CSRF check");
+
+// Offline avatar fallback check (no third-party ui-avatars dependency)
+assert_true(strpos(file_get_contents('includes/rep_card.php'), 'ui-avatars.com') === false, "includes/rep_card.php uses local initials fallback without ui-avatars.com");
+
+// End-to-end Jan-Mudda submit -> admin approve -> upvote -> delete test (restores data files cleanly)
+$jmFile = 'data/jan_mudda.json';
+$jmBackup = file_exists($jmFile) ? file_get_contents($jmFile) : null;
+$caFile = 'data/citizen_audits.json';
+$caBackup = file_exists($caFile) ? file_get_contents($caFile) : null;
+try {
+    $jmSubmitOut = shell_exec('php -r ' . escapeshellarg("session_start(); \$_SERVER['REQUEST_METHOD']='POST'; \$tok=bin2hex(random_bytes(32)); \$_SESSION['kp_csrf_token']=\$tok; \$_SERVER['HTTP_X_CSRF_TOKEN']=\$tok; \$_POST=['constituency'=>'Patna Sahib','state'=>'Bihar','category'=>'Roads & Bridges','title'=>'Smoke Test Road','details'=>'Temporary automated test issue']; include 'api/jan-mudda.php';"));
+    $jmSubJson = json_decode((string)$jmSubmitOut, true);
+    $jmItems = json_decode((string)file_get_contents($jmFile), true) ?: [];
+    $jmCreated = end($jmItems);
+    assert_true(!empty($jmSubJson['ok']) && ($jmCreated['status'] ?? '') === 'pending', "api/jan-mudda.php saves new issue as pending");
+
+    $jmId = $jmCreated['id'] ?? '';
+    $admApprove = shell_exec('php -r ' . escapeshellarg("session_start(); \$_SERVER['REQUEST_METHOD']='POST'; \$tok=bin2hex(random_bytes(32)); \$_SESSION['kp_csrf_token']=\$tok; \$_SESSION['kp_admin_auth']=true; \$_POST=['csrf_token'=>\$tok,'mod_action'=>'approve','issue_id'=>'{$jmId}']; include 'admin.php';"));
+    $jmAfterApp = json_decode((string)file_get_contents($jmFile), true) ?: [];
+    $appMatch = array_values(array_filter($jmAfterApp, fn($it) => ($it['id'] ?? '') === $jmId));
+    assert_true(($appMatch[0]['status'] ?? '') === 'approved', "admin.php approves pending Jan-Mudda issue");
+
+    $jmUpOut = shell_exec('php -r ' . escapeshellarg("session_start(); \$_SERVER['REQUEST_METHOD']='POST'; \$tok=bin2hex(random_bytes(32)); \$_SESSION['kp_csrf_token']=\$tok; \$_SERVER['HTTP_X_CSRF_TOKEN']=\$tok; \$_POST=['action'=>'upvote','id'=>'{$jmId}']; include 'api/jan-mudda.php';"));
+    $jmUpJson = json_decode((string)$jmUpOut, true);
+    assert_true(!empty($jmUpJson['ok']) && (int)($jmUpJson['upvotes'] ?? 0) === 2, "api/jan-mudda.php upvotes approved issue");
+
+    shell_exec('php -r ' . escapeshellarg("session_start(); \$_SERVER['REQUEST_METHOD']='POST'; \$tok=bin2hex(random_bytes(32)); \$_SESSION['kp_csrf_token']=\$tok; \$_SESSION['kp_admin_auth']=true; \$_POST=['csrf_token'=>\$tok,'mod_action'=>'delete','issue_id'=>'{$jmId}']; include 'admin.php';"));
+    $jmAfterDel = json_decode((string)file_get_contents($jmFile), true) ?: [];
+    $delMatch = array_filter($jmAfterDel, fn($it) => ($it['id'] ?? '') === $jmId);
+    assert_true(empty($delMatch), "admin.php deletes Jan-Mudda issue cleanly");
+
+    $caOut = shell_exec('php -r ' . escapeshellarg("session_start(); \$_SERVER['REQUEST_METHOD']='POST'; \$tok=bin2hex(random_bytes(32)); \$_SESSION['kp_csrf_token']=\$tok; \$_SERVER['HTTP_X_CSRF_TOKEN']=\$tok; \$_POST=['name'=>'SmokeTester','rep_name'=>'Patna Sahib','details'=>'Smoke test correction','source_url'=>'https://sansad.in']; include 'api/audit-vote.php';"));
+    $caJson = json_decode((string)$caOut, true);
+    assert_true(!empty($caJson['ok']) && file_exists($caFile), "api/audit-vote.php logs verified citizen feedback");
+} finally {
+    if ($jmBackup !== null) file_put_contents($jmFile, $jmBackup);
+    if ($caBackup !== null) file_put_contents($caFile, $caBackup);
+    elseif (file_exists($caFile)) @unlink($caFile);
+}
+$_GET = [];
 
 if (DB_ENABLED && get_db_connection() !== null) {
     assert_true(count(get_mps('delhi')['data']) === 7, "Live MySQL get_mps('delhi') returns 7 MPs");

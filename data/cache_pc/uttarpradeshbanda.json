@@ -511,5 +511,14 @@
                 "turnout_pct": 53.61
             }
         }
+    },
+    "affidavit": {
+        "profession": "House Wife",
+        "itr_latest": "Rs 0",
+        "pan_given": true,
+        "movable_cr": 0.61,
+        "immovable_cr": 3.02,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

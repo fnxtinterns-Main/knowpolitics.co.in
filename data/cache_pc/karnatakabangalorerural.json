@@ -488,5 +488,14 @@
                 "turnout_pct": 57.92
             }
         }
+    },
+    "affidavit": {
+        "profession": "Cardiologist",
+        "itr_latest": "Rs 1,57,60,987 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 25.1,
+        "immovable_cr": 73.29,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

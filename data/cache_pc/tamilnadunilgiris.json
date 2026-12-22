@@ -719,5 +719,27 @@
                 "turnout_pct": 71.53
             }
         }
+    },
+    "affidavit": {
+        "profession": "Advocate & Partner in a Partnership Firm-M\/s. Mayuri Law Firm",
+        "itr_latest": "Rs 38,98,330 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 6.71,
+        "immovable_cr": 0.23,
+        "ipc_sections": [
+            109,
+            503,
+            504,
+            143,
+            188,
+            341,
+            "120B",
+            420,
+            409,
+            468,
+            471,
+            193
+        ],
+        "serious_crime": false
     }
 }

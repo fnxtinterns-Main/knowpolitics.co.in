@@ -559,5 +559,14 @@
                 "turnout_pct": 79.85
             }
         }
+    },
+    "affidavit": {
+        "profession": "Retired Bank Employee",
+        "itr_latest": "Rs 4,58,030 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.34,
+        "immovable_cr": 0.96,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

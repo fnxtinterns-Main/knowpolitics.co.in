@@ -509,5 +509,14 @@
                 "turnout_pct": 72.8
             }
         }
+    },
+    "affidavit": {
+        "profession": "Retired (Non Government Servant)  And Agriculture",
+        "itr_latest": "Rs 4,71,270 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.95,
+        "immovable_cr": 2.04,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

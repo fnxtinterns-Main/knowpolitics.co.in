@@ -488,5 +488,14 @@
                 "turnout_pct": 42.71
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Activist, Agriculture And Animal Husbandry",
+        "itr_latest": "Rs 12,00,000 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.27,
+        "immovable_cr": 3.57,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

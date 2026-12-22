@@ -354,5 +354,27 @@
                 "turnout_pct": 58.56
             }
         }
+    },
+    "affidavit": {
+        "profession": "Social Service, Member of Parliament Lok Sabha",
+        "itr_latest": "Rs 12,71,290 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.86,
+        "immovable_cr": 2.36,
+        "ipc_sections": [
+            147,
+            148,
+            149,
+            332,
+            353,
+            204,
+            427,
+            336,
+            337,
+            323,
+            504,
+            506
+        ],
+        "serious_crime": true
     }
 }

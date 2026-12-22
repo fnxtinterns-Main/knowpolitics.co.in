@@ -404,5 +404,14 @@
                 "turnout_pct": 52.37
             }
         }
+    },
+    "affidavit": {
+        "profession": "Salary and allowances received as Lok Sabha",
+        "itr_latest": "Rs 10,50,000 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.48,
+        "immovable_cr": 0.75,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

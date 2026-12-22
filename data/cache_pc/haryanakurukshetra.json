@@ -467,5 +467,20 @@
                 "turnout_pct": 75.04
             }
         }
+    },
+    "affidavit": {
+        "profession": "Advisory Services",
+        "itr_latest": "Rs 74,83,99,731 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1230.42,
+        "immovable_cr": 11.06,
+        "ipc_sections": [
+            420,
+            "120B",
+            409,
+            323,
+            506
+        ],
+        "serious_crime": true
     }
 }

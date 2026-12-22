@@ -719,5 +719,25 @@
                 "turnout_pct": 35.28
             }
         }
+    },
+    "affidavit": {
+        "profession": "Farmer and Member of Legislative Assembly",
+        "itr_latest": "Rs 9,06,940 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.66,
+        "immovable_cr": 2.01,
+        "ipc_sections": [
+            420,
+            467,
+            468,
+            471,
+            409,
+            "120B",
+            406,
+            423,
+            424,
+            465
+        ],
+        "serious_crime": true
     }
 }

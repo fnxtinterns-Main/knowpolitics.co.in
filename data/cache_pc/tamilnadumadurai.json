@@ -719,5 +719,20 @@
                 "turnout_pct": 74.83
             }
         }
+    },
+    "affidavit": {
+        "profession": "Writer, Politician",
+        "itr_latest": "Rs 41,32,947 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.99,
+        "immovable_cr": 0.06,
+        "ipc_sections": [
+            143,
+            "171H",
+            153,
+            298,
+            500
+        ],
+        "serious_crime": true
     }
 }

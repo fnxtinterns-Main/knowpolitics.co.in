@@ -488,5 +488,19 @@
                 "turnout_pct": 7
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture & Politics",
+        "itr_latest": "Rs 10,38,980 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 1.37,
+        "immovable_cr": 2.53,
+        "ipc_sections": [
+            143,
+            353,
+            149,
+            342
+        ],
+        "serious_crime": false
     }
 }

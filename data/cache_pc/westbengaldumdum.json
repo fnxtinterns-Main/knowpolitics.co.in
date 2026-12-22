@@ -656,5 +656,16 @@
                 "turnout_pct": 61.73
             }
         }
+    },
+    "affidavit": {
+        "profession": "Retired College Teacher",
+        "itr_latest": "Rs 34,16,873 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 4.02,
+        "immovable_cr": 1.1,
+        "ipc_sections": [
+            "120B"
+        ],
+        "serious_crime": false
     }
 }

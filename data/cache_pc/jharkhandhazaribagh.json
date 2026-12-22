@@ -532,5 +532,23 @@
                 "turnout_pct": 53.08
             }
         }
+    },
+    "affidavit": {
+        "profession": "Business Director in Companies Partner in LLP, Firm & Sitting MLA",
+        "itr_latest": "Rs 28,44,450 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 7.22,
+        "immovable_cr": 29.08,
+        "ipc_sections": [
+            188,
+            147,
+            149,
+            323,
+            341,
+            325,
+            337,
+            379
+        ],
+        "serious_crime": true
     }
 }

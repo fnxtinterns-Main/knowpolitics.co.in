@@ -729,5 +729,20 @@
                 "turnout_pct": 67.41
             }
         }
+    },
+    "affidavit": {
+        "profession": "Farmer, Advocate",
+        "itr_latest": "Rs 22,58,930 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.77,
+        "immovable_cr": 6.07,
+        "ipc_sections": [
+            188,
+            269,
+            270,
+            "171H",
+            "171E"
+        ],
+        "serious_crime": true
     }
 }

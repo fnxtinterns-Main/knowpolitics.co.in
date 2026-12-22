@@ -538,5 +538,19 @@
                 "turnout_pct": null
             }
         }
+    },
+    "affidavit": {
+        "profession": "Doctor,Shri Sai Krishna Charitable Trust Bangalore Managing Trust",
+        "itr_latest": "Rs 44,10,750 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 9.87,
+        "immovable_cr": 23.54,
+        "ipc_sections": [
+            499,
+            500,
+            501,
+            34
+        ],
+        "serious_crime": false
     }
 }

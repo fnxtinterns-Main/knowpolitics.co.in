@@ -543,5 +543,14 @@
                 "turnout_pct": 50.32
             }
         }
+    },
+    "affidavit": {
+        "profession": "Business, Rent & Salary",
+        "itr_latest": "Rs 5,11,008 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.92,
+        "immovable_cr": 5.22,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

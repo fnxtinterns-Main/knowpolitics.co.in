@@ -564,5 +564,14 @@
                 "turnout_pct": 67.29
             }
         }
+    },
+    "affidavit": {
+        "profession": "Printing Press (Director)",
+        "itr_latest": "Rs 9,05,910 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 1.33,
+        "immovable_cr": 2.75,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

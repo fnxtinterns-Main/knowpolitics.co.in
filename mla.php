@@ -3,14 +3,45 @@
 require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/includes/db.php';
 
-// Filter by state and search from query params
+// Filter by state, party, sort, and search from query params
 $state_filter = isset($_GET['state']) ? strtolower(trim($_GET['state'])) : 'all';
+$party_filter = isset($_GET['party']) ? trim($_GET['party']) : 'all';
+$sort_by = isset($_GET['sort']) ? trim($_GET['sort']) : 'default';
 $search_query = isset($_GET['q']) ? trim($_GET['q']) : '';
 
 // Fetch data using DB layer (MySQL with automatic JSON fallback)
 $mla_result = get_mlas($state_filter, $search_query);
-$filtered_mlas = $mla_result['data'];
+$party_options = kp_extract_party_options($mla_result['data']);
+$filtered_mlas = kp_filter_and_sort_reps($mla_result['data'], $party_filter, $sort_by, false);
 $data_source = $mla_result['source'];
+
+// Dynamic Filtered CSV Export
+if (isset($_GET['download']) && $_GET['download'] === 'csv') {
+    $csv_rows = [];
+    foreach ($filtered_mlas as $r) {
+        $met = kp_rep_metrics($r, false);
+        $csv_rows[] = [
+            $r['constituency_no'] ?? $r['no'] ?? '',
+            $r['name'],
+            $r['state'],
+            $r['constituency'],
+            $r['party_code'] ?? ($r['party'] ?? ''),
+            $r['category'] ?? 'General',
+            $met['score'],
+            $met['grade'],
+            $met['assets_cr'],
+            $met['criminal_cases'],
+            $met['education'],
+            $met['election_result']['winner_pct'] ?? '',
+            $met['election_result']['margin_votes'] ?? '',
+        ];
+    }
+    kp_send_csv(
+        'knowpolitics-mlas.csv',
+        ['Seat #', 'Name', 'State', 'Constituency', 'Party', 'Category', 'Verified Score', 'Grade', 'Assets (Cr)', 'Criminal Cases', 'Education', 'Latest Vote %', 'Margin Votes'],
+        $csv_rows
+    );
+}
 
 // Pagination (48 cards per page for fast mobile load)
 $per_page = 48;
@@ -76,53 +107,71 @@ include __DIR__ . '/includes/header.php';
                 </p>
             </div>
             <div class="flex flex-wrap items-center gap-2">
-                <a href="data/mlas_all.csv" download class="inline-flex items-center gap-1.5 bg-brandOrange hover:bg-brandOrangeDark text-white text-xs font-black px-4 py-2 rounded-xl transition-all shadow-sm">
+                <a href="mla?<?php echo http_build_query(array_filter(['state' => $state_filter !== 'all' ? $state_filter : null, 'party' => $party_filter !== 'all' ? $party_filter : null, 'sort' => $sort_by !== 'default' ? $sort_by : null, 'q' => $search_query ?: null, 'download' => 'csv'])); ?>" class="inline-flex items-center gap-1.5 bg-brandOrange hover:bg-brandOrangeDark text-white text-xs font-black px-4 py-2 rounded-xl transition-all shadow-sm">
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                    <span>Excel / CSV</span>
+                    <span><?php echo ($state_filter !== 'all' || $party_filter !== 'all' || $search_query !== '') ? 'Export Filtered CSV (' . count($filtered_mlas) . ')' : 'Excel / CSV'; ?></span>
                 </a>
             </div>
         </div>
 
         <!-- Filter Bar -->
         <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-6 mb-8 shadow-sm">
-            <form method="GET" action="mla.php" class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
+            <form method="GET" action="mla" class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-center">
                 <input type="hidden" name="lang" value="<?php echo htmlspecialchars($current_lang); ?>">
+                <?php if ($state_filter !== 'all'): ?>
+                    <input type="hidden" name="state" value="<?php echo htmlspecialchars($state_filter); ?>">
+                <?php endif; ?>
 
                 <!-- State Filter Tabs -->
-                <div class="sm:col-span-5 flex rounded-lg p-1 bg-slate-100 border border-slate-200">
-                    <a href="mla.php?state=all&lang=<?php echo $current_lang; ?>" 
+                <div class="sm:col-span-4 flex rounded-lg p-1 bg-slate-100 border border-slate-200">
+                    <a href="mla?state=all&lang=<?php echo $current_lang; ?>" 
                        class="flex-1 text-center py-2 text-xs font-bold rounded-md transition-all <?php echo ($state_filter === 'all') ? 'bg-white text-slateNavy shadow' : 'text-slate-600 hover:text-slateNavy'; ?>">
                         <?php echo ($current_lang === 'hi') ? 'सभी (' . $all_count . ')' : 'All (' . $all_count . ')'; ?>
                     </a>
-                    <a href="mla.php?state=bihar&lang=<?php echo $current_lang; ?>" 
+                    <a href="mla?state=bihar&lang=<?php echo $current_lang; ?>" 
                        class="flex-1 text-center py-2 text-xs font-bold rounded-md transition-all <?php echo ($state_filter === 'bihar') ? 'bg-stateBihar text-white shadow' : 'text-slate-600 hover:text-stateBihar'; ?>">
                         <?php echo __t('state_bihar'); ?> (<?php echo $bihar_count; ?>)
                     </a>
-                    <a href="mla.php?state=jharkhand&lang=<?php echo $current_lang; ?>" 
+                    <a href="mla?state=jharkhand&lang=<?php echo $current_lang; ?>" 
                        class="flex-1 text-center py-2 text-xs font-bold rounded-md transition-all <?php echo ($state_filter === 'jharkhand') ? 'bg-stateJharkhand text-white shadow' : 'text-slate-600 hover:text-stateJharkhand'; ?>">
                         <?php echo __t('state_jharkhand'); ?> (<?php echo $jharkhand_count; ?>)
                     </a>
                 </div>
 
-                <!-- Search Input -->
-                <div class="sm:col-span-5 relative">
+                <!-- Party Filter -->
+                <div class="sm:col-span-2">
+                    <select name="party" onchange="this.form.submit()" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-xs font-bold text-slateNavy focus:outline-none focus:border-brandOrange">
+                        <option value="all">-- All Parties --</option>
+                        <?php foreach ($party_options as $pCode => $pCnt): ?>
+                            <option value="<?php echo htmlspecialchars($pCode); ?>" <?php echo (strcasecmp($party_filter, $pCode) === 0) ? 'selected' : ''; ?>>
+                                <?php echo htmlspecialchars($pCode); ?> (<?php echo $pCnt; ?>)
+                            </option>
+                        <?php endforeach; ?>
+                    </select>
+                </div>
+
+                <!-- Sort Selector -->
+                <div class="sm:col-span-2">
+                    <select name="sort" onchange="this.form.submit()" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-xs font-bold text-slateNavy focus:outline-none focus:border-brandOrange">
+                        <option value="default" <?php echo $sort_by === 'default' ? 'selected' : ''; ?>>Sort: Seat #</option>
+                        <option value="score_desc" <?php echo $sort_by === 'score_desc' ? 'selected' : ''; ?>>Highest Score</option>
+                        <option value="margin_desc" <?php echo $sort_by === 'margin_desc' ? 'selected' : ''; ?>>Victory Margin</option>
+                        <option value="clean_first" <?php echo $sort_by === 'clean_first' ? 'selected' : ''; ?>>0 Criminal Cases</option>
+                        <option value="assets_desc" <?php echo $sort_by === 'assets_desc' ? 'selected' : ''; ?>>Declared Assets</option>
+                    </select>
+                </div>
+
+                <!-- Search Input + Button -->
+                <div class="sm:col-span-4 flex gap-2">
                     <input 
                         type="text" 
                         name="q" 
                         value="<?php echo htmlspecialchars($search_query); ?>" 
                         placeholder="<?php echo ($current_lang === 'hi') ? 'विधायक का नाम, क्षेत्र या दल खोजें...' : 'Search by name, constituency or party...'; ?>" 
-                        class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-brandTeal focus:ring-1 focus:ring-brandTeal"
+                        class="w-full bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 text-xs sm:text-sm focus:outline-none focus:border-brandTeal focus:ring-1 focus:ring-brandTeal"
                     >
-                    <?php if ($state_filter !== 'all'): ?>
-                        <input type="hidden" name="state" value="<?php echo htmlspecialchars($state_filter); ?>">
-                    <?php endif; ?>
-                </div>
-
-                <!-- Submit Button -->
-                <div class="sm:col-span-2">
-                    <button type="submit" class="w-full bg-brandOrange hover:bg-brandOrangeDark text-white font-bold text-xs uppercase tracking-wider py-3 rounded-xl shadow transition-all flex items-center justify-center gap-1.5">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-                        <span><?php echo __t('search_btn'); ?></span>
+                    <button type="submit" class="bg-brandOrange hover:bg-brandOrangeDark text-white font-bold text-xs px-4 py-2 rounded-xl shadow transition-all flex-shrink-0">
+                        <?php echo __t('search_btn'); ?>
                     </button>
                 </div>
             </form>
@@ -145,17 +194,7 @@ include __DIR__ . '/includes/header.php';
                 endforeach; ?>
             </div>
 
-            <?php if ($total_pages > 1): ?>
-                <div class="mt-8 flex flex-wrap items-center justify-center gap-2">
-                    <?php for ($p = 1; $p <= $total_pages; $p++):
-                        $p_url = 'mla?' . http_build_query(array_filter(['state' => $state_filter, 'q' => $search_query, 'page' => $p]));
-                    ?>
-                        <a href="<?php echo htmlspecialchars($p_url); ?>" class="px-3.5 py-2 rounded-xl text-xs font-bold border transition-all <?php echo $p === $page ? 'bg-brandNavy text-white border-brandNavy shadow' : 'bg-white text-slateNavy border-slate-300 hover:border-brandOrange'; ?>">
-                            <?php echo $p; ?>
-                        </a>
-                    <?php endfor; ?>
-                </div>
-            <?php endif; ?>
+            <?php kp_render_pagination('mla', ['state' => $state_filter !== 'all' ? $state_filter : null, 'party' => $party_filter !== 'all' ? $party_filter : null, 'sort' => $sort_by !== 'default' ? $sort_by : null, 'q' => $search_query ?: null, 'lang' => $current_lang], $page, $total_pages); ?>
         <?php endif; ?>
 
     </div>

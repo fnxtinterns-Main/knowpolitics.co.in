@@ -472,5 +472,14 @@
                 "turnout_pct": 87.21
             }
         }
+    },
+    "affidavit": {
+        "profession": "Doctor, Private Practice (Formerly Govt Servixe)",
+        "itr_latest": "Rs 30,33,260 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 4.5,
+        "immovable_cr": 1,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

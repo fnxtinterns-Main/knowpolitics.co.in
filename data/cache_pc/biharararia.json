@@ -509,5 +509,27 @@
                 "turnout_pct": 652439
             }
         }
+    },
+    "affidavit": {
+        "profession": "Tenancy & Politics",
+        "itr_latest": "Rs 12,62,840 (2023-2024)",
+        "pan_given": true,
+        "movable_cr": 0.82,
+        "immovable_cr": 0.78,
+        "ipc_sections": [
+            "171F",
+            188,
+            "153A",
+            "153B",
+            "295A",
+            "171D",
+            148,
+            341,
+            323,
+            504,
+            147,
+            149
+        ],
+        "serious_crime": true
     }
 }

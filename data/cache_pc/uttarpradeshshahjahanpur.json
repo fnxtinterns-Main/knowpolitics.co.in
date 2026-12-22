@@ -384,5 +384,14 @@
                 "turnout_pct": 48.68
             }
         }
+    },
+    "affidavit": {
+        "profession": "Public Representative (MP) Salary, Allowances and Agriculture",
+        "itr_latest": "Rs 10,65,080 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 0.78,
+        "immovable_cr": 5.05,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

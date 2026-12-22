@@ -366,5 +366,14 @@
                 "turnout_pct": 48.54
             }
         }
+    },
+    "affidavit": {
+        "profession": "Member of Parliament",
+        "itr_latest": "Rs 5,51,23,947 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 33.94,
+        "immovable_cr": 49.88,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

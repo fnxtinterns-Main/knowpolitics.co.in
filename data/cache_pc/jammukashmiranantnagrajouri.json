@@ -383,5 +383,14 @@
                 "turnout_pct": 55.4
             }
         }
+    },
+    "affidavit": {
+        "profession": "Politics and Social Srevice",
+        "itr_latest": "Rs 21,91,000 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 3.69,
+        "immovable_cr": 17.24,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

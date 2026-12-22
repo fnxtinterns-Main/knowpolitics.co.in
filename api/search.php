@@ -15,14 +15,10 @@ $mlas = [];
 $rs_mps = [];
 $is_pin_search = (bool)preg_match('/^\d{6}$/', $q);
 if ($is_pin_search) {
-    $pinEntry = kp_lookup_pin_entry($q);
-    if ($pinEntry && !empty($pinEntry['pc'])) {
-        $mpHit = kp_find_representative(get_mps($pinEntry['s'])['data'], '', $pinEntry['pc'], $pinEntry['s']);
-        if (!$mpHit) $mpHit = kp_find_representative(get_mps('all')['data'], '', $pinEntry['pc'], '');
-        if ($mpHit) {
-            $mps = [$mpHit];
-            $mlas = kp_find_mlas_for_mp($mpHit);
-        }
+    $pinResolved = kp_resolve_pin_reps($q);
+    if (!empty($pinResolved['mp'])) {
+        $mps = [$pinResolved['mp']];
+        $mlas = $pinResolved['mlas'];
     }
 }
 if (empty($mps) && empty($mlas)) {
@@ -34,24 +30,28 @@ if (empty($mps) && empty($mlas)) {
 $results = [];
 foreach ($mps as $m) {
     $metrics = kp_rep_metrics($m, true);
+    $constEn = $m['constituency_en'] ?? $m['constituency'];
     $results[] = [
         'type' => 'MP',
+        'compare_key' => 'mp:' . $m['name'] . '|' . $constEn,
         'name' => $m['name'],
-        'constituency' => $m['constituency_en'] ?? $m['constituency'],
+        'constituency' => $constEn,
         'state' => $m['state'],
         'party' => $m['party'] ?? '',
         'image' => $m['image'] ?? '',
         'initials' => kp_avatar_initials($m['name']),
         'score' => $metrics['score'],
         'grade' => $metrics['grade'],
-        'url' => 'report-card?type=mp&name=' . urlencode($m['name']) . '&const=' . urlencode($m['constituency_en'] ?? $m['constituency'])
+        'url' => 'report-card?type=mp&name=' . urlencode($m['name']) . '&const=' . urlencode($constEn)
     ];
 }
 
 foreach ($mlas as $m) {
     $metrics = kp_rep_metrics($m, false);
+    $constEn = $m['constituency_en'] ?? $m['constituency'];
     $results[] = [
         'type' => 'MLA',
+        'compare_key' => 'mla:' . $m['name'] . '|' . $constEn,
         'name' => $m['name'],
         'constituency' => $m['constituency'],
         'state' => $m['state'],
@@ -65,16 +65,18 @@ foreach ($mlas as $m) {
 }
 
 foreach ($rs_mps as $m) {
+    $metrics = kp_rep_metrics($m, true);
     $results[] = [
         'type' => 'RS MP',
+        'compare_key' => 'rs:' . $m['name'] . '|' . $m['constituency_en'],
         'name' => $m['name'],
         'constituency' => $m['constituency_en'],
         'state' => $m['state'],
         'party' => $m['party'] ?? '',
         'image' => '',
         'initials' => kp_avatar_initials($m['name']),
-        'score' => null,
-        'grade' => 'RS',
+        'score' => $metrics['score'],
+        'grade' => $metrics['score'] !== null ? $metrics['grade'] : 'RS',
         'url' => 'report-card?type=rs&name=' . urlencode($m['name']) . '&const=' . urlencode($m['constituency_en'])
     ];
 }

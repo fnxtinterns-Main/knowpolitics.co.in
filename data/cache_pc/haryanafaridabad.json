@@ -426,5 +426,14 @@
                 "turnout_pct": 60.7
             }
         }
+    },
+    "affidavit": {
+        "profession": "Self Employed",
+        "itr_latest": "Rs 1,01,48,620 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 22.09,
+        "immovable_cr": 40.49,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

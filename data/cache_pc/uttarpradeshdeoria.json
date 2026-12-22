@@ -527,5 +527,14 @@
                 "turnout_pct": 45.4
             }
         }
+    },
+    "affidavit": {
+        "profession": "Consultant",
+        "itr_latest": "Rs 1,84,09,239 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 15.07,
+        "immovable_cr": 10.48,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }

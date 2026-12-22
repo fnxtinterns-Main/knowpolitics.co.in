@@ -348,5 +348,14 @@
                 "turnout_pct": 60.77
             }
         }
+    },
+    "affidavit": {
+        "profession": "Agriculture, Social Welfare",
+        "itr_latest": "Rs 1,81,25,800 (2022-2023)",
+        "pan_given": true,
+        "movable_cr": 39.31,
+        "immovable_cr": 82.23,
+        "ipc_sections": [],
+        "serious_crime": false
     }
 }
