@@ -70,14 +70,27 @@
                 <textarea id="rti-draft-box" rows="7" readonly class="w-full rounded-2xl bg-slate-900 border border-white/15 text-white text-xs font-mono p-4 focus:outline-none"></textarea>
             </div>
 
-            <!-- Voter Services & Gram Panchayat Quick Strip -->
-            <div class="mt-5 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-300">
-                <span class="font-bold text-white">🗳️ Voter &amp; Panchayat Portals:</span>
-                <div class="flex flex-wrap gap-3">
-                    <a href="https://electoralsearch.eci.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">Check Name in Voter List ↗</a>
-                    <a href="https://voters.eci.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">New Voter ID / Form-6 ↗</a>
-                    <a href="https://egramswaraj.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">e-GramSwaraj Panchayat Works ↗</a>
-                    <a href="https://ecisveep.nic.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">ECI Voter Helpline 1950 ↗</a>
+            <!-- Voter Services, Village/Block Schemes & District Directory Strip -->
+            <div class="mt-5 pt-4 border-t border-white/10 space-y-2.5 text-[11px] text-slate-300">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-bold text-white">🌾 Village, Block &amp; District Portals:</span>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://egramswaraj.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">e-GramSwaraj (Panchayat) ↗</a>
+                        <a href="https://nregarep.nic.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">MGNREGA Works ↗</a>
+                        <a href="https://pmayg.nic.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">PM-Awas Yojana ↗</a>
+                        <a href="https://ejalshakti.gov.in/jjmreport/JJMByState.aspx" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">Jal Jeevan Mission ↗</a>
+                        <a href="https://nfsa.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">NFSA Ration / PDS ↗</a>
+                    </div>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-bold text-white">🗳️ Voter, District Admin &amp; Responsibility Guide:</span>
+                    <div class="flex flex-wrap gap-3">
+                        <a href="https://electoralsearch.eci.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">Voter List Search ↗</a>
+                        <a href="https://voters.eci.gov.in" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">Form-6 / Voter ID ↗</a>
+                        <a href="https://igod.gov.in/sg/district" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline">DM / District Portals (IGOD) ↗</a>
+                        <a href="<?php echo htmlspecialchars($statePortals['citizen_portal_url'] ?? 'https://services.india.gov.in'); ?>" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 underline"><?php echo htmlspecialchars($statePortals['citizen_portal_name'] ?? 'State Services'); ?> ↗</a>
+                        <a href="learn#responsibility" class="text-amber-300 font-bold underline">Kiska Kaam Hai? (MP vs MLA vs Ward) →</a>
+                    </div>
                 </div>
             </div>
         </div>

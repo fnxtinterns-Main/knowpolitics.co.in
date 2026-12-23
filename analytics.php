@@ -27,14 +27,35 @@ if ($scope === 'mps') {
     $scope_title = ($current_lang === 'hi') ? 'झारखंड विधानसभा (81 MLA) लीडरबोर्ड' : 'Jharkhand Vidhan Sabha (81 MLAs) Leaderboard';
 }
 
-// Score every representative & aggregate Education + Party stats
+// Score every representative & aggregate Education, Party, Category, Gender & Affidavit stats
 $scored = [];
 $party_stats = [];
 $edu_counts = [];
+$cat_counts = ['General' => 0, 'SC' => 0, 'ST' => 0];
+$gender_counts = ['Female' => 0, 'Male' => 0];
+$aff_corr = ['clean_cnt' => 0, 'clean_assets' => 0.0, 'clean_acnt' => 0, 'cases_cnt' => 0, 'cases_assets' => 0.0, 'cases_acnt' => 0];
 
 foreach ($raw_list as $item) {
     $m = kp_rep_metrics($item, $isMP);
     $scored[] = ['rep' => $item, 'metrics' => $m];
+
+    $cat = $item['category'] ?? '';
+    if (isset($cat_counts[$cat])) {
+        $cat_counts[$cat]++;
+    }
+    $gnd = $item['gender'] ?? '';
+    if (isset($gender_counts[$gnd])) {
+        $gender_counts[$gnd]++;
+    }
+    if ($m['criminal_cases'] !== null) {
+        if ($m['criminal_cases'] === 0) {
+            $aff_corr['clean_cnt']++;
+            if ($m['assets_cr'] !== null) { $aff_corr['clean_assets'] += $m['assets_cr']; $aff_corr['clean_acnt']++; }
+        } else {
+            $aff_corr['cases_cnt']++;
+            if ($m['assets_cr'] !== null) { $aff_corr['cases_assets'] += $m['assets_cr']; $aff_corr['cases_acnt']++; }
+        }
+    }
 
     if ($m['education'] !== null) {
         $ed = $m['education'];
@@ -139,6 +160,31 @@ $incumbent_re_election = [
     'labels' => ['2004 LS', '2009 LS', '2014 LS', '2019 LS', '2024 LS'],
     'rate'   => [48, 53, 56, 61, 54],
 ];
+
+// Close-Fight (<2% Margin) & NOTA > Victory Margin 2024 Tracker (Lok Sabha scope)
+$close_fights = [];
+$nota_beat_seats = [];
+if ($scope === 'mps') {
+    $hist_all = kp_load_json_cached('data/const_history.json');
+    foreach ($hist_all as $hKey => $hData) {
+        $e24 = $hData['elections']['2024'] ?? null;
+        if (!is_array($e24) || empty($e24['margin_votes']) || (int)$e24['margin_votes'] <= 0) continue;
+        $mv = (int)$e24['margin_votes'];
+        $mpct = isset($e24['margin_pct']) ? (float)$e24['margin_pct'] : null;
+        $nv = (int)($e24['nota_votes'] ?? 0);
+        $parts = explode('|', $hKey, 2);
+        $stLabel = ucwords($parts[0] ?? '');
+        $seatLabel = ucwords($parts[1] ?? '');
+        if ($mpct !== null && $mpct < 2.0) {
+            $close_fights[] = ['seat' => $seatLabel, 'state' => $stLabel, 'winner' => $e24['winner'] ?? '', 'party' => $e24['winner_party'] ?? '', 'margin_votes' => $mv, 'margin_pct' => $mpct];
+        }
+        if ($nv > $mv) {
+            $nota_beat_seats[] = ['seat' => $seatLabel, 'state' => $stLabel, 'winner' => $e24['winner'] ?? '', 'margin_votes' => $mv, 'nota_votes' => $nv];
+        }
+    }
+    usort($close_fights, fn($a, $b) => $a['margin_votes'] <=> $b['margin_votes']);
+    usort($nota_beat_seats, fn($a, $b) => $a['margin_votes'] <=> $b['margin_votes']);
+}
 
 $page_title = $scope_title . ' | KNOW POLITICS';
 include __DIR__ . '/includes/header.php';
@@ -315,6 +361,112 @@ include __DIR__ . '/includes/header.php';
                 </div>
                 <div class="h-72">
                     <canvas id="partyChart"></canvas>
+                </div>
+            </div>
+        <?php endif; ?>
+
+        <!-- Reserved Category (SC/ST/Gen), Gender & Affidavit Clean vs Cases Breakdown -->
+        <?php if (!$isRS && ($cat_counts['General'] + $cat_counts['SC'] + $cat_counts['ST']) > 0):
+            $totCat = max(1, $cat_counts['General'] + $cat_counts['SC'] + $cat_counts['ST']);
+            $totAff = max(1, $aff_corr['clean_cnt'] + $aff_corr['cases_cnt']);
+            $cleanAvgCr = $aff_corr['clean_acnt'] ? round($aff_corr['clean_assets'] / $aff_corr['clean_acnt'], 2) : null;
+            $casesAvgCr = $aff_corr['cases_acnt'] ? round($aff_corr['cases_assets'] / $aff_corr['cases_acnt'], 2) : null;
+            $hasFullGender = (!$isMP && ($gender_counts['Female'] + $gender_counts['Male']) > 0);
+        ?>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm space-y-4">
+                    <div>
+                        <h2 class="text-lg font-black text-slateNavy">🪑 Reservation Category &amp; Representation Split</h2>
+                        <p class="text-xs text-slate-500">Official ECI constituency category distribution across <?php echo $totCat; ?> tracked seats</p>
+                    </div>
+                    <div class="grid grid-cols-3 gap-3 text-center">
+                        <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                            <div class="text-2xl font-black text-brandNavy"><?php echo $cat_counts['General']; ?></div>
+                            <div class="text-xs font-bold text-slate-600">General (<?php echo round(($cat_counts['General'] / $totCat) * 100, 1); ?>%)</div>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-blue-50 border border-blue-200">
+                            <div class="text-2xl font-black text-blue-800"><?php echo $cat_counts['SC']; ?></div>
+                            <div class="text-xs font-bold text-blue-900">SC Reserved (<?php echo round(($cat_counts['SC'] / $totCat) * 100, 1); ?>%)</div>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200">
+                            <div class="text-2xl font-black text-emerald-800"><?php echo $cat_counts['ST']; ?></div>
+                            <div class="text-xs font-bold text-emerald-900">ST Reserved (<?php echo round(($cat_counts['ST'] / $totCat) * 100, 1); ?>%)</div>
+                        </div>
+                    </div>
+                    <?php if ($hasFullGender): $totG = $gender_counts['Female'] + $gender_counts['Male']; ?>
+                        <div class="p-3.5 rounded-2xl bg-pink-50 border border-pink-200 flex items-center justify-between text-xs">
+                            <span class="font-bold text-pink-950">👩 Women Representation in Assembly:</span>
+                            <span class="font-black text-pink-800"><?php echo $gender_counts['Female']; ?> Women (<?php echo round(($gender_counts['Female'] / $totG) * 100, 1); ?>%) • <?php echo $gender_counts['Male']; ?> Men</span>
+                        </div>
+                    <?php endif; ?>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm space-y-4">
+                    <div>
+                        <h2 class="text-lg font-black text-slateNavy">⚖️ Criminal Cases vs Declared Assets (Form-26)</h2>
+                        <p class="text-xs text-slate-500">Sworn ECI Form-26 affidavit comparison across <?php echo $totAff; ?> verified candidates</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200">
+                            <div class="text-[10px] font-black uppercase text-emerald-700">0 Pending Cases</div>
+                            <div class="text-2xl font-black text-emerald-900 mt-0.5"><?php echo $aff_corr['clean_cnt']; ?> <span class="text-sm">(<?php echo round(($aff_corr['clean_cnt'] / $totAff) * 100, 1); ?>%)</span></div>
+                            <div class="text-xs font-bold text-emerald-800 mt-1">Avg Assets: <?php echo $cleanAvgCr !== null ? ('₹' . $cleanAvgCr . ' Cr') : '—'; ?></div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-rose-50 border border-rose-200">
+                            <div class="text-[10px] font-black uppercase text-rose-700">1+ Pending Case(s)</div>
+                            <div class="text-2xl font-black text-rose-900 mt-0.5"><?php echo $aff_corr['cases_cnt']; ?> <span class="text-sm">(<?php echo round(($aff_corr['cases_cnt'] / $totAff) * 100, 1); ?>%)</span></div>
+                            <div class="text-xs font-bold text-rose-800 mt-1">Avg Assets: <?php echo $casesAvgCr !== null ? ('₹' . $casesAvgCr . ' Cr') : '—'; ?></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        <?php endif; ?>
+
+        <!-- Close-Fight Seats (<2% Margin) & NOTA > Victory Margin 2024 Tracker -->
+        <?php if ($scope === 'mps' && (!empty($close_fights) || !empty($nota_beat_seats))): ?>
+            <div id="close-fights" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm">
+                    <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
+                        <div>
+                            <h2 class="text-lg font-black text-slateNavy">⚡ Closest 2024 Lok Sabha Battles (&lt;2% Margin)</h2>
+                            <p class="text-xs text-slate-500"><?php echo count($close_fights); ?> constituencies decided by under 2% vote margin</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5">
+                        <?php foreach (array_slice($close_fights, 0, 8) as $cf): ?>
+                            <a href="constituency?const=<?php echo urlencode($cf['seat']); ?>" class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-slate-50 hover:bg-orange-50/70 border border-slate-200 transition-all">
+                                <div class="min-w-0">
+                                    <div class="font-extrabold text-slateNavy text-sm truncate"><?php echo htmlspecialchars($cf['seat']); ?> <span class="text-xs font-semibold text-slate-500">(<?php echo htmlspecialchars($cf['state']); ?>)</span></div>
+                                    <div class="text-xs text-slate-600 truncate"><?php echo htmlspecialchars($cf['winner']); ?> • <?php echo htmlspecialchars($cf['party']); ?></div>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-xl bg-amber-100 text-amber-900 text-xs font-black flex-shrink-0">
+                                    <?php echo number_format($cf['margin_votes']); ?> votes (<?php echo $cf['margin_pct']; ?>%)
+                                </span>
+                            </a>
+                        <?php endforeach; ?>
+                    </div>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm">
+                    <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-100">
+                        <div>
+                            <h2 class="text-lg font-black text-slateNavy">🚫 Seats Where NOTA Exceeded Victory Margin</h2>
+                            <p class="text-xs text-slate-500"><?php echo count($nota_beat_seats); ?> constituencies in 2024 where NOTA votes &gt; winning margin</p>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5">
+                        <?php foreach (array_slice($nota_beat_seats, 0, 8) as $nb): ?>
+                            <a href="constituency?const=<?php echo urlencode($nb['seat']); ?>" class="flex items-center justify-between gap-3 p-3 rounded-2xl bg-slate-50 hover:bg-rose-50/70 border border-slate-200 transition-all">
+                                <div class="min-w-0">
+                                    <div class="font-extrabold text-slateNavy text-sm truncate"><?php echo htmlspecialchars($nb['seat']); ?> <span class="text-xs font-semibold text-slate-500">(<?php echo htmlspecialchars($nb['state']); ?>)</span></div>
+                                    <div class="text-xs text-slate-600 truncate">Winner: <?php echo htmlspecialchars($nb['winner']); ?> • Margin: <?php echo number_format($nb['margin_votes']); ?></div>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-xl bg-rose-100 text-rose-900 text-xs font-black flex-shrink-0">
+                                    NOTA: <?php echo number_format($nb['nota_votes']); ?>
+                                </span>
+                            </a>
+                        <?php endforeach; ?>
+                    </div>
                 </div>
             </div>
         <?php endif; ?>

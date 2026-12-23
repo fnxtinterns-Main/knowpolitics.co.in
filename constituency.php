@@ -329,6 +329,27 @@ include __DIR__ . '/includes/header.php';
                 </div>
             </div>
 
+            <?php
+            $mVotes24 = (int)($e24['margin_votes'] ?? ($nota24['margin_votes'] ?? 0));
+            $nVotes24 = (int)($nota24['nota_votes'] ?? 0);
+            $mPct24 = isset($e24['margin_pct']) ? (float)$e24['margin_pct'] : (isset($nota24['margin_pct']) ? (float)$nota24['margin_pct'] : null);
+            $notaBeatMargin = ($mVotes24 > 0 && $nVotes24 > $mVotes24);
+            $isRazorClose = ($mPct24 !== null && $mPct24 > 0 && $mPct24 < 2.0);
+            if ($notaBeatMargin || $isRazorClose):
+            ?>
+                <div class="p-4 rounded-2xl bg-amber-50 border border-amber-300 text-xs text-amber-950 flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <?php if ($notaBeatMargin): ?>
+                            <strong>🚫 High NOTA Impact Seat:</strong> In 2024, <strong><?php echo number_format($nVotes24); ?> NOTA votes</strong> exceeded the victory margin of <strong><?php echo number_format($mVotes24); ?> votes</strong>.
+                        <?php endif; ?>
+                        <?php if ($isRazorClose): ?>
+                            <span class="<?php echo $notaBeatMargin ? 'ml-2' : ''; ?>"><strong>⚡ Razor-Thin 2024 Margin:</strong> Decided by just <strong><?php echo number_format($mVotes24); ?> votes (<?php echo $mPct24; ?>%)</strong>.</span>
+                        <?php endif; ?>
+                    </div>
+                    <a href="analytics#close-fights" class="font-black text-brandOrange hover:underline flex-shrink-0">View All Close &amp; NOTA Seats ↗</a>
+                </div>
+            <?php endif; ?>
+
             <?php if (count($chartElecs) >= 2): ?>
                 <div>
                     <h3 class="text-sm font-black text-slateNavy mb-2">📈 Winner Share vs Runner-Up Share &amp; Turnout Trend</h3>
@@ -398,6 +419,10 @@ include __DIR__ . '/includes/header.php';
                     <a href="https://electoralsearch.eci.gov.in" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 font-bold transition-all">Voter Roll Search ↗</a>
                     <a href="https://voters.eci.gov.in" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 font-bold transition-all">Form-6 / Voter ID ↗</a>
                     <a href="https://egramswaraj.gov.in" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 font-bold transition-all">e-GramSwaraj ↗</a>
+                    <a href="https://nregarep.nic.in" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 font-bold transition-all">MGNREGA Works ↗</a>
+                    <a href="https://pmayg.nic.in" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 font-bold transition-all">PM-Awas Yojana ↗</a>
+                    <a href="https://ejalshakti.gov.in/jjmreport/JJMByState.aspx" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 font-bold transition-all">Jal Jeevan Water ↗</a>
+                    <a href="<?php echo htmlspecialchars($statePortals['citizen_portal_url'] ?? 'https://igod.gov.in'); ?>" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 font-bold transition-all"><?php echo htmlspecialchars($statePortals['citizen_portal_name'] ?? 'State / District Portal'); ?> ↗</a>
                     <a href="<?php echo htmlspecialchars($statePortals['rti_url']); ?>" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 font-bold transition-all"><?php echo htmlspecialchars($statePortals['rti_name']); ?> ↗</a>
                     <a href="<?php echo htmlspecialchars($statePortals['grievance_url']); ?>" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-brandOrange hover:bg-brandOrangeDark font-black transition-all"><?php echo htmlspecialchars($statePortals['grievance_name']); ?> ↗</a>
                 </div>

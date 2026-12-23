@@ -699,3 +699,50 @@ function kp_render_pagination($base_path, $query_params, $page, $total_pages) {
     }
     echo '</div>';
 }
+
+/**
+ * Aggregate sampled MoSPI MPLADS works by official MoSPI activity code into human-readable sectors.
+ */
+function kp_mplads_sector_breakdown($mplads_data) {
+    $works = $mplads_data['works'] ?? [];
+    if (!is_array($works) || empty($works)) {
+        return ['sectors' => [], 'total_lakh' => 0.0, 'work_count' => 0];
+    }
+    $map = [
+        '11' => ['label' => 'Roads, Bridges & Footpaths', 'color' => '#152B5D'],
+        '1'  => ['label' => 'Community Halls & Public Buildings', 'color' => '#E3771C'],
+        '10' => ['label' => 'Street Lights & Power', 'color' => '#F59E0B'],
+        '6'  => ['label' => 'Schools, Classrooms & Anganwadis', 'color' => '#0284C7'],
+        '9'  => ['label' => 'Drinking Water & Drainage', 'color' => '#0D9488'],
+        '8'  => ['label' => 'Hospitals, PHC & Health', 'color' => '#2D643D'],
+        '13' => ['label' => 'Sports Grounds & Open Gyms', 'color' => '#7C3AED'],
+    ];
+    $buckets = [];
+    $total = 0.0;
+    $cnt = 0;
+    foreach ($works as $w) {
+        $amt = isset($w['amount_lakh']) && is_numeric($w['amount_lakh']) ? (float)$w['amount_lakh'] : 0.0;
+        if ($amt <= 0) continue;
+        $act = (string)($w['activity'] ?? '');
+        $code = preg_match('/-(\d+)\.\d+\s+/', $act, $m) ? $m[1] : 'other';
+        $meta = $map[$code] ?? ['label' => 'Flood, Agri & Other Civic Works', 'color' => '#64748B'];
+        $lbl = $meta['label'];
+        if (!isset($buckets[$lbl])) {
+            $buckets[$lbl] = ['label' => $lbl, 'color' => $meta['color'], 'amount_lakh' => 0.0, 'count' => 0];
+        }
+        $buckets[$lbl]['amount_lakh'] += $amt;
+        $buckets[$lbl]['count']++;
+        $total += $amt;
+        $cnt++;
+    }
+    if ($total <= 0) {
+        return ['sectors' => [], 'total_lakh' => 0.0, 'work_count' => 0];
+    }
+    uasort($buckets, fn($a, $b) => $b['amount_lakh'] <=> $a['amount_lakh']);
+    foreach ($buckets as &$b) {
+        $b['amount_lakh'] = round($b['amount_lakh'], 2);
+        $b['pct'] = round(($b['amount_lakh'] / $total) * 100, 1);
+    }
+    unset($b);
+    return ['sectors' => array_values($buckets), 'total_lakh' => round($total, 2), 'work_count' => $cnt];
+}

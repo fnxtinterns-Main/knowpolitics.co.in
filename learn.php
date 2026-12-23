@@ -105,6 +105,49 @@ include __DIR__ . '/includes/header.php';
             <?php endforeach; ?>
         </div>
 
+        <!-- "Kiska Kaam Hai?" 4-Tier Responsibility Matrix + District Admin -->
+        <div id="responsibility" class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
+                <div>
+                    <span class="px-2.5 py-0.5 rounded-full bg-orange-50 text-brandOrange border border-orange-200 text-[10px] font-black uppercase">
+                        <?php echo $isHi ? 'नागरिक अधिकार मार्गदर्शिका' : 'Local Governance Guide'; ?>
+                    </span>
+                    <h2 class="text-xl sm:text-2xl font-black text-slateNavy mt-1">
+                        🧭 <?php echo $isHi ? 'किसका काम है? (MP बनाम MLA बनाम वार्ड पार्षद / सरपंच बनाम DM)' : 'Who Handles What? (MP vs MLA vs Ward / Panchayat vs District Admin)'; ?>
+                    </h2>
+                    <p class="text-xs text-slate-500 mt-0.5">
+                        <?php echo $isHi ? 'अपनी समस्या के लिए सही जनप्रतिनिधि या सरकारी पोर्टल चुनें ताकि शिकायत पर तेज़ कार्रवाई हो।' : 'Know which tier of Indian government handles your daily civic issue before filing a grievance or RTI.'; ?>
+                    </p>
+                </div>
+                <a href="https://igod.gov.in/sg/district" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-brandNavy text-white text-xs font-bold hover:bg-brandNavyDark transition-all">
+                    🏛️ District DM / Admin Directory ↗
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+                <div class="p-4 rounded-2xl bg-blue-50/70 border border-blue-200 space-y-2">
+                    <div class="text-sm font-black text-brandNavy">🇮🇳 <?php echo $isHi ? 'सांसद (MP — केंद्र)' : 'Lok Sabha / RS MP'; ?></div>
+                    <p class="text-slate-600 leading-relaxed"><?php echo $isHi ? 'राष्ट्रीय राजमार्ग (NH), रेलवे, पासपोर्ट, डाक, दूरसंचार, केंद्रीय कानून, और ₹5 करोड़/वर्ष MPLADS सिफारिश।' : 'National Highways (NHAI), Railways, Post, Telecom, Central Laws, and ₹5 Cr/yr MPLADS recommendations.'; ?></p>
+                    <a href="https://pgportal.gov.in" target="_blank" rel="noopener noreferrer" class="inline-block font-bold text-brandNavy underline">CPGRAMS Central ↗</a>
+                </div>
+                <div class="p-4 rounded-2xl bg-orange-50/70 border border-orange-200 space-y-2">
+                    <div class="text-sm font-black text-brandOrange">🏛️ <?php echo $isHi ? 'विधायक (MLA — राज्य)' : 'State MLA (Vidhan Sabha)'; ?></div>
+                    <p class="text-slate-600 leading-relaxed"><?php echo $isHi ? 'राज्य सड़कें, सरकारी अस्पताल व कॉलेज, पुलिस कानून-व्यवस्था, बिजली बोर्ड, सिंचाई व राज्य बजट।' : 'State Highways, Govt Hospitals & Colleges, State Police, Power Discoms, Irrigation & State Assembly laws.'; ?></p>
+                    <a href="states" class="inline-block font-bold text-brandOrange underline"><?php echo $isHi ? 'राज्य पोर्टल देखें →' : 'View State Portals →'; ?></a>
+                </div>
+                <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 space-y-2">
+                    <div class="text-sm font-black text-brandGreen">🏘️ <?php echo $isHi ? 'पार्षद / ग्राम पंचायत' : 'Ward Councillor / Sarpanch'; ?></div>
+                    <p class="text-slate-600 leading-relaxed"><?php echo $isHi ? 'गली की सड़क, नाली सफाई, कचरा उठाव, स्ट्रीट लाइट, स्थानीय पेयजल पाइप, और MGNREGA / GPDP काम।' : 'Street lights, garbage collection, local drains, colony roads, local water supply, and MGNREGA / GPDP works.'; ?></p>
+                    <a href="https://egramswaraj.gov.in" target="_blank" rel="noopener noreferrer" class="inline-block font-bold text-brandGreen underline">e-GramSwaraj Portal ↗</a>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-300 space-y-2">
+                    <div class="text-sm font-black text-slateNavy">⚖️ <?php echo $isHi ? 'जिला प्रशासन (DM / SP)' : 'District Collector (DM / SP)'; ?></div>
+                    <p class="text-slate-600 leading-relaxed"><?php echo $isHi ? 'MPLADS काम की मंज़ूरी, राशन कार्ड (PDS), जाति/आय प्रमाण-पत्र, आपदा राहत, भूमि विवाद व पुलिस जांच।' : 'Sanctioning MPLADS works, Ration/PDS, Caste/Income certificates, Disaster relief, Revenue & Law enforcement.'; ?></p>
+                    <a href="https://igod.gov.in/sg/district" target="_blank" rel="noopener noreferrer" class="inline-block font-bold text-slateNavy underline">Find District Portal ↗</a>
+                </div>
+            </div>
+        </div>
+
         <!-- Quick Civic Quiz -->
         <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm">
             <h2 class="text-xl font-black text-slateNavy mb-1">🧠 Quick Democracy Check (Test Yourself)</h2>

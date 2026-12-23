@@ -377,7 +377,7 @@ try {
     $delMatch = array_filter($jmAfterDel, fn($it) => ($it['id'] ?? '') === $jmId);
     assert_true(empty($delMatch), "admin.php deletes Jan-Mudda issue cleanly");
 
-    $caOut = shell_exec('php -r ' . escapeshellarg("session_start(); \$_SERVER['REQUEST_METHOD']='POST'; \$tok=bin2hex(random_bytes(32)); \$_SESSION['kp_csrf_token']=\$tok; \$_SERVER['HTTP_X_CSRF_TOKEN']=\$tok; \$_POST=['name'=>'SmokeTester','rep_name'=>'Patna Sahib','details'=>'Smoke test correction','source_url'=>'https://sansad.in']; include 'api/audit-vote.php';"));
+    $caOut = shell_exec('php -r ' . escapeshellarg("session_start(); \$_SERVER['REQUEST_METHOD']='POST'; \$tok=bin2hex(random_bytes(32)); \$_SESSION['kp_csrf_token']=\$tok; \$_SESSION['kp_csrf_token']=\$tok; \$_SERVER['HTTP_X_CSRF_TOKEN']=\$tok; \$_POST=['name'=>'SmokeTester','rep_name'=>'Patna Sahib','details'=>'Smoke test correction','source_url'=>'https://sansad.in']; include 'api/audit-vote.php';"));
     $caJson = json_decode((string)$caOut, true);
     assert_true(!empty($caJson['ok']) && file_exists($caFile), "api/audit-vote.php logs verified citizen feedback");
 } finally {
@@ -385,6 +385,23 @@ try {
     if ($caBackup !== null) file_put_contents($caFile, $caBackup);
     elseif (file_exists($caFile)) @unlink($caFile);
 }
+
+// MPLADS sector breakdown, Close-Fight / NOTA tracker, Category split & Local Governance Matrix checks
+$patnaMplads = kp_lookup_const_map('data/mplads_works.json', 'mplads', 'Bihar', 'Patna Sahib');
+$patnaSec = kp_mplads_sector_breakdown($patnaMplads);
+assert_true(!empty($patnaSec['sectors']) && $patnaSec['total_lakh'] > 0, "kp_mplads_sector_breakdown() aggregates MoSPI sectors for Patna Sahib");
+assert_true(strpos($rcHtml, 'MPLADS Sector-Wise Spending Breakdown') !== false && strpos($rcHtml, 'Unspent Balance') !== false && strpos($rcHtml, 'MGNREGA') !== false, "report-card.php renders MPLADS sector breakdown, unspent balance & village scheme links");
+
+$_GET = ['scope' => 'mps'];
+ob_start(); include 'analytics.php'; $anMpHtml = ob_get_clean();
+assert_true(strpos($anMpHtml, 'Closest 2024 Lok Sabha Battles') !== false && strpos($anMpHtml, 'Seats Where NOTA Exceeded Victory Margin') !== false && strpos($anMpHtml, 'Reservation Category') !== false, "analytics.php renders close fights, NOTA > margin & category split");
+
+$_GET = ['const' => 'Chandigarh'];
+ob_start(); include 'constituency.php'; $chdHtml = ob_get_clean();
+assert_true(strpos($chdHtml, 'High NOTA Impact Seat') !== false && strpos($chdHtml, 'MGNREGA Works') !== false, "constituency.php flags NOTA > victory margin & local scheme links");
+
+ob_start(); include 'learn.php'; $lrnHtml = ob_get_clean();
+assert_true(strpos($lrnHtml, 'Who Handles What?') !== false && strpos($lrnHtml, 'Ward Councillor / Sarpanch') !== false, "learn.php renders 4-tier Kiska Kaam Hai governance guide");
 $_GET = [];
 
 if (DB_ENABLED && get_db_connection() !== null) {
